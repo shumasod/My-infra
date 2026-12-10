@@ -554,11 +554,12 @@ scene_3() {
     echo -e "${C_SCENE}  【第3話】 夜の電話 — 別れと再会${C_RESET}"
     scene_break
 
-    narrate "深夜2時。リカは電話をかけた。"
+    narrate "深夜2時。外は冷たい雨が降っていた。"
+    rain_animation 3
     art_phone
 
-    echo -e "${C_NARR}  ☎  プルルル… プルルル…${C_RESET}"
-    pause 1.0
+    echo -e "${C_NARR}  ☎  プルルル… プルルル… プルルル…${C_RESET}"
+    pause 1.2
     kanchi_says "もしもし…"
     pause 0.5
     rika_kanchi 1 "soft"
@@ -567,10 +568,18 @@ scene_3() {
     pause 0.5
     kanchi_says "寝てた…。リカ、こんな時間に何？"
     pause 0.5
-    rika_says "会いたくなっちゃった。ダメ？"
+    rika_says "会いたくなっちゃった。今すぐ会いに行っていい？"
     pause 0.8
-    narrate "沈黙が続いた。カンチには、他に好きな人がいた。"
-    pause 1.0
+    kanchi_says "え…今すぐ？ もうこんな時間だぞ。"
+    pause 0.5
+    rika_says "いいじゃん。私、今すごく会いたいんだもん。"
+    pause 0.8
+
+    narrate "長い沈黙が続いた。"
+    narrate "カンチには、さくらがいた。"
+    narrate "でも今、電話越しに聞こえるリカの声は、妙に小さかった。"
+    pause 1.2
+
     rika_says "ねえ…"
     pause 0.5
     rika_kanchi 1 "soft"
@@ -579,11 +588,19 @@ scene_3() {
     pause 1.0
     kanchi_says "リカ…それは…"
     pause 0.8
+
+    rain_animation 2
+
     rika_kanchi 2 "normal"
     pause 0.3
-    rika_says "正直に言って！"
+    rika_says "正直に言って！ 私には正直に言って！"
     pause 1.0
-    narrate "カンチは答えられなかった。"
+    kanchi_says "……"
+    pause 1.5
+    narrate "カンチは、答えられなかった。"
+    narrate "受話器の向こうで、かすかに息を吸う音がした。"
+    pause 0.8
+    narrate "それはリカが、泣くのを堪えている音だった。"
 }
 
 # ===== シーン4: 駅のホームで =====
@@ -593,36 +610,51 @@ scene_4() {
     echo -e "${C_SCENE}  【第4話】 さよなら — 駅のホーム${C_RESET}"
     scene_break
 
-    narrate "夕暮れの東京駅。リカはカンチの背中を見つけた。"
+    narrate "夕暮れの東京駅。空が燃えるように赤かった。"
+    sunset_bar
+    narrate "リカはカンチの背中を、遠くから見つけた。"
+    pause 0.5
+    narrate "背負っていたのは、大きなトランクだった。"
     pause 0.8
 
     rika_says "カンチ、待って！"
     pause 0.5
     kanchi_says "リカ…来てたのか。"
     pause 0.5
+    rika_says "どこ行くの。ねえ、どこ行くの。"
+    pause 0.5
+    kanchi_says "愛媛に。さくらのところに…。"
+    pause 1.0
     rika_says "行かないで。ねえ、行かないでよ。"
     pause 0.8
     narrate "電車の到着を告げるアナウンスが流れた。"
     pause 0.5
 
     art_station
-    echo -e "${C_NARR}  📢 まもなく、○番線に電車が参ります…${C_RESET}"
+    echo -e "${C_NARR}  📢 まもなく、4番線に電車が参ります。ご注意ください…${C_RESET}"
     pause 1.0
 
     rika_kanchi 1 "normal"
     pause 0.3
-    rika_says "私といてくれなきゃやだ！"
+    rika_says "私といてくれなきゃやだ！ カンチがいいの！"
     pause 0.8
-    kanchi_says "リカ…俺には…さくらが…"
+    kanchi_says "リカ…俺には…さくらが…さくらとの約束が…"
     pause 0.5
     rika_kanchi 3 "loud"
     pause 0.5
-    narrate "涙をこらえながら、リカは笑った。あの、眩しい笑顔で。"
+
+    narrate "涙をこらえながら、リカは笑った。"
+    narrate "あの、眩しい笑顔で。"
     pause 0.8
+
     rika_says "カンチって、ほんとバカ。"
     pause 0.5
-    rika_says "でも…好きだよ。"
+    rika_says "でも…好きだよ。ずっと、好きだったよ。"
     pause 1.0
+
+    narrate "電車の扉が、静かに閉まった。"
+    art_winter_farewell
+    pause 0.5
     heart_animation 4
 }
 

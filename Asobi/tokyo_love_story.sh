@@ -665,7 +665,8 @@ scene_5() {
     echo -e "${C_SCENE}  【最終話】 カンチ！カンチ！カンチ！${C_RESET}"
     scene_break
 
-    narrate "別れの日。リカは全力で、カンチに叫んだ。"
+    narrate "別れの日。リカは走った。走り続けた。"
+    narrate "カンチの名前を、喉が枯れるまで叫んだ。"
     art_shout
     pause 0.5
 
@@ -675,13 +676,13 @@ scene_5() {
     narrate "カンチは振り返らなかった。"
     pause 1.0
 
-    rika_says "カンチ！！ セックスしよ！！"
+    flash_text "カンチ！！ セックスしよ！！" "$C_RIKA" 2
     pause 0.5
 
     narrate "…あの有名なセリフが、東京の風に溶けていった。"
     pause 1.5
 
-    kanchi_says "（振り返れなかった…）"
+    kanchi_says "（振り返れなかった…振り返ったら…もう行けない…）"
     pause 0.8
     narrate "それでもリカは叫び続けた。"
     pause 0.5
@@ -697,7 +698,12 @@ scene_5() {
     done
     echo ""
 
-    narrate "その声は、きっとカンチの心に届いていた。"
+    pause 0.5
+    rika_kanchi 1 "echo"
+    pause 1.0
+
+    narrate "声が、東京の空に吸い込まれていった。"
+    narrate "その声は、きっとカンチの心の奥深くに届いていた。"
     pause 1.0
 }
 
@@ -705,12 +711,13 @@ scene_5() {
 
 epilogue() {
     scene_break
-    echo -e "${C_SCENE}  【エピローグ】${C_RESET}"
+    echo -e "${C_SCENE}  【エピローグ】 東京、いつかの夏の終わりに${C_RESET}"
     scene_break
 
     narrate "あれから何年が経っただろう。"
     pause 0.8
     narrate "東京の街は変わっても、あの夏の記憶は変わらない。"
+    narrate "リカの笑顔も、カンチを呼ぶ声も、ずっと鮮やかなまま。"
     art_tokyo
     pause 0.5
 
@@ -718,16 +725,17 @@ epilogue() {
     echo ""
     typewriter "    「カンチ」と呼ぶ声が、東京に響き渡る。" 0.06 "$C_PINK"
     typewriter "    それは愛の叫びだった。" 0.06 "$C_PINK"
+    typewriter "    真っ直ぐで、眩しくて、少し痛い — それが愛だった。" 0.05 "$C_SAKURA"
     echo ""
     echo -e "  ${C_HEART}♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥${C_RESET}"
     echo ""
     pause 1.0
 
-    echo -e "  ${C_TITLE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C_RESET}"
-    echo -e "  ${C_TITLE}  東 京 ラ ブ ス ト ー リ ー  〜 完 〜${C_RESET}"
-    echo -e "  ${C_TITLE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C_RESET}"
+    echo -e "  ${C_GOLD}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C_RESET}"
+    echo -e "  ${C_GOLD}  東 京 ラ ブ ス ト ー リ ー  〜 完 〜${C_RESET}"
+    echo -e "  ${C_GOLD}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C_RESET}"
     echo ""
-    echo -e "  ${C_NARR}原作：柴門ふみ  （シェル版：My-infra Entertainment）${C_RESET}"
+    echo -e "  ${C_NARR}原作：柴門ふみ  （シェル版 v2.0：My-infra Entertainment）${C_RESET}"
     echo ""
 }
 
@@ -753,8 +761,10 @@ kanchi_loop() {
         "カンチ！待って！"
         "カンチ！好きだよ！"
         "カンチ！バカ！"
-        "カンチ！セックスしよ！"
+        "カンチ！振り向いて！"
+        "カンチ！置いてかないで！"
         "カンチ！！！！！！"
+        "カンチ……（泣）"
     )
 
     for line in "${kanchi_list[@]}"; do
@@ -764,7 +774,7 @@ kanchi_loop() {
     done
 
     echo ""
-    echo -e "  ${C_HEART}― リカの「カンチ！」は永遠に続く ―${C_RESET}"
+    flash_text "― リカの「カンチ！」は、永遠に続く ―" "$C_HEART" 3
     echo ""
 }
 

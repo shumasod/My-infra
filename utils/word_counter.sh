@@ -98,11 +98,12 @@ do_words() {
     printf "  %s\n" "$(printf '%.0s-' {1..45})"
 
     local rank=1
-    # 英数字の単語を抽出・正規化
-    local filter_cmd="cat"
-    [[ -n "$exclude_pattern" ]] && filter_cmd="grep -v -E '$exclude_pattern'"
-
-    eval "$filter_cmd '$file'" | \
+    # 英数字の単語を抽出・正規化（evalを使わず条件分岐に変更）
+    if [[ -n "$exclude_pattern" ]]; then
+        grep -v -E "$exclude_pattern" "$file"
+    else
+        cat "$file"
+    fi | \
     tr -cs '[:alpha:]' '\n' | \
     tr '[:upper:]' '[:lower:]' | \
     grep -v '^.$' | \

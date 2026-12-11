@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # 定数定義
 SCRIPT_NAME=$(basename "$0")

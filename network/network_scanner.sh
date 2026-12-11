@@ -125,6 +125,7 @@ do_ping_scan() {
 
     local tmp_dir
     tmp_dir=$(mktemp -d)
+    trap "rm -rf '$tmp_dir'" RETURN
     local -i job_count=0
 
     for host in "${hosts[@]}"; do
@@ -160,6 +161,7 @@ do_port_scan() {
 
     local tmp_dir
     tmp_dir=$(mktemp -d)
+    trap "rm -rf '$tmp_dir'" RETURN
 
     for port in "${ports[@]}"; do
         check_port "$target" "$port" >> "${tmp_dir}/results" &
@@ -193,6 +195,7 @@ do_service_scan() {
 
     local tmp_dir
     tmp_dir=$(mktemp -d)
+    trap "rm -rf '$tmp_dir'" RETURN
 
     for host in "${hosts[@]}"; do
         for port in "${service_ports[@]}"; do

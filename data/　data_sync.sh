@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # SFTP Data Sync Script
 # Usage: ./sftp_sync.sh [source_directory] [destination_directory]
@@ -67,7 +68,8 @@ fi
 log_message "SFTPを使用してデータ同期を開始します..."
 
 # sftpバッチファイルの作成
-BATCH_FILE=$(mktemp)
+BATCH_FILE=$(mktemp -t "sftp_batch.XXXXXX")
+trap 'rm -f "$BATCH_FILE"' EXIT
 echo "cd $REMOTE_DIR" > "$BATCH_FILE"
 echo "lcd $SOURCE_DIR" >> "$BATCH_FILE"
 echo "put -r *" >> "$BATCH_FILE"

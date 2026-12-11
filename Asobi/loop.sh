@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # 猫スクリプト v2.0 - 改善版
 # Ctrl+C で終了できます

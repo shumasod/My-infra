@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # Text formatting
 BOLD='\033[1m'

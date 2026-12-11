@@ -139,10 +139,10 @@ draw_ui() {
 calculate() {
     local expr="$1"
     if command -v python3 &>/dev/null; then
-        python3 -c "
-import math
+        CALC_EXPR="$expr" python3 -c "
+import math, os
 try:
-    expr = '''$expr'''
+    expr = os.environ.get('CALC_EXPR', '')
     # 安全な関数のみ許可
     safe = {
         'sin': math.sin, 'cos': math.cos, 'tan': math.tan,

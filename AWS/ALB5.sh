@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # ALBの名前とリージョンを設定
 ALB_NAME="your-alb-name"

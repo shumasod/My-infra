@@ -132,10 +132,14 @@ attack() {
   local defender_gauge_var="$7"
   local attacker_combo_var="$8"
   
-  local defender_hp=$(eval echo \$$defender_hp_var)
-  local attacker_hp=$(eval echo \$$attacker_hp_var)
-  local attacker_gauge=$(eval echo \$$attacker_gauge_var)
-  local attacker_combo=$(eval echo \$$attacker_combo_var)
+  declare -n _att_hp_ref="$attacker_hp_var"
+  declare -n _def_hp_ref="$defender_hp_var"
+  declare -n _att_gauge_ref="$attacker_gauge_var"
+  declare -n _att_combo_ref="$attacker_combo_var"
+  local defender_hp="$_def_hp_ref"
+  local attacker_hp="$_att_hp_ref"
+  local attacker_gauge="$_att_gauge_ref"
+  local attacker_combo="$_att_combo_ref"
   
   sleep 0.4
   
@@ -150,11 +154,11 @@ attack() {
     sleep 0.5
     
     # 必殺技後はゲージリセット
-    eval ${attacker_gauge_var}=0
-    
+    _att_gauge_ref=0
+
     local new_def_hp=$((defender_hp - dmg))
     if [ $new_def_hp -lt 0 ]; then new_def_hp=0; fi
-    eval ${defender_hp_var}=$new_def_hp
+    _def_hp_ref=$new_def_hp
     
     echo -e "${RED}${BOLD}${dmg}ダメージ！${RESET}"
     echo -e "${CYAN}${defender}の残りHP: ${new_def_hp}${RESET}"
@@ -193,8 +197,8 @@ attack() {
     if [ $new_def_hp -lt 0 ]; then new_def_hp=0; fi
     if [ $new_self_hp -lt 0 ]; then new_self_hp=0; fi
     
-    eval ${defender_hp_var}=$new_def_hp
-    eval ${attacker_hp_var}=$new_self_hp
+    _def_hp_ref=$new_def_hp
+    _att_hp_ref=$new_self_hp
     
     echo -e "${YELLOW}場外での激しい攻防！${RESET}"
     echo -e "${RED}${defender} - ${dmg}ダメージ！${RESET}"
@@ -204,16 +208,16 @@ attack() {
   else
     local new_def_hp=$((defender_hp - dmg))
     if [ $new_def_hp -lt 0 ]; then new_def_hp=0; fi
-    eval ${defender_hp_var}=$new_def_hp
-    
+    _def_hp_ref=$new_def_hp
+
     echo -e "${RED}${dmg}ダメージ！${RESET}"
     echo -e "${CYAN}${defender}の残りHP: ${new_def_hp}${RESET}"
   fi
-  
+
   # ゲージ増加
   attacker_gauge=$((attacker_gauge + mv_gauge))
   if [ $attacker_gauge -gt 150 ]; then attacker_gauge=150; fi
-  eval ${attacker_gauge_var}=$attacker_gauge
+  _att_gauge_ref=$attacker_gauge
   
   # ゲージ表示（100以上で必殺技使用可能）
   if [ $attacker_gauge -ge 100 ]; then

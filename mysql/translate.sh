@@ -4,8 +4,9 @@
 INPUT_FILE=$1
 OUTPUT_FILE="translated_$INPUT_FILE"
 
-# Google Cloud Translation APIキーを設定
-API_KEY="YOUR_GOOGLE_CLOUD_API_KEY"
+# Google Cloud Translation APIキーを環境変数から取得
+# 使用前に: export GOOGLE_CLOUD_API_KEY="your-api-key"
+API_KEY="${GOOGLE_CLOUD_API_KEY:?GOOGLE_CLOUD_API_KEY 環境変数が設定されていません}"
 
 # ファイルが存在するか確認
 if [ ! -f "$INPUT_FILE" ]; then

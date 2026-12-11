@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # アスキーアートでうどんを表示する関数
 function show_udon() {

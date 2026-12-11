@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # Wi-Fi通信量計測スクリプト
 

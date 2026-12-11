@@ -15,7 +15,7 @@ CYAN='\033[0;36m'
 NC='\033[0m' # No Color
 
 # グローバル変数
-CAPTURE_FILE="/tmp/netshark_$(date +%s).pcap"
+CAPTURE_FILE=$(mktemp -t "netshark.XXXXXX.pcap")
 INTERFACE=""
 FILTER=""
 PACKET_COUNT=0

@@ -111,6 +111,7 @@ scan_ports_parallel() {
     local ports=("$@")
     local tmpdir
     tmpdir=$(mktemp -d)
+    trap "rm -rf '$tmpdir'" RETURN
     local open_file="${tmpdir}/open"
     local pids=()
     local running=0

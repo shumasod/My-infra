@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # 携帯通信量計測スクリプト
 

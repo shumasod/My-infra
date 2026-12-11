@@ -28,7 +28,7 @@ RESPONSE=$(curl -s -X POST "https://translation.googleapis.com/language/translat
   -d "key=$API_KEY")
 
 # 翻訳結果を抽出
-TRANSLATED_TEXT=$(echo $RESPONSE | jq -r '.data.translations[0].translatedText')
+TRANSLATED_TEXT=$(echo "$RESPONSE" | jq -r '.data.translations[0].translatedText')
 
 # 翻訳結果をファイルに書き込み
 echo "$TRANSLATED_TEXT" > "$OUTPUT_FILE"

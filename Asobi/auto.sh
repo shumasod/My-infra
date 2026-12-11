@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # AI会話シミュレーションシェルスクリプト
 # 作成日: 2025年5月19日

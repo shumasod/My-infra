@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # 端末の色サポートを確認
 if [ -t 1 ] && [ "$(tput colors 2>/dev/null || echo 0)" -ge 8 ]; then

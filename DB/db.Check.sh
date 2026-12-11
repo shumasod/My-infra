@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # データベース接続情報
 DB_USER="-uroot"  # ユーザー名を適切に設定してください

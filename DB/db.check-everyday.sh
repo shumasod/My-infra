@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # 設定
 CONFIG_FILE="/path/to/config.ini"

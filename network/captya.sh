@@ -3,7 +3,7 @@
 # NetShark - Wireshark風のパケットキャプチャツール
 # 使用例: sudo ./netshark.sh
 
-set -e
+set -euo pipefail
 
 # 色の定義
 RED='\033[0;31m'

@@ -24,7 +24,7 @@ source "${SCRIPT_DIR}/../lib/common.sh"
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
 readonly VERSION="2.1"
-readonly DEFAULT_CHAT_DIR="/tmp/shell_chat"
+readonly DEFAULT_CHAT_DIR="${SHELL_CHAT_DIR:-/tmp/shell_chat}"
 
 # ===== グローバル変数 =====
 declare current_user="${USER:-anonymous}"

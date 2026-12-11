@@ -23,7 +23,7 @@ source "${SCRIPT_DIR}/../lib/common.sh"
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
 readonly VERSION="1.1"
-readonly DEFAULT_ROOM_DIR="/tmp/shell_chat"
+readonly DEFAULT_ROOM_DIR="${SHELL_CHAT_DIR:-/tmp/shell_chat}"
 readonly REFRESH_INTERVAL=1
 
 # ===== グローバル変数 =====

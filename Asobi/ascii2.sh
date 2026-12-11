@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # ============================================================================
 # 顔文字ルーレット＆ゲーム - Enhanced Kaomoji Roulette & Games

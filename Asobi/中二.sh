@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # 中二病シェルスクリプト
 # ～ 封印されし黒き炎の記憶 ～

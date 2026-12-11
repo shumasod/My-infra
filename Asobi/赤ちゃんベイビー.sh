@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # 赤ちゃんシェルスクリプト
 # ～ 生後8ヶ月のたっくんの1日 ～

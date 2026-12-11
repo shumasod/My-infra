@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # AWS SSO セッション管理・自動ログインスクリプト
 # 使用方法: ./sso_session_manager.sh [profile_name] [action]

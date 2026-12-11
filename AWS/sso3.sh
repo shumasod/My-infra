@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # AWS SSO 自動プロビジョニング・同期スクリプト
 # 使用方法: ./sso_provisioning_sync.sh [options]

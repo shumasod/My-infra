@@ -15,7 +15,7 @@ set -euo pipefail  # 厳格モード（兵士の規律）
 readonly SCRIPT_NAME="$(basename "$0")"
 readonly SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # 安全なログファイル名（ワイルドカードを使用しない）
-readonly LOG_FILE="/tmp/${SCRIPT_NAME}_$(date +%Y%m%d_%H%M%S).log"
+readonly LOG_FILE="${MUSCLE_LOG_FILE:-/var/log/${SCRIPT_NAME%.sh}.log}"
 readonly BARBELL_WEIGHT=100  # バーベルの重量設定
 
 # 🎖️ 兵士階級
@@ -130,7 +130,7 @@ cleanup_and_exit() {
     log_action "🧹 戦場清掃開始"
 
     # 一時ファイルの削除
-    rm -f "/tmp/${SCRIPT_NAME}_temp_"* 2>/dev/null || true
+    [[ -n "${_MUSCLE_TMPFILE:-}" ]] && rm -f "$_MUSCLE_TMPFILE" 2>/dev/null || true
 
     # 最終報告
     final_report

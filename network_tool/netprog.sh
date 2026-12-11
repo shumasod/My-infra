@@ -43,7 +43,7 @@ fi
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
 readonly VERSION="1.0"
-readonly LOG_DIR="/tmp/netprog_logs"
+readonly LOG_DIR="${NETPROG_LOG_DIR:-/var/log/netprog}"
 readonly DEFAULT_TIMEOUT=5
 
 # 一般的なポート

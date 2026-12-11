@@ -32,7 +32,7 @@ set -x
  
 TODAY=`date +%Y%m%d`
  
-echo $TODAY
+echo "$TODAY"
  
 touch test.txt
  
@@ -65,12 +65,12 @@ if [ "$SHLVL" = "2" ] && [ ! -z "$PS1" ] ; then
 fi
 
 # if句
-if [ $USER = 'sig' ]
+if [ "$USER" = 'sig' ]
 then
 echo 'Hi.'
 
 # 上の『ifの条件句』に当てはまらなかった場合、elif句に処理が移る（記法はifと同じ）
-elif [ $USER = 'guest' ]
+elif [ "$USER" = 'guest' ]
 then
 echo 'Welcome.'
 

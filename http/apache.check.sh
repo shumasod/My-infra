@@ -10,7 +10,7 @@ ERROR_LOG="/var/log/apache2/error.log"
 MAIL_TO="your_email@example.com"
 ERROR_CODES="300 400 500"
 CHECK_INTERVAL=60  # 秒単位でのチェック間隔
-LAST_POSITION_FILE="/tmp/apache_monitor_position"
+LAST_POSITION_FILE="/var/run/apache_monitor_position"
 LOG_FILE="/var/log/apache_monitor.log"
 BATCH_INTERVAL=300  # 通知をまとめる間隔（秒）
 MAX_ERRORS_PER_MAIL=50  # 1通のメールに含める最大エラー数
@@ -21,7 +21,7 @@ HIGH_TRAFFIC_THRESHOLD=100    # 1分間のリクエスト数閾値
 MEMORY_THRESHOLD=80          # メモリ使用率閾値（%）
 CPU_THRESHOLD=80             # CPU使用率閾値（%）
 PERFORMANCE_LOG="/var/log/apache_performance.log"
-STATS_FILE="/tmp/apache_stats.tmp"
+STATS_FILE="/var/run/apache_stats.tmp"
 
 # 設定ファイルがあれば読み込む
 if [ -f "$CONFIG_FILE" ]; then

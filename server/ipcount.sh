@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # 引数からIPアドレスとサブネットマスクを取得
 if [ $# -ne 1 ]; then

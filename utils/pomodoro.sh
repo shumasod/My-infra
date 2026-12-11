@@ -201,7 +201,7 @@ log_event() {
 send_notify() {
     local msg="$1"
     if [[ -n "$notify_cmd" ]]; then
-        MSG="$msg" eval "$notify_cmd" 2>/dev/null || true
+        MSG="$msg" sh -c "$notify_cmd" 2>/dev/null || true
     fi
 
     # ターミナルベル

@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # 鴨葱うどんを表示する関数
 function show_kamonegi() {

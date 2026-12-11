@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # 関数定義
 say() {

@@ -2,7 +2,7 @@
 
 # 設定
 CONFIG_FILE="/path/to/config.ini"
-OUTPUT_FILE="/tmp/db_load.log"
+OUTPUT_FILE="${DB_LOG_FILE:-/var/log/db_load.log}"
 
 # 関数: エラーメッセージを表示して終了
 error_exit() {

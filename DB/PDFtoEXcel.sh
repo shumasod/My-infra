@@ -56,7 +56,7 @@ db_host="localhost"
 s3_prefix="backups/db"
 aws_region="ap-northeast-1"
 verbose=0
-temp_dir="/tmp/db_backup_$(date '+%Y%m%d%H%M%S')"
+temp_dir=$(mktemp -d -t "db_backup.XXXXXX")
 
 # コマンドライン引数の解析
 while getopts ":d:u:p:h:b:P:r:v" opt; do
@@ -138,8 +138,8 @@ for table in $tables; do
     mysql_exec -N -e "SHOW COLUMNS FROM $db_name.$table" 2>/dev/null |
         awk '{print $1}' | tr '\n' ',' | sed 's/,$/\n/' > "${backup_dir}/${table}.csv"
 
-    # 安全な一時ファイル名（タイムスタンプ付き）
-    temp_file="/tmp/${db_name}_${table}_${timestamp}_temp.csv"
+    # 安全な一時ファイル名（mktemp使用）
+    temp_file=$(mktemp -t "db_table.XXXXXX.csv")
 
     # データをCSVとしてエクスポート
     mysql_exec -N -e "SELECT * FROM $db_name.$table INTO OUTFILE '$temp_file'

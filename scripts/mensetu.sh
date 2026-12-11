@@ -12,7 +12,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/../lib/common.sh"
 
 # 定数定義
 readonly SCRIPT_NAME=$(basename "$0")
-readonly LOG_FILE="/tmp/${SCRIPT_NAME%.*}.log"
+readonly LOG_FILE="${MENSETU_LOG_FILE:-/var/log/${SCRIPT_NAME%.*}.log}"
 readonly CONFIG_FILE="./config.txt"
 
 # ログ関数
@@ -212,9 +212,11 @@ create_backup() {
     
     print_color "$BLUE" "バックアップ作成中..."
     
-    if tar -czf "/tmp/$backup_name" -C "$(dirname "$source_dir")" "$(basename "$source_dir")" 2>/dev/null; then
-        print_color "$GREEN" "バックアップ完了: /tmp/$backup_name"
-        log "INFO" "バックアップ作成: /tmp/$backup_name"
+    local backup_path
+    backup_path=$(mktemp -t "backup.XXXXXX.tar.gz")
+    if tar -czf "$backup_path" -C "$(dirname "$source_dir")" "$(basename "$source_dir")" 2>/dev/null; then
+        print_color "$GREEN" "バックアップ完了: $backup_path"
+        log "INFO" "バックアップ作成: $backup_path"
     else
         print_color "$RED" "バックアップ失敗"
         log "ERROR" "バックアップ失敗: $source_dir"
@@ -268,8 +270,8 @@ parallel_demo() {
 cleanup() {
     print_color "$BLUE" "クリーンアップ中..."
     # 一時ファイルの削除など
-    if [[ -f "/tmp/temp_$$" ]]; then
-        rm -f "/tmp/temp_$$"
+    if [[ -n "${_mensetu_tmpfile:-}" ]] && [[ -f "$_mensetu_tmpfile" ]]; then
+        rm -f "$_mensetu_tmpfile"
     fi
     print_color "$GREEN" "クリーンアップ完了"
 }

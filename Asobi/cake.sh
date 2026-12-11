@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # カラー定義
 RED='\033[0;31m'

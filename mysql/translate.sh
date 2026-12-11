@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # ファイル名を引数として受け取る
 INPUT_FILE=$1

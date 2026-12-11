@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 echo "Q: リンゴは英語で何？"
 read answer
 if [ "$answer" == "apple" ]; then

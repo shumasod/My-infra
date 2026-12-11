@@ -19,7 +19,9 @@ declare workspace="default"
 declare -a tf_vars=()
 declare auto_approve=false
 declare target=""
-declare plan_file="/tmp/tfplan_$$"
+declare plan_file
+plan_file=$(mktemp -t "tfplan.XXXXXX")
+trap 'rm -f "$plan_file"' EXIT
 
 show_usage() {
     cat <<EOF

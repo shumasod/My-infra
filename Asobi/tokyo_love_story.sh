@@ -42,6 +42,7 @@ readonly C_NEON='\033[38;5;201m'    # ネオン紫
 
 # v2.1 追加カラー（登場人物）
 readonly C_SATOMI='\033[38;5;223m'  # さとみ（やわらかな桃色）
+readonly C_MIKAMI='\033[38;5;108m'  # 三上（落ち着いた緑）
 
 # ===== ヘルパー関数 =====
 
@@ -162,6 +163,13 @@ kanchi_says() {
 satomi_says() {
     echo -ne "${C_SATOMI}さとみ：${C_RESET}"
     typewriter "$1" 0.06 "$C_SATOMI"
+    pause 0.3
+}
+
+# 三上のセリフ
+mikami_says() {
+    echo -ne "${C_MIKAMI}三上：${C_RESET}"
+    typewriter "$1" 0.06 "$C_MIKAMI"
     pause 0.3
 }
 

@@ -661,6 +661,14 @@ beat_walk_to_station() {
     inner_voice "あの日の地図みたいに、今日の気持ちも畳んだまま持っていく。" "$C_RIKA"
 }
 
+# 第4話: 買わなかった二枚目の切符
+beat_ticket_window() {
+    narrate "券売機の前で、リカは遠い行き先のボタンの上に指を止めた。"
+    narrate "押したのは、ホームに入るための入場券のボタンだけだった。"
+    narrate "彼と同じ行き先の切符は、買わなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -878,6 +886,7 @@ scene_4() {
     scene_break
 
     beat_walk_to_station
+    beat_ticket_window
 
     narrate "夕暮れの東京駅。空が燃えるように赤かった。"
     sunset_bar

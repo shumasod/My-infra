@@ -686,6 +686,16 @@ beat_matchbox_in_trunk() {
     pause 0.5
 }
 
+# 第4話: 「まだ開けちゃだめ」の包み
+beat_wrapped_package() {
+    narrate "リカは鞄から、小さな包みを取り出した。包装紙の角が、きっちり揃えてある。"
+    rika_says "これ、あげる。……まだ開けちゃだめ。着いてから。"
+    kanchi_says "なんだよ、これ。"
+    rika_says "いいから。約束。"
+    narrate "カンチは包みを両手で受け取った。思っていたより、軽かった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -948,6 +958,7 @@ scene_4() {
     pause 0.5
     rika_says "でも…好きだよ。ずっと、好きだったよ。"
     pause 1.0
+    beat_wrapped_package
 
     narrate "電車の扉が、静かに閉まった。"
     art_winter_farewell

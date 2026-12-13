@@ -554,6 +554,16 @@ beat_satomi_letter() {
     pause 0.6
 }
 
+# 第2話: 人波のなかで触れた手
+beat_crowd_hands() {
+    narrate "駅へ向かう人波に押されて、二人の肩が近づいた。"
+    narrate "信号待ちのあいだ、カンチの手の甲に、リカの指先がかすかに触れた。"
+    silence 2
+    narrate "どちらも、そのことに触れなかった。"
+    narrate "信号が青に変わり、二人は同じ歩幅で歩き出した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -680,6 +690,7 @@ scene_2() {
     pause 0.5
     rika_says "いいじゃん！ 夜の海！ カンチと！"
     pause 0.8
+    beat_crowd_hands
 
     narrate "二人は深夜、湘南の海辺へ向かった。"
     art_seaside

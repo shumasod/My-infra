@@ -482,6 +482,12 @@ beat_cafe_hesitation() {
     pause 0.5
 }
 
+# 第1話: あだ名を受け入れたカンチの心の声
+beat_kanchi_nickname() {
+    inner_voice "初めて会った人に、あだ名で呼ばれたのに。" "$C_KANCHI"
+    inner_voice "不思議と、嫌じゃなかった。ずっと前から呼ばれていたみたいに、耳になじんだ。" "$C_KANCHI"
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -554,6 +560,7 @@ scene_1() {
     pause 0.5
     kanchi_says "え…まあ、いいですけど。"
     pause 0.8
+    beat_kanchi_nickname
 
     narrate "リカはまっすぐにカンチを見つめ、笑った。"
     narrate "その笑顔が、眩しすぎた。"

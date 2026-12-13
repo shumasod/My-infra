@@ -813,6 +813,13 @@ beat_postcard() {
     pause 1.0
 }
 
+# エピローグ: カンチの最後のひとこと
+beat_final_line() {
+    narrate "カンチは葉書を裏返し、窓の外の空に向かって、小さく答えた。"
+    kanchi_says "……元気だよ。ちゃんと、食べてる。"
+    pause 1.2
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1168,12 +1175,13 @@ epilogue() {
     echo -e "  ${C_HEART}♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥${C_RESET}"
     echo ""
     pause 1.0
+    beat_final_line
 
     echo -e "  ${C_GOLD}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C_RESET}"
     echo -e "  ${C_GOLD}  東 京 ラ ブ ス ト ー リ ー  〜 完 〜${C_RESET}"
     echo -e "  ${C_GOLD}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C_RESET}"
     echo ""
-    echo -e "  ${C_NARR}原作：柴門ふみ  （シェル版 v2.0：My-infra Entertainment）${C_RESET}"
+    echo -e "  ${C_NARR}原作：柴門ふみ  （シェル版 v${VERSION}：My-infra Entertainment）${C_RESET}"
     echo ""
 }
 

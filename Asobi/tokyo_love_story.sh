@@ -711,6 +711,14 @@ beat_rika_alone_platform() {
     pause 0.6
 }
 
+# 最終話: 走り出す前の一歩
+beat_first_step() {
+    narrate "電車が動き出した。リカのつま先は、まだ黄色い線の手前にあった。"
+    narrate "ほんの一秒、リカは自分の足もとを見つめた。"
+    narrate "それから、線を越えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -989,6 +997,8 @@ scene_5() {
     scene_break
     echo -e "${C_SCENE}  【最終話】 カンチ！カンチ！カンチ！${C_RESET}"
     scene_break
+
+    beat_first_step
 
     narrate "別れの日。リカは走った。走り続けた。"
     narrate "カンチの名前を、喉が枯れるまで叫んだ。"

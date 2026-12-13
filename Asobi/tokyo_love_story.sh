@@ -676,6 +676,16 @@ beat_yellow_line() {
     pause 0.5
 }
 
+# 第4話: トランクに忍ばせたマッチ箱
+beat_matchbox_in_trunk() {
+    narrate "カンチは足もとにトランクを下ろした。留め具が、少しだけ緩んでいる。"
+    narrate "直そうと開けた隙間から、見覚えのある喫茶店のマッチ箱がのぞいた。"
+    narrate "あの日、窓際の席で向かい合った店の名前が、小さく印刷されている。"
+    narrate "いつ入れたのか、カンチにはわからなかった。"
+    narrate "リカは、行き先の案内板を見上げたまま、気づかないふりをしていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -915,6 +925,7 @@ scene_4() {
     narrate "電車の到着を告げるアナウンスが流れた。"
     pause 0.5
     beat_yellow_line
+    beat_matchbox_in_trunk
 
     art_station
     echo -e "${C_NARR}  📢 まもなく、4番線に電車が参ります。ご注意ください…${C_RESET}"

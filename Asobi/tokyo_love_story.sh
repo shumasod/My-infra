@@ -702,6 +702,15 @@ beat_before_doors_close() {
     silence 5
 }
 
+# 第4話: ホームに残されたリカ
+beat_rika_alone_platform() {
+    narrate "電車が見えなくなっても、リカはしばらくホームに立っていた。"
+    narrate "手の中の入場券は、いつのまにか角が折れていた。"
+    inner_voice "ちゃんと笑えたかな。" "$C_RIKA"
+    inner_voice "笑えてたよね。……うん、笑えてた。" "$C_RIKA"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -971,6 +980,7 @@ scene_4() {
     art_winter_farewell
     pause 0.5
     heart_animation 4
+    beat_rika_alone_platform
 }
 
 # ===== シーン5: 最後の叫び =====

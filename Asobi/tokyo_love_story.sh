@@ -696,6 +696,12 @@ beat_wrapped_package() {
     pause 0.6
 }
 
+# 第4話: 扉が閉まる直前の静けさ
+beat_before_doors_close() {
+    narrate "発車のベルが鳴り止んだ。ホームから、音が消えた。"
+    silence 5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -959,6 +965,7 @@ scene_4() {
     rika_says "でも…好きだよ。ずっと、好きだったよ。"
     pause 1.0
     beat_wrapped_package
+    beat_before_doors_close
 
     narrate "電車の扉が、静かに閉まった。"
     art_winter_farewell

@@ -642,6 +642,17 @@ beat_satomi_call() {
     pause 0.6
 }
 
+# 第3話: 給湯室で三上が気づかう
+beat_mikami_asks() {
+    narrate "残業の夜の給湯室。リカは一人で、湯が沸くのを待っていた。"
+    mikami_says "ちゃんと食べてるか。"
+    rika_says "なに、急に。食べてるよ。お弁当だって作ってるし。"
+    mikami_says "そうか。……笑うのが、少し無理してるように見えたから。"
+    rika_says "三上さん、見てないようで見てるんだね。"
+    mikami_says "たまたまだ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -848,6 +859,7 @@ scene_3() {
     beat_rainy_window
     beat_morning_smile
     beat_satomi_call
+    beat_mikami_asks
 }
 
 # ===== シーン4: 駅のホームで =====

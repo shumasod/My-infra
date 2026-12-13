@@ -463,6 +463,16 @@ heart_animation() {
     echo ""
 }
 
+# ===== ストーリービート（各シーンに差し込む小さな場面） =====
+
+# 第1話: 夕立のあとの新宿
+beat_rain_washed_street() {
+    narrate "さっきまでの夕立が上がり、舗道が街の灯りを映していた。"
+    pause 0.5
+    narrate "リカは、畳んだままの地図を両手で握りしめて立っていた。"
+    inner_voice "広げたら、迷子だって認めることになる。" "$C_RIKA"
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -509,6 +519,7 @@ scene_1() {
     pause 0.5
     narrate "赤名リカは、愛媛から転勤してきたばかりだった。"
     pause 0.8
+    beat_rain_washed_street
 
     kanchi_says "あの…すみません、この辺に喫茶店はありますか？"
     pause 0.5

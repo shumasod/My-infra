@@ -40,6 +40,9 @@ readonly C_TEAR='\033[38;5;153m'    # 涙・水色
 readonly C_SHADOW='\033[38;5;240m'  # 影（暗灰）
 readonly C_NEON='\033[38;5;201m'    # ネオン紫
 
+# v2.1 追加カラー（登場人物）
+readonly C_SATOMI='\033[38;5;223m'  # さとみ（やわらかな桃色）
+
 # ===== ヘルパー関数 =====
 
 # 高速モード時は待機を省略する（組み込みの sleep を関数で包む）
@@ -152,6 +155,13 @@ rika_kanchi() {
 kanchi_says() {
     echo -ne "${C_KANCHI}カンチ：${C_RESET}"
     typewriter "$1" 0.06 "$C_KANCHI"
+    pause 0.3
+}
+
+# さとみのセリフ
+satomi_says() {
+    echo -ne "${C_SATOMI}さとみ：${C_RESET}"
+    typewriter "$1" 0.06 "$C_SATOMI"
     pause 0.3
 }
 
@@ -527,7 +537,7 @@ scene_2() {
     pause 0.5
     rika_says "探してたんだよ！ずっと！なんで電話出ないの！"
     pause 0.5
-    kanchi_says "ちょっと…さくらに会ってた。"
+    kanchi_says "ちょっと…さとみに会ってた。"
     pause 1.0
     narrate "一瞬、リカの笑顔が凍りついた。"
     pause 0.8
@@ -588,7 +598,7 @@ scene_3() {
     pause 0.8
 
     narrate "長い沈黙が続いた。"
-    narrate "カンチには、さくらがいた。"
+    narrate "カンチには、さとみがいた。"
     narrate "でも今、電話越しに聞こえるリカの声は、妙に小さかった。"
     pause 1.2
 
@@ -635,7 +645,7 @@ scene_4() {
     pause 0.5
     rika_says "どこ行くの。ねえ、どこ行くの。"
     pause 0.5
-    kanchi_says "愛媛に。さくらのところに…。"
+    kanchi_says "愛媛に。さとみのところに…。"
     pause 1.0
     rika_says "行かないで。ねえ、行かないでよ。"
     pause 0.8
@@ -650,7 +660,7 @@ scene_4() {
     pause 0.3
     rika_says "私といてくれなきゃやだ！ カンチがいいの！"
     pause 0.8
-    kanchi_says "リカ…俺には…さくらが…さくらとの約束が…"
+    kanchi_says "リカ…俺には…さとみが…さとみとの約束が…"
     pause 0.5
     rika_kanchi 3 "loud"
     pause 0.5

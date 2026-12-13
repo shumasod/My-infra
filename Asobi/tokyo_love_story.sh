@@ -149,6 +149,13 @@ rika_kanchi() {
             done
             echo ""
             ;;
+        echo)
+            typewriter_inline "カンチ！！" 0.08 "$C_RIKA"
+            echo -ne "  "
+            typewriter_inline "カンチ…" 0.1 "$C_PINK"
+            echo -ne "  "
+            typewriter "かんち…" 0.12 "$C_SHADOW"
+            ;;
     esac
 }
 
@@ -736,6 +743,16 @@ beat_name_through_glass() {
     pause 0.6
 }
 
+# 最終話: 涙と、いつもの笑顔
+beat_tears_and_smile() {
+    narrate "ホームの端で、リカはしばらく動かなかった。"
+    narrate "頬を伝うものを、手の甲で乱暴にぬぐう。"
+    silence 3
+    narrate "それから顔を上げて、いつもの顔でにっと笑ってみせた。"
+    narrate "誰も、見ていないのに。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1059,6 +1076,7 @@ scene_5() {
     narrate "声が、東京の空に吸い込まれていった。"
     narrate "その声は、きっとカンチの心の奥深くに届いていた。"
     pause 1.0
+    beat_tears_and_smile
 }
 
 # ===== エピローグ =====

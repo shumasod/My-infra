@@ -781,6 +781,17 @@ beat_old_letter() {
     pause 0.6
 }
 
+# エピローグ: 今の、静かな暮らし
+beat_quiet_home() {
+    narrate "台所の灯りが、まだついていた。"
+    satomi_says "眠れないの？ お茶、いれようか。"
+    kanchi_says "ありがとう。……ちょっと、昔のことを思い出してた。"
+    satomi_says "そう。いい思い出なら、大事にしてね。"
+    narrate "さとみはそれ以上は訊かず、湯呑みを二つ、そっとテーブルに置いた。"
+    narrate "静かで、やさしい夜だった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1121,6 +1132,7 @@ epilogue() {
     narrate "リカの笑顔も、カンチを呼ぶ声も、ずっと鮮やかなまま。"
     beat_night_before_reunion
     beat_old_letter
+    beat_quiet_home
     art_tokyo
     pause 0.5
 

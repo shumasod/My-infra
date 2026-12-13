@@ -498,6 +498,15 @@ beat_parting_wave() {
     pause 0.6
 }
 
+# 第1話: 夜の部屋で、自分の笑みに気づく
+beat_kanchi_room() {
+    narrate "その夜、カンチは下宿の天井を眺めていた。"
+    narrate "窓の外を、遠くの電車が通り過ぎていく。"
+    inner_voice "変な人だったな。" "$C_KANCHI"
+    narrate "そう呟いて、カンチはふと頬に手をやった。口の端が、勝手に上がっていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -582,6 +591,7 @@ scene_1() {
     art_meeting
     sparkle_effect "その日から、リカの「カンチ！」は始まった。" "$C_PINK"
     pause 0.5
+    beat_kanchi_room
 }
 
 # ===== シーン2: 追いかけるリカ =====

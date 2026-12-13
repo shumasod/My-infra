@@ -488,6 +488,16 @@ beat_kanchi_nickname() {
     inner_voice "不思議と、嫌じゃなかった。ずっと前から呼ばれていたみたいに、耳になじんだ。" "$C_KANCHI"
 }
 
+# 第1話: 別れ際に振り返って手を振る
+beat_parting_wave() {
+    narrate "店を出ると、二人は反対の方向へ歩き出した。"
+    pause 0.5
+    narrate "数歩進んだところで、リカはふと振り返った。"
+    narrate "胸の高さで、手のひらを小さく揺らす。"
+    narrate "カンチは少し遅れて、同じ高さで手を上げた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -564,6 +574,7 @@ scene_1() {
 
     narrate "リカはまっすぐにカンチを見つめ、笑った。"
     narrate "その笑顔が、眩しすぎた。"
+    beat_parting_wave
 
     echo ""
     rika_kanchi 1 "soft"

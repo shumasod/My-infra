@@ -753,6 +753,16 @@ beat_tears_and_smile() {
     pause 0.6
 }
 
+# 最終話: 夜明けの街と開かなかった傘
+beat_dawn_umbrella() {
+    narrate "帰る気になれず、リカは夜通し街を歩いた。"
+    narrate "東京の空が、ゆっくりと薄い色に変わっていく。始発の音が、遠くで聞こえた。"
+    narrate "手には、一度も開かなかった傘。結局、昨日は一滴も降らなかった。"
+    inner_voice "持ってきて、損しちゃった。" "$C_RIKA"
+    narrate "リカは傘の先で軽く地面を突いて、少しだけ歩幅を広げた。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1077,6 +1087,7 @@ scene_5() {
     narrate "その声は、きっとカンチの心の奥深くに届いていた。"
     pause 1.0
     beat_tears_and_smile
+    beat_dawn_umbrella
 }
 
 # ===== エピローグ =====

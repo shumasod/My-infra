@@ -238,6 +238,28 @@ sparkle_effect() {
     sleep 0.05
 }
 
+# 心の声（薄く・斜体・括弧つきでゆっくり表示）
+inner_voice() {
+    local text="$1"
+    local color="${2:-$C_NARR}"
+    echo -ne "  "
+    typewriter_inline "（${text}）" 0.09 "${color}${C_DIM}${C_ITALIC}"
+    echo ""
+    pause 0.6
+}
+
+# 沈黙（「…」を N 個、間をあけて表示）
+silence() {
+    local count="${1:-3}"
+    local n
+    echo -ne "  ${C_SHADOW}"
+    for ((n=0; n<count; n++)); do
+        echo -ne "…"
+        sleep 0.4
+    done
+    echo -e "${C_RESET}"
+}
+
 # ===== アスキーアート関数 =====
 
 # アート表示（行ごとにフェードイン）

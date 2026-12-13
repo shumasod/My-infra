@@ -719,6 +719,14 @@ beat_first_step() {
     pause 0.5
 }
 
+# 最終話: 叫ぶ前の深い息
+beat_long_breath() {
+    narrate "リカは、大きく息を吸った。"
+    narrate "肺いっぱいに、夕方の東京の空気を入れる。"
+    silence 3
+    narrate "吐き出すときには、もう迷いはなかった。"
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1004,6 +1012,7 @@ scene_5() {
     narrate "カンチの名前を、喉が枯れるまで叫んだ。"
     art_shout
     pause 0.5
+    beat_long_breath
 
     rika_kanchi 5 "desperate"
     pause 0.5

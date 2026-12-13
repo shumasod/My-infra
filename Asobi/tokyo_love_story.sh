@@ -574,6 +574,14 @@ beat_shonan_footprints() {
     pause 0.5
 }
 
+# 第3話: 鳴り終わる前に切った電話
+beat_rika_hangs_up() {
+    narrate "リカは受話器を持ち上げ、最後の番号を押す前に、一度だけ息をついた。"
+    narrate "最初の呼び出し音が鳴りきる前に、リカは受話器を戻した。"
+    silence 3
+    narrate "もう一度、番号を押す。今度は、置かなかった。"
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -731,6 +739,7 @@ scene_3() {
     narrate "深夜2時。外は冷たい雨が降っていた。"
     rain_animation 3
     art_phone
+    beat_rika_hangs_up
 
     echo -e "${C_NARR}  ☎  プルルル… プルルル… プルルル…${C_RESET}"
     pause 1.2

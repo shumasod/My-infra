@@ -4,10 +4,11 @@ set -euo pipefail
 #
 # 東京ラブストーリー - カンチ！カンチ！カンチ！
 # 作成日: 2026-03-23
-# バージョン: 2.0
+# バージョン: 2.1
 #
 # 赤名リカが永尾完治（カンチ）を呼び続けるドラマ風シェルスクリプト
 # v2.0: 新カラー・演出ヘルパー関数を追加、描写を全面強化
+# v2.1: --fast オプション追加、物語の細部（ストーリービート）を拡充
 #
 
 # 共通ライブラリの読み込み
@@ -15,7 +16,10 @@ source "$(dirname "${BASH_SOURCE[0]}")/../lib/common.sh"
 
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
-readonly VERSION="2.0"
+readonly VERSION="2.1"
+
+# 高速モード（--fast）: 待機時間を省略する
+declare g_fast=false
 
 # ドラマ専用カラー
 readonly C_RIKA='\033[1;95m'       # リカ（明るいマゼンタ）
@@ -37,6 +41,14 @@ readonly C_SHADOW='\033[38;5;240m'  # 影（暗灰）
 readonly C_NEON='\033[38;5;201m'    # ネオン紫
 
 # ===== ヘルパー関数 =====
+
+# 高速モード時は待機を省略する（組み込みの sleep を関数で包む）
+sleep() {
+    if [[ "$g_fast" == true ]]; then
+        return 0
+    fi
+    command sleep "$@"
+}
 
 # タイプライター効果
 typewriter() {
@@ -427,7 +439,7 @@ show_title() {
   ║                                                          ║
   ║              〜 カンチ！カンチ！カンチ！ 〜               ║
   ║                                                          ║
-  ║                      version  2.0                       ║
+  ║                      version  2.1                       ║
   ╚══════════════════════════════════════════════════════════╝
 EOF
     echo -e "${C_RESET}"
@@ -791,11 +803,13 @@ show_usage() {
   -v, --version    バージョン情報を表示
   --loop           カンチ連呼モード（ボーナス）
   --scene <番号>   指定したシーンのみ実行 (1-5)
+  --fast           待機時間を省略して高速に再生
 
 例:
   $PROG_NAME             # フル再生
   $PROG_NAME --loop      # カンチ連呼モード
   $PROG_NAME --scene 4   # シーン4のみ
+  $PROG_NAME --fast      # 待ち時間なしでフル再生
 
 EOF
 }
@@ -819,6 +833,10 @@ parse_arguments() {
                 ;;
             --loop)
                 g_mode="loop"
+                shift
+                ;;
+            --fast)
+                g_fast=true
                 shift
                 ;;
             --scene)

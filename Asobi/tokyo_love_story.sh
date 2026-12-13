@@ -543,6 +543,17 @@ beat_rooftop_mikami() {
     pause 0.5
 }
 
+# 第2話: さとみからの手紙
+beat_satomi_letter() {
+    narrate "その日の終わり、カンチの机に一通の封筒が置かれていた。"
+    narrate "見慣れた丸い字。差出人は、さとみだった。"
+    narrate "カンチは封筒を手に取り、開けないまま、そっと上着のポケットに入れた。"
+    silence 4
+    narrate "一分だけ、読むのを先延ばしにした。理由は、自分にも説明できなかった。"
+    narrate "それから静かに、封を切った。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -644,6 +655,7 @@ scene_2() {
     beat_rooftop_mikami
     narrate "カンチには、故郷に好きな人がいた。でもリカは、止まれなかった。"
     pause 0.8
+    beat_satomi_letter
 
     narrate "渋谷のスクランブル交差点。人の波の中でリカはカンチを見つけた。"
     art_shibuya

@@ -802,7 +802,8 @@ show_usage() {
   -h, --help       このヘルプを表示
   -v, --version    バージョン情報を表示
   --loop           カンチ連呼モード（ボーナス）
-  --scene <番号>   指定したシーンのみ実行 (1-5)
+  --scene <番号>   指定したシーンのみ実行 (1-${#SCENES[@]})
+  --list           シーン一覧を表示
   --fast           待機時間を省略して高速に再生
 
 例:
@@ -819,6 +820,23 @@ EOF
 # グローバル変数として設定
 declare g_mode="full"
 declare g_scene_num=""
+
+# シーン一覧（順番どおりに再生される）
+declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5)
+declare -a SCENE_TITLES=(
+    "第1話 出会い — 東京の街で"
+    "第2話 追いかけて — 渋谷の交差点"
+    "第3話 夜の電話 — 別れと再会"
+    "第4話 さよなら — 駅のホーム"
+    "最終話 カンチ！カンチ！カンチ！"
+)
+
+list_scenes() {
+    local idx
+    for idx in "${!SCENES[@]}"; do
+        printf '  %d  %s\n' "$((idx + 1))" "${SCENE_TITLES[$idx]}"
+    done
+}
 
 parse_arguments() {
     while [[ $# -gt 0 ]]; do
@@ -839,8 +857,12 @@ parse_arguments() {
                 g_fast=true
                 shift
                 ;;
+            --list)
+                g_mode="list"
+                shift
+                ;;
             --scene)
-                [[ $# -lt 2 ]] && { echo "エラー: --scene には番号が必要です (1-5)" >&2; exit 1; }
+                [[ $# -lt 2 ]] && { echo "エラー: --scene には番号が必要です (1-${#SCENES[@]})" >&2; exit 1; }
                 g_scene_num="$2"
                 g_mode="scene"
                 shift 2
@@ -865,25 +887,24 @@ main() {
         loop)
             kanchi_loop
             ;;
+        list)
+            list_scenes
+            ;;
         scene)
+            if ! [[ "$scene_num" =~ ^[0-9]+$ ]] || (( 10#$scene_num < 1 || 10#$scene_num > ${#SCENES[@]} )); then
+                echo "シーン番号は 1〜${#SCENES[@]} で指定してください" >&2
+                exit 1
+            fi
             show_title
-            case "$scene_num" in
-                1) scene_1 ;;
-                2) scene_2 ;;
-                3) scene_3 ;;
-                4) scene_4 ;;
-                5) scene_5 ;;
-                *) echo "シーン番号は 1〜5 で指定してください" >&2; exit 1 ;;
-            esac
+            "${SCENES[$((10#$scene_num - 1))]}"
             echo ""
             ;;
         full)
+            local s
             show_title
-            scene_1
-            scene_2
-            scene_3
-            scene_4
-            scene_5
+            for s in "${SCENES[@]}"; do
+                "$s"
+            done
             epilogue
             ;;
     esac

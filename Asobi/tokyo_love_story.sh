@@ -792,6 +792,16 @@ beat_quiet_home() {
     pause 0.6
 }
 
+# エピローグ: 交差点で聞こえた笑い声
+beat_laugh_on_street() {
+    narrate "翌日、集まりへ向かう途中の交差点。信号は赤だった。"
+    narrate "人混みの向こうから、聞き覚えのある笑い声がした気がして、カンチは顔を上げた。"
+    silence 3
+    narrate "そこには、見知らぬ人たちが信号を待っているだけだった。"
+    narrate "カンチは少しだけ笑って、青に変わった道を歩き出した。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1133,6 +1143,7 @@ epilogue() {
     beat_night_before_reunion
     beat_old_letter
     beat_quiet_home
+    beat_laugh_on_street
     art_tokyo
     pause 0.5
 

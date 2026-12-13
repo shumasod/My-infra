@@ -529,6 +529,20 @@ beat_big_bento() {
     pause 0.5
 }
 
+# 第2話: 屋上の三人、少し静かすぎる間
+beat_rooftop_mikami() {
+    narrate "昼休みのあと、屋上。フェンスにもたれて、カンチが缶コーヒーを開けていた。"
+    mikami_says "なんだ、機嫌がいいな。"
+    kanchi_says "別に。普通だよ。"
+    narrate "そこへ、リカが階段を上がってきた。"
+    rika_says "あ、三上さん。いたんだ。"
+    mikami_says "どうも。……邪魔だったかな。"
+    silence 3
+    narrate "風が三人のあいだを抜けていった。誰も、すぐには口を開かなかった。"
+    mikami_says "冗談だよ。俺、先に戻る。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -627,6 +641,7 @@ scene_2() {
     pause 0.5
     beat_copier_jam
     beat_big_bento
+    beat_rooftop_mikami
     narrate "カンチには、故郷に好きな人がいた。でもリカは、止まれなかった。"
     pause 0.8
 

@@ -473,6 +473,15 @@ beat_rain_washed_street() {
     inner_voice "広げたら、迷子だって認めることになる。" "$C_RIKA"
 }
 
+# 第1話: 名前を呼ぶ前のためらい
+beat_cafe_hesitation() {
+    narrate "結局リカは、教えた角の喫茶店まで一緒に歩いた。"
+    narrate "窓際の席。コーヒーが来るまでのあいだ、リカは彼の名前を口の中で転がしていた。"
+    silence 3
+    narrate "呼んでいいのか、確かめるように。リカは一度だけ、彼の顔をそっとうかがった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -540,6 +549,7 @@ scene_1() {
     pause 0.5
     kanchi_says "永尾…永尾完治といいます。"
     pause 0.5
+    beat_cafe_hesitation
     rika_says "カンチ！ カンチって呼んでいい？"
     pause 0.5
     kanchi_says "え…まあ、いいですけど。"

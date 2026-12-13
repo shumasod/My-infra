@@ -802,6 +802,17 @@ beat_laugh_on_street() {
     pause 0.6
 }
 
+# エピローグ: 一行だけの絵葉書
+beat_postcard() {
+    narrate "集まりから帰ると、郵便受けに一枚の絵葉書が入っていた。"
+    narrate "宛名はカンチの名前。差出人の欄は、空白だった。"
+    narrate "けれど、右上がりの丸い字を見て、誰の字かすぐにわかった。"
+    pause 0.8
+    narrate "裏には、一行だけ。"
+    typewriter "    「ちゃんと食べてる？」" 0.12 "$C_RIKA"
+    pause 1.0
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1144,6 +1155,7 @@ epilogue() {
     beat_old_letter
     beat_quiet_home
     beat_laugh_on_street
+    beat_postcard
     art_tokyo
     pause 0.5
 

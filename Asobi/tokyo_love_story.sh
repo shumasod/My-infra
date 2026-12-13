@@ -564,6 +564,16 @@ beat_crowd_hands() {
     pause 0.5
 }
 
+# 第2話: 波に消える足跡
+beat_shonan_footprints() {
+    narrate "リカは靴を脱いで、片手にぶら下げた。"
+    narrate "濡れた砂に、小さな足跡が一つずつ増えていく。"
+    narrate "カンチは立ち止まって、それを眺めていた。"
+    narrate "寄せてきた波が、足跡を端から静かに消していく。"
+    inner_voice "消えてしまうのが、少しだけ惜しいと思った。" "$C_KANCHI"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -703,6 +713,7 @@ scene_2() {
     pause 0.5
     rika_says "いいじゃん！ 濡れたって！"
     pause 0.8
+    beat_shonan_footprints
     narrate "カンチに届けたい気持ちで、胸がいっぱいだった。"
     pause 0.5
     rika_kanchi 1 "loud"

@@ -669,6 +669,13 @@ beat_ticket_window() {
     pause 0.5
 }
 
+# 第4話: 黄色い線の手前
+beat_yellow_line() {
+    narrate "ホームの黄色い線の手前に、二人は並んで立っていた。"
+    narrate "二人のあいだには、人ひとり分の隙間。どちらも、線を一センチも越えなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -907,6 +914,7 @@ scene_4() {
     pause 0.8
     narrate "電車の到着を告げるアナウンスが流れた。"
     pause 0.5
+    beat_yellow_line
 
     art_station
     echo -e "${C_NARR}  📢 まもなく、4番線に電車が参ります。ご注意ください…${C_RESET}"

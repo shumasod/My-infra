@@ -519,6 +519,16 @@ beat_copier_jam() {
     pause 0.5
 }
 
+# 第2話: 少し大きすぎるお弁当
+beat_big_bento() {
+    narrate "昼休み。リカは机の上に、少し大きすぎる包みを置いた。"
+    rika_says "朝、つい張り切っちゃって。余ったら持って帰るから、無理しなくていいよ。"
+    kanchi_says "……いただきます。"
+    narrate "卵焼きは、少し甘かった。カンチは、全部食べた。"
+    narrate "空になった箱を返すとき、リカは何も言わず、嬉しそうに蓋を閉めた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -616,6 +626,7 @@ scene_2() {
     narrate "二人は仕事仲間になった。リカはカンチを、毎日追いかけた。"
     pause 0.5
     beat_copier_jam
+    beat_big_bento
     narrate "カンチには、故郷に好きな人がいた。でもリカは、止まれなかった。"
     pause 0.8
 

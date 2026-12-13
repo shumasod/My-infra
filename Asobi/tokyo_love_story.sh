@@ -653,6 +653,14 @@ beat_mikami_asks() {
     pause 0.6
 }
 
+# 第4話: 駅へ向かう坂道
+beat_walk_to_station() {
+    narrate "駅へ向かう坂道を、リカは走らずに歩いていた。"
+    narrate "朝の天気予報を信じて持ってきた傘が、手の中で揺れている。"
+    inner_voice "初めて会った日も、こんな空の色だった。" "$C_RIKA"
+    inner_voice "あの日の地図みたいに、今日の気持ちも畳んだまま持っていく。" "$C_RIKA"
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -868,6 +876,8 @@ scene_4() {
     scene_break
     echo -e "${C_SCENE}  【第4話】 さよなら — 駅のホーム${C_RESET}"
     scene_break
+
+    beat_walk_to_station
 
     narrate "夕暮れの東京駅。空が燃えるように赤かった。"
     sunset_bar

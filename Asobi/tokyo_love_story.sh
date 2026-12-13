@@ -763,6 +763,15 @@ beat_dawn_umbrella() {
     pause 0.8
 }
 
+# エピローグ: 偶然の再会の前の晩
+beat_night_before_reunion() {
+    narrate "それから何年も経った、ある秋の夜。"
+    narrate "明日は、昔の職場の集まりがある。リカが来るかどうかは、誰も知らない。"
+    inner_voice "行っても行かなくても、きっと何も変わらない。" "$C_KANCHI"
+    inner_voice "……そう思うのに、シャツにアイロンをかけている。" "$C_KANCHI"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1101,6 +1110,7 @@ epilogue() {
     pause 0.8
     narrate "東京の街は変わっても、あの夏の記憶は変わらない。"
     narrate "リカの笑顔も、カンチを呼ぶ声も、ずっと鮮やかなまま。"
+    beat_night_before_reunion
     art_tokyo
     pause 0.5
 

@@ -582,6 +582,14 @@ beat_rika_hangs_up() {
     narrate "もう一度、番号を押す。今度は、置かなかった。"
 }
 
+# 第3話: 電話の前で動けないカンチ
+beat_kanchi_by_phone() {
+    narrate "同じ頃、カンチの部屋で、電話が半拍だけ鳴って止んだ。"
+    narrate "カンチは電話機の前に立ったまま、受話器に伸ばしかけた手を止めていた。"
+    inner_voice "……かけ直してくる、かな。" "$C_KANCHI"
+    narrate "もう一度、電話が鳴り始める。出るべきかどうか、カンチはまだ迷っていた。"
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -740,6 +748,7 @@ scene_3() {
     rain_animation 3
     art_phone
     beat_rika_hangs_up
+    beat_kanchi_by_phone
 
     echo -e "${C_NARR}  ☎  プルルル… プルルル… プルルル…${C_RESET}"
     pause 1.2

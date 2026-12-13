@@ -772,6 +772,15 @@ beat_night_before_reunion() {
     pause 0.6
 }
 
+# エピローグ: 引き出しの底の封筒
+beat_old_letter() {
+    narrate "引き出しを開けると、奥から色あせた封筒が出てきた。"
+    narrate "その上に、角のすり減った喫茶店のマッチ箱がのっている。"
+    narrate "あの日の包み紙も、折り目を揃えてしまってあった。"
+    narrate "封筒の中身は、もう何度も読んだ。だから今夜は、開けなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1111,6 +1120,7 @@ epilogue() {
     narrate "東京の街は変わっても、あの夏の記憶は変わらない。"
     narrate "リカの笑顔も、カンチを呼ぶ声も、ずっと鮮やかなまま。"
     beat_night_before_reunion
+    beat_old_letter
     art_tokyo
     pause 0.5
 

@@ -727,6 +727,15 @@ beat_long_breath() {
     narrate "吐き出すときには、もう迷いはなかった。"
 }
 
+# 最終話: ガラス越しに聞こえた名前
+beat_name_through_glass() {
+    narrate "動き出した電車の中で、カンチは窓に額を寄せていた。"
+    narrate "ガラス越しに、自分の名前が聞こえた気がした。"
+    inner_voice "……気のせい、だよな。" "$C_KANCHI"
+    narrate "本当に聞こえたのか、聞きたかっただけなのか。カンチには、もう区別がつかなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1041,6 +1050,7 @@ scene_5() {
         pause 0.4
     done
     echo ""
+    beat_name_through_glass
 
     pause 0.5
     rika_kanchi 1 "echo"

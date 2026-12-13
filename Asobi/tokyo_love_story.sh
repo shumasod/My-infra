@@ -630,6 +630,18 @@ beat_morning_smile() {
     pause 0.6
 }
 
+# 第3話: さとみからの電話、明るすぎる声
+beat_satomi_call() {
+    narrate "その夜、カンチの部屋の電話が鳴った。今度は、すぐに出た。"
+    kanchi_says "もしもし！ さとみ？ 元気だった？"
+    satomi_says "どうしたの、急に明るい声。何かいいことあった？"
+    kanchi_says "いや、別に。仕事が少し片づいただけ。"
+    narrate "受話器を握る手に、少しだけ力が入っていた。"
+    silence 2
+    satomi_says "……そう。無理しないでね。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -835,6 +847,7 @@ scene_3() {
     narrate "それはリカが、泣くのを堪えている音だった。"
     beat_rainy_window
     beat_morning_smile
+    beat_satomi_call
 }
 
 # ===== シーン4: 駅のホームで =====

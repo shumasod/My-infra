@@ -620,6 +620,16 @@ beat_rainy_window() {
     pause 0.5
 }
 
+# 第3話: 何もなかったような朝
+beat_morning_smile() {
+    narrate "翌朝。リカはいつもの時間に、いつもの声で出社した。"
+    rika_says "おはよう、カンチ！ 今日は寝坊しなかったね。"
+    kanchi_says "……おはよう。"
+    narrate "昨夜のことは、どちらも口にしなかった。"
+    narrate "リカの笑顔は、いつもと同じに見えた。ただ、目の縁が少しだけ赤かった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -824,6 +834,7 @@ scene_3() {
     pause 0.8
     narrate "それはリカが、泣くのを堪えている音だった。"
     beat_rainy_window
+    beat_morning_smile
 }
 
 # ===== シーン4: 駅のホームで =====

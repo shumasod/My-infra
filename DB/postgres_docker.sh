@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # 環境変数の確認
 if [ -z "$POSTGRES_VERSION" ]; then

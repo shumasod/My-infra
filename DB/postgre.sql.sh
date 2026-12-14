@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # PostgreSQLの接続情報
 DB_USER="your_username"

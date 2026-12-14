@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # Oracleの環境変数を設定
 export ORACLE_HOME=/path/to/oracle_home

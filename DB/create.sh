@@ -1,6 +1,7 @@
 
 
 #!/bin/bash
+set -euo pipefail
 
 # MySQL接続情報
 MYSQL_USER="root"

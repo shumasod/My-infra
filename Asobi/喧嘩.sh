@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # 喧嘩シェルスクリプト
 # 二人のキャラが言い争う

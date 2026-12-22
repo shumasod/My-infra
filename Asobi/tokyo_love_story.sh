@@ -1045,6 +1045,16 @@ beat_cicadas() {
     pause 0.5
 }
 
+# 第2話: 朝の改札
+beat_morning_gate() {
+    narrate "朝の改札口は、出勤する人たちで川のように流れていた。"
+    narrate "人波の向こうに見慣れた背中を見つけて、リカは足を速めかけた。"
+    narrate "けれど、呼びかける直前で、リカは声を飲み込んだ。"
+    inner_voice "朝から追いかけたら、さすがに引かれるかな。" "$C_RIKA"
+    narrate "そうして、数歩うしろを、同じ速さで歩いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1154,6 +1164,7 @@ scene_2() {
 
     beat_cicadas
     narrate "二人は仕事仲間になった。リカはカンチを、毎日追いかけた。"
+    beat_morning_gate
     pause 0.5
     beat_copier_jam
     beat_big_bento

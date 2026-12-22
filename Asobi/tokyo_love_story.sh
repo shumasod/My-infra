@@ -1531,6 +1531,14 @@ beat_package_lap() {
     pause 0.5
 }
 
+# 最終話: 歩道橋の三上
+beat_mikami_footbridge() {
+    narrate "駅を見下ろす歩道橋の上で、三上は足を止めた。"
+    narrate "風に乗って、聞き慣れた声が、途切れ途切れに届いてくる。"
+    narrate "三上は手すりに両手をついて、しばらく目を閉じていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1922,6 +1930,7 @@ scene_5() {
     rika_kanchi 1 "echo"
     pause 1.0
 
+    beat_mikami_footbridge
     narrate "声が、東京の空に吸い込まれていった。"
     narrate "その声は、きっとカンチの心の奥深くに届いていた。"
     pause 1.0

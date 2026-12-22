@@ -1,5 +1,6 @@
 #!/bin/bash
 set -euo pipefail
+shopt -s extglob
 
 #
 # 東京ラブストーリー - カンチ！カンチ！カンチ！
@@ -20,6 +21,12 @@ readonly VERSION="2.1"
 
 # 高速モード（--fast）: 待機時間を省略する
 declare g_fast=false
+
+# 色なしモード（--no-color / 環境変数 NO_COLOR）
+declare g_no_color=false
+if [[ -n "${NO_COLOR:-}" ]]; then
+    g_no_color=true
+fi
 
 # ドラマ専用カラー
 readonly C_RIKA='\033[1;95m'       # リカ（明るいマゼンタ）
@@ -52,6 +59,20 @@ sleep() {
         return 0
     fi
     command sleep "$@"
+}
+
+# 色なしモードでは echo の出力から ANSI カラー指定（\033[...m）を取り除く
+echo() {
+    if [[ "$g_no_color" == true ]]; then
+        local -a args=()
+        local a
+        for a in "$@"; do
+            args+=("${a//\\033\[+([0-9;])m/}")
+        done
+        builtin echo ${args[@]+"${args[@]}"}
+        return
+    fi
+    builtin echo "$@"
 }
 
 # タイプライター効果
@@ -1289,6 +1310,10 @@ parse_arguments() {
                 ;;
             --fast)
                 g_fast=true
+                shift
+                ;;
+            --no-color)
+                g_no_color=true
                 shift
                 ;;
             --list)

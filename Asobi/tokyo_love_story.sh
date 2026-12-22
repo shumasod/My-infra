@@ -1009,6 +1009,14 @@ beat_rika_boxes() {
     pause 0.5
 }
 
+# 第1話: 帰り道の自動販売機
+beat_vending_walk() {
+    narrate "下宿への帰り道。シャッターの降りた商店街を、カンチはひとりで歩いた。"
+    narrate "自動販売機が低く唸っていて、その白い灯りが、舗道の水たまりに揺れていた。"
+    narrate "カンチは小銭を探しかけて、やめた。喉は、渇いていなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1103,6 +1111,8 @@ scene_1() {
     pause 0.5
     beat_divider
     beat_rika_boxes
+    beat_divider
+    beat_vending_walk
     beat_kanchi_room
 }
 

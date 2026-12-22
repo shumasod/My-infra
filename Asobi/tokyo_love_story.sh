@@ -1421,6 +1421,14 @@ beat_platform_clock() {
     pause 0.5
 }
 
+# 第4話: 入線する風
+beat_train_wind() {
+    narrate "電車が滑り込んでくる。風がホームを走り、リカの髪を大きく乱した。"
+    narrate "リカは髪を押さえずに、まっすぐ前を向いたまま立っていた。"
+    narrate "押さえたら、手が震えているのが、ばれてしまいそうだったから。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1739,6 +1747,7 @@ scene_4() {
     rika_says "カンチって、ほんとバカ。"
     pause 0.5
     rika_says "でも…好きだよ。ずっと、好きだったよ。"
+    beat_train_wind
     pause 1.0
     beat_wrapped_package
     beat_platform_clock

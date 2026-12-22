@@ -1353,6 +1353,14 @@ beat_receipt_pocket() {
     pause 0.5
 }
 
+# 第4話: 梁の上の鳩
+beat_pigeon_beam() {
+    narrate "ホームの屋根の梁に、一羽の鳩がとまっていた。"
+    narrate "ぐるる、と喉を鳴らして首を傾げ、二人を見下ろしている。"
+    narrate "電車の音が近づいたとき、鳩は羽音を立てて、夕空へ飛び去った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1647,6 +1655,7 @@ scene_4() {
     pause 0.5
     beat_yellow_line
     beat_matchbox_in_trunk
+    beat_pigeon_beam
 
     art_station
     echo -e "${C_NARR}  📢 まもなく、4番線に電車が参ります。ご注意ください…${C_RESET}"

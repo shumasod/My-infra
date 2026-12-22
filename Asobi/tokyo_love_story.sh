@@ -1446,6 +1446,14 @@ beat_almost_said() {
     pause 0.6
 }
 
+# 第4話: 通り過ぎる台車
+beat_porter_cart() {
+    narrate "ごろごろと音を立てて、荷物を積んだ台車が、二人のあいだを通り過ぎた。"
+    narrate "駅員の「失礼します」という声が、場違いなほど明るかった。"
+    narrate "二人は同時に、少しだけ笑ってしまった。笑ったあとで、ふたたび黙った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1741,6 +1749,7 @@ scene_4() {
     narrate "電車の到着を告げるアナウンスが流れた。"
     pause 0.5
     beat_yellow_line
+    beat_porter_cart
     beat_matchbox_in_trunk
     beat_pigeon_beam
 

@@ -1298,6 +1298,15 @@ beat_diary_date() {
     pause 0.6
 }
 
+# 第3話: 灯りを消した部屋
+beat_mikami_dark_window() {
+    narrate "三上は部屋の灯りを消して、窓辺に立った。"
+    narrate "ガラスを伝う雨を、しばらく黙って眺める。"
+    mikami_says "……俺が口を出すことじゃない。"
+    narrate "そう呟く声は、誰にも届かないまま、暗い部屋に溶けた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1553,6 +1562,8 @@ scene_3() {
     beat_office_lights
     beat_divider
     beat_diary_date
+    beat_divider
+    beat_mikami_dark_window
 }
 
 # ===== シーン4: 駅のホームで =====

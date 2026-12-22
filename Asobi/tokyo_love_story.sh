@@ -1200,6 +1200,13 @@ beat_gutter_drip() {
     pause 0.5
 }
 
+# 第3話: 鉛筆書きの番号
+beat_number_note() {
+    narrate "電話機のそばに、鉛筆で書いた電話番号のメモがあった。何度もなぞられて、黒ずんでいる。"
+    narrate "消そうとして、消せなかった跡が、紙の端に残っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1390,6 +1397,7 @@ scene_3() {
     rain_animation 3
     beat_gutter_drip
     art_phone
+    beat_number_note
     beat_rika_hangs_up
     beat_kanchi_by_phone
 

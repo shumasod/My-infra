@@ -5,11 +5,12 @@ shopt -s extglob
 #
 # 東京ラブストーリー - カンチ！カンチ！カンチ！
 # 作成日: 2026-03-23
-# バージョン: 2.1
+# バージョン: 2.2
 #
 # 赤名リカが永尾完治（カンチ）を呼び続けるドラマ風シェルスクリプト
 # v2.0: 新カラー・演出ヘルパー関数を追加、描写を全面強化
 # v2.1: --fast オプション追加、物語の細部（ストーリービート）を拡充
+# v2.2: 表示オプション（--no-color / --no-art / --speed / --from / --to / --synopsis）を追加、物語の細部をさらに拡充
 #
 
 # 共通ライブラリの読み込み
@@ -17,7 +18,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/../lib/common.sh"
 
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
-readonly VERSION="2.1"
+readonly VERSION="2.2"
 
 # 高速モード（--fast）: 待機時間を省略する
 declare g_fast=false
@@ -911,7 +912,7 @@ show_title() {
   ║                                                          ║
   ║              〜 カンチ！カンチ！カンチ！ 〜               ║
   ║                                                          ║
-  ║                      version  2.1                       ║
+  ║                      version  2.2                       ║
   ╚══════════════════════════════════════════════════════════╝
 EOF
     echo -e "${C_RESET}"
@@ -1297,18 +1298,31 @@ show_usage() {
 東京ラブストーリー形式でカンチを呼び続けるシェルスクリプト
 
 オプション:
-  -h, --help       このヘルプを表示
-  -v, --version    バージョン情報を表示
-  --loop           カンチ連呼モード（ボーナス）
-  --scene <番号>   指定したシーンのみ実行 (1-${#SCENES[@]})
-  --list           シーン一覧を表示
-  --fast           待機時間を省略して高速に再生
+  -h, --help           このヘルプを表示
+  -v, --version        バージョン情報を表示
+  --loop               カンチ連呼モード（ボーナス）
+  --scene <番号>       指定したシーンのみ実行 (1-${#SCENES[@]})
+  --from <番号>        指定したシーンから再生 (1-${#SCENES[@]})
+  --to <番号>          指定したシーンまで再生 (1-${#SCENES[@]})
+  --list               シーン一覧を表示
+  --synopsis           シーンごとの一行あらすじを表示
+  --fast               待機時間を省略して高速に再生
+  --speed <倍率>       再生速度の倍率（2 で倍速、0.5 で半分。--fast 指定時は無効）
+  --no-art             アスキーアートを表示しない
+  --no-color           色指定を出力しない（環境変数 NO_COLOR でも有効）
+
+補足:
+  端末の幅が 60 桁未満のときは、アスキーアートを自動で省略します。
+  --scene と --from/--to は同時に指定できません。
 
 例:
-  $PROG_NAME             # フル再生
-  $PROG_NAME --loop      # カンチ連呼モード
-  $PROG_NAME --scene 4   # シーン4のみ
-  $PROG_NAME --fast      # 待ち時間なしでフル再生
+  $PROG_NAME                      # フル再生
+  $PROG_NAME --loop               # カンチ連呼モード
+  $PROG_NAME --scene 4            # シーン4のみ
+  $PROG_NAME --from 2 --to 4      # シーン2〜4を続けて再生
+  $PROG_NAME --fast               # 待ち時間なしでフル再生
+  $PROG_NAME --speed 2 --no-art   # 倍速・アートなしで再生
+  NO_COLOR=1 $PROG_NAME           # 色なしで再生
 
 EOF
 }

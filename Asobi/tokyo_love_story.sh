@@ -1454,6 +1454,14 @@ beat_porter_cart() {
     pause 0.5
 }
 
+# 第4話: 胸の高さの手
+beat_small_wave() {
+    narrate "動き出した電車の窓に向かって、リカは手を上げた。"
+    narrate "出会った日と同じ、胸の高さで、手のひらを小さく揺らす。"
+    narrate "窓ガラスの向こうのカンチが、それに気づいたかどうかは、わからなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1782,6 +1790,7 @@ scene_4() {
     beat_before_doors_close
 
     narrate "電車の扉が、静かに閉まった。"
+    beat_small_wave
     art_winter_farewell
     pause 0.5
     heart_animation 4

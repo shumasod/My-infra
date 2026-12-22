@@ -1254,6 +1254,15 @@ beat_mug_washed() {
     pause 0.5
 }
 
+# 第3話: 書き出しだけの便箋
+beat_blank_letter_paper() {
+    narrate "電話を切ったあと、カンチは机に向かって、便箋を一枚広げた。"
+    narrate "書けたのは、一行だけ。「さとみへ」。"
+    narrate "ペン先から、インクの小さな染みが、じわりと広がった。"
+    narrate "カンチはその便箋を二つに折って、読みかけの本のあいだにはさんだ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1500,6 +1509,7 @@ scene_3() {
     beat_morning_smile
     beat_mug_washed
     beat_satomi_call
+    beat_blank_letter_paper
     beat_mikami_asks
 }
 

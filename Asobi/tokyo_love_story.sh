@@ -627,6 +627,25 @@ art_key() {
     echo ""
 }
 
+# カセットテープ（エピローグ）
+art_cassette() {
+    art_enabled || return 0
+    local lines=(
+        "  ┌──────────────────────────┐"
+        "  │  ┌────────────────────┐  │"
+        "  │  │   ◎            ◎   │  │"
+        "  │  └────────────────────┘  │"
+        "  │     ╲______________╱     │"
+        "  └──────────────────────────┘"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_PINK}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
 # ハートアニメーション
 heart_animation() {
     local count="${1:-5}"
@@ -1652,6 +1671,15 @@ beat_one_match() {
     pause 0.6
 }
 
+# エピローグ: 包みの中身
+beat_cassette_reveal() {
+    narrate "それから、あの日の包みに、ようやく手をかけた。"
+    narrate "ほどけた結び目の下から、一本のカセットテープが出てきた。"
+    art_cassette
+    narrate "ラベルには、短く「聴いてね」とだけ書かれていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2081,6 +2109,7 @@ epilogue() {
     beat_postcard
     beat_postcard_picture
     beat_one_match
+    beat_cassette_reveal
     art_tokyo
     pause 0.5
 

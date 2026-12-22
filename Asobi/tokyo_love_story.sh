@@ -1185,6 +1185,14 @@ beat_mikami_tea() {
     pause 0.5
 }
 
+# 第2話: 鳴らない電話
+beat_satomi_silent_phone() {
+    narrate "同じ頃、遠い町の玄関先。さとみは、廊下の電話機の前に立っていた。"
+    narrate "受話器に手を伸ばして、そっと戻す。かけるつもりは、なかったのに。"
+    narrate "電話機は黙ったまま、朝の光を受けていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1362,6 +1370,8 @@ scene_2() {
     beat_horizon_dawn
     beat_divider
     beat_mikami_tea
+    beat_divider
+    beat_satomi_silent_phone
 }
 
 # ===== シーン3: 電話越しに =====

@@ -1167,6 +1167,15 @@ beat_seawall_jacket() {
     pause 0.6
 }
 
+# 第2話: 白んでいく水平線
+beat_horizon_dawn() {
+    narrate "いつのまにか、波の黒が、少しずつ灰色に変わっていた。"
+    narrate "水平線の端が白んで、遠くで最初の鳥が鳴いた。"
+    silence 3
+    narrate "二人とも、帰ろうとは言い出さなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1341,6 +1350,7 @@ scene_2() {
     pause 0.5
     narrate "リカの笑い声が、夜の波に混じって消えた。"
     beat_seawall_jacket
+    beat_horizon_dawn
 }
 
 # ===== シーン3: 電話越しに =====

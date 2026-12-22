@@ -1539,6 +1539,14 @@ beat_mikami_footbridge() {
     pause 0.5
 }
 
+# 最終話: 洗濯物と東の空
+beat_satomi_laundry() {
+    narrate "遠い町の朝。さとみは、物干しにシーツを広げていた。"
+    narrate "洗濯ばさみを留める手を止めて、ふと、東の空を見上げる。"
+    narrate "理由は、自分でもわからなかった。ただ、しばらくそうしていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1935,6 +1943,8 @@ scene_5() {
     narrate "その声は、きっとカンチの心の奥深くに届いていた。"
     pause 1.0
     beat_tears_and_smile
+    beat_divider
+    beat_satomi_laundry
     beat_dawn_umbrella
 }
 

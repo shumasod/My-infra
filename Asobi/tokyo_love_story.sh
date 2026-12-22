@@ -1038,6 +1038,13 @@ beat_satomi_far_town() {
     pause 0.6
 }
 
+# 第2話: 夏の終わりの蝉
+beat_cicadas() {
+    narrate "八月も終わりに近づいていた。ビルの谷間で、蝉がまだ鳴いている。"
+    narrate "その声は、夏が行ってしまう前の最後の抵抗のように、少しだけ必死だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1145,6 +1152,7 @@ scene_1() {
 scene_2() {
     chapter_title "【第2話】 追いかけて — 渋谷の交差点"
 
+    beat_cicadas
     narrate "二人は仕事仲間になった。リカはカンチを、毎日追いかけた。"
     pause 0.5
     beat_copier_jam

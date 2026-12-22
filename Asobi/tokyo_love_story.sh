@@ -1029,6 +1029,15 @@ beat_mikami_phone() {
     pause 0.5
 }
 
+# 第1話: 遠い町のさとみ
+beat_satomi_far_town() {
+    narrate "同じ夜、遠い故郷の町。さとみは、便箋の最後の一行を書き終えた。"
+    narrate "ペンを置いて、窓を少しだけ開ける。夏の終わりの虫の声が、部屋に入ってきた。"
+    satomi_says "ちゃんと眠れてるかな。……あの人、無理するから。"
+    narrate "封をする前に、さとみはもう一度だけ、最初の行から読み返した。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1127,6 +1136,8 @@ scene_1() {
     beat_vending_walk
     beat_kanchi_room
     beat_mikami_phone
+    beat_divider
+    beat_satomi_far_town
 }
 
 # ===== シーン2: 追いかけるリカ =====

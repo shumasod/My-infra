@@ -1611,6 +1611,15 @@ beat_name_tag() {
     pause 0.6
 }
 
+# エピローグ: 白髪まじりの三上
+beat_grey_mikami() {
+    narrate "乾杯のあと、グラスを片手に、三上がカンチの隣へやってきた。"
+    narrate "こめかみに、白いものが少し混じっている。笑うと、目尻のしわが深くなった。"
+    mikami_says "来ない気がしてたよ。……いや、来てほしくなかった、のかもな。"
+    narrate "三上は冗談めかして笑い、カンチのグラスに、自分のグラスを軽く当てた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2033,6 +2042,7 @@ epilogue() {
     beat_laugh_on_street
     beat_divider
     beat_name_tag
+    beat_grey_mikami
     beat_postcard
     art_tokyo
     pause 0.5

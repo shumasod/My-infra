@@ -1369,6 +1369,14 @@ beat_mikami_stairs() {
     pause 0.6
 }
 
+# 第4話: 玄関の灯りとスリッパ
+beat_satomi_entrance() {
+    narrate "遠い町では、さとみが玄関の灯りをつけていた。"
+    narrate "下駄箱の上の埃をぬぐって、客用のスリッパを、そっと揃えて置く。"
+    narrate "彼がいつ着いても、迷わず上がれるように。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1695,6 +1703,8 @@ scene_4() {
     pause 0.5
     heart_animation 4
     beat_rika_alone_platform
+    beat_divider
+    beat_satomi_entrance
 }
 
 # ===== シーン5: 最後の叫び =====

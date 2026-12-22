@@ -1322,6 +1322,13 @@ beat_hairclip() {
     pause 0.5
 }
 
+# 第4話: 駅の匂い
+beat_station_smell() {
+    narrate "駅が近づくにつれ、立ち食いそばの出汁の匂いが、風に混じって漂ってきた。"
+    narrate "いつもと同じ匂いのはずなのに、今日だけは、どこか遠く感じられた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1589,6 +1596,7 @@ scene_4() {
     chapter_title "【第4話】 さよなら — 駅のホーム"
 
     beat_walk_to_station
+    beat_station_smell
     beat_ticket_window
 
     narrate "夕暮れの東京駅。空が燃えるように赤かった。"

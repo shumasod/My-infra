@@ -1345,6 +1345,14 @@ beat_trunk_weight() {
     pause 0.5
 }
 
+# 第4話: ポケットの中のレシート
+beat_receipt_pocket() {
+    narrate "リカは上着のポケットに両手を入れて、震えそうな指を隠した。"
+    narrate "指先に、くしゃくしゃに丸まった紙が触れた。あの喫茶店の、コーヒー二杯分のレシートだった。"
+    narrate "捨てそびれたまま、季節がひとつ変わっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1619,6 +1627,7 @@ scene_4() {
     narrate "夕暮れの東京駅。空が燃えるように赤かった。"
     sunset_bar
     narrate "リカはカンチの背中を、遠くから見つけた。"
+    beat_receipt_pocket
     pause 0.5
     narrate "背負っていたのは、大きなトランクだった。"
     beat_trunk_weight

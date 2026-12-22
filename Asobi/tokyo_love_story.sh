@@ -1377,6 +1377,14 @@ beat_satomi_entrance() {
     pause 0.6
 }
 
+# 第4話: 包みの結び目
+beat_knot_thumb() {
+    narrate "走り出した車内の窓際で、カンチは膝の上の包みを見つめていた。"
+    narrate "親指が、結び目の端を、何度もなぞる。"
+    narrate "ほどけば、すぐに中身がわかる。それでも、約束は約束だった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1702,6 +1710,7 @@ scene_4() {
     art_winter_farewell
     pause 0.5
     heart_animation 4
+    beat_knot_thumb
     beat_rika_alone_platform
     beat_divider
     beat_satomi_entrance

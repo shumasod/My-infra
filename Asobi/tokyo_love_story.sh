@@ -22,6 +22,9 @@ readonly VERSION="2.1"
 # 高速モード（--fast）: 待機時間を省略する
 declare g_fast=false
 
+# アスキーアートを表示しない（--no-art）
+declare g_no_art=false
+
 # 再生速度の倍率（--speed）: 2 なら 2 倍速、0.5 なら半分の速さ
 declare g_speed="1"
 declare -A g_delay_cache=()
@@ -302,6 +305,11 @@ silence() {
 
 # ===== アスキーアート関数 =====
 
+# アスキーアートを表示してよいか（--no-art で無効）
+art_enabled() {
+    [[ "$g_no_art" != true ]]
+}
+
 # アート表示（行ごとにフェードイン）
 print_art() {
     local color="${1:-$C_RESET}"
@@ -316,6 +324,7 @@ print_art() {
 
 # 新宿の街角・出会い（v2.0）
 art_meeting() {
+    art_enabled || return 0
     local lines=(
         "  ┌─────────────────────────────────────────────┐"
         "  │      新 宿 の 街 角  —  1 9 9 1 年 夏       │"
@@ -341,6 +350,7 @@ art_meeting() {
 
 # 渋谷スクランブル交差点（v2.0 ネオン強化）
 art_shibuya() {
+    art_enabled || return 0
     local lines=(
         "  ╔════════════════════════════════════════════╗"
         "  ║  ▓▓PARCO▓▓  ◇TOWER◇  ▓▓109▓▓  QFRONT  ║"
@@ -363,6 +373,7 @@ art_shibuya() {
 
 # 深夜の電話（v2.0 窓のある部屋）
 art_phone() {
+    art_enabled || return 0
     local lines=(
         "              ☽  深夜2時  ★"
         "   ★                            ★"
@@ -386,6 +397,7 @@ art_phone() {
 
 # 夕暮れのホーム（v2.0 夕焼け空つき）
 art_station() {
+    art_enabled || return 0
     local lines=(
         "        ░░░ 夕 焼 け の 空 ░░░"
         "   ☀→  ～～～～～～～～～～～～～～"
@@ -407,6 +419,7 @@ art_station() {
 
 # リカ・絶叫シーン（v2.0 より迫力）
 art_shout() {
+    art_enabled || return 0
     local lines=(
         "  ╔══════════════════════════════════════════╗"
         "  ║                                          ║"
@@ -430,6 +443,7 @@ art_shout() {
 
 # 東京夜景（v2.0 東京タワー詳細）
 art_tokyo() {
+    art_enabled || return 0
     local lines=(
         "   ☆       ★           ★        ☆      ★"
         "               ｜"
@@ -452,6 +466,7 @@ art_tokyo() {
 
 # 夜の海辺（v2.0 新規）
 art_seaside() {
+    art_enabled || return 0
     local lines=(
         "  〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜"
         "  ～  ☽  〜  湘南の波  〜  ★  ～  ☆  ～"
@@ -472,6 +487,7 @@ art_seaside() {
 
 # 冬の別れ（v2.0 新規）
 art_winter_farewell() {
+    art_enabled || return 0
     local lines=(
         "   ❄  ❄  ❄  ❄  ❄  ❄  ❄  ❄  ❄  ❄  ❄"
         "         ＊  冬 の 別 れ  ＊"
@@ -492,6 +508,7 @@ art_winter_farewell() {
 
 # 雨の夜の窓（第3話）
 art_window_rain() {
+    art_enabled || return 0
     local lines=(
         "      ┌─────────┬─────────┐"
         "      │ ╎   ╎   │  ╎    ╎ │"
@@ -1326,6 +1343,10 @@ parse_arguments() {
                 ;;
             --no-color)
                 g_no_color=true
+                shift
+                ;;
+            --no-art)
+                g_no_art=true
                 shift
                 ;;
             --speed)

@@ -1644,6 +1644,14 @@ beat_postcard_picture() {
     pause 0.6
 }
 
+# エピローグ: ひとつだけ擦ったマッチ
+beat_one_match() {
+    narrate "カンチは、引き出しからマッチ箱を取り出した。軸は、もう何本も残っていない。"
+    narrate "一本だけ擦ると、小さな炎が、暗い部屋の壁に揺れた。"
+    narrate "炎はすぐに短くなって、指の近くで、静かに消えた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2072,6 +2080,7 @@ epilogue() {
     beat_old_cafe_gone
     beat_postcard
     beat_postcard_picture
+    beat_one_match
     art_tokyo
     pause 0.5
 

@@ -1628,6 +1628,14 @@ beat_empty_chair() {
     pause 0.6
 }
 
+# エピローグ: 違う店になった喫茶店
+beat_old_cafe_gone() {
+    narrate "帰り道、昔の喫茶店のあった角を、遠回りして通ってみた。"
+    narrate "看板は、洋服の店のものに変わっていた。ウィンドウに、見知らぬマネキンが立っている。"
+    narrate "カンチはガラスに映る自分を、しばらく眺めてから、また歩き出した。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2052,6 +2060,8 @@ epilogue() {
     beat_name_tag
     beat_grey_mikami
     beat_empty_chair
+    beat_divider
+    beat_old_cafe_gone
     beat_postcard
     art_tokyo
     pause 0.5

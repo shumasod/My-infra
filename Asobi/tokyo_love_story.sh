@@ -1437,6 +1437,15 @@ beat_count_windows() {
     pause 0.5
 }
 
+# 第4話: 言いかけた言葉
+beat_almost_said() {
+    narrate "カンチの唇が、何かを言いかけて、かすかに開いた。"
+    narrate "けれど、その言葉は音になる前に、結ばれた唇の奥へ戻っていった。"
+    silence 3
+    narrate "リカは、聞こえなかったふりをした。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1756,6 +1765,7 @@ scene_4() {
     rika_says "カンチって、ほんとバカ。"
     pause 0.5
     rika_says "でも…好きだよ。ずっと、好きだったよ。"
+    beat_almost_said
     beat_train_wind
     pause 1.0
     beat_wrapped_package

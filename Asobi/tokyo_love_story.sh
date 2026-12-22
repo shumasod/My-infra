@@ -983,6 +983,15 @@ beat_streetlights_on() {
     pause 0.5
 }
 
+# 第1話: 逆さまの地図
+beat_map_upside_down() {
+    narrate "カンチの背中が角の向こうに消えてから、リカはようやく、畳んだ地図を広げた。"
+    narrate "道を教えたのは自分なのに、地図は上下が逆さまだった。"
+    inner_voice "……こんなので、よく案内なんてしたな、私。" "$C_RIKA"
+    narrate "リカは小さく吹き出して、地図をまた畳んだ。今度は、笑って握りしめた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1066,6 +1075,7 @@ scene_1() {
     narrate "その笑顔が、眩しすぎた。"
     beat_streetlights_on
     beat_parting_wave
+    beat_map_upside_down
 
     echo ""
     rika_kanchi 1 "soft"

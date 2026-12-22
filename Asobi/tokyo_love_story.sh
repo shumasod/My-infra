@@ -1089,6 +1089,16 @@ beat_mikami_window() {
     pause 0.5
 }
 
+# 第2話: 手紙の中身
+beat_satomi_letter_text() {
+    narrate "便箋は二枚。丸い字が、几帳面に行を揃えて並んでいた。"
+    satomi_says "お元気ですか。こちらは、庭の朝顔がやっと咲きました。"
+    satomi_says "母が、あなたの好きなお漬物を送ると言っています。"
+    narrate "最後の一行は、「無理はしないでね」。それだけだった。"
+    narrate "何も責めていない、やさしい手紙だった。だからこそ、カンチの胸は少し痛んだ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1211,6 +1221,7 @@ scene_2() {
     narrate "カンチには、故郷に好きな人がいた。でもリカは、止まれなかった。"
     pause 0.8
     beat_satomi_letter
+    beat_satomi_letter_text
 
     narrate "渋谷のスクランブル交差点。人の波の中でリカはカンチを見つけた。"
     art_shibuya

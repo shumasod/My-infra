@@ -1116,6 +1116,13 @@ beat_envelope_glimpse() {
     pause 0.5
 }
 
+# 第2話: 交差点のネオン
+beat_crossing_neon() {
+    narrate "向かいのビルの壁で、大きなネオン看板が赤や青に点滅している。"
+    narrate "信号が青に変わるたび、人の波がいっせいに動き出し、別の波とぶつかってはほどけていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1244,6 +1251,7 @@ scene_2() {
 
     narrate "渋谷のスクランブル交差点。人の波の中でリカはカンチを見つけた。"
     art_shibuya
+    beat_crossing_neon
     pause 0.3
 
     rika_kanchi 2 "normal"

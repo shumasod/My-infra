@@ -1385,6 +1385,14 @@ beat_knot_thumb() {
     pause 0.6
 }
 
+# 第4話: マフラーの端
+beat_muffler() {
+    narrate "ホームに吹く風が、いつのまにか冷たくなっていた。"
+    narrate "出会った夏から季節がひとつ進んでいたことに、リカはこの日はじめて気づいた。"
+    narrate "首に巻いたマフラーの端を、指先でくるくると丸めては、ほどいている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1658,6 +1666,7 @@ scene_4() {
 
     narrate "夕暮れの東京駅。空が燃えるように赤かった。"
     sunset_bar
+    beat_muffler
     narrate "リカはカンチの背中を、遠くから見つけた。"
     beat_receipt_pocket
     pause 0.5

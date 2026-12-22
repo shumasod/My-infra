@@ -574,6 +574,26 @@ art_cafe_table() {
     echo ""
 }
 
+# ホームの柱時計（第4話）
+art_platform_clock() {
+    art_enabled || return 0
+    local lines=(
+        "      ╭─────────╮"
+        "      │   12    │"
+        "      │ 9   ╋ 3 │"
+        "      │    6    │"
+        "      ╰────┬────╯"
+        "           │"
+        "   ════════╧════════"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_CYAN}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
 # ハートアニメーション
 heart_animation() {
     local count="${1:-5}"
@@ -1393,6 +1413,14 @@ beat_muffler() {
     pause 0.5
 }
 
+# 第4話: ホームの時計
+beat_platform_clock() {
+    narrate "ホームの柱の時計を、二人は同時に見上げた。"
+    art_platform_clock
+    narrate "長針が、かちりと一目盛り進んだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1713,6 +1741,7 @@ scene_4() {
     rika_says "でも…好きだよ。ずっと、好きだったよ。"
     pause 1.0
     beat_wrapped_package
+    beat_platform_clock
     beat_before_doors_close
 
     narrate "電車の扉が、静かに閉まった。"

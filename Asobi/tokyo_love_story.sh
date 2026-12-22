@@ -957,6 +957,16 @@ beat_light_on_table() {
     pause 0.5
 }
 
+# 第1話: 手帳に書く名前
+beat_name_notebook() {
+    rika_says "赤名リカ。赤色の赤に、名前の名。リカはカタカナ。"
+    narrate "カンチは胸ポケットから小さな手帳を取り出し、ペン先を紙に当てた。"
+    narrate "一画ずつ、確かめるように。「赤名」「リカ」。"
+    kanchi_says "……赤名さん。"
+    rika_says "リカでいいよ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1033,6 +1043,7 @@ scene_1() {
     beat_two_sugars
     beat_matchbox_pocketed
     beat_light_on_table
+    beat_name_notebook
 
     narrate "リカはまっすぐにカンチを見つめ、笑った。"
     narrate "その笑顔が、眩しすぎた。"

@@ -1329,6 +1329,14 @@ beat_station_smell() {
     pause 0.5
 }
 
+# 第4話: 改札の音
+beat_gate_punch() {
+    narrate "入場券を手に、リカは改札の前に立った。"
+    narrate "駅員が券に印を入れる、かちりという小さな音がした。"
+    narrate "たったそれだけの音で、リカは、もう戻れない場所へ踏み込んだ気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1598,6 +1606,7 @@ scene_4() {
     beat_walk_to_station
     beat_station_smell
     beat_ticket_window
+    beat_gate_punch
 
     narrate "夕暮れの東京駅。空が燃えるように赤かった。"
     sunset_bar

@@ -967,6 +967,15 @@ beat_name_notebook() {
     pause 0.5
 }
 
+# 第1話: ガラスに映る笑顔
+beat_window_reflection() {
+    narrate "カンチが手帳を閉じるあいだ、リカはふと窓の外へ目をそらした。"
+    narrate "夕暮れのガラスに、自分の顔がぼんやり映っている。"
+    narrate "その顔は、笑っていた。"
+    inner_voice "あれ。私、いつからこんな顔してたんだろう。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1044,6 +1053,7 @@ scene_1() {
     beat_matchbox_pocketed
     beat_light_on_table
     beat_name_notebook
+    beat_window_reflection
 
     narrate "リカはまっすぐにカンチを見つめ、笑った。"
     narrate "その笑顔が、眩しすぎた。"

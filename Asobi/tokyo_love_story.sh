@@ -1132,6 +1132,14 @@ beat_phone_card() {
     pause 0.5
 }
 
+# 第2話: 鞄の持ち手
+beat_bag_strap() {
+    narrate "リカの指が、鞄の持ち手をぎゅっと握りなおした。"
+    narrate "言いかけた言葉をいったん飲み込んで、喉の奥へ押し戻す。"
+    narrate "革の持ち手が、手のひらに白い跡を残した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1273,6 +1281,7 @@ scene_2() {
     kanchi_says "ちょっと…さとみに会ってた。"
     pause 1.0
     narrate "一瞬、リカの笑顔が凍りついた。"
+    beat_bag_strap
     pause 0.8
 
     rika_says "…そっか。"

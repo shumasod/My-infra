@@ -1620,6 +1620,14 @@ beat_grey_mikami() {
     pause 0.6
 }
 
+# エピローグ: 空いたままの椅子
+beat_empty_chair() {
+    narrate "テーブルの端の椅子だけが、最後まで空いたままだった。"
+    narrate "誰もそこに座らなかった。誰もそのことには、触れなかった。"
+    narrate "カンチは、その椅子の背を、ときどき横目で見ていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2043,6 +2051,7 @@ epilogue() {
     beat_divider
     beat_name_tag
     beat_grey_mikami
+    beat_empty_chair
     beat_postcard
     art_tokyo
     pause 0.5

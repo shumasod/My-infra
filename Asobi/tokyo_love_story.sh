@@ -921,6 +921,15 @@ beat_two_sugars() {
     pause 0.5
 }
 
+# 第1話: テーブルのマッチ箱
+beat_matchbox_pocketed() {
+    narrate "テーブルの端に、店の名前が入ったマッチ箱が置いてあった。"
+    narrate "カンチが窓の外へ目をやった、ほんの一瞬。"
+    narrate "リカは指先でそれをつまむと、何食わぬ顔でポケットへ滑り込ませた。"
+    narrate "理由は、リカ自身にもうまく説明できなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -995,6 +1004,7 @@ scene_1() {
     pause 0.8
     beat_kanchi_nickname
     beat_two_sugars
+    beat_matchbox_pocketed
 
     narrate "リカはまっすぐにカンチを見つめ、笑った。"
     narrate "その笑顔が、眩しすぎた。"

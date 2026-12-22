@@ -1337,6 +1337,14 @@ beat_gate_punch() {
     pause 0.5
 }
 
+# 第4話: トランクの重さ
+beat_trunk_weight() {
+    narrate "荷造りには三日かかったらしい。トランクは、見た目よりずっと重そうだった。"
+    narrate "カンチは持ち手を握りなおして、片方の肩を、少しだけ下げた。"
+    narrate "いちばん奥に入っているものの重さを、本人だけが知っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1613,6 +1621,7 @@ scene_4() {
     narrate "リカはカンチの背中を、遠くから見つけた。"
     pause 0.5
     narrate "背負っていたのは、大きなトランクだった。"
+    beat_trunk_weight
     pause 0.8
 
     rika_says "カンチ、待って！"

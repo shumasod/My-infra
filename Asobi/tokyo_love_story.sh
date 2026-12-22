@@ -1304,16 +1304,28 @@ EOF
 # グローバル変数として設定
 declare g_mode="full"
 declare g_scene_num=""
+declare g_from=""
+declare g_to=""
 
 # シーン一覧（順番どおりに再生される）
-declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5)
+declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue)
 declare -a SCENE_TITLES=(
     "第1話 出会い — 東京の街で"
     "第2話 追いかけて — 渋谷の交差点"
     "第3話 夜の電話 — 別れと再会"
     "第4話 さよなら — 駅のホーム"
     "最終話 カンチ！カンチ！カンチ！"
+    "エピローグ 東京、いつかの夏の終わりに"
 )
+
+# --from / --to の値が 1〜シーン数の整数か確認する
+validate_scene_number() {
+    local opt="$1" value="$2"
+    if ! [[ "$value" =~ ^[0-9]+$ ]] || (( 10#$value < 1 || 10#$value > ${#SCENES[@]} )); then
+        echo "エラー: ${opt} は 1〜${#SCENES[@]} の番号で指定してください: ${value}" >&2
+        exit 1
+    fi
+}
 
 list_scenes() {
     local idx
@@ -1344,6 +1356,16 @@ parse_arguments() {
             --no-color)
                 g_no_color=true
                 shift
+                ;;
+            --from)
+                [[ $# -lt 2 ]] && { echo "エラー: --from には番号が必要です (1-${#SCENES[@]})" >&2; exit 1; }
+                g_from="$2"
+                shift 2
+                ;;
+            --to)
+                [[ $# -lt 2 ]] && { echo "エラー: --to には番号が必要です (1-${#SCENES[@]})" >&2; exit 1; }
+                g_to="$2"
+                shift 2
                 ;;
             --no-art)
                 g_no_art=true
@@ -1399,6 +1421,16 @@ main() {
     local mode="$g_mode"
     local scene_num="$g_scene_num"
 
+    if [[ -n "$g_from" || -n "$g_to" ]]; then
+        if [[ "$mode" == "scene" ]]; then
+            echo "エラー: --scene と --from/--to は同時に指定できません" >&2
+            exit 1
+        fi
+        if [[ "$mode" == "full" ]]; then
+            mode="range"
+        fi
+    fi
+
     case "$mode" in
         loop)
             kanchi_loop
@@ -1421,7 +1453,19 @@ main() {
             for s in "${SCENES[@]}"; do
                 "$s"
             done
-            epilogue
+            ;;
+        range)
+            local from="${g_from:-1}" to="${g_to:-${#SCENES[@]}}" idx
+            validate_scene_number "--from" "$from"
+            validate_scene_number "--to" "$to"
+            if (( 10#$from > 10#$to )); then
+                echo "エラー: --from は --to 以下の番号にしてください (${from} > ${to})" >&2
+                exit 1
+            fi
+            show_title
+            for ((idx = 10#$from; idx <= 10#$to; idx++)); do
+                "${SCENES[$((idx - 1))]}"
+            done
             ;;
     esac
 }

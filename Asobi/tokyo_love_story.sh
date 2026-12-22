@@ -1221,6 +1221,15 @@ beat_second_hand() {
     silence 4
 }
 
+# 第3話: かけ直せなかった電話
+beat_kanchi_dials_back() {
+    narrate "やがて、電話は向こうから静かに切れた。"
+    narrate "カンチは受話器を取り直して、番号を押しはじめた。三桁まで押したところで、指が止まった。"
+    inner_voice "……かけて、何を言うんだ。" "$C_KANCHI"
+    narrate "受話器は、ゆっくりと元の位置に戻された。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1460,6 +1469,7 @@ scene_3() {
     pause 0.8
     narrate "それはリカが、泣くのを堪えている音だった。"
     beat_second_hand
+    beat_kanchi_dials_back
     beat_rainy_window
     beat_morning_smile
     beat_satomi_call

@@ -310,6 +310,12 @@ silence() {
     echo -e "${C_RESET}"
 }
 
+# 場面の切れ目をさりげなく示す区切り（· · ·）
+beat_divider() {
+    echo -e "  ${C_SHADOW}   ·   ·   ·${C_RESET}"
+    pause 0.4
+}
+
 # ===== アスキーアート関数 =====
 
 # 端末の桁数（COLUMNS が使えなければ tput、それも無理なら 80）
@@ -971,6 +977,7 @@ scene_1() {
     art_meeting
     sparkle_effect "その日から、リカの「カンチ！」は始まった。" "$C_PINK"
     pause 0.5
+    beat_divider
     beat_kanchi_room
 }
 

@@ -1000,6 +1000,15 @@ beat_rika_empty_train() {
     pause 0.5
 }
 
+# 第1話: 段ボールの夜
+beat_rika_boxes() {
+    narrate "リカの新しい部屋には、まだ開けていない段ボールが積まれていた。"
+    narrate "一番上の箱からマグカップをひとつだけ取り出して、湯を沸かす。"
+    narrate "壁の向こうから、知らない誰かのテレビの音が、うっすらと聞こえた。"
+    inner_voice "ここが、これからの私の街。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1093,6 +1102,7 @@ scene_1() {
     sparkle_effect "その日から、リカの「カンチ！」は始まった。" "$C_PINK"
     pause 0.5
     beat_divider
+    beat_rika_boxes
     beat_kanchi_room
 }
 

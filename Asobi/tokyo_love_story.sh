@@ -1290,6 +1290,14 @@ beat_office_lights() {
     pause 0.6
 }
 
+# 第3話: 日付だけの日記
+beat_diary_date() {
+    narrate "リカは日記帳を開いて、今日の日付だけを書いた。"
+    narrate "ペン先が、その下で長いあいだ止まっていた。"
+    narrate "結局、その日のページには、日付以外、何も書かれなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1543,6 +1551,8 @@ scene_3() {
     beat_divider
     beat_onigiri
     beat_office_lights
+    beat_divider
+    beat_diary_date
 }
 
 # ===== シーン4: 駅のホームで =====

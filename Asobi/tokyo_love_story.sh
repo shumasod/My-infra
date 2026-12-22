@@ -1547,6 +1547,14 @@ beat_satomi_laundry() {
     pause 0.6
 }
 
+# 最終話: 温かい缶コーヒー
+beat_hot_can() {
+    narrate "駅の自動販売機の前で、リカは温かい缶コーヒーを買った。"
+    narrate "両手で包むと、かじかんだ指先が、じんわりとほどけていく。"
+    narrate "ひと口も飲まないまま、缶はゆっくりと冷めていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1945,6 +1953,8 @@ scene_5() {
     beat_tears_and_smile
     beat_divider
     beat_satomi_laundry
+    beat_divider
+    beat_hot_can
     beat_dawn_umbrella
 }
 

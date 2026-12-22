@@ -611,6 +611,22 @@ art_rails() {
     echo ""
 }
 
+# 小さな鍵（最終話）
+art_key() {
+    art_enabled || return 0
+    local lines=(
+        "     ╭──╮"
+        "     │  │════╦═╦══"
+        "     ╰──╯    ╚═╝"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_YELLOW}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
 # ハートアニメーション
 heart_animation() {
     local count="${1:-5}"
@@ -1570,6 +1586,15 @@ beat_humming_stops() {
     pause 0.5
 }
 
+# 最終話: 玄関の鍵
+beat_key_in_door() {
+    narrate "アパートの前。リカはポケットから鍵を取り出した。"
+    art_key
+    narrate "かちり、と小さな音がして、ドアが開いた。"
+    narrate "部屋には、昨日と同じ朝の光が、同じように差し込んでいた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1973,6 +1998,7 @@ scene_5() {
     beat_lamps_off
     beat_dawn_umbrella
     beat_humming_stops
+    beat_key_in_door
 }
 
 # ===== エピローグ =====

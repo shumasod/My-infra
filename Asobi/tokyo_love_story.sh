@@ -1281,6 +1281,15 @@ beat_onigiri() {
     pause 0.6
 }
 
+# 第3話: 消えていくフロアの灯り
+beat_office_lights() {
+    narrate "フロアの蛍光灯が、ひとつ、またひとつと消えていく。"
+    narrate "最後に残ったのは、リカの席の上の灯りだけだった。"
+    narrate "帰りかけたカンチは、入口の照明スイッチの前で、足を止めた。"
+    narrate "声をかけられないまま、静かにドアを閉めて、廊下を歩き出した。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1533,6 +1542,7 @@ scene_3() {
     beat_mikami_asks
     beat_divider
     beat_onigiri
+    beat_office_lights
 }
 
 # ===== シーン4: 駅のホームで =====

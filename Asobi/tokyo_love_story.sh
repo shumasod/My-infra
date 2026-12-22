@@ -1595,6 +1595,14 @@ beat_key_in_door() {
     pause 0.6
 }
 
+# エピローグ: 秋の朝の銀杏
+beat_ginkgo_morning() {
+    narrate "翌朝は、よく晴れていた。"
+    narrate "通りの銀杏並木が、黄色い葉を、風のたびに少しずつ手放している。"
+    narrate "カンチは、歩道に落ちた一枚を拾い上げて、すぐに元の場所へ戻した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2013,6 +2021,7 @@ epilogue() {
     beat_night_before_reunion
     beat_old_letter
     beat_quiet_home
+    beat_ginkgo_morning
     beat_laugh_on_street
     beat_postcard
     art_tokyo

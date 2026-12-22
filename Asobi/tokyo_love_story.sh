@@ -1230,6 +1230,14 @@ beat_kanchi_dials_back() {
     pause 0.6
 }
 
+# 第3話: 曇った窓
+beat_window_fog() {
+    narrate "雨で冷えた窓ガラスが、リカの息で白く曇っていた。"
+    narrate "リカは人差し指で、ガラスに「カ」とひと文字だけ書いた。"
+    narrate "続きを書く前に、手のひらでそれを拭き消した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1471,6 +1479,7 @@ scene_3() {
     beat_second_hand
     beat_kanchi_dials_back
     beat_rainy_window
+    beat_window_fog
     beat_morning_smile
     beat_satomi_call
     beat_mikami_asks

@@ -1055,6 +1055,14 @@ beat_morning_gate() {
     pause 0.5
 }
 
+# 第2話: 机の上のメモ
+beat_memo_smile() {
+    narrate "席に着くと、ホッチキスの下に小さなメモ用紙が挟まっていた。"
+    narrate "「今日もよろしく」の文字と、くるくるの髪の毛を描いた丸い顔。"
+    narrate "カンチは誰にも見られないように、そのメモを手帳のあいだにはさんだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1167,6 +1175,7 @@ scene_2() {
     beat_morning_gate
     pause 0.5
     beat_copier_jam
+    beat_memo_smile
     beat_big_bento
     beat_rooftop_mikami
     narrate "カンチには、故郷に好きな人がいた。でもリカは、止まれなかった。"

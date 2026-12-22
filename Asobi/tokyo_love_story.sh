@@ -555,6 +555,25 @@ art_window_rain() {
     echo ""
 }
 
+# 喫茶店の窓際の席（第1話）
+art_cafe_table() {
+    art_enabled || return 0
+    local lines=(
+        "      ╲     ╲   ╱     ╱"
+        "        ╲    西日    ╱"
+        "   ┌────────────────────────┐"
+        "   │   c[_]          c[_]   │"
+        "   └────────────────────────┘"
+        "        〜 窓際の席 〜"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
 # ハートアニメーション
 heart_animation() {
     local count="${1:-5}"
@@ -930,6 +949,14 @@ beat_matchbox_pocketed() {
     pause 0.5
 }
 
+# 第1話: 窓辺に差す西日
+beat_light_on_table() {
+    narrate "西日が窓から斜めに差して、テーブルの上をゆっくり移っていく。"
+    art_cafe_table
+    narrate "光はカップの縁をなぞり、二人のあいだの小さな隙間にたまった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1005,6 +1032,7 @@ scene_1() {
     beat_kanchi_nickname
     beat_two_sugars
     beat_matchbox_pocketed
+    beat_light_on_table
 
     narrate "リカはまっすぐにカンチを見つめ、笑った。"
     narrate "その笑顔が、眩しすぎた。"

@@ -1176,6 +1176,15 @@ beat_horizon_dawn() {
     pause 0.6
 }
 
+# 第2話: 翌朝の湯呑み
+beat_mikami_tea() {
+    narrate "翌朝。カンチの革靴のかかとには、乾いた砂がこびりついていた。"
+    narrate "三上はそれを一瞥したが、何も訊かなかった。"
+    narrate "代わりに、湯気の立つお茶をひとつ、カンチの机にそっと置いていく。"
+    mikami_says "……寝不足の顔だ。飲め。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1351,6 +1360,8 @@ scene_2() {
     narrate "リカの笑い声が、夜の波に混じって消えた。"
     beat_seawall_jacket
     beat_horizon_dawn
+    beat_divider
+    beat_mikami_tea
 }
 
 # ===== シーン3: 電話越しに =====

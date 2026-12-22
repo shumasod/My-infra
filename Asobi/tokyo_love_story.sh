@@ -1730,6 +1730,14 @@ beat_postcard_drawer() {
     pause 0.6
 }
 
+# エピローグ: ポストに落ちる葉書
+beat_rika_posts_card() {
+    narrate "どこか知らない町の、夕暮れのポスト。"
+    narrate "ひとりの女性が、小さな葉書を一枚、投函口の前で少しだけ迷ってから、そっと落とした。"
+    narrate "ことり、という乾いた音がして、彼女は小さく笑った。どこの町かは、誰にもわからない。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2177,6 +2185,8 @@ epilogue() {
     pause 1.0
     beat_final_line
     beat_postcard_drawer
+    beat_divider
+    beat_rika_posts_card
 
     echo -e "  ${C_GOLD}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C_RESET}"
     echo -e "  ${C_GOLD}  東 京 ラ ブ ス ト ー リ ー  〜 完 〜${C_RESET}"

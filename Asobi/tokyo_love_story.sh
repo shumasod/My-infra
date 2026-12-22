@@ -1080,6 +1080,15 @@ beat_crooked_tie() {
     pause 0.5
 }
 
+# 第2話: 窓から見ていた三上
+beat_mikami_window() {
+    narrate "給湯室の窓から、三上は並んで歩く二人の後ろ姿を見ていた。"
+    narrate "缶コーヒーをひと口飲んで、苦そうに眉を寄せる。"
+    mikami_says "……砂糖、入れとけばよかったな。"
+    narrate "誰にともなく呟いて、三上は窓から視線を外した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1197,6 +1206,8 @@ scene_2() {
     beat_desk_calendar
     beat_crooked_tie
     beat_rooftop_mikami
+    beat_divider
+    beat_mikami_window
     narrate "カンチには、故郷に好きな人がいた。でもリカは、止まれなかった。"
     pause 0.8
     beat_satomi_letter

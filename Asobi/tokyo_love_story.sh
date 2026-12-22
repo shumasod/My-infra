@@ -646,6 +646,25 @@ art_cassette() {
     echo ""
 }
 
+# 雨の日の傘（エピローグ）
+art_umbrella() {
+    art_enabled || return 0
+    local lines=(
+        "        ,──────────,"
+        "      ╱ ╱ ╱ ╱ ╲ ╲ ╲ ╲"
+        "     ╱────────┬───────╲"
+        "              │"
+        "              │"
+        "              ╰╮"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_BLUE}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
 # ハートアニメーション
 heart_animation() {
     local count="${1:-5}"
@@ -1696,6 +1715,14 @@ beat_satomi_notices() {
     pause 0.6
 }
 
+# エピローグ: 細い雨と傘
+beat_light_rain_umbrella() {
+    narrate "窓の外で、いつのまにか細い雨が降りはじめていた。"
+    art_umbrella
+    narrate "傘を差した人たちが、ゆっくりと、通りを行き過ぎていく。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2128,6 +2155,7 @@ epilogue() {
     beat_cassette_reveal
     beat_cassette_play
     beat_satomi_notices
+    beat_light_rain_umbrella
     art_tokyo
     pause 0.5
 

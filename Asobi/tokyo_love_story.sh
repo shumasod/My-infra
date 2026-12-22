@@ -1063,6 +1063,14 @@ beat_memo_smile() {
     pause 0.5
 }
 
+# 第2話: 鉛筆の小さな丸
+beat_desk_calendar() {
+    narrate "リカは卓上カレンダーの今日の日付に、鉛筆で小さな丸をつけた。"
+    narrate "予定があるわけじゃない。ただ、なんとなく。"
+    narrate "消しゴムを手に取って、少し迷ってから、そのまま机の端に置いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1177,6 +1185,7 @@ scene_2() {
     beat_copier_jam
     beat_memo_smile
     beat_big_bento
+    beat_desk_calendar
     beat_rooftop_mikami
     narrate "カンチには、故郷に好きな人がいた。でもリカは、止まれなかった。"
     pause 0.8

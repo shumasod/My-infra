@@ -912,6 +912,15 @@ beat_card_case() {
     pause 0.5
 }
 
+# 第1話: 砂糖をふたつ
+beat_two_sugars() {
+    narrate "運ばれてきたコーヒーに、カンチは角砂糖をふたつ落とした。"
+    narrate "スプーンをゆっくり回す。かちゃ、と小さな音が一度だけ鳴った。"
+    narrate "リカは頬杖をついて、その手もとを黙って見ていた。"
+    inner_voice "覚えておこう。……何のためかは、まだ分からないけど。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -985,6 +994,7 @@ scene_1() {
     kanchi_says "え…まあ、いいですけど。"
     pause 0.8
     beat_kanchi_nickname
+    beat_two_sugars
 
     narrate "リカはまっすぐにカンチを見つめ、笑った。"
     narrate "その笑顔が、眩しすぎた。"

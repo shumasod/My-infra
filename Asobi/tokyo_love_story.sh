@@ -1477,6 +1477,13 @@ beat_heels_echo() {
     pause 0.5
 }
 
+# 最終話: 道を空ける人波
+beat_commuters_part() {
+    narrate "走るリカの前で、ホームの人波が、ひとりまたひとりと身をよけていく。"
+    narrate "誰も何も言わなかった。ただ、すれ違いざまに、小さく道が空いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1823,6 +1830,7 @@ scene_5() {
 
     beat_first_step
     beat_heels_echo
+    beat_commuters_part
 
     narrate "別れの日。リカは走った。走り続けた。"
     narrate "カンチの名前を、喉が枯れるまで叫んだ。"

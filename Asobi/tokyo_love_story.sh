@@ -1071,6 +1071,15 @@ beat_desk_calendar() {
     pause 0.5
 }
 
+# 第2話: 曲がったネクタイ
+beat_crooked_tie() {
+    narrate "打ち合わせの前。カンチのネクタイが、わずかに曲がっていた。"
+    narrate "リカは思わず手を伸ばしかけて、胸の前でぴたりと止めた。"
+    rika_says "……ネクタイ、曲がってるよ。"
+    narrate "カンチは慌てて自分で直した。リカは伸ばしかけた手を、そっとポケットにしまった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1186,6 +1195,7 @@ scene_2() {
     beat_memo_smile
     beat_big_bento
     beat_desk_calendar
+    beat_crooked_tie
     beat_rooftop_mikami
     narrate "カンチには、故郷に好きな人がいた。でもリカは、止まれなかった。"
     pause 0.8

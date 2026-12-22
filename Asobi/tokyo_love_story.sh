@@ -1315,6 +1315,13 @@ beat_newspaper_bike() {
     pause 0.5
 }
 
+# 第3話: 曲がったヘアピン
+beat_hairclip() {
+    narrate "リカは髪からヘアピンを外した。握りしめていたせいで、少し曲がっている。"
+    narrate "指でまっすぐに直そうとして、途中でやめて、窓辺にそっと置いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1556,6 +1563,7 @@ scene_3() {
     beat_second_hand
     beat_kanchi_dials_back
     beat_rainy_window
+    beat_hairclip
     beat_window_fog
     beat_newspaper_bike
     beat_puddle_sky

@@ -22,6 +22,10 @@ readonly VERSION="2.1"
 # 高速モード（--fast）: 待機時間を省略する
 declare g_fast=false
 
+# 再生速度の倍率（--speed）: 2 なら 2 倍速、0.5 なら半分の速さ
+declare g_speed="1"
+declare -A g_delay_cache=()
+
 # 色なしモード（--no-color / 環境変数 NO_COLOR）
 declare g_no_color=false
 if [[ -n "${NO_COLOR:-}" ]]; then
@@ -56,6 +60,14 @@ readonly C_MIKAMI='\033[38;5;108m'  # 三上（落ち着いた緑）
 # 高速モード時は待機を省略する（組み込みの sleep を関数で包む）
 sleep() {
     if [[ "$g_fast" == true ]]; then
+        return 0
+    fi
+    if [[ "$g_speed" != "1" ]]; then
+        local d="$1"
+        if [[ -z "${g_delay_cache[$d]+x}" ]]; then
+            g_delay_cache[$d]=$(awk -v d="$d" -v s="$g_speed" 'BEGIN { printf "%.4f", d / s }')
+        fi
+        command sleep "${g_delay_cache[$d]}"
         return 0
     fi
     command sleep "$@"
@@ -1315,6 +1327,15 @@ parse_arguments() {
             --no-color)
                 g_no_color=true
                 shift
+                ;;
+            --speed)
+                if [[ $# -lt 2 ]] || ! [[ "$2" =~ ^[0-9]+(\.[0-9]+)?$ ]] \
+                    || ! awk -v s="$2" 'BEGIN { exit !(s > 0) }'; then
+                    echo "エラー: --speed には 0 より大きい数値が必要です (例: 2, 0.5)" >&2
+                    exit 1
+                fi
+                g_speed="$2"
+                shift 2
                 ;;
             --list)
                 g_mode="list"

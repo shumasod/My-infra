@@ -1484,6 +1484,13 @@ beat_commuters_part() {
     pause 0.5
 }
 
+# 最終話: 速まる車輪の音
+beat_wheel_rhythm() {
+    narrate "遠くで、車輪がレールの継ぎ目を踏む音が、少しずつ間隔を詰めていく。"
+    narrate "ことん、ことん、ことことこと。走り出した電車は、もう待ってはくれない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1837,6 +1844,7 @@ scene_5() {
     art_shout
     pause 0.5
     beat_long_breath
+    beat_wheel_rhythm
 
     rika_kanchi 5 "desperate"
     pause 0.5

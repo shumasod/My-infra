@@ -1470,6 +1470,13 @@ beat_sound_returns() {
     pause 0.6
 }
 
+# 最終話: 構内に響く靴音
+beat_heels_echo() {
+    narrate "コンクリートのホームに、リカの靴音が高く響いた。"
+    narrate "かつ、かつ、かつ。足音は、自分の鼓動より少しだけ遅れて聞こえた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1815,6 +1822,7 @@ scene_5() {
     chapter_title "【最終話】 カンチ！カンチ！カンチ！"
 
     beat_first_step
+    beat_heels_echo
 
     narrate "別れの日。リカは走った。走り続けた。"
     narrate "カンチの名前を、喉が枯れるまで叫んだ。"

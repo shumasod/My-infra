@@ -1108,6 +1108,14 @@ beat_photo_drawer() {
     pause 0.5
 }
 
+# 第2話: ポケットから覗く封筒
+beat_envelope_glimpse() {
+    narrate "書類を抱えて通りかかったリカの目に、カンチの上着のポケットが映った。"
+    narrate "のぞいていたのは、丸い字で宛名の書かれた、封筒の端。"
+    narrate "リカは足を止めず、何も見なかったように、まっすぐ前を向いて通り過ぎた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1232,6 +1240,7 @@ scene_2() {
     beat_satomi_letter
     beat_satomi_letter_text
     beat_photo_drawer
+    beat_envelope_glimpse
 
     narrate "渋谷のスクランブル交差点。人の波の中でリカはカンチを見つけた。"
     art_shibuya

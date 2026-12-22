@@ -1429,6 +1429,14 @@ beat_train_wind() {
     pause 0.5
 }
 
+# 第4話: 窓の数
+beat_count_windows() {
+    narrate "線路の先に、電車の先頭の灯りが見えはじめた。"
+    narrate "リカは、近づいてくる車両の窓の数を、ひとつずつ数えていた。"
+    narrate "ひとつ、ふたつ、みっつ。数えているあいだは、隣を見なくて済んだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1729,6 +1737,7 @@ scene_4() {
 
     art_station
     echo -e "${C_NARR}  📢 まもなく、4番線に電車が参ります。ご注意ください…${C_RESET}"
+    beat_count_windows
     pause 1.0
 
     rika_kanchi 1 "normal"

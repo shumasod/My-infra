@@ -1017,6 +1017,18 @@ beat_vending_walk() {
     pause 0.5
 }
 
+# 第1話: 三上からの電話
+beat_mikami_phone() {
+    narrate "夜更け。枕もとの電話が鳴って、カンチは慌てて受話器を取った。"
+    mikami_says "おう、まだ起きてたか。引っ越しの片づけは済んだのか。"
+    kanchi_says "まあ、ぼちぼち。……今日、変わった人に会った。"
+    mikami_says "珍しいな。おまえが、人の話をするなんて。"
+    kanchi_says "別に、そんなんじゃない。"
+    mikami_says "はいはい。じゃ、またな。"
+    narrate "受話器を置いたあとも、カンチはしばらく、暗い部屋の中で動かなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1114,6 +1126,7 @@ scene_1() {
     beat_divider
     beat_vending_walk
     beat_kanchi_room
+    beat_mikami_phone
 }
 
 # ===== シーン2: 追いかけるリカ =====

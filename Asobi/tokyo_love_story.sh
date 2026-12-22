@@ -1307,6 +1307,14 @@ beat_mikami_dark_window() {
     pause 0.6
 }
 
+# 第3話: 新聞配達のバイク
+beat_newspaper_bike() {
+    narrate "午前四時。遠くから、新聞配達のバイクの音が近づいてきた。"
+    narrate "ポストに何かが落ちる、乾いた音。そして、また遠ざかっていく。"
+    narrate "朝が来てしまったことを、リカはその音で知った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1549,6 +1557,7 @@ scene_3() {
     beat_kanchi_dials_back
     beat_rainy_window
     beat_window_fog
+    beat_newspaper_bike
     beat_puddle_sky
     beat_morning_smile
     beat_mug_washed

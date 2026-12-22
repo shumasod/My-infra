@@ -129,6 +129,13 @@ scene_break() {
     pause 0.8
 }
 
+# 章見出し（上下に区切り線を引いて見出しを表示する）
+chapter_title() {
+    scene_break
+    echo -e "${C_SCENE}  $1${C_RESET}"
+    scene_break
+}
+
 # ナレーション
 narrate() {
     echo -ne "$C_NARR"
@@ -920,9 +927,7 @@ EOF
 # ===== シーン1: 出会い =====
 
 scene_1() {
-    scene_break
-    echo -e "${C_SCENE}  【第1話】 出会い — 東京の街で${C_RESET}"
-    scene_break
+    chapter_title "【第1話】 出会い — 東京の街で"
 
     narrate "1991年8月。東京・新宿。夕暮れの熱気が、まだ街に漂っていた。"
     pause 0.5
@@ -972,9 +977,7 @@ scene_1() {
 # ===== シーン2: 追いかけるリカ =====
 
 scene_2() {
-    scene_break
-    echo -e "${C_SCENE}  【第2話】 追いかけて — 渋谷の交差点${C_RESET}"
-    scene_break
+    chapter_title "【第2話】 追いかけて — 渋谷の交差点"
 
     narrate "二人は仕事仲間になった。リカはカンチを、毎日追いかけた。"
     pause 0.5
@@ -1032,9 +1035,7 @@ scene_2() {
 # ===== シーン3: 電話越しに =====
 
 scene_3() {
-    scene_break
-    echo -e "${C_SCENE}  【第3話】 夜の電話 — 別れと再会${C_RESET}"
-    scene_break
+    chapter_title "【第3話】 夜の電話 — 別れと再会"
 
     narrate "深夜2時。外は冷たい雨が降っていた。"
     rain_animation 3
@@ -1094,9 +1095,7 @@ scene_3() {
 # ===== シーン4: 駅のホームで =====
 
 scene_4() {
-    scene_break
-    echo -e "${C_SCENE}  【第4話】 さよなら — 駅のホーム${C_RESET}"
-    scene_break
+    chapter_title "【第4話】 さよなら — 駅のホーム"
 
     beat_walk_to_station
     beat_ticket_window
@@ -1157,9 +1156,7 @@ scene_4() {
 # ===== シーン5: 最後の叫び =====
 
 scene_5() {
-    scene_break
-    echo -e "${C_SCENE}  【最終話】 カンチ！カンチ！カンチ！${C_RESET}"
-    scene_break
+    chapter_title "【最終話】 カンチ！カンチ！カンチ！"
 
     beat_first_step
 
@@ -1212,9 +1209,7 @@ scene_5() {
 # ===== エピローグ =====
 
 epilogue() {
-    scene_break
-    echo -e "${C_SCENE}  【エピローグ】 東京、いつかの夏の終わりに${C_RESET}"
-    scene_break
+    chapter_title "【エピローグ】 東京、いつかの夏の終わりに"
 
     narrate "あれから何年が経っただろう。"
     pause 0.8

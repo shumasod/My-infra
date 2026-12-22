@@ -1680,6 +1680,14 @@ beat_cassette_reveal() {
     pause 0.6
 }
 
+# エピローグ: テープから聞こえる波音
+beat_cassette_play() {
+    narrate "古いラジカセに、テープを差し込む。再生ボタンが、鈍い音を立てて沈んだ。"
+    narrate "ざあ、と砂まじりの波の音。その向こうで、遠く、誰かが笑っていた。"
+    narrate "言葉は、どこにも入っていなかった。それでも、十分だった。"
+    silence 4
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2110,6 +2118,7 @@ epilogue() {
     beat_postcard_picture
     beat_one_match
     beat_cassette_reveal
+    beat_cassette_play
     art_tokyo
     pause 0.5
 

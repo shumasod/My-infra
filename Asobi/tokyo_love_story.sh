@@ -1123,6 +1123,15 @@ beat_crossing_neon() {
     pause 0.5
 }
 
+# 第2話: 公衆電話とテレホンカード
+beat_phone_card() {
+    narrate "交差点の脇の公衆電話で、リカは受話器を持ち上げ、テレホンカードを差し込んだ。"
+    narrate "表示された残りの度数は、あとわずか。"
+    narrate "何度かけても、呼び出し音が鳴り続けるだけだった。リカは静かに受話器を戻した。"
+    narrate "カードが吐き出される音が、人混みのなかで、やけに小さく聞こえた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1249,6 +1258,7 @@ scene_2() {
     beat_photo_drawer
     beat_envelope_glimpse
 
+    beat_phone_card
     narrate "渋谷のスクランブル交差点。人の波の中でリカはカンチを見つけた。"
     art_shibuya
     beat_crossing_neon

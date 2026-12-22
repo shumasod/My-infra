@@ -1238,6 +1238,14 @@ beat_window_fog() {
     pause 0.5
 }
 
+# 第3話: 雨上がりの朝
+beat_puddle_sky() {
+    narrate "雨は夜明け前に上がっていた。"
+    narrate "舗道の水たまりに、洗われたような青い空が映っている。"
+    narrate "ビルの窓が朝日を跳ね返して、街じゅうが、少しだけ眩しかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1480,6 +1488,7 @@ scene_3() {
     beat_kanchi_dials_back
     beat_rainy_window
     beat_window_fog
+    beat_puddle_sky
     beat_morning_smile
     beat_satomi_call
     beat_mikami_asks

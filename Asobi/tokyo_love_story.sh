@@ -1193,6 +1193,13 @@ beat_satomi_silent_phone() {
     pause 0.6
 }
 
+# 第3話: 雨樋の音
+beat_gutter_drip() {
+    narrate "雨は一定の調子で、下宿の雨樋を叩いていた。"
+    narrate "ぽたり、ぽたり。数えるともなく数えているうちに、百を超えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1381,6 +1388,7 @@ scene_3() {
 
     narrate "深夜2時。外は冷たい雨が降っていた。"
     rain_animation 3
+    beat_gutter_drip
     art_phone
     beat_rika_hangs_up
     beat_kanchi_by_phone

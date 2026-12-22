@@ -1099,6 +1099,15 @@ beat_satomi_letter_text() {
     pause 0.6
 }
 
+# 第2話: 引き出しの写真
+beat_photo_drawer() {
+    narrate "カンチは机の一番下の引き出しを開けた。奥に、一枚の写真が伏せてある。"
+    narrate "裏返すと、浴衣姿のさとみが、少し照れたように笑っていた。"
+    silence 3
+    narrate "カンチは写真をそっと元に戻して、引き出しを静かに閉めた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1222,6 +1231,7 @@ scene_2() {
     pause 0.8
     beat_satomi_letter
     beat_satomi_letter_text
+    beat_photo_drawer
 
     narrate "渋谷のスクランブル交差点。人の波の中でリカはカンチを見つけた。"
     art_shibuya

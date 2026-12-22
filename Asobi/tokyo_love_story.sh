@@ -1603,6 +1603,14 @@ beat_ginkgo_morning() {
     pause 0.5
 }
 
+# エピローグ: 余った名札
+beat_name_tag() {
+    narrate "会場の受付には、参加者の名札が、アイウエオ順に並べられていた。"
+    narrate "一枚だけ、受け取り手のないまま残っている名札があった。「赤名」と、丁寧な字で書いてある。"
+    narrate "幹事の手が、その名札を一度持ち上げて、そっと元の位置に戻した。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2023,6 +2031,8 @@ epilogue() {
     beat_quiet_home
     beat_ginkgo_morning
     beat_laugh_on_street
+    beat_divider
+    beat_name_tag
     beat_postcard
     art_tokyo
     pause 0.5

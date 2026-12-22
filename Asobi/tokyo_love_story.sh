@@ -976,6 +976,13 @@ beat_window_reflection() {
     pause 0.5
 }
 
+# 第1話: 灯りはじめた街
+beat_streetlights_on() {
+    narrate "店を出る頃には、街灯がひとつ、またひとつと灯りはじめていた。"
+    narrate "空はまだ明るい。それなのに、足もとの灯りだけが、先に夜を連れてきた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1057,6 +1064,7 @@ scene_1() {
 
     narrate "リカはまっすぐにカンチを見つめ、笑った。"
     narrate "その笑顔が、眩しすぎた。"
+    beat_streetlights_on
     beat_parting_wave
 
     echo ""

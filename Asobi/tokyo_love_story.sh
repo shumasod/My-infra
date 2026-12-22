@@ -1516,6 +1516,13 @@ beat_rails_end() {
     pause 0.5
 }
 
+# 最終話: ガラスに触れた手のひら
+beat_palm_on_glass() {
+    narrate "窓の内側で、カンチは手のひらを、冷たいガラスにそっと押し当てた。"
+    narrate "外には届かない。それでも、指のあいだから、ホームの灯りが滲んで見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1900,6 +1907,7 @@ scene_5() {
     done
     echo ""
     beat_name_through_glass
+    beat_palm_on_glass
 
     pause 0.5
     rika_kanchi 1 "echo"

@@ -992,6 +992,14 @@ beat_map_upside_down() {
     pause 0.5
 }
 
+# 第1話: 帰りの電車の窓
+beat_rika_empty_train() {
+    narrate "帰りの電車は空いていた。窓に額を寄せると、夜の街が後ろへ流れていく。"
+    narrate "リカは誰にも聞こえない声で、唇だけを動かしてみた。"
+    narrate "「カ、ン、チ」。口のなかで、三つの音が転がった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1076,6 +1084,7 @@ scene_1() {
     beat_streetlights_on
     beat_parting_wave
     beat_map_upside_down
+    beat_rika_empty_train
 
     echo ""
     rika_kanchi 1 "soft"

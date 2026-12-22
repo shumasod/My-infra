@@ -1140,6 +1140,14 @@ beat_bag_strap() {
     pause 0.5
 }
 
+# 第2話: 終電のあとのタクシー
+beat_taxi_lights() {
+    narrate "終電はとうに出たあとだった。二人は手を挙げて、一台のタクシーを止めた。"
+    narrate "後部座席の窓を、街の灯りが線になって流れていく。"
+    narrate "リカは座席の端に寄って、まっすぐ前を向いたまま座っていた。肩は、触れていない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1293,6 +1301,7 @@ scene_2() {
     rika_says "いいじゃん！ 夜の海！ カンチと！"
     pause 0.8
     beat_crowd_hands
+    beat_taxi_lights
 
     narrate "二人は深夜、湘南の海辺へ向かった。"
     art_seaside

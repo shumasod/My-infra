@@ -1148,6 +1148,15 @@ beat_taxi_lights() {
     pause 0.5
 }
 
+# 第2話: 缶ジュース二本
+beat_two_cans() {
+    narrate "海沿いの自動販売機の前で、リカは小銭を入れて、缶ジュースを二本買った。"
+    narrate "一本を、カンチの手に押しつける。缶は、驚くほど冷たかった。"
+    kanchi_says "……冷たっ。"
+    rika_says "夏の最後の冷たさ、だよ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1307,6 +1316,7 @@ scene_2() {
     art_seaside
     pause 0.3
 
+    beat_two_cans
     narrate "波の音の中で、リカは走った。"
     rika_kanchi 3 "normal"
     pause 0.5

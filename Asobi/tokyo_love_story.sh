@@ -305,9 +305,21 @@ silence() {
 
 # ===== アスキーアート関数 =====
 
-# アスキーアートを表示してよいか（--no-art で無効）
+# 端末の桁数（COLUMNS が使えなければ tput、それも無理なら 80）
+terminal_columns() {
+    local cols="${COLUMNS:-}"
+    if ! [[ "$cols" =~ ^[0-9]+$ ]]; then
+        cols=$(tput cols 2>/dev/null || true)
+    fi
+    if ! [[ "$cols" =~ ^[0-9]+$ ]]; then
+        cols=80
+    fi
+    echo "$cols"
+}
+
+# アスキーアートを表示してよいか（--no-art、または端末の幅が 60 桁未満なら無効）
 art_enabled() {
-    [[ "$g_no_art" != true ]]
+    [[ "$g_no_art" != true ]] && (( $(terminal_columns) >= 60 ))
 }
 
 # アート表示（行ごとにフェードイン）

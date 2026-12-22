@@ -1636,6 +1636,14 @@ beat_old_cafe_gone() {
     pause 0.6
 }
 
+# エピローグ: 絵葉書の表
+beat_postcard_picture() {
+    narrate "葉書の表には、明け方の海の写真が刷られていた。"
+    narrate "水平線が白んで、波の端だけが、淡い金色に光っている。"
+    narrate "どこの海なのかは、書かれていなかった。カンチには、それで十分だった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2063,6 +2071,7 @@ epilogue() {
     beat_divider
     beat_old_cafe_gone
     beat_postcard
+    beat_postcard_picture
     art_tokyo
     pause 0.5
 

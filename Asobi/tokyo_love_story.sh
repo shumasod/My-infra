@@ -1688,6 +1688,14 @@ beat_cassette_play() {
     silence 4
 }
 
+# エピローグ: 訊かないさとみ
+beat_satomi_notices() {
+    narrate "廊下で、さとみの足音が止まった。ラジカセの波の音が、細く漏れている。"
+    narrate "テープのラベルが、机の上に見えた。さとみは、一度だけ視線を落とした。"
+    narrate "それから、何も訊かずに、湯呑みをそっとカンチの手元に置いた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2119,6 +2127,7 @@ epilogue() {
     beat_one_match
     beat_cassette_reveal
     beat_cassette_play
+    beat_satomi_notices
     art_tokyo
     pause 0.5
 

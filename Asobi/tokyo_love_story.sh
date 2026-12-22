@@ -1207,6 +1207,13 @@ beat_number_note() {
     pause 0.5
 }
 
+# 第3話: 眠れない夜の湯
+beat_kanchi_kettle() {
+    narrate "カンチは眠れないまま、小さなやかんに水を張って、コンロに火をつけた。"
+    narrate "湯気が立つまでの数分間を、青い炎の揺れを見ながらやり過ごす。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1399,6 +1406,7 @@ scene_3() {
     art_phone
     beat_number_note
     beat_rika_hangs_up
+    beat_kanchi_kettle
     beat_kanchi_by_phone
 
     echo -e "${C_NARR}  ☎  プルルル… プルルル… プルルル…${C_RESET}"

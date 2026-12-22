@@ -1263,6 +1263,15 @@ beat_blank_letter_paper() {
     pause 0.6
 }
 
+# 第3話: 電話のあとの廊下
+beat_satomi_after_call() {
+    narrate "さとみは受話器をそっと置いた。廊下の奥から、母の声がする。"
+    narrate "「元気そうだった？」と母が訊いた。"
+    satomi_says "うん。……元気そうだった。"
+    narrate "答えながら、さとみは、自分の声がいつもより少しだけ低いことに気づいた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1510,6 +1519,8 @@ scene_3() {
     beat_mug_washed
     beat_satomi_call
     beat_blank_letter_paper
+    beat_divider
+    beat_satomi_after_call
     beat_mikami_asks
 }
 

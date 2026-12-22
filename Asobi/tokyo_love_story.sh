@@ -594,6 +594,23 @@ art_platform_clock() {
     echo ""
 }
 
+# 遠ざかる線路（最終話）
+art_rails() {
+    art_enabled || return 0
+    local lines=(
+        "  ═══════════════════╗"
+        "  ─┼─┼─┼─┼─┼─┼─┼─┼─┼─╚══╗"
+        "  ═══════════════════╗   ╚═╗"
+        "                     ╚═══╗ ╚══▶ ·"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_DIM}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
 # ハートアニメーション
 heart_animation() {
     local count="${1:-5}"
@@ -1491,6 +1508,14 @@ beat_wheel_rhythm() {
     pause 0.5
 }
 
+# 最終話: ホーム端の線路
+beat_rails_end() {
+    narrate "ホームの端。線路は大きく弧を描いて、街の向こうへ消えていく。"
+    art_rails
+    narrate "リカはそこで、足を止めるしかなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1861,6 +1886,7 @@ scene_5() {
     kanchi_says "（振り返れなかった…振り返ったら…もう行けない…）"
     pause 0.8
     narrate "それでもリカは叫び続けた。"
+    beat_rails_end
     pause 0.5
 
     echo ""

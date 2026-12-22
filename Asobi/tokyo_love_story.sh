@@ -1361,6 +1361,14 @@ beat_pigeon_beam() {
     pause 0.5
 }
 
+# 第4話: 階段の上の三上
+beat_mikami_stairs() {
+    narrate "ホームへ上がる階段の途中で、三上は足を止めた。"
+    narrate "二人の背中が見える。声をかければ、きっと届く距離だった。"
+    narrate "三上は手に持っていた餞別の紙袋を握りしめて、そのまま、静かに階段を引き返した。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1650,6 +1658,7 @@ scene_4() {
     kanchi_says "愛媛に。さとみのところに…。"
     pause 1.0
     rika_says "行かないで。ねえ、行かないでよ。"
+    beat_mikami_stairs
     pause 0.8
     narrate "電車の到着を告げるアナウンスが流れた。"
     pause 0.5

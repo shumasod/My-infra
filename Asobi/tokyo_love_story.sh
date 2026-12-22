@@ -1335,6 +1335,21 @@ parse_arguments() {
     done
 }
 
+# ===== 終了処理 =====
+
+# 終了時にカーソルと文字色を元に戻す（Ctrl-C で中断しても端末が崩れないようにする）
+cleanup() {
+    if [[ -t 1 ]]; then
+        printf '\033[?25h'
+        if [[ "$g_no_color" != true ]]; then
+            printf '\033[0m'
+        fi
+    fi
+}
+trap cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+
 # ===== メイン処理 =====
 
 main() {

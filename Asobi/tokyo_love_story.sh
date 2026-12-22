@@ -1523,6 +1523,14 @@ beat_palm_on_glass() {
     pause 0.5
 }
 
+# 最終話: 膝の上の包み
+beat_package_lap() {
+    narrate "カンチの膝の上には、結び目をほどかれないままの包みがあった。"
+    narrate "指先が、角を押さえる。外では、リカの声がまだ続いている。"
+    narrate "包みは、少しだけ、温かいような気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1908,6 +1916,7 @@ scene_5() {
     echo ""
     beat_name_through_glass
     beat_palm_on_glass
+    beat_package_lap
 
     pause 0.5
     rika_kanchi 1 "echo"

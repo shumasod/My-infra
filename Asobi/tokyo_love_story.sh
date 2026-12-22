@@ -1562,6 +1562,14 @@ beat_lamps_off() {
     pause 0.5
 }
 
+# 最終話: 止まった鼻歌
+beat_humming_stops() {
+    narrate "歩きながら、リカは小さく鼻歌を歌っていた。出会った日に、口ずさんでいた節だった。"
+    narrate "ふと、その音が途切れた。リカは立ち止まって、もう一度、息を吸い込んだ。"
+    narrate "続きを歌う代わりに、短く笑った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1964,6 +1972,7 @@ scene_5() {
     beat_hot_can
     beat_lamps_off
     beat_dawn_umbrella
+    beat_humming_stops
 }
 
 # ===== エピローグ =====

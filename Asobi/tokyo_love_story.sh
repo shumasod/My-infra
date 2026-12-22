@@ -904,6 +904,14 @@ beat_city_sounds() {
     pause 0.5
 }
 
+# 第1話: 新品の名刺入れ
+beat_card_case() {
+    narrate "この街に来て、まだ数日。カンチは上着の内ポケットを、何度も確かめていた。"
+    narrate "もらったばかりの名刺入れは、まだ角が立っていて、手になじまない。"
+    inner_voice "この街と同じだ。まだ、どこにも手が馴染んでない。" "$C_KANCHI"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -950,6 +958,7 @@ scene_1() {
     pause 0.8
     beat_rain_washed_street
     beat_city_sounds
+    beat_card_case
 
     kanchi_says "あの…すみません、この辺に喫茶店はありますか？"
     pause 0.5

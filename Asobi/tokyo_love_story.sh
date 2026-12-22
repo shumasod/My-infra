@@ -1214,6 +1214,13 @@ beat_kanchi_kettle() {
     pause 0.5
 }
 
+# 第3話: 秒針の音
+beat_second_hand() {
+    narrate "受話器の両側で、同じ時刻の秒針が、同じようにかちかちと進んでいた。"
+    narrate "どちらの部屋にも、雨の音と、その音しかなかった。"
+    silence 4
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1452,6 +1459,7 @@ scene_3() {
     narrate "受話器の向こうで、かすかに息を吸う音がした。"
     pause 0.8
     narrate "それはリカが、泣くのを堪えている音だった。"
+    beat_second_hand
     beat_rainy_window
     beat_morning_smile
     beat_satomi_call

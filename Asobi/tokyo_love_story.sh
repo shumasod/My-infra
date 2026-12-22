@@ -1555,6 +1555,13 @@ beat_hot_can() {
     pause 0.5
 }
 
+# 最終話: 消えていく街灯
+beat_lamps_off() {
+    narrate "夜明けが近づいて、駅前の街灯が、ひとつずつ消えていく。"
+    narrate "最後の一本が消えたとき、空はもう、淡い藍色をしていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1955,6 +1962,7 @@ scene_5() {
     beat_satomi_laundry
     beat_divider
     beat_hot_can
+    beat_lamps_off
     beat_dawn_umbrella
 }
 

@@ -1462,6 +1462,14 @@ beat_small_wave() {
     pause 0.6
 }
 
+# 第4話: 戻ってきた音
+beat_sound_returns() {
+    narrate "ふいに、ホームに音が戻ってきた。"
+    narrate "遠ざかる車輪の響き、構内のアナウンス、誰かの靴音。"
+    narrate "世界は何事もなかったように、動き続けていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1796,6 +1804,7 @@ scene_4() {
     heart_animation 4
     beat_knot_thumb
     beat_rika_alone_platform
+    beat_sound_returns
     beat_divider
     beat_satomi_entrance
 }

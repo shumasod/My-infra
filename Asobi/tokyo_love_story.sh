@@ -896,6 +896,14 @@ beat_final_line() {
     pause 1.2
 }
 
+# 第1話: 夕方の新宿の音
+beat_city_sounds() {
+    narrate "信号の誘導音が、規則正しく鳴っている。"
+    narrate "どこかの店先で、路上のギター弾きがチューニングを合わせていた。"
+    narrate "ばらばらの音のなかで、リカの足音だけが、なぜかはっきりと聞こえた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -941,6 +949,7 @@ scene_1() {
     narrate "赤名リカは、愛媛から転勤してきたばかりだった。"
     pause 0.8
     beat_rain_washed_street
+    beat_city_sounds
 
     kanchi_says "あの…すみません、この辺に喫茶店はありますか？"
     pause 0.5

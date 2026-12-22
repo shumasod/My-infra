@@ -1723,6 +1723,13 @@ beat_light_rain_umbrella() {
     pause 0.6
 }
 
+# エピローグ: 引き出しにしまう葉書
+beat_postcard_drawer() {
+    narrate "カンチは葉書を、一番上の引き出しの、封筒の隣にそっとしまった。"
+    narrate "引き出しを閉める音が、静かな部屋に、小さく響いた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2169,6 +2176,7 @@ epilogue() {
     echo ""
     pause 1.0
     beat_final_line
+    beat_postcard_drawer
 
     echo -e "  ${C_GOLD}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C_RESET}"
     echo -e "  ${C_GOLD}  東 京 ラ ブ ス ト ー リ ー  〜 完 〜${C_RESET}"

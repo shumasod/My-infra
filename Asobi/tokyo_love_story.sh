@@ -1246,6 +1246,14 @@ beat_puddle_sky() {
     pause 0.5
 }
 
+# 第3話: 洗ってあるマグカップ
+beat_mug_washed() {
+    narrate "給湯室の水切りかごに、カンチのマグカップが伏せてあった。"
+    narrate "いつもは洗い忘れて、底に茶渋が残っているはずのカップ。"
+    narrate "ふちには、まだ水滴が光っている。誰が洗ったのか、カンチは訊かなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1490,6 +1498,7 @@ scene_3() {
     beat_window_fog
     beat_puddle_sky
     beat_morning_smile
+    beat_mug_washed
     beat_satomi_call
     beat_mikami_asks
 }

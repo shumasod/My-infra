@@ -1272,6 +1272,15 @@ beat_satomi_after_call() {
     pause 0.6
 }
 
+# 第3話: 机の上のおにぎり
+beat_onigiri() {
+    narrate "その翌朝、リカの机の上に、ラップに包まれたおにぎりがひとつ置いてあった。"
+    narrate "メモも、名前もない。"
+    narrate "リカは周りを見回して、それから、両手で包むようにして、ゆっくりかじった。"
+    narrate "梅干しが、少し酸っぱかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1522,6 +1531,8 @@ scene_3() {
     beat_divider
     beat_satomi_after_call
     beat_mikami_asks
+    beat_divider
+    beat_onigiri
 }
 
 # ===== シーン4: 駅のホームで =====

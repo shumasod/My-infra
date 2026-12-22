@@ -1339,6 +1339,23 @@ validate_scene_number() {
     fi
 }
 
+# 各シーンの一行あらすじ（SCENES / SCENE_TITLES と同じ順序）
+declare -a SCENE_SYNOPSES=(
+    "夕立のあとの新宿。道を尋ねてきた青年に、リカはその場で「カンチ」と呼びかける。"
+    "同じ職場で顔を合わせるうちに距離は縮まるが、カンチの心には故郷の人がいる。"
+    "雨の夜の電話。言えない気持ちが、受話器の両側で静かに積もっていく。"
+    "旅立ちの日の駅のホーム。リカは笑って、小さな包みを手渡す。"
+    "走り出したリカは、声が届くかどうかも分からないまま、名前を呼び続ける。"
+    "それから何年も経った秋。一枚の絵葉書が、あの夏をそっと呼び戻す。"
+)
+
+synopsis_scenes() {
+    local idx
+    for idx in "${!SCENES[@]}"; do
+        printf '  %d  %s\n       %s\n' "$((idx + 1))" "${SCENE_TITLES[$idx]}" "${SCENE_SYNOPSES[$idx]}"
+    done
+}
+
 list_scenes() {
     local idx
     for idx in "${!SCENES[@]}"; do
@@ -1396,6 +1413,10 @@ parse_arguments() {
                 g_mode="list"
                 shift
                 ;;
+            --synopsis)
+                g_mode="synopsis"
+                shift
+                ;;
             --scene)
                 [[ $# -lt 2 ]] && { echo "エラー: --scene には番号が必要です (1-${#SCENES[@]})" >&2; exit 1; }
                 g_scene_num="$2"
@@ -1449,6 +1470,9 @@ main() {
             ;;
         list)
             list_scenes
+            ;;
+        synopsis)
+            synopsis_scenes
             ;;
         scene)
             if ! [[ "$scene_num" =~ ^[0-9]+$ ]] || (( 10#$scene_num < 1 || 10#$scene_num > ${#SCENES[@]} )); then

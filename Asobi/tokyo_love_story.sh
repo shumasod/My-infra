@@ -1897,6 +1897,15 @@ beat_elevator_numbers() {
     pause 0.5
 }
 
+# 第2話: さとみの押し花（さとみの視点）
+beat_satomi_pressed_flower() {
+    narrate "同じ頃、遠い町の縁側。さとみは、庭で一番早く咲いた朝顔を、一輪だけ摘んでいた。"
+    narrate "分厚い辞書のページのあいだに、花びらを広げて、そっとはさむ。"
+    satomi_says "次の手紙に、入れてあげよう。"
+    narrate "辞書を閉じて、その上に、湯呑みをひとつ、重石がわりにのせた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2033,6 +2042,7 @@ scene_2() {
     pause 0.8
     beat_satomi_letter
     beat_satomi_letter_text
+    beat_satomi_pressed_flower
     beat_photo_drawer
     beat_envelope_glimpse
 

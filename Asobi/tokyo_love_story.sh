@@ -2291,6 +2291,15 @@ m_window_practice() {
     pause 0.7
 }
 
+# 番外編7: 餞別の住所録
+m_farewell_gift() {
+    narrate "カンチの転勤が決まった日。三上は、小さな革の住所録を、机の上に滑らせた。"
+    narrate "中には、職場の仲間の連絡先が、ていねいな字で書き写されていた。"
+    mikami_says "どこにいても、困ったら、誰かには繋がる。"
+    narrate "カンチは、一瞬、言葉を失って、それから、深く頭を下げた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2816,6 +2825,7 @@ scene_7() {
     m_buy_umbrella
     m_warm_cup
     m_window_practice
+    m_farewell_gift
 }
 
 # ===== 番外編8: さとみの手紙 =====

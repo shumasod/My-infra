@@ -2288,6 +2288,44 @@ kanchi_loop() {
     echo ""
 }
 
+# ===== 自己診断（--check） =====
+
+declare g_check_tmp=""
+
+# 子プロセスで高速再生し、異常終了やシェルのエラー文言がないか確認する
+run_check() {
+    local out="$1"
+    shift
+    TERM="${TERM:-dumb}" bash "${BASH_SOURCE[0]}" --fast --no-color "$@" >"$out" 2>&1 || return 1
+    ! grep -qE 'unbound variable|command not found|syntax error|: line [0-9]+:' "$out"
+}
+
+check_all() {
+    local idx n ng=0 total=0
+    g_check_tmp=$(mktemp)
+    for idx in "${!SCENES[@]}"; do
+        n=$((idx + 1))
+        total=$((total + 1))
+        if run_check "$g_check_tmp" --scene "$n"; then
+            printf '  OK  %d  %s\n' "$n" "${SCENE_TITLES[$idx]}"
+        else
+            printf '  NG  %d  %s\n' "$n" "${SCENE_TITLES[$idx]}"
+            ng=$((ng + 1))
+        fi
+    done
+    total=$((total + 1))
+    if run_check "$g_check_tmp" --loop; then
+        printf '  OK  -  カンチ連呼モード (--loop)\n'
+    else
+        printf '  NG  -  カンチ連呼モード (--loop)\n'
+        ng=$((ng + 1))
+    fi
+    echo "診断結果: ${total} 件中 ${ng} 件が NG"
+    if (( ng > 0 )); then
+        exit 1
+    fi
+}
+
 # ===== 使用方法 =====
 
 show_usage() {
@@ -2305,6 +2343,7 @@ show_usage() {
   --to <番号>          指定したシーンまで再生 (1-${#SCENES[@]})
   --list               シーン一覧を表示
   --synopsis           シーンごとの一行あらすじを表示
+  --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
   --fast               待機時間を省略して高速に再生
   --speed <倍率>       再生速度の倍率（2 で倍速、0.5 で半分。--fast 指定時は無効）
   --no-art             アスキーアートを表示しない
@@ -2450,6 +2489,10 @@ parse_arguments() {
                 g_mode="list"
                 shift
                 ;;
+            --check)
+                g_mode="check"
+                shift
+                ;;
             --synopsis)
                 g_mode="synopsis"
                 shift
@@ -2473,6 +2516,9 @@ parse_arguments() {
 
 # 終了時にカーソルと文字色を元に戻す（Ctrl-C で中断しても端末が崩れないようにする）
 cleanup() {
+    if [[ -n "$g_check_tmp" ]]; then
+        rm -f "$g_check_tmp"
+    fi
     if [[ -t 1 ]]; then
         printf '\033[?25h'
         if [[ "$g_no_color" != true ]]; then
@@ -2513,6 +2559,9 @@ main() {
             ;;
         synopsis)
             synopsis_scenes
+            ;;
+        check)
+            check_all
             ;;
         scene)
             if ! [[ "$scene_num" =~ ^[0-9]+$ ]] || (( 10#$scene_num < 1 || 10#$scene_num > ${#SCENES[@]} )); then

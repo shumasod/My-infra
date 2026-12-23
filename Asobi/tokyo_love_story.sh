@@ -1950,6 +1950,14 @@ beat_answering_machine() {
     pause 0.6
 }
 
+# 第3話: トタン屋根の雨（さとみの視点）
+beat_satomi_tin_roof() {
+    narrate "同じ雨は、遠い町のトタン屋根も、ぱらぱらと叩いていた。"
+    narrate "さとみは軒先に走り出て、干しっぱなしだった洗濯物を、腕いっぱいに取り込んだ。"
+    narrate "濡れたシーツの冷たさが、頬に触れる。遠い東京も、雨なのだろうか、とふと思った。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2210,6 +2218,7 @@ scene_3() {
     beat_kanchi_dials_back
     beat_answering_machine
     beat_rainy_window
+    beat_satomi_tin_roof
     beat_hairclip
     beat_window_fog
     beat_newspaper_bike

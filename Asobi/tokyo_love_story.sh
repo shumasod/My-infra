@@ -5,12 +5,13 @@ shopt -s extglob
 #
 # 東京ラブストーリー - カンチ！カンチ！カンチ！
 # 作成日: 2026-03-23
-# バージョン: 2.2
+# バージョン: 2.3
 #
 # 赤名リカが永尾完治（カンチ）を呼び続けるドラマ風シェルスクリプト
 # v2.0: 新カラー・演出ヘルパー関数を追加、描写を全面強化
 # v2.1: --fast オプション追加、物語の細部（ストーリービート）を拡充
 # v2.2: 表示オプション（--no-color / --no-art / --speed / --from / --to / --synopsis）を追加、物語の細部をさらに拡充
+# v2.3: --reduced-motion / --plain / --seed / --check / --extras を追加、番外編（三上・さとみ）の枠を用意
 #
 
 # 共通ライブラリの読み込み
@@ -18,7 +19,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/../lib/common.sh"
 
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
-readonly VERSION="2.2"
+readonly VERSION="2.3"
 
 # 高速モード（--fast）: 待機時間を省略する
 declare g_fast=false
@@ -1794,14 +1795,14 @@ show_title() {
     pause 0.5
 
     echo -e "${C_GOLD}"
-    cat <<'EOF'
+    cat <<EOF
   ╔══════════════════════════════════════════════════════════╗
   ║                                                          ║
   ║    東  京  ラ  ブ  ス  ト  ー  リ  ー                    ║
   ║                                                          ║
   ║              〜 カンチ！カンチ！カンチ！ 〜               ║
   ║                                                          ║
-  ║                      version  2.2                       ║
+  ║                      version  ${VERSION}                       ║
   ╚══════════════════════════════════════════════════════════╝
 EOF
     echo -e "${C_RESET}"
@@ -2372,6 +2373,7 @@ show_usage() {
 補足:
   端末の幅が 60 桁未満のときは、アスキーアートを自動で省略します。
   --scene と --from/--to は同時に指定できません。
+  シーン 7・8 は番外編です。通し再生には --extras を付けたときだけ含まれます。
 
 例:
   $PROG_NAME                      # フル再生
@@ -2380,6 +2382,11 @@ show_usage() {
   $PROG_NAME --from 2 --to 4      # シーン2〜4を続けて再生
   $PROG_NAME --fast               # 待ち時間なしでフル再生
   $PROG_NAME --speed 2 --no-art   # 倍速・アートなしで再生
+  $PROG_NAME --plain --fast       # 色・アート・点滅なしで素朴に再生
+  $PROG_NAME --seed 7 --scene 3   # 乱数を固定して第3話を再生
+  $PROG_NAME --extras             # 番外編（三上・さとみ）まで通して再生
+  $PROG_NAME --scene 7            # 番外編「三上の視点」だけ再生
+  $PROG_NAME --check              # 全シーンの自己診断
   NO_COLOR=1 $PROG_NAME           # 色なしで再生
 
 EOF
@@ -2432,16 +2439,24 @@ declare -a SCENE_SYNOPSES=(
 )
 
 synopsis_scenes() {
-    local idx
+    local idx note
     for idx in "${!SCENES[@]}"; do
-        printf '  %d  %s\n       %s\n' "$((idx + 1))" "${SCENE_TITLES[$idx]}" "${SCENE_SYNOPSES[$idx]}"
+        note=""
+        if (( idx >= CORE_SCENE_COUNT )); then
+            note="  （--extras で通し再生に含む）"
+        fi
+        printf '  %d  %s%s\n       %s\n' "$((idx + 1))" "${SCENE_TITLES[$idx]}" "$note" "${SCENE_SYNOPSES[$idx]}"
     done
 }
 
 list_scenes() {
-    local idx
+    local idx note
     for idx in "${!SCENES[@]}"; do
-        printf '  %d  %s\n' "$((idx + 1))" "${SCENE_TITLES[$idx]}"
+        note=""
+        if (( idx >= CORE_SCENE_COUNT )); then
+            note="  （--extras で通し再生に含む）"
+        fi
+        printf '  %d  %s%s\n' "$((idx + 1))" "${SCENE_TITLES[$idx]}" "$note"
     done
 }
 

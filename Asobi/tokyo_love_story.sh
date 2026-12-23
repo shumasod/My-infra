@@ -1855,6 +1855,15 @@ beat_door_bell() {
     pause 0.5
 }
 
+# 第2話: 扇風機と散らばった書類
+beat_office_fan() {
+    narrate "古い扇風機が、首を振りながら、生ぬるい風を送っていた。"
+    narrate "風にあおられて、カンチの机の書類が、ばさりと床へ散らばった。"
+    narrate "リカは先にしゃがんで、一枚ずつ拾い集めた。端を揃えて手渡すとき、指は触れなかった。"
+    kanchi_says "……ありがとう。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1976,6 +1985,7 @@ scene_2() {
     pause 0.5
     beat_copier_jam
     beat_memo_smile
+    beat_office_fan
     beat_big_bento
     beat_desk_calendar
     beat_crooked_tie

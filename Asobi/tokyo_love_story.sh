@@ -2240,6 +2240,14 @@ m_laugh_floor() {
     pause 0.5
 }
 
+# 番外編7: 鉛筆の書き込み
+m_pencil_marks() {
+    narrate "カンチから受け取った書類の余白に、鉛筆で、細かい書き込みがあった。"
+    narrate "疑問、確認、小さな丸。ていねいな字だった。迷いながらも、手を抜かない人の字だ。"
+    narrate "三上は、その余白に、短く「了解」とだけ書き添えて、返した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2759,6 +2767,7 @@ scene_7() {
     m_kanchi_new
     m_black_coffee
     m_laugh_floor
+    m_pencil_marks
 }
 
 # ===== 番外編8: さとみの手紙 =====

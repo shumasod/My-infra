@@ -1958,6 +1958,15 @@ beat_satomi_tin_roof() {
     pause 0.6
 }
 
+# 第3話: 椅子にかけられた紺の傘
+beat_mikami_umbrella() {
+    narrate "その朝、リカの椅子の背には、地味な紺色の傘が、一本かけてあった。"
+    narrate "名前も、メモもない。ただ、窓際の傘立てに、一本分の隙間が空いていた。"
+    rika_says "……誰の傘だろ。"
+    narrate "返す相手がわからないまま、リカはその傘を、机の脇に立てかけておいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2225,6 +2234,7 @@ scene_3() {
     beat_puddle_sky
     beat_morning_smile
     beat_mug_washed
+    beat_mikami_umbrella
     beat_satomi_call
     beat_blank_letter_paper
     beat_divider

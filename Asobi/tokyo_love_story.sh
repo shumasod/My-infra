@@ -2118,6 +2118,15 @@ beat_girder_light() {
     pause 0.5
 }
 
+# 最終話: かすれる声
+beat_voice_cracks() {
+    narrate "叫び続けた声が、ふいにかすれて、ひっくり返った。"
+    narrate "リカは咳き込んで、それから、自分の声のひどさに、ふっと吹き出した。"
+    rika_says "……なにこれ。ひどい声。"
+    narrate "笑っているのか、泣いているのか。リカ自身にも、区別がつかなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2552,6 +2561,7 @@ scene_5() {
     narrate "声が、東京の空に吸い込まれていった。"
     narrate "その声は、きっとカンチの心の奥深くに届いていた。"
     pause 1.0
+    beat_voice_cracks
     beat_tears_and_smile
     beat_divider
     beat_satomi_laundry

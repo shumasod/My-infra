@@ -2489,6 +2489,14 @@ s_spring_airing() {
     pause 0.5
 }
 
+# 番外編8: 低いラジオ
+s_radio_low() {
+    narrate "夕食の支度をしながら、さとみは、台所の小さなラジオを、低い音でつけていた。"
+    narrate "天気予報が、東京の空模様を、さらりと伝える。「明日は、晴れでしょう」。"
+    narrate "味噌汁をかき混ぜる手が、ほんの少しだけ止まった。それから、また、ゆっくり動き出した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3045,6 +3053,7 @@ scene_8() {
     s_unsent_letter
     s_new_year_card
     s_spring_airing
+    s_radio_low
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

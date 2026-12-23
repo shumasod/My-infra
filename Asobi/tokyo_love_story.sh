@@ -2011,6 +2011,15 @@ beat_last_drop() {
     pause 0.6
 }
 
+# 第4話: 三本の口紅
+beat_rika_lipstick() {
+    narrate "朝、リカは鏡の前に、口紅を三本並べていた。"
+    narrate "いちばん派手な色を手に取って、やめた。次の色も、やめた。"
+    narrate "結局、選んだのは、出会った日にもつけていた、いつもの色だった。"
+    inner_voice "最後くらい、いつもの私で行こう。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2303,6 +2312,7 @@ scene_3() {
 scene_4() {
     chapter_title "【第4話】 さよなら — 駅のホーム"
 
+    beat_rika_lipstick
     beat_walk_to_station
     beat_station_smell
     beat_ticket_window

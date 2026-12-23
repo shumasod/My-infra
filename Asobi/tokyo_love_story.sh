@@ -2102,6 +2102,14 @@ beat_kiosk_radio_down() {
     pause 0.5
 }
 
+# 最終話: 言えなかった「いってらっしゃい」
+beat_unsaid_send_off() {
+    narrate "線路の先を見つめたまま、リカは、小さく息を吐いた。"
+    inner_voice "いってらっしゃい、って、言えばよかった。" "$C_RIKA"
+    inner_voice "さよならでも、頑張ってでもなくて。ただ、それだけ。" "$C_RIKA"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2509,6 +2517,7 @@ scene_5() {
     pause 0.8
     narrate "それでもリカは叫び続けた。"
     beat_rails_end
+    beat_unsaid_send_off
     pause 0.5
 
     echo ""

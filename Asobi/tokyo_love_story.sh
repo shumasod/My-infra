@@ -1872,6 +1872,14 @@ beat_two_stamps() {
     pause 0.5
 }
 
+# 第2話: ブラインドの光の縞
+beat_blind_shadow() {
+    narrate "午後。ブラインドの隙間から、細い光の縞が、机の上へ伸びていた。"
+    narrate "縞は、時間をかけて、書類の上から、カンチの手の甲へと移っていく。"
+    narrate "リカは頬杖をついたまま、その光が動くのを、仕事のふりをして目で追っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1995,6 +2003,7 @@ scene_2() {
     beat_memo_smile
     beat_office_fan
     beat_big_bento
+    beat_blind_shadow
     beat_desk_calendar
     beat_two_stamps
     beat_crooked_tie

@@ -2160,6 +2160,14 @@ beat_cloak_tag() {
     pause 0.5
 }
 
+# エピローグ: さとみからの短い便り
+beat_satomi_note() {
+    narrate "その年の暮れ、カンチの手もとに、さとみからの短い便りが届いていた。"
+    narrate "「お元気ですか。こちらは、裏の柿が、たくさんなりました。」"
+    narrate "それだけの文面が、かえって、あたたかかった。カンチは、返事の便箋を、机の上に広げた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2618,6 +2626,7 @@ epilogue() {
     beat_night_before_reunion
     beat_old_letter
     beat_quiet_home
+    beat_satomi_note
     beat_ginkgo_morning
     beat_laugh_on_street
     beat_hall_tie

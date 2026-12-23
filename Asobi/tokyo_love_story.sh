@@ -1794,6 +1794,14 @@ beat_scuffed_heel() {
     pause 0.5
 }
 
+# 第1話: 水のグラスの水滴
+beat_water_glass() {
+    narrate "運ばれてきた水のグラスが、うっすらと汗をかいていた。"
+    narrate "リカは指先で、その水滴をなぞった。一本の筋が、ゆっくりテーブルまで落ちていく。"
+    narrate "何か話さなきゃと思うのに、水滴を数えているほうが、ずっと簡単だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1871,6 +1879,7 @@ scene_1() {
     beat_scuffed_heel
     beat_matchbox_pocketed
     beat_light_on_table
+    beat_water_glass
     beat_name_notebook
     beat_window_reflection
 

@@ -2110,6 +2110,14 @@ beat_unsaid_send_off() {
     pause 0.6
 }
 
+# 最終話: 鉄橋の光と影
+beat_girder_light() {
+    narrate "電車は、大きな川にかかる鉄橋へさしかかった。"
+    narrate "鉄骨の影が、一定の間隔で、窓をよぎっていく。光、影、光、影。"
+    narrate "そのたびに、カンチの横顔が、明るくなって、また暗くなった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2532,6 +2540,7 @@ scene_5() {
     echo ""
     beat_name_through_glass
     beat_palm_on_glass
+    beat_girder_light
     beat_package_lap
     beat_stranger_handkerchief
 

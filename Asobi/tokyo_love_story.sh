@@ -1830,6 +1830,15 @@ beat_napkin_rabbit() {
     pause 0.5
 }
 
+# 第1話: 点滅する青信号
+beat_blinking_signal() {
+    narrate "しばらく歩いた先の横断歩道で、青信号が点滅しはじめた。"
+    narrate "カンチは小走りで渡りきってから、ふと、誰かを待つように振り返った。"
+    narrate "もちろん、そこにはもう誰もいなかった。赤に変わった信号だけが、静かに光っていた。"
+    narrate "自分が何を待っていたのか、カンチにもよくわからなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1917,6 +1926,7 @@ scene_1() {
     beat_streetlights_on
     beat_balloon_sky
     beat_parting_wave
+    beat_blinking_signal
     beat_map_upside_down
     beat_rika_hum_setup
     beat_rika_empty_train

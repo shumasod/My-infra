@@ -2505,6 +2505,14 @@ s_far_whistle() {
     pause 0.6
 }
 
+# 番外編8: 夜学で自分の名前を書く
+s_evening_class() {
+    narrate "さとみは、町の公民館の夜の教室に、通いはじめていた。"
+    narrate "最初の日、配られた名簿の空欄に、先生が言った。「お名前を、ご自分で書いてください」。"
+    narrate "ゆっくりと、一画ずつ。「さとみ」。自分の名前を、自分の字で書くのは、思いのほか、胸に染みた。"
+    pause 0.7
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3063,6 +3071,7 @@ scene_8() {
     s_spring_airing
     s_radio_low
     s_far_whistle
+    s_evening_class
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

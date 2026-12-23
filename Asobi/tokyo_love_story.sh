@@ -2440,6 +2440,15 @@ s_autumn_drums() {
     pause 0.6
 }
 
+# 番外編8: 友だちの問い
+s_friend_asks() {
+    narrate "幼なじみが、縁側にお茶を持って訪ねてきた。ひとしきり話したあと、ふっと声を落とす。"
+    narrate "「……待ってるの？」"
+    satomi_says "待ってる、っていうより……手紙を、書いてるだけ。"
+    narrate "友だちは、それ以上は、何も訊かなかった。お茶を、ゆっくり飲み干した。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2990,6 +2999,7 @@ scene_8() {
     s_timetable
     s_phone_notepad
     s_autumn_drums
+    s_friend_asks
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

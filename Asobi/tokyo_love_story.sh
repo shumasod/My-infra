@@ -2317,6 +2317,14 @@ m_two_plants() {
     pause 0.5
 }
 
+# 番外編7: 翌朝の机
+m_next_morning() {
+    narrate "翌朝、三上はいつもより少し早く出社して、隣の席を見た。"
+    narrate "空っぽの机の上を、朝の光が、静かに横切っている。"
+    narrate "ブラックのコーヒーをひと口。苦さが、いつもより、はっきりと舌に残った。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2845,6 +2853,7 @@ scene_7() {
     m_farewell_gift
     m_count_steps
     m_two_plants
+    m_next_morning
 }
 
 # ===== 番外編8: さとみの手紙 =====

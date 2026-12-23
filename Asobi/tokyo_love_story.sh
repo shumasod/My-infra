@@ -26,6 +26,9 @@ declare g_fast=false
 # アスキーアートを表示しない（--no-art）
 declare g_no_art=false
 
+# 点滅・雨・ハートなどの動く演出を静止表示にする（--reduced-motion）
+declare g_reduced_motion=false
+
 # 再生速度の倍率（--speed）: 2 なら 2 倍速、0.5 なら半分の速さ
 declare g_speed="1"
 declare -A g_delay_cache=()
@@ -185,6 +188,10 @@ rika_kanchi() {
             ;;
         desperate)
             echo ""
+            if [[ "$g_reduced_motion" == true ]]; then
+                echo -e "  ${C_HEART}♥  カ ン チ ！！！  ♥${C_RESET}"
+                return 0
+            fi
             for ((i=0; i<count; i++)); do
                 echo -ne "\r  ${C_RIKA}★  カ ン チ ！！！  ★${C_RESET}  "
                 pause 0.15
@@ -231,6 +238,10 @@ flash_text() {
     local text="$1"
     local color="${2:-$C_HEART}"
     local times="${3:-3}"
+    if [[ "$g_reduced_motion" == true ]]; then
+        echo -e "  ${color}${text}${C_RESET}"
+        return 0
+    fi
     for ((i=0; i<times; i++)); do
         echo -ne "\r  ${color}${text}${C_RESET}  "
         sleep 0.12
@@ -244,6 +255,11 @@ flash_text() {
 rain_animation() {
     local lines="${1:-4}"
     echo ""
+    if [[ "$g_reduced_motion" == true ]]; then
+        echo -e "${C_TEAR}  ╎   │    ╎  │     ╎    │   ╎      │    ╎${C_RESET}"
+        echo ""
+        return 0
+    fi
     for ((i=0; i<lines; i++)); do
         local rain="  "
         for ((j=0; j<48; j++)); do
@@ -687,6 +703,10 @@ art_city_lights() {
 heart_animation() {
     local count="${1:-5}"
     echo ""
+    if [[ "$g_reduced_motion" == true ]]; then
+        echo -e "  ${C_HEART}♥  ♥  ♥  ♥  ♥${C_RESET}"
+        return 0
+    fi
     for ((i=0; i<count; i++)); do
         echo -ne "\r  ${C_HEART}♥  ♥  ♥  ♥  ♥${C_RESET}  "
         pause 0.3
@@ -2288,6 +2308,7 @@ show_usage() {
   --fast               待機時間を省略して高速に再生
   --speed <倍率>       再生速度の倍率（2 で倍速、0.5 で半分。--fast 指定時は無効）
   --no-art             アスキーアートを表示しない
+  --reduced-motion     点滅・雨・ハートなどの動く演出を静止表示にする
   --no-color           色指定を出力しない（環境変数 NO_COLOR でも有効）
 
 補足:
@@ -2393,6 +2414,10 @@ parse_arguments() {
                 ;;
             --no-art)
                 g_no_art=true
+                shift
+                ;;
+            --reduced-motion)
+                g_reduced_motion=true
                 shift
                 ;;
             --speed)

@@ -2367,6 +2367,15 @@ m_name_card() {
     pause 0.7
 }
 
+# 番外編7: 最後の灯り
+m_last_light() {
+    narrate "集まりが終わったあと、三上は、会場の灯りを、ひとつずつ消して回った。"
+    narrate "最後のスイッチに、指をかける。暗くなる前の、ほんの一瞬、がらんとした部屋が、見えた。"
+    mikami_says "……いい夜だった。"
+    narrate "カチ、と小さな音がして、部屋は、静かな暗闇に包まれた。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2901,6 +2910,7 @@ scene_7() {
     m_rika_leaves
     m_years_later
     m_name_card
+    m_last_light
 }
 
 # ===== 番外編8: さとみの手紙 =====

@@ -1914,6 +1914,17 @@ beat_taxi_window_faces() {
     pause 0.5
 }
 
+# 第2話: 雨の匂いと夕刊
+beat_rain_smell() {
+    narrate "ふいに、アスファルトが濡れる前の、あの匂いが立ちのぼった。"
+    narrate "ぽつり、と大きな雨粒がひとつ、リカの肩に落ちた。"
+    narrate "カンチは小脇に抱えていた夕刊を広げて、リカの頭の上にかざした。"
+    rika_says "新聞、濡れちゃうよ。"
+    kanchi_says "もう読んだから、いい。"
+    narrate "通り雨は、数分で上がった。二人は、しばらく新聞の下から出なかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2058,6 +2069,7 @@ scene_2() {
     narrate "渋谷のスクランブル交差点。人の波の中でリカはカンチを見つけた。"
     art_shibuya
     beat_crossing_neon
+    beat_rain_smell
     pause 0.3
 
     rika_kanchi 2 "normal"

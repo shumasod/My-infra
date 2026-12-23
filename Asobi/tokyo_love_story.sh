@@ -2481,6 +2481,14 @@ s_new_year_card() {
     pause 0.6
 }
 
+# 番外編8: 春の布団干し
+s_spring_airing() {
+    narrate "春の最初の暖かい日、さとみは、布団を庭に出して、物干しにかけた。"
+    narrate "ぱんぱんと叩くたびに、冬の湿った匂いが、光の中に散っていく。"
+    narrate "空を見上げた。雲の動きが、ずいぶん軽くなっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3036,6 +3044,7 @@ scene_8() {
     s_seed_envelope
     s_unsent_letter
     s_new_year_card
+    s_spring_airing
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

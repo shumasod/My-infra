@@ -2144,6 +2144,14 @@ beat_old_group_photo() {
     pause 0.6
 }
 
+# エピローグ: 角砂糖をひとつで止める
+beat_sugar_again() {
+    narrate "表通りの別の喫茶店に入って、カンチはコーヒーを頼んだ。"
+    narrate "角砂糖をひとつ落として、手がもうひとつをつまみかけて、止まった。"
+    narrate "ひとりで、少し笑った。今のコーヒーには、ひとつで、ちょうどよかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2612,6 +2620,7 @@ epilogue() {
     beat_empty_chair
     beat_divider
     beat_old_cafe_gone
+    beat_sugar_again
     beat_postcard
     beat_postcard_picture
     beat_one_match

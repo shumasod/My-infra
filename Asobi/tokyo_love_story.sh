@@ -665,6 +665,24 @@ art_umbrella() {
     echo ""
 }
 
+# 夜の街の灯り（エピローグ）
+art_city_lights() {
+    art_enabled || return 0
+    local lines=(
+        "          ▂      ▄▄        ▂▂"
+        "     ▄▄  ▐▌ ▄▄  ▐▌▐▌  ▄▄  ▐▌ ▄▄"
+        "    ▐▌▐▌ ▐▌▐▌▐▌ ▐▌▐▌ ▐▌▐▌ ▐▌▐▌▐▌"
+        "    ▐▌▐▌ ▐▌▐▌▐▌ ▐▌▐▌ ▐▌▐▌ ▐▌▐▌▐▌"
+        "  ══════════════════════════════════"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_YELLOW}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
 # ハートアニメーション
 heart_animation() {
     local count="${1:-5}"
@@ -1738,6 +1756,14 @@ beat_rika_posts_card() {
     pause 0.6
 }
 
+# エピローグ: 夜の街の灯り
+beat_city_lights_close() {
+    narrate "夜になって、東京の灯りが、ひとつずつ増えていく。"
+    art_city_lights
+    narrate "どの窓にも、それぞれの夜があった。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2187,6 +2213,8 @@ epilogue() {
     beat_postcard_drawer
     beat_divider
     beat_rika_posts_card
+    beat_divider
+    beat_city_lights_close
 
     echo -e "  ${C_GOLD}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C_RESET}"
     echo -e "  ${C_GOLD}  東 京 ラ ブ ス ト ー リ ー  〜 完 〜${C_RESET}"

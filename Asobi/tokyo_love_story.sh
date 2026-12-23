@@ -2325,6 +2325,14 @@ m_next_morning() {
     pause 0.6
 }
 
+# 番外編7: カンチからの手紙
+m_letter_from_kanchi() {
+    narrate "ひと月ほどして、カンチから、短い手紙が届いた。新しい職場のこと、食べたもの、天気のこと。"
+    narrate "最後の一行だけは、少し字が小さかった。「ありがとうございました。」"
+    narrate "三上は、手紙を、二度読んだ。それから、引き出しの一番手前に、静かにしまった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2854,6 +2862,7 @@ scene_7() {
     m_count_steps
     m_two_plants
     m_next_morning
+    m_letter_from_kanchi
 }
 
 # ===== 番外編8: さとみの手紙 =====

@@ -2497,6 +2497,14 @@ s_radio_low() {
     pause 0.5
 }
 
+# 番外編8: 遠い汽笛
+s_far_whistle() {
+    narrate "夜更けに、遠くのほうで、汽笛が一度だけ鳴った。"
+    narrate "さとみは、布団の中で、目を開けたまま、その音の消えていくのを聞いていた。"
+    narrate "どこへ向かう列車なのかは、わからない。けれど、誰かが、どこかへ旅立っている。それだけで、不思議と、心強かった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3054,6 +3062,7 @@ scene_8() {
     s_new_year_card
     s_spring_airing
     s_radio_low
+    s_far_whistle
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

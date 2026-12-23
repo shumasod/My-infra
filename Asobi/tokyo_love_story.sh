@@ -2054,6 +2054,14 @@ beat_satomi_timetable() {
     pause 0.6
 }
 
+# 第4話: 袖に隠した腕時計
+beat_watch_hidden() {
+    narrate "リカは左の袖をそっと引き下ろして、腕時計を隠した。"
+    narrate "時刻を見てしまえば、あとどれだけ一緒にいられるか、数えてしまうから。"
+    narrate "かわりに、ホームの屋根の梁のあたりを、ぼんやりと見上げていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2359,6 +2367,7 @@ scene_4() {
     beat_muffler
     narrate "リカはカンチの背中を、遠くから見つけた。"
     beat_receipt_pocket
+    beat_watch_hidden
     pause 0.5
     narrate "背負っていたのは、大きなトランクだった。"
     beat_trunk_weight

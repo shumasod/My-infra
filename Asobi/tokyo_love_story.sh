@@ -2300,6 +2300,14 @@ m_farewell_gift() {
     pause 0.6
 }
 
+# 番外編7: 階段を数える
+m_count_steps() {
+    narrate "別れの日の朝、三上は、駅の階段を、一段ずつ数えながら上っていた。"
+    narrate "三十八段。毎日上っているはずなのに、今日は、ひどく長く感じた。"
+    narrate "上りきったとき、もう一度だけ、下を振り返った。人の流れだけが、見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2826,6 +2834,7 @@ scene_7() {
     m_warm_cup
     m_window_practice
     m_farewell_gift
+    m_count_steps
 }
 
 # ===== 番外編8: さとみの手紙 =====

@@ -2094,6 +2094,14 @@ beat_stranger_handkerchief() {
     pause 0.6
 }
 
+# 最終話: ラジオの音を絞る売店のおばさん
+beat_kiosk_radio_down() {
+    narrate "売店では、さっきトランクの青年に声をかけたおばさんが、小さなラジオの音を、つまみでそっと絞った。"
+    narrate "走っていく若い女の人の背中を、手を止めて、黙って見送る。"
+    narrate "おばさんは、何か言いかけて、やめた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2483,6 +2491,7 @@ scene_5() {
     pause 0.5
     beat_long_breath
     beat_wheel_rhythm
+    beat_kiosk_radio_down
 
     rika_kanchi 5 "desperate"
     pause 0.5

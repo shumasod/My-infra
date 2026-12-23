@@ -2351,6 +2351,14 @@ m_rika_leaves() {
     pause 0.6
 }
 
+# 番外編7: 何年かのち
+m_years_later() {
+    narrate "それから、何年かが過ぎた。三上の窓辺の鉢植えは、いつのまにか、ずいぶん大きくなっていた。"
+    narrate "春には小さな花をつけ、秋には、葉の色が少し深くなる。季節は、黙って、巡っていく。"
+    narrate "三上は、じょうろを傾けながら、ふと、あの夏の日の話し声を思い出した。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2883,6 +2891,7 @@ scene_7() {
     m_letter_from_kanchi
     m_notebook
     m_rika_leaves
+    m_years_later
 }
 
 # ===== 番外編8: さとみの手紙 =====

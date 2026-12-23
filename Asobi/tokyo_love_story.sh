@@ -2127,6 +2127,14 @@ beat_voice_cracks() {
     pause 0.6
 }
 
+# エピローグ: 会場の前のネクタイ
+beat_hall_tie() {
+    narrate "会場の入口の前で、カンチはガラス扉に映った自分のネクタイを確かめた。"
+    narrate "結び目は、まっすぐだった。曲がっているのを指摘してくれる人は、今日はいない。"
+    narrate "それでも一度だけ、襟もとに手をやってから、扉を押した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2587,6 +2595,7 @@ epilogue() {
     beat_quiet_home
     beat_ginkgo_morning
     beat_laugh_on_street
+    beat_hall_tie
     beat_divider
     beat_name_tag
     beat_grey_mikami

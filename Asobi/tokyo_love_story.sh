@@ -2473,6 +2473,14 @@ s_unsent_letter() {
     pause 0.6
 }
 
+# 番外編8: 年賀状
+s_new_year_card() {
+    narrate "年の暮れ。さとみは、年賀状の宛名を、一枚ずつ丁寧に書いていた。"
+    narrate "あの人の名前の前で、ペンが止まる。そして、短く、ひとこと添えた。「今年も、元気で。」"
+    narrate "それだけで、十分だった。それだけが、いちばん、言いたいことだった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3027,6 +3035,7 @@ scene_8() {
     s_first_frost
     s_seed_envelope
     s_unsent_letter
+    s_new_year_card
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -2256,7 +2256,7 @@ kanchi_loop() {
     for line in "${kanchi_list[@]}"; do
         echo -ne "  ${C_RIKA}リカ：${C_RESET}"
         typewriter "$line" 0.08 "$C_RIKA"
-        pause "$(echo "scale=2; $RANDOM / 32767 * 0.5 + 0.2" | bc)"
+        pause "0.$(( RANDOM % 4 + 2 ))"
     done
 
     echo ""

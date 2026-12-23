@@ -2521,6 +2521,15 @@ s_summer_again() {
     pause 0.6
 }
 
+# 番外編8: おかえり
+s_homecoming() {
+    narrate "玄関の戸が、からりと開いた。さとみは、台所から、手を拭きながら出てきた。"
+    satomi_says "おかえり。"
+    narrate "それ以上は、何も言わなかった。ただ、土間に、スリッパを、ひとつ、そっと揃えて置いた。"
+    narrate "長い手紙の返事は、それで、十分に届いていた。"
+    pause 0.7
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3081,6 +3090,7 @@ scene_8() {
     s_far_whistle
     s_evening_class
     s_summer_again
+    s_homecoming
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

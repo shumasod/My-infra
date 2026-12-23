@@ -2176,6 +2176,14 @@ beat_taxi_tune() {
     pause 0.6
 }
 
+# エピローグ: 二つ入れて顔をしかめる
+beat_rika_sugar() {
+    narrate "遠い街のカフェで、リカはコーヒーに角砂糖を二つ落とした。"
+    narrate "ひと口飲んで、ほんの少し、顔をしかめる。昔ほど、甘いのが好きではなくなっていた。"
+    narrate "それでも、ふっと笑って、カップをもう一度、口に運んだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2671,6 +2679,7 @@ epilogue() {
     beat_postcard_drawer
     beat_divider
     beat_rika_posts_card
+    beat_rika_sugar
     beat_divider
     beat_city_lights_close
 

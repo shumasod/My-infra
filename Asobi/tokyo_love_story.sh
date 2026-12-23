@@ -1806,7 +1806,7 @@ scene_1() {
 
     narrate "1991年8月。東京・新宿。夕暮れの熱気が、まだ街に漂っていた。"
     pause 0.5
-    narrate "赤名リカは、愛媛から転勤してきたばかりだった。"
+    narrate "赤名リカは、この街に転勤してきたばかりだった。"
     pause 0.8
     beat_rain_washed_street
     beat_city_sounds
@@ -1816,7 +1816,7 @@ scene_1() {
     pause 0.5
     rika_says "えっ？ あ、あるよ！あそこの角を曲がって！"
     pause 0.5
-    kanchi_says "ありがとうございます。えっと…愛媛から来たんですか？"
+    kanchi_says "ありがとうございます。えっと…もしかして、こっちに来たばかりですか？"
     pause 0.5
     rika_says "なんでわかるの！？"
     pause 0.5
@@ -1902,7 +1902,7 @@ scene_2() {
     pause 0.5
     rika_says "探してたんだよ！ずっと！なんで電話出ないの！"
     pause 0.5
-    kanchi_says "ちょっと…さとみに会ってた。"
+    kanchi_says "ちょっと…さとみと電話で話してた。"
     pause 1.0
     narrate "一瞬、リカの笑顔が凍りついた。"
     beat_bag_strap
@@ -2051,7 +2051,7 @@ scene_4() {
     pause 0.5
     rika_says "どこ行くの。ねえ、どこ行くの。"
     pause 0.5
-    kanchi_says "愛媛に。さとみのところに…。"
+    kanchi_says "故郷に帰る。さとみのところに…。"
     pause 1.0
     rika_says "行かないで。ねえ、行かないでよ。"
     beat_mikami_stairs

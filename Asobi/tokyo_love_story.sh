@@ -2152,6 +2152,14 @@ beat_sugar_again() {
     pause 0.5
 }
 
+# エピローグ: クロークの番号札
+beat_cloak_tag() {
+    narrate "受付のそばのクロークで、カンチは上着を預けて、小さな番号札を受け取った。"
+    narrate "番号は十七。ポケットに入れかけて、手のひらの中で、少しのあいだ転がした。"
+    narrate "この札が、ちゃんと自分のところへ戻ってくるのが、なぜか、ありがたく思えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2614,6 +2622,7 @@ epilogue() {
     beat_laugh_on_street
     beat_hall_tie
     beat_divider
+    beat_cloak_tag
     beat_name_tag
     beat_grey_mikami
     beat_old_group_photo

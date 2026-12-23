@@ -2457,6 +2457,14 @@ s_first_frost() {
     pause 0.6
 }
 
+# 番外編8: 種の封筒
+s_seed_envelope() {
+    narrate "さとみは、集めた朝顔の種を、小さな紙の封筒に分けて入れた。"
+    narrate "表には、鉛筆で、「来年の夏」とだけ書く。封をして、缶の中の一番上に重ねた。"
+    narrate "缶の蓋を閉める音が、台所に、ことりと響いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3009,6 +3017,7 @@ scene_8() {
     s_autumn_drums
     s_friend_asks
     s_first_frost
+    s_seed_envelope
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

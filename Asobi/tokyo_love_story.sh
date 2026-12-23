@@ -2200,6 +2200,14 @@ beat_balcony_windows() {
     pause 0.6
 }
 
+# エピローグ: 夜明けの自転車
+beat_final_dawn_bike() {
+    narrate "夜が明けるころ、新聞配達の自転車が、まだ静かな通りを、ゆっくりと走っていった。"
+    narrate "朝の空気の中に、ペダルの規則正しい音と、遠くの電車の音が、少しずつ重なっていく。"
+    narrate "どこかで、誰かの一日が、またはじまろうとしていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2700,6 +2708,7 @@ epilogue() {
     beat_rika_sugar
     beat_divider
     beat_city_lights_close
+    beat_final_dawn_bike
 
     echo -e "  ${C_GOLD}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C_RESET}"
     echo -e "  ${C_GOLD}  東 京 ラ ブ ス ト ー リ ー  〜 完 〜${C_RESET}"

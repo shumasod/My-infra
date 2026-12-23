@@ -1906,6 +1906,14 @@ beat_satomi_pressed_flower() {
     pause 0.6
 }
 
+# 第2話: タクシーの窓に映る顔
+beat_taxi_window_faces() {
+    narrate "ふいに、タクシーの窓ガラスに、並んだ二人の顔が映った。"
+    narrate "流れる街の灯りの上に、薄く重なる横顔が、ふたつ。"
+    narrate "二人は、ガラスの中のお互いを見ていた。けれど、隣を向くことは、どちらもしなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2074,6 +2082,7 @@ scene_2() {
     pause 0.8
     beat_crowd_hands
     beat_taxi_lights
+    beat_taxi_window_faces
 
     narrate "二人は深夜、湘南の海辺へ向かった。"
     art_seaside

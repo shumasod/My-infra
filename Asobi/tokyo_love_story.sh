@@ -2002,6 +2002,15 @@ beat_spare_button() {
     pause 0.6
 }
 
+# 第3話: 最後の雨だれ
+beat_last_drop() {
+    narrate "夜明け前、雨は、いつのまにか止んでいた。"
+    narrate "軒先から、最後のひと雫が、ぽとり、と落ちる。"
+    silence 3
+    narrate "どの部屋でも、誰かが、その音のあとの静けさを聞いていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2267,6 +2276,7 @@ scene_3() {
     beat_under_tracks
     beat_window_fog
     beat_newspaper_bike
+    beat_last_drop
     beat_puddle_sky
     beat_morning_smile
     beat_mug_washed

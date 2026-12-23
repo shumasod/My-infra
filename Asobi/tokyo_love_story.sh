@@ -1967,6 +1967,14 @@ beat_mikami_umbrella() {
     pause 0.5
 }
 
+# 第3話: 高架下を通る貨物列車（街の視点）
+beat_under_tracks() {
+    narrate "夜明け前の高架下を、貨物列車がゆっくり通っていった。"
+    narrate "頭の上で、重い車輪がレールを踏むたびに、足もとの水たまりが、細かく震えた。"
+    narrate "音が遠ざかると、水面は、また静かな夜の色に戻った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2229,6 +2237,7 @@ scene_3() {
     beat_rainy_window
     beat_satomi_tin_roof
     beat_hairclip
+    beat_under_tracks
     beat_window_fog
     beat_newspaper_bike
     beat_puddle_sky

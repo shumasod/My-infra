@@ -2085,6 +2085,15 @@ beat_white_breath() {
     pause 0.5
 }
 
+# 最終話: 差し出されたハンカチ
+beat_stranger_handkerchief() {
+    narrate "通路の向かいの席の老婦人が、じっとカンチの横顔を見ていた。"
+    narrate "何も言わずに、きれいにたたまれたハンカチを、そっと差し出す。"
+    kanchi_says "……すみません。"
+    narrate "言われて初めて、カンチは、自分の頬が濡れていることに気づいた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2506,6 +2515,7 @@ scene_5() {
     beat_name_through_glass
     beat_palm_on_glass
     beat_package_lap
+    beat_stranger_handkerchief
 
     pause 0.5
     rika_kanchi 1 "echo"

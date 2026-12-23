@@ -2135,6 +2135,15 @@ beat_hall_tie() {
     pause 0.5
 }
 
+# エピローグ: 回される古い集合写真
+beat_old_group_photo() {
+    narrate "誰かが、古い集合写真を、テーブルの端から端へ回しはじめた。"
+    narrate "社員旅行の写真らしい。若い顔が、ずらりと並んでいる。"
+    narrate "後列の端に、笑っているカンチがいる。その隣の顔は、撮った人の親指で、半分隠れていた。"
+    narrate "カンチは写真を、何も言わずに、次の人に回した。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2599,6 +2608,7 @@ epilogue() {
     beat_divider
     beat_name_tag
     beat_grey_mikami
+    beat_old_group_photo
     beat_empty_chair
     beat_divider
     beat_old_cafe_gone

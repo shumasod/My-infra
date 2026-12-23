@@ -2333,6 +2333,14 @@ m_letter_from_kanchi() {
     pause 0.6
 }
 
+# 番外編7: 三上の手帳
+m_notebook() {
+    narrate "夜、三上は、手帳の最後のページを開いた。罫線の上に、一行だけ書いてみる。"
+    narrate "書いた文字を、消しゴムでそっと消した。紙の表面が、うっすら白く毛羽立つ。"
+    narrate "何を書いたのかは、三上自身しか知らない。手帳は、静かに閉じられた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2863,6 +2871,7 @@ scene_7() {
     m_two_plants
     m_next_morning
     m_letter_from_kanchi
+    m_notebook
 }
 
 # ===== 番外編8: さとみの手紙 =====

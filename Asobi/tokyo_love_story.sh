@@ -2062,6 +2062,14 @@ beat_watch_hidden() {
     pause 0.5
 }
 
+# 第4話: 隣の空いた席
+beat_empty_seat() {
+    narrate "車内の座席は、がらんと空いていた。カンチは窓際に座って、隣の席に、鞄をどさりと置いた。"
+    narrate "しばらくして、その鞄を膝の上へ移した。隣の席が、ぽっかりと空いた。"
+    narrate "誰かが座るはずだったわけではない。ただ、空いているのが、少し落ち着かなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2425,6 +2433,7 @@ scene_4() {
     pause 0.5
     heart_animation 4
     beat_knot_thumb
+    beat_empty_seat
     beat_rika_alone_platform
     beat_sound_returns
     beat_divider

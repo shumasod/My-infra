@@ -1880,6 +1880,15 @@ beat_blind_shadow() {
     pause 0.5
 }
 
+# 第2話: 足りない十円玉
+beat_ten_yen() {
+    narrate "廊下の公衆電話の前で、リカは財布の中をかき回していた。十円玉が、一枚足りない。"
+    narrate "後ろを通りかかったカンチは、何も言わずに、ポケットから十円玉を取り出した。"
+    narrate "チャリン、と硬貨の落ちる音。リカが振り向いたときには、もう背中が遠ざかっていた。"
+    inner_voice "あ。お礼、言いそびれた。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2007,6 +2016,7 @@ scene_2() {
     beat_desk_calendar
     beat_two_stamps
     beat_crooked_tie
+    beat_ten_yen
     beat_rooftop_mikami
     beat_divider
     beat_mikami_window

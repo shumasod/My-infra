@@ -2513,6 +2513,14 @@ s_evening_class() {
     pause 0.7
 }
 
+# 番外編8: また夏
+s_summer_again() {
+    narrate "一年が、巡った。縁側の鉢に、今年も、朝顔が咲いた。去年の種から育った、青い花だった。"
+    narrate "さとみは、そっと一輪を摘んで、掌にのせた。朝露が、花びらの上で、小さく光った。"
+    satomi_says "今年もちゃんと、咲いたよ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3072,6 +3080,7 @@ scene_8() {
     s_radio_low
     s_far_whistle
     s_evening_class
+    s_summer_again
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

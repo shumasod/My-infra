@@ -2309,6 +2309,7 @@ show_usage() {
   --speed <倍率>       再生速度の倍率（2 で倍速、0.5 で半分。--fast 指定時は無効）
   --no-art             アスキーアートを表示しない
   --reduced-motion     点滅・雨・ハートなどの動く演出を静止表示にする
+  --plain              --no-color --no-art --reduced-motion をまとめて指定
   --no-color           色指定を出力しない（環境変数 NO_COLOR でも有効）
 
 補足:
@@ -2417,6 +2418,12 @@ parse_arguments() {
                 shift
                 ;;
             --reduced-motion)
+                g_reduced_motion=true
+                shift
+                ;;
+            --plain)
+                g_no_color=true
+                g_no_art=true
                 g_reduced_motion=true
                 shift
                 ;;

@@ -1819,6 +1819,17 @@ beat_rika_hum_setup() {
     pause 0.5
 }
 
+# 第1話: 紙ナプキンのうさぎ
+beat_napkin_rabbit() {
+    narrate "カンチが手帳に名前を書いているあいだ、リカは紙ナプキンを小さく折っていた。"
+    narrate "耳が二つ立った、ひどく不格好なうさぎ。"
+    rika_says "はい、これ。名前を覚えてくれたお礼。"
+    kanchi_says "……うさぎ？"
+    rika_says "うさぎに見えたなら、成功。"
+    narrate "カンチは笑いをこらえて、ナプキンのうさぎを、手帳のあいだにそっとはさんだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1898,6 +1909,7 @@ scene_1() {
     beat_light_on_table
     beat_water_glass
     beat_name_notebook
+    beat_napkin_rabbit
     beat_window_reflection
 
     narrate "リカはまっすぐにカンチを見つめ、笑った。"

@@ -2184,6 +2184,14 @@ beat_rika_sugar() {
     pause 0.5
 }
 
+# エピローグ: 風鈴
+beat_wind_chime() {
+    narrate "開け放した窓の外で、風鈴が、ちりん、と一度だけ鳴った。"
+    narrate "引き出しを閉める手が、ふと止まる。音の余韻が、部屋の中にゆっくりと広がって、消えた。"
+    narrate "季節は、いつのまにか、あの夏に近づいていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2677,6 +2685,7 @@ epilogue() {
     pause 1.0
     beat_final_line
     beat_postcard_drawer
+    beat_wind_chime
     beat_divider
     beat_rika_posts_card
     beat_rika_sugar

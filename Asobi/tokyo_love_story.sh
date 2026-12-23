@@ -1864,6 +1864,14 @@ beat_office_fan() {
     pause 0.5
 }
 
+# 第2話: 並んだ二つの認印
+beat_two_stamps() {
+    narrate "回覧された書類の承認欄に、二つの認印が並んで押されていた。"
+    narrate "ひとつは「永尾」。ひとつは「赤名」。朱肉の濃さが、少しだけ違っている。"
+    narrate "リカは書類を閉じる前に、その二つを、ほんの数秒だけ眺めた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1988,6 +1996,7 @@ scene_2() {
     beat_office_fan
     beat_big_bento
     beat_desk_calendar
+    beat_two_stamps
     beat_crooked_tie
     beat_rooftop_mikami
     beat_divider

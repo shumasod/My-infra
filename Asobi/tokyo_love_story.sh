@@ -2283,6 +2283,14 @@ m_warm_cup() {
     pause 0.5
 }
 
+# 番外編7: 窓ガラスの練習
+m_window_practice() {
+    narrate "誰もいない会議室。三上は、夕暮れの窓ガラスに映る、自分の顔に向かって立った。"
+    narrate "言いたい言葉が、ひとつだけあった。口を開いて、閉じて、もう一度、開いた。"
+    narrate "結局、何も言わずに、カーテンを閉めた。言葉は、喉の奥に、静かにしまわれた。"
+    pause 0.7
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2807,6 +2815,7 @@ scene_7() {
     m_late_call
     m_buy_umbrella
     m_warm_cup
+    m_window_practice
 }
 
 # ===== 番外編8: さとみの手紙 =====

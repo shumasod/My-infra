@@ -1984,6 +1984,16 @@ beat_night_radio() {
     pause 0.6
 }
 
+# 第3話: のびたカップ麺
+beat_three_minutes() {
+    narrate "リカは、お湯を注いだカップ麺の蓋の上に箸をのせて、時計を見た。"
+    narrate "三分。待つには、少し長すぎる時間だった。"
+    narrate "ふと気がつくと、五分以上たっていて、麺はすっかり柔らかくなっていた。"
+    rika_says "……のびてる。"
+    narrate "リカは小さく笑って、のびた麺を、ゆっくりすすった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2264,6 +2274,7 @@ scene_3() {
     beat_office_lights
     beat_divider
     beat_diary_date
+    beat_three_minutes
     beat_divider
     beat_mikami_dark_window
 }

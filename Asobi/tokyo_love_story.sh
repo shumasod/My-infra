@@ -2168,6 +2168,14 @@ beat_satomi_note() {
     pause 0.6
 }
 
+# エピローグ: タクシーのラジオ
+beat_taxi_tune() {
+    narrate "帰りのタクシーで、運転手が、ラジオの音量をほんの少し上げた。"
+    narrate "どこかで聞いたことのある節が、流れ出した。名前は、思い出せない。"
+    narrate "カンチは、窓の外の街の灯りを見たまま、その曲の名前を、あえて、尋ねなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2639,6 +2647,7 @@ epilogue() {
     beat_divider
     beat_old_cafe_gone
     beat_sugar_again
+    beat_taxi_tune
     beat_postcard
     beat_postcard_picture
     beat_one_match

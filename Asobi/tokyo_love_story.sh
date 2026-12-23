@@ -2341,6 +2341,16 @@ m_notebook() {
     pause 0.6
 }
 
+# 番外編7: 去っていくリカ
+m_rika_leaves() {
+    narrate "リカが、この職場を去る日。段ボールをひとつ抱えて、エレベーターの前に立っていた。"
+    narrate "三上は、扉が開くまでのあいだ、並んで立った。話すことは、もう、特になかった。"
+    mikami_says "……元気で。"
+    rika_says "うん。そっちも。"
+    narrate "扉が閉まる。階数表示の灯りが、ひとつずつ、下へと降りていった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2872,6 +2882,7 @@ scene_7() {
     m_next_morning
     m_letter_from_kanchi
     m_notebook
+    m_rika_leaves
 }
 
 # ===== 番外編8: さとみの手紙 =====

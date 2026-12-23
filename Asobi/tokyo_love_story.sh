@@ -2192,6 +2192,14 @@ beat_wind_chime() {
     pause 0.5
 }
 
+# エピローグ: ベランダの向かいの窓
+beat_balcony_windows() {
+    narrate "夕暮れのベランダに出ると、向かいの建物の窓に、ぽつりぽつりと灯りがともりはじめていた。"
+    narrate "ひとつひとつの窓に、誰かの夕食の時間と、誰かの今日の終わりがある。"
+    narrate "カンチは手すりに腕をのせて、しばらく、その灯りが増えていくのを眺めていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2670,6 +2678,7 @@ epilogue() {
     beat_cassette_reveal
     beat_cassette_play
     beat_satomi_notices
+    beat_balcony_windows
     beat_light_rain_umbrella
     art_tokyo
     pause 0.5

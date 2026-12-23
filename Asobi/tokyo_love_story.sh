@@ -2245,6 +2245,22 @@ epilogue() {
     echo ""
 }
 
+# ===== 番外編7: 三上の視点 =====
+
+scene_7() {
+    chapter_title "【番外編】 三上の視点 — 言わなかったこと"
+
+    narrate "（三上の番外編は、これから少しずつ書き足されていきます。）"
+}
+
+# ===== 番外編8: さとみの手紙 =====
+
+scene_8() {
+    chapter_title "【番外編】 さとみの手紙 — 遠い町から"
+
+    narrate "（さとみの番外編は、これから少しずつ書き足されていきます。）"
+}
+
 # ===== ボーナスモード: カンチ連呼 =====
 
 kanchi_loop() {
@@ -2344,6 +2360,7 @@ show_usage() {
   --list               シーン一覧を表示
   --synopsis           シーンごとの一行あらすじを表示
   --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
+  --extras             番外編（シーン 7・8）も通し再生に含める（--scene 7 のように個別にも再生可）
   --fast               待機時間を省略して高速に再生
   --speed <倍率>       再生速度の倍率（2 で倍速、0.5 で半分。--fast 指定時は無効）
   --no-art             アスキーアートを表示しない
@@ -2378,7 +2395,10 @@ declare g_to=""
 declare g_seed=""
 
 # シーン一覧（順番どおりに再生される）
-declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue)
+declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8)
+# 通常の再生に含めるシーン数（これより後ろは --extras のときだけ再生する番外編）
+declare -ri CORE_SCENE_COUNT=6
+declare g_extras=false
 declare -a SCENE_TITLES=(
     "第1話 出会い — 東京の街で"
     "第2話 追いかけて — 渋谷の交差点"
@@ -2386,6 +2406,8 @@ declare -a SCENE_TITLES=(
     "第4話 さよなら — 駅のホーム"
     "最終話 カンチ！カンチ！カンチ！"
     "エピローグ 東京、いつかの夏の終わりに"
+    "番外編 三上の視点 — 言わなかったこと"
+    "番外編 さとみの手紙 — 遠い町から"
 )
 
 # --from / --to の値が 1〜シーン数の整数か確認する
@@ -2405,6 +2427,8 @@ declare -a SCENE_SYNOPSES=(
     "旅立ちの日の駅のホーム。リカは笑って、小さな包みを手渡す。"
     "走り出したリカは、声が届くかどうかも分からないまま、名前を呼び続ける。"
     "それから何年も経った秋。一枚の絵葉書が、あの夏をそっと呼び戻す。"
+    "同じ職場で、二人を静かに見守っていた三上。口にしなかった思いを、彼の目から辿る。"
+    "遠い町で手紙を書き続けたさとみ。季節が巡るなかで、彼女が自分の足で立つまで。"
 )
 
 synopsis_scenes() {
@@ -2493,6 +2517,10 @@ parse_arguments() {
                 g_mode="check"
                 shift
                 ;;
+            --extras)
+                g_extras=true
+                shift
+                ;;
             --synopsis)
                 g_mode="synopsis"
                 shift
@@ -2573,14 +2601,21 @@ main() {
             echo ""
             ;;
         full)
-            local s
+            local idx
             show_title
-            for s in "${SCENES[@]}"; do
-                "$s"
+            for idx in "${!SCENES[@]}"; do
+                if (( idx >= CORE_SCENE_COUNT )) && [[ "$g_extras" != true ]]; then
+                    break
+                fi
+                "${SCENES[$idx]}"
             done
             ;;
         range)
-            local from="${g_from:-1}" to="${g_to:-${#SCENES[@]}}" idx
+            local last="$CORE_SCENE_COUNT"
+            if [[ "$g_extras" == true ]]; then
+                last="${#SCENES[@]}"
+            fi
+            local from="${g_from:-1}" to="${g_to:-$last}" idx
             validate_scene_number "--from" "$from"
             validate_scene_number "--to" "$to"
             if (( 10#$from > 10#$to )); then

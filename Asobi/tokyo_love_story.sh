@@ -2416,6 +2416,14 @@ s_collar_button() {
     pause 0.6
 }
 
+# 番外編8: 時刻表
+s_timetable() {
+    narrate "駅の待合室の壁の時刻表を、さとみは、指でなぞって確かめた。"
+    narrate "東京行きは、一日に、ほんの数本。乗る予定はない。ただ、数字を見ているだけだった。"
+    narrate "ホームの端で、のんびりとした風が、時刻表の紙をはためかせた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2963,6 +2971,7 @@ scene_8() {
     s_red_mailbox
     s_pickles
     s_collar_button
+    s_timetable
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

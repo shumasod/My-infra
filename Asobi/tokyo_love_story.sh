@@ -1994,6 +1994,14 @@ beat_three_minutes() {
     pause 0.5
 }
 
+# 第3話: 襟の内側の予備ボタン
+beat_spare_button() {
+    narrate "受話器を置いたあと、カンチはシャツの襟の内側に、小さな予備ボタンが縫いつけてあるのに、あらためて気づいた。"
+    narrate "ていねいな糸の始末。さとみの針目だった。"
+    narrate "いつ縫ってくれたのか、思い出せない。カンチは、親指の腹で、そのボタンをそっと撫でた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2264,6 +2272,7 @@ scene_3() {
     beat_mug_washed
     beat_mikami_umbrella
     beat_satomi_call
+    beat_spare_button
     beat_blank_letter_paper
     beat_night_radio
     beat_divider

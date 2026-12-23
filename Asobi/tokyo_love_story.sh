@@ -1975,6 +1975,15 @@ beat_under_tracks() {
     pause 0.5
 }
 
+# 第3話: 深夜ラジオ
+beat_night_radio() {
+    narrate "カンチは枕もとのラジオを、音がほとんど聞こえないくらいに絞って、つけた。"
+    narrate "深夜の番組で、パーソナリティが、リスナーの葉書を静かに読み上げている。"
+    narrate "「……遠くにいる人のことを、考えていました。」誰かの言葉が、雨音の合間に消えていく。"
+    narrate "カンチは目を閉じて、続きを聞くともなく聞いていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2246,6 +2255,7 @@ scene_3() {
     beat_mikami_umbrella
     beat_satomi_call
     beat_blank_letter_paper
+    beat_night_radio
     beat_divider
     beat_satomi_after_call
     beat_mikami_asks

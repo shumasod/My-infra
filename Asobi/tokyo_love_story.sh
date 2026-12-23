@@ -1839,6 +1839,14 @@ beat_blinking_signal() {
     pause 0.5
 }
 
+# 第1話: 最初のネオンが灯る（街の視点）
+beat_first_neon() {
+    narrate "夜の新宿。ビルの屋上で、ひとつ目のネオンが、ちか、ちかと瞬いて灯った。"
+    narrate "それを合図にしたように、看板がひとつ、またひとつと、色を点けていく。"
+    narrate "街は毎晩、同じ手順で夜になる。けれど今夜だけは、少しだけ華やいで見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1930,6 +1938,7 @@ scene_1() {
     beat_map_upside_down
     beat_rika_hum_setup
     beat_rika_empty_train
+    beat_first_neon
 
     echo ""
     rika_kanchi 1 "soft"

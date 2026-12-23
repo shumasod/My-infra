@@ -2432,6 +2432,14 @@ s_phone_notepad() {
     pause 0.6
 }
 
+# 番外編8: 秋祭りの太鼓
+s_autumn_drums() {
+    narrate "秋の夕暮れ、遠くのほうから、祭りの太鼓の音が、風に乗って聞こえてきた。"
+    narrate "どん、どん、と腹に響く音。さとみは、縁側に腰かけて、膝の上に手を重ねた。"
+    narrate "太鼓の音が止むまで、さとみは、誰とも話さずに、ただ、そこに座っていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2981,6 +2989,7 @@ scene_8() {
     s_collar_button
     s_timetable
     s_phone_notepad
+    s_autumn_drums
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

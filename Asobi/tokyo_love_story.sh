@@ -2308,6 +2308,7 @@ show_usage() {
   --fast               待機時間を省略して高速に再生
   --speed <倍率>       再生速度の倍率（2 で倍速、0.5 で半分。--fast 指定時は無効）
   --no-art             アスキーアートを表示しない
+  --seed <数値>        雨やキラキラの乱数を固定して、毎回同じ表示にする (0-32767)
   --reduced-motion     点滅・雨・ハートなどの動く演出を静止表示にする
   --plain              --no-color --no-art --reduced-motion をまとめて指定
   --no-color           色指定を出力しない（環境変数 NO_COLOR でも有効）
@@ -2335,6 +2336,7 @@ declare g_mode="full"
 declare g_scene_num=""
 declare g_from=""
 declare g_to=""
+declare g_seed=""
 
 # シーン一覧（順番どおりに再生される）
 declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue)
@@ -2417,6 +2419,14 @@ parse_arguments() {
                 g_no_art=true
                 shift
                 ;;
+            --seed)
+                if [[ $# -lt 2 ]] || ! [[ "$2" =~ ^[0-9]+$ ]] || (( 10#$2 > 32767 )); then
+                    echo "エラー: --seed には 0〜32767 の整数が必要です" >&2
+                    exit 1
+                fi
+                g_seed="$2"
+                shift 2
+                ;;
             --reduced-motion)
                 g_reduced_motion=true
                 shift
@@ -2478,6 +2488,9 @@ trap 'exit 143' TERM
 
 main() {
     parse_arguments "$@"
+    if [[ -n "$g_seed" ]]; then
+        RANDOM=$((10#$g_seed))
+    fi
     local mode="$g_mode"
     local scene_num="$g_scene_num"
 

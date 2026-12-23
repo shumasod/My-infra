@@ -2070,6 +2070,14 @@ beat_empty_seat() {
     pause 0.5
 }
 
+# 第4話: 長く伸びる車掌の笛
+beat_conductor_whistle() {
+    narrate "ホームの端で、車掌の笛が、長く、ぴい、と鳴った。"
+    narrate "音は、ホームの屋根に当たって、少しだけ遅れて、また戻ってきた。"
+    narrate "その響きが消えたとき、二人のあいだの空気が、ほんの少し硬くなった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2425,6 +2433,7 @@ scene_4() {
     pause 1.0
     beat_wrapped_package
     beat_platform_clock
+    beat_conductor_whistle
     beat_before_doors_close
 
     narrate "電車の扉が、静かに閉まった。"

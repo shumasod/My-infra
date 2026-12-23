@@ -1802,6 +1802,14 @@ beat_water_glass() {
     pause 0.5
 }
 
+# 第1話: 夕空に昇る風船
+beat_balloon_sky() {
+    narrate "どこかの子どもの手を離れた風船が、ふわりとビルの谷間を昇っていった。"
+    narrate "リカとカンチは、同時に足を止めて、同じ方向の空を見上げた。"
+    narrate "風船は、夕焼けの色を少しだけ映して、やがて見えなくなった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1886,6 +1894,7 @@ scene_1() {
     narrate "リカはまっすぐにカンチを見つめ、笑った。"
     narrate "その笑顔が、眩しすぎた。"
     beat_streetlights_on
+    beat_balloon_sky
     beat_parting_wave
     beat_map_upside_down
     beat_rika_empty_train

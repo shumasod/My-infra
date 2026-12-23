@@ -2424,6 +2424,14 @@ s_timetable() {
     pause 0.5
 }
 
+# 番外編8: 電話の横のメモ帳
+s_phone_notepad() {
+    narrate "電話のそばのメモ帳に、さとみは、鉛筆で、ひとつの名前を書いた。"
+    narrate "眺めて、ページをそっと破って、小さく折りたたんで、引き出しにしまった。"
+    narrate "ダイヤルを回す勇気は、今日は、出なかった。それでも、書いたことだけで、少し息がしやすくなった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2972,6 +2980,7 @@ scene_8() {
     s_pickles
     s_collar_button
     s_timetable
+    s_phone_notepad
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

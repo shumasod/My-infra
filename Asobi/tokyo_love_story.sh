@@ -2465,6 +2465,14 @@ s_seed_envelope() {
     pause 0.5
 }
 
+# 番外編8: 出さなかった手紙
+s_unsent_letter() {
+    narrate "さとみは、夜更けに、一通の長い手紙を書き終えた。三枚。読み返して、そっと畳む。"
+    narrate "封筒に入れて、切手も貼ったのに、結局、ポストへは持っていかなかった。"
+    narrate "引き出しの奥へ、他の手紙と並べて、しまう。いつか読んでもらえる日が来るかも、と思いながら。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3018,6 +3026,7 @@ scene_8() {
     s_friend_asks
     s_first_frost
     s_seed_envelope
+    s_unsent_letter
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

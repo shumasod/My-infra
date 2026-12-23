@@ -2248,6 +2248,14 @@ m_pencil_marks() {
     pause 0.5
 }
 
+# 番外編7: 屋上のひとり
+m_roof_alone() {
+    narrate "昼休み、三上は、屋上の隅のベンチで、パンをひとつかじっていた。"
+    narrate "下のほうから、リカとカンチの話し声が、風に乗って切れ切れに届く。"
+    narrate "三上は、聞こえないふりをして、雲の形を数えた。ひとつ、ふたつ、みっつ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2768,6 +2776,7 @@ scene_7() {
     m_black_coffee
     m_laugh_floor
     m_pencil_marks
+    m_roof_alone
 }
 
 # ===== 番外編8: さとみの手紙 =====

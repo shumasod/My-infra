@@ -1786,6 +1786,14 @@ beat_city_lights_close() {
     pause 0.8
 }
 
+# 第1話: すり減った靴のかかと
+beat_scuffed_heel() {
+    narrate "テーブルの下で、カンチの革靴のかかとが、少しすり減っているのが見えた。"
+    narrate "新しい街に来たばかりなのに、靴だけは、もうずいぶん歩いてきた顔をしている。"
+    inner_voice "いい靴じゃないけど、よく歩く人の靴だ。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1860,6 +1868,7 @@ scene_1() {
     pause 0.8
     beat_kanchi_nickname
     beat_two_sugars
+    beat_scuffed_heel
     beat_matchbox_pocketed
     beat_light_on_table
     beat_name_notebook

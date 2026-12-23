@@ -2308,6 +2308,15 @@ m_count_steps() {
     pause 0.5
 }
 
+# 番外編7: 二つの鉢植え
+m_two_plants() {
+    narrate "カンチが去ったあとの机には、小さな鉢植えが、ひとつ残されていた。"
+    narrate "三上は、少し迷ってから、それを自分の窓辺へ運んだ。もうひとつの鉢の、隣に。"
+    narrate "水をやりながら、独りごとのように呟いた。"
+    mikami_says "枯らしたら、あいつに怒られるな。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2835,6 +2844,7 @@ scene_7() {
     m_window_practice
     m_farewell_gift
     m_count_steps
+    m_two_plants
 }
 
 # ===== 番外編8: さとみの手紙 =====

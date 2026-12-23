@@ -1934,6 +1934,14 @@ beat_small_shell() {
     pause 0.5
 }
 
+# 第2話: 外された腕時計
+beat_watch_off() {
+    narrate "ふと、カンチは自分の腕時計を外して、ポケットにしまった。"
+    narrate "針の動く音が、急に耳についたからだった。"
+    narrate "時計のない手首を、夜風がすっと撫でていく。今だけは、時間を数えたくなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2125,6 +2133,7 @@ scene_2() {
     pause 0.5
     narrate "リカの笑い声が、夜の波に混じって消えた。"
     beat_seawall_jacket
+    beat_watch_off
     beat_horizon_dawn
     beat_divider
     beat_mikami_tea

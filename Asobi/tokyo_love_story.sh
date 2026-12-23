@@ -2046,6 +2046,14 @@ beat_mikami_empty_desk() {
     pause 0.6
 }
 
+# 第4話: 時刻表に引かれた鉛筆の丸（さとみの視点）
+beat_satomi_timetable() {
+    narrate "遠い町の小さな駅。さとみは、待合室の壁の時刻表の前に立っていた。"
+    narrate "鉛筆で、東京からの列車の到着時刻に、小さな丸をつける。"
+    narrate "家に帰ってからも、何度かその時刻を、居間の時計と見比べた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2411,6 +2419,7 @@ scene_4() {
     beat_rika_alone_platform
     beat_sound_returns
     beat_divider
+    beat_satomi_timetable
     beat_satomi_entrance
     beat_mikami_empty_desk
 }

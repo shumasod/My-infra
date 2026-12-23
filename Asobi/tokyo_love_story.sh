@@ -2037,6 +2037,15 @@ beat_kiosk_lady() {
     pause 0.5
 }
 
+# 第4話: 跡だけ残るカンチの机（三上の視点）
+beat_mikami_empty_desk() {
+    narrate "その夕方、オフィスでは、三上がカンチの机の前に立っていた。"
+    narrate "名札のあった場所に、うっすらとした跡が残っている。"
+    narrate "引き出しの中は空っぽなのに、なぜか書類の端だけが、きちんと揃えられていた。"
+    mikami_says "……あいつらしいな。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2403,6 +2412,7 @@ scene_4() {
     beat_sound_returns
     beat_divider
     beat_satomi_entrance
+    beat_mikami_empty_desk
 }
 
 # ===== シーン5: 最後の叫び =====

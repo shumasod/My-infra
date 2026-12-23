@@ -2232,6 +2232,14 @@ m_black_coffee() {
     pause 0.5
 }
 
+# 番外編7: フロアの笑い声
+m_laugh_floor() {
+    narrate "フロアの向こうで、リカの笑い声が弾けた。誰かの冗談に、全身で笑う声だった。"
+    narrate "ふと、三上の手が止まる。その声は、この職場の空気を、ひとつ明るくしている気がした。"
+    narrate "三上は、また書類に目を落とした。何事もなかったように。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2750,6 +2758,7 @@ scene_7() {
     m_first_arrival
     m_kanchi_new
     m_black_coffee
+    m_laugh_floor
 }
 
 # ===== 番外編8: さとみの手紙 =====

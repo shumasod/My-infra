@@ -2265,6 +2265,15 @@ m_late_call() {
     pause 0.6
 }
 
+# 番外編7: 傘を買う
+m_buy_umbrella() {
+    narrate "雨の予報の朝、三上は、駅前の店で、地味な紺色の傘を一本、買った。"
+    narrate "自分のものではない。レジで、店員が「プレゼントですか」と聞いた。"
+    mikami_says "いえ。ただの、預かりものです。"
+    narrate "包まれた傘を鞄に入れて、三上は、会社へ向かう坂道を、少しだけ早足で上った。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2787,6 +2796,7 @@ scene_7() {
     m_pencil_marks
     m_roof_alone
     m_late_call
+    m_buy_umbrella
 }
 
 # ===== 番外編8: さとみの手紙 =====

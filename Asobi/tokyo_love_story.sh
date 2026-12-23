@@ -1810,6 +1810,15 @@ beat_balloon_sky() {
     pause 0.5
 }
 
+# 第1話: 帰り道の鼻歌（最終話への伏線）
+beat_rika_hum_setup() {
+    narrate "地図を鞄にしまって、リカは歩き出した。足は、自然とリズムを刻んでいた。"
+    narrate "気がつくと、唇から鼻歌がこぼれていた。どこで覚えたのかわからない、名前も知らない節。"
+    narrate "すれ違う誰にも聞こえないくらいの、小さな声で。"
+    inner_voice "この曲、なんて曲だったっけ。……まあ、いいか。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1897,6 +1906,7 @@ scene_1() {
     beat_balloon_sky
     beat_parting_wave
     beat_map_upside_down
+    beat_rika_hum_setup
     beat_rika_empty_train
 
     echo ""

@@ -2449,6 +2449,14 @@ s_friend_asks() {
     pause 0.6
 }
 
+# 番外編8: 初霜
+s_first_frost() {
+    narrate "その朝、庭の草に、うっすらと白い霜がおりていた。"
+    narrate "さとみは、朝顔の鉢を、軒下へ運んで、枯れた蔓を、そっとほどいた。"
+    narrate "種が、ころりと手のひらに落ちた。小さな、黒い粒。来年の分だった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3000,6 +3008,7 @@ scene_8() {
     s_phone_notepad
     s_autumn_drums
     s_friend_asks
+    s_first_frost
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -2216,6 +2216,14 @@ m_first_arrival() {
     pause 0.5
 }
 
+# 番外編7: 新しく来た永尾
+m_kanchi_new() {
+    narrate "ある月曜、課に新しい顔が加わった。永尾完治。緊張で、挨拶の声が少し裏返っていた。"
+    narrate "三上は笑わなかった。ただ、自分の隣の席を、静かに指さした。"
+    mikami_says "そこ、空いてるから。使って。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2732,6 +2740,7 @@ scene_7() {
     chapter_title "【番外編】 三上の視点 — 言わなかったこと"
 
     m_first_arrival
+    m_kanchi_new
 }
 
 # ===== 番外編8: さとみの手紙 =====

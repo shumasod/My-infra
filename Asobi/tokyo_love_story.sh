@@ -2029,6 +2029,14 @@ beat_empty_room() {
     pause 0.6
 }
 
+# 第4話: 売店のおばさんの一言
+beat_kiosk_lady() {
+    narrate "改札の脇の売店で、おばさんが、新聞の束を積み直していた。"
+    narrate "トランクを提げた若い人が通りかかると、おばさんは顔も上げずに、声をかけた。"
+    narrate "「お気をつけて。」見知らぬ人の、ありふれた、あたたかい一言だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2327,6 +2335,7 @@ scene_4() {
     beat_station_smell
     beat_ticket_window
     beat_gate_punch
+    beat_kiosk_lady
 
     narrate "夕暮れの東京駅。空が燃えるように赤かった。"
     sunset_bar

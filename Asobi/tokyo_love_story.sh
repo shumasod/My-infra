@@ -1889,6 +1889,14 @@ beat_ten_yen() {
     pause 0.5
 }
 
+# 第2話: エレベーターの階数表示
+beat_elevator_numbers() {
+    narrate "古いエレベーターの前で、二人は並んで待っていた。"
+    narrate "階数を示す小さな灯りが、ひとつずつ、ゆっくりと降りてくる。"
+    narrate "どちらも、その灯りだけを見ていた。「3」、「2」、そして、ドアの開く音。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2020,6 +2028,7 @@ scene_2() {
     beat_rooftop_mikami
     beat_divider
     beat_mikami_window
+    beat_elevator_numbers
     narrate "カンチには、故郷に好きな人がいた。でもリカは、止まれなかった。"
     pause 0.8
     beat_satomi_letter

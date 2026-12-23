@@ -1847,6 +1847,14 @@ beat_first_neon() {
     pause 0.5
 }
 
+# 第1話: ドアベルの余韻
+beat_door_bell() {
+    narrate "店のドアを押すと、上についた小さなベルが、からん、と一度だけ鳴った。"
+    narrate "二人が外へ出たあとも、ベルは、しばらく揺れていた。"
+    narrate "誰もいなくなった店の中で、その余韻だけが、ゆっくりと小さくなっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -1931,6 +1939,7 @@ scene_1() {
 
     narrate "リカはまっすぐにカンチを見つめ、笑った。"
     narrate "その笑顔が、眩しすぎた。"
+    beat_door_bell
     beat_streetlights_on
     beat_balloon_sky
     beat_parting_wave

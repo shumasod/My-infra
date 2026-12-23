@@ -2274,6 +2274,15 @@ m_buy_umbrella() {
     pause 0.6
 }
 
+# 番外編7: 温かいカップ
+m_warm_cup() {
+    narrate "その朝は、急に冷え込んだ。カンチは、いつもより青い顔で、席に着いた。"
+    narrate "三上は、給湯室で、二つの湯呑みにお茶を注いだ。ひとつを、何も言わずに、カンチの机に置く。"
+    kanchi_says "……ありがとうございます。"
+    mikami_says "冷めるぞ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2797,6 +2806,7 @@ scene_7() {
     m_roof_alone
     m_late_call
     m_buy_umbrella
+    m_warm_cup
 }
 
 # ===== 番外編8: さとみの手紙 =====

@@ -2020,6 +2020,15 @@ beat_rika_lipstick() {
     pause 0.5
 }
 
+# 第4話: 空っぽになった部屋
+beat_empty_room() {
+    narrate "同じ朝、カンチの下宿は、すっかり空っぽになっていた。"
+    narrate "壁には、ポスターを貼っていた跡が、四角く白く残っている。"
+    narrate "畳の上にも、荷物の形に日焼けしなかった部分が、ぽっかり浮かんでいた。"
+    narrate "カンチは窓を一度だけ開けて、ゆっくりと閉めた。鍵は、大家さんの郵便受けに落とした。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2313,6 +2322,7 @@ scene_4() {
     chapter_title "【第4話】 さよなら — 駅のホーム"
 
     beat_rika_lipstick
+    beat_empty_room
     beat_walk_to_station
     beat_station_smell
     beat_ticket_window

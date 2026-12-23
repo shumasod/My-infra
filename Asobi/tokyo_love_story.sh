@@ -1925,6 +1925,15 @@ beat_rain_smell() {
     pause 0.5
 }
 
+# 第2話: 小さな貝殻
+beat_small_shell() {
+    narrate "リカはしゃがみ込んで、波打ちぎわから、小指の爪ほどの貝殻を拾い上げた。"
+    narrate "手のひらにのせて、少しのあいだ眺めてから、カンチの前に差し出した。"
+    rika_says "あげる。海に来た証拠。"
+    narrate "カンチは受け取って、落とさないように、シャツの胸ポケットにしまった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2109,6 +2118,7 @@ scene_2() {
     rika_says "いいじゃん！ 濡れたって！"
     pause 0.8
     beat_shonan_footprints
+    beat_small_shell
     narrate "カンチに届けたい気持ちで、胸がいっぱいだった。"
     pause 0.5
     rika_kanchi 1 "loud"

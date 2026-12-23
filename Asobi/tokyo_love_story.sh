@@ -2078,6 +2078,13 @@ beat_conductor_whistle() {
     pause 0.5
 }
 
+# 最終話: 白い息
+beat_white_breath() {
+    narrate "走るリカの口もとから、白い息が、ぱっと散った。"
+    narrate "叫ぶたびに、小さな雲がひとつ生まれて、夕方の冷たい空気に、すぐ溶けていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2459,6 +2466,7 @@ scene_5() {
     beat_first_step
     beat_heels_echo
     beat_commuters_part
+    beat_white_breath
 
     narrate "別れの日。リカは走った。走り続けた。"
     narrate "カンチの名前を、喉が枯れるまで叫んだ。"

@@ -1942,6 +1942,14 @@ beat_watch_off() {
     pause 0.5
 }
 
+# 第3話: 留守番電話のランプ
+beat_answering_machine() {
+    narrate "部屋の隅の留守番電話の赤いランプが、ゆっくりと点滅していた。"
+    narrate "再生ボタンを押すと、ざあ、という微かな雑音と、誰かが息をのむ気配だけが、三秒ほど続いた。"
+    narrate "メッセージは、それで終わりだった。カンチは、その三秒を、もう一度だけ再生した。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2200,6 +2208,7 @@ scene_3() {
     narrate "それはリカが、泣くのを堪えている音だった。"
     beat_second_hand
     beat_kanchi_dials_back
+    beat_answering_machine
     beat_rainy_window
     beat_hairclip
     beat_window_fog

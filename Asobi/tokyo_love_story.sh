@@ -40,28 +40,28 @@ if [[ -n "${NO_COLOR:-}" ]]; then
     g_no_color=true
 fi
 
-# ドラマ専用カラー
-readonly C_RIKA='\033[1;95m'       # リカ（明るいマゼンタ）
-readonly C_KANCHI='\033[1;34m'     # カンチ（青）
-readonly C_NARR='\033[0;37m'       # ナレーション（グレー）
-readonly C_SCENE='\033[1;33m'      # シーン（黄色）
-readonly C_HEART='\033[1;31m'      # ハート（赤）
-readonly C_TITLE='\033[1;96m'      # タイトル（シアン）
-readonly C_PINK='\033[38;5;213m'   # ピンク（256色）
-readonly C_SKY='\033[38;5;117m'    # 空色（256色）
+# ドラマ専用カラー（既定は classic。--theme で起動時に差し替え、apply_theme の最後で readonly にする）
+declare C_RIKA='\033[1;95m'       # リカ（明るいマゼンタ）
+declare C_KANCHI='\033[1;34m'     # カンチ（青）
+declare C_NARR='\033[0;37m'       # ナレーション（グレー）
+declare C_SCENE='\033[1;33m'      # シーン（黄色）
+declare C_HEART='\033[1;31m'      # ハート（赤）
+declare C_TITLE='\033[1;96m'      # タイトル（シアン）
+declare C_PINK='\033[38;5;213m'   # ピンク（256色）
+declare C_SKY='\033[38;5;117m'    # 空色（256色）
 
 # v2.0 追加カラー
-readonly C_SUNSET='\033[38;5;214m'  # 夕焼けオレンジ
-readonly C_NIGHT='\033[38;5;55m'    # 夜空の深紫
-readonly C_GOLD='\033[38;5;226m'    # 金色
-readonly C_SAKURA='\033[38;5;218m'  # 桜色
-readonly C_TEAR='\033[38;5;153m'    # 涙・水色
-readonly C_SHADOW='\033[38;5;240m'  # 影（暗灰）
-readonly C_NEON='\033[38;5;201m'    # ネオン紫
+declare C_SUNSET='\033[38;5;214m'  # 夕焼けオレンジ
+declare C_NIGHT='\033[38;5;55m'    # 夜空の深紫
+declare C_GOLD='\033[38;5;226m'    # 金色
+declare C_SAKURA='\033[38;5;218m'  # 桜色
+declare C_TEAR='\033[38;5;153m'    # 涙・水色
+declare C_SHADOW='\033[38;5;240m'  # 影（暗灰）
+declare C_NEON='\033[38;5;201m'    # ネオン紫
 
 # v2.1 追加カラー（登場人物）
-readonly C_SATOMI='\033[38;5;223m'  # さとみ（やわらかな桃色）
-readonly C_MIKAMI='\033[38;5;108m'  # 三上（落ち着いた緑）
+declare C_SATOMI='\033[38;5;223m'  # さとみ（やわらかな桃色）
+declare C_MIKAMI='\033[38;5;108m'  # 三上（落ち着いた緑）
 
 # ===== ヘルパー関数 =====
 
@@ -3212,6 +3212,36 @@ check_all() {
     fi
 }
 
+# ===== カラーテーマ（--theme） =====
+
+declare g_theme="classic"
+
+# 選んだテーマの配色に差し替え、色定数を readonly にする（起動時に 1 度だけ呼ぶ）
+apply_theme() {
+    case "$g_theme" in
+        classic)
+            ;;
+        night)
+            C_RIKA='\033[38;5;177m'; C_KANCHI='\033[38;5;75m'; C_NARR='\033[38;5;246m'
+            C_SCENE='\033[38;5;179m'; C_HEART='\033[38;5;167m'; C_TITLE='\033[38;5;111m'
+            C_PINK='\033[38;5;176m'; C_SKY='\033[38;5;110m'; C_SUNSET='\033[38;5;172m'
+            C_NIGHT='\033[38;5;61m'; C_GOLD='\033[38;5;222m'; C_SAKURA='\033[38;5;182m'
+            C_TEAR='\033[38;5;110m'; C_SHADOW='\033[38;5;238m'; C_NEON='\033[38;5;134m'
+            C_SATOMI='\033[38;5;180m'; C_MIKAMI='\033[38;5;72m'
+            ;;
+        sepia)
+            C_RIKA='\033[38;5;174m'; C_KANCHI='\033[38;5;137m'; C_NARR='\033[38;5;180m'
+            C_SCENE='\033[38;5;178m'; C_HEART='\033[38;5;131m'; C_TITLE='\033[38;5;180m'
+            C_PINK='\033[38;5;181m'; C_SKY='\033[38;5;144m'; C_SUNSET='\033[38;5;172m'
+            C_NIGHT='\033[38;5;95m'; C_GOLD='\033[38;5;179m'; C_SAKURA='\033[38;5;181m'
+            C_TEAR='\033[38;5;151m'; C_SHADOW='\033[38;5;241m'; C_NEON='\033[38;5;139m'
+            C_SATOMI='\033[38;5;223m'; C_MIKAMI='\033[38;5;101m'
+            ;;
+    esac
+    readonly C_RIKA C_KANCHI C_NARR C_SCENE C_HEART C_TITLE C_PINK C_SKY \
+        C_SUNSET C_NIGHT C_GOLD C_SAKURA C_TEAR C_SHADOW C_NEON C_SATOMI C_MIKAMI
+}
+
 # ===== 台本の書き出し（--transcript） =====
 
 declare g_transcript_file=""
@@ -3334,6 +3364,7 @@ show_usage() {
   --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
   --menu               番号キーでシーンを選んで再生（端末のみ。q で終了。選べるのは 1-9 番まで）
   --step               場面ごとにキー入力を待って進める（端末のみ。q で終了）
+  --theme <名前>       配色テーマ (classic|night|sepia。既定は classic)
   --transcript <ファイル>  セリフとナレーションをテキストの台本として書き出す
   --force              --transcript の出力先が既存ファイルでも上書きする
   --extras             番外編（シーン 7・8）も通し再生に含める（--scene 7 のように個別にも再生可）
@@ -3364,6 +3395,7 @@ show_usage() {
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --menu               # メニューからシーンを選んで再生
   $PROG_NAME --step --scene 1     # 場面ごとにキーを押して進める
+  $PROG_NAME --theme sepia --scene 6   # セピア調の配色でエピローグを再生
   $PROG_NAME --fast --transcript script.txt   # 台本を script.txt に書き出す
   NO_COLOR=1 $PROG_NAME           # 色なしで再生
 
@@ -3538,6 +3570,14 @@ parse_arguments() {
                 g_force=true
                 shift
                 ;;
+            --theme)
+                if [[ $# -lt 2 ]] || ! [[ "$2" =~ ^(classic|night|sepia)$ ]]; then
+                    echo "エラー: --theme には classic / night / sepia のいずれかが必要です" >&2
+                    exit 1
+                fi
+                g_theme="$2"
+                shift 2
+                ;;
             --synopsis)
                 g_mode="synopsis"
                 shift
@@ -3579,6 +3619,7 @@ trap 'exit 143' TERM
 
 main() {
     parse_arguments "$@"
+    apply_theme
     if [[ -n "$g_seed" ]]; then
         RANDOM=$((10#$g_seed))
     fi

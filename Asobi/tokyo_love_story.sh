@@ -3698,6 +3698,14 @@ beat_conductor_ticket() {
     pause 0.5
 }
 
+# 重なりかけた時計の針（最終話）
+beat_station_clock_last() {
+    narrate "リカは、立ち止まって、駅の時計を見上げた。長針と短針が、ほとんど、重なりかけていた。"
+    narrate "ほんの少しずれていて、あと少ししたら、重なる。その少しの差が、妙に、いとしかった。"
+    narrate "時計は、リカの事情には、構わずに、まっすぐ、針を進めていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4231,6 +4239,7 @@ scene_5() {
     narrate "その声は、きっとカンチの心の奥深くに届いていた。"
     pause 1.0
     beat_voice_cracks
+    beat_station_clock_last
     beat_tears_and_smile
     beat_divider
     beat_satomi_laundry

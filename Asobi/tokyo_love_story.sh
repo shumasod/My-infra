@@ -2860,6 +2860,15 @@ beat_empty_fridge() {
     pause 0.5
 }
 
+# 雨に濡れる洗濯物（第3話）
+beat_laundry_rain() {
+    narrate "ベランダには、朝から干したままの洗濯物が、雨に打たれていた。"
+    narrate "取り込まなければ、と思った。けれど、立ち上がる気に、なれなかった。"
+    narrate "シャツの袖から、雫が一滴ずつ、ゆっくりと落ちていく。"
+    narrate "明日の朝になれば、全部、乾くのだろうか。リカは、ぼんやりと、そんなことを考えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3151,6 +3160,7 @@ scene_3() {
     beat_neighbor_tv
     beat_kanchi_dials_back
     beat_answering_machine
+    beat_laundry_rain
     beat_rainy_window
     beat_empty_fridge
     beat_satomi_tin_roof

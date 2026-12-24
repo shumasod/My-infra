@@ -3109,6 +3109,15 @@ beat_shoe_polish() {
     pause 0.5
 }
 
+# 玄関で直す襟（エピローグ）
+beat_satomi_collar() {
+    narrate "朝。玄関で、さとみが、カンチの襟を、さっと直した。"
+    satomi_says "はい、これでいい。いってらっしゃい。"
+    kanchi_says "……ありがとう。いってきます。"
+    narrate "さとみは、扉が閉まるまで、手を振っていた。閉まってからも、しばらく、そこに立っていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3632,6 +3641,7 @@ epilogue() {
     beat_old_letter
     beat_quiet_home
     beat_satomi_note
+    beat_satomi_collar
     beat_ginkgo_morning
     beat_laugh_on_street
     beat_hall_tie

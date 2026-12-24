@@ -3467,6 +3467,16 @@ beat_entrance_rain_wait() {
     pause 0.5
 }
 
+# 間違えた缶コーヒー（第2話）
+beat_wrong_coffee() {
+    narrate "残業の夜、リカは、自販機で缶コーヒーを二本買った。砂糖の入っていない、黒いほうを、間違えて。"
+    narrate "カンチは、渡された缶を、不思議そうに見て、何も言わずにプルタブを引いた。"
+    narrate "ひとくち飲んで、わずかに顔をしかめたのを、リカは見逃さなかった。"
+    rika_says "……ごめん。次は、ちゃんと、甘いやつにする。"
+    kanchi_says "いえ。これも、たまには、いいです。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3615,6 +3625,7 @@ scene_2() {
     beat_last_blue_pen
     beat_desk_calendar
     beat_two_stamps
+    beat_wrong_coffee
     beat_souvenir_sweets
     beat_crooked_tie
     beat_ten_yen

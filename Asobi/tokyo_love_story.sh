@@ -2640,6 +2640,16 @@ beat_guidebook_tabs() {
     pause 0.5
 }
 
+# 抜けない故郷の抑揚（第1話）
+beat_dialect_slip() {
+    narrate "話しているうちに、カンチの言葉に、つい故郷の抑揚が混じった。"
+    narrate "本人は気づいて、すぐに口を閉じた。リカは聞こえなかったふりをして、にっと笑った。"
+    rika_says "今の、もう一回言って。"
+    kanchi_says "……言いません。"
+    narrate "耳の先が、少し赤くなっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2718,6 +2728,7 @@ scene_1() {
     kanchi_says "え…まあ、いいですけど。"
     pause 0.8
     beat_kanchi_nickname
+    beat_dialect_slip
     beat_two_sugars
     beat_scuffed_heel
     beat_hand_memo

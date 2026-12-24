@@ -3226,6 +3226,15 @@ beat_new_leaf() {
     pause 0.6
 }
 
+# 手帳の表紙（番外編9: リカの手帳）
+r_cover() {
+    narrate "リカの手帳は、手のひらに収まるほどの大きさだった。"
+    narrate "表紙には、何も書かれていない。角が丸くなるほど、毎日、鞄の底で揺られてきたのだろう。"
+    narrate "ゴムバンドを外すと、紙の匂いが、ふわりと立った。"
+    narrate "これは、リカが、誰にも見せなかった手帳の話。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3814,12 +3823,12 @@ epilogue() {
 
 # ===== ランダムな場面（--random-beat） =====
 
-# 場面関数（beat_* / m_* / s_*）からひとつ選んで再生する（--seed で固定可能）
+# 場面関数（beat_* / m_* / s_* / r_*）からひとつ選んで再生する（--seed で固定可能）
 play_random_beat() {
     local fn
     local -a beats=()
     while IFS= read -r fn; do
-        if [[ "$fn" =~ ^(beat|m|s)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
+        if [[ "$fn" =~ ^(beat|m|s|r)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
             beats+=("$fn")
         fi
     done < <(compgen -A function)
@@ -3908,6 +3917,14 @@ scene_8() {
     s_summer_again
     s_homecoming
     s_new_letter
+}
+
+# ===== 番外編9: リカの手帳 =====
+
+scene_9() {
+    chapter_title "【番外編】 リカの手帳 — 余白に書いたこと"
+
+    r_cover
 }
 
 # ===== ボーナスモード: カンチ連呼 =====
@@ -4061,7 +4078,7 @@ declare g_step=false
 # 場面（beat_* / m_* / s_*）の直前で、キー入力を待つ。q で終了。常に 0 を返す
 step_hook() {
     local key=""
-    if [[ "$BASH_COMMAND" =~ ^(beat|m|s)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
+    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
         printf '\033[2m  ── 何かキーで次の場面へ（q で終了） ──\033[0m\n' >&2
         if ! read -rsn1 key </dev/tty; then
             key="q"
@@ -4167,7 +4184,7 @@ show_usage() {
   --theme <名前>       配色テーマ (classic|night|sepia。既定は classic)
   --transcript <ファイル>  セリフとナレーションをテキストの台本として書き出す
   --force              --transcript の出力先が既存ファイルでも上書きする
-  --extras             番外編（シーン 7・8）も通し再生に含める（--scene 7 のように個別にも再生可）
+  --extras             番外編（シーン 7〜9）も通し再生に含める（--scene 7 のように個別にも再生可）
   --fast               待機時間を省略して高速に再生
   --speed <倍率>       再生速度の倍率（2 で倍速、0.5 で半分。--fast 指定時は無効）
   --no-art             アスキーアートを表示しない
@@ -4185,7 +4202,7 @@ show_usage() {
 補足:
   端末の幅が 60 桁未満のときは、アスキーアートを自動で省略します。
   --scene と --from/--to は同時に指定できません。
-  シーン 7・8 は番外編です。通し再生には --extras を付けたときだけ含まれます。
+  シーン 7〜9 は番外編です。通し再生には --extras を付けたときだけ含まれます。
 
 例:
   $PROG_NAME                      # フル再生
@@ -4197,8 +4214,9 @@ show_usage() {
   $PROG_NAME --plain --fast       # 色・アート・点滅なしで素朴に再生
   $PROG_NAME --no-clear --scene 1 # 画面をクリアせずに再生
   $PROG_NAME --seed 7 --scene 3   # 乱数を固定して第3話を再生
-  $PROG_NAME --extras             # 番外編（三上・さとみ）まで通して再生
+  $PROG_NAME --extras             # 番外編（三上・さとみ・リカの手帳）まで通して再生
   $PROG_NAME --scene 7            # 番外編「三上の視点」だけ再生
+  $PROG_NAME --scene 9            # 番外編「リカの手帳」だけ再生
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --cast               # 登場人物の紹介
   $PROG_NAME --credits            # エンドクレジットだけを再生
@@ -4226,7 +4244,7 @@ declare g_seed=""
 declare g_opt_source="コマンドライン"
 
 # シーン一覧（順番どおりに再生される）
-declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8)
+declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9)
 # 通常の再生に含めるシーン数（これより後ろは --extras のときだけ再生する番外編）
 declare -ri CORE_SCENE_COUNT=6
 declare g_extras=false
@@ -4239,6 +4257,7 @@ declare -a SCENE_TITLES=(
     "エピローグ 東京、いつかの夏の終わりに"
     "番外編 三上の視点 — 言わなかったこと"
     "番外編 さとみの手紙 — 遠い町から"
+    "番外編 リカの手帳 — 余白に書いたこと"
 )
 
 # --from / --to の値が 1〜シーン数の整数か確認する
@@ -4260,6 +4279,7 @@ declare -a SCENE_SYNOPSES=(
     "それから何年も経った秋。一枚の絵葉書が、あの夏をそっと呼び戻す。"
     "同じ職場で、二人を静かに見守っていた三上。口にしなかった思いを、彼の目から辿る。"
     "遠い町で手紙を書き続けたさとみ。季節が巡るなかで、彼女が自分の足で立つまで。"
+    "リカが鞄の底に入れていた小さな手帳。声に出さなかった言葉が、余白に残っている。"
 )
 
 synopsis_scenes() {

@@ -3300,6 +3300,15 @@ r_unsaid_list() {
     pause 0.7
 }
 
+# 貼りつけた入場券（番外編9）
+r_glued_ticket() {
+    narrate "ある見開きには、駅の入場券が、糊で貼りつけてあった。角が、少し折れている。"
+    narrate "日付のスタンプは、あの夕方のものだ。"
+    narrate "その下に、鉛筆で、一行。「ちゃんと、見送れた」。"
+    narrate "誇らしいのか、悔しいのか、書いたリカ自身にも、わからなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3998,6 +4007,7 @@ scene_9() {
     r_quiet_dates
     r_egg_recipe
     r_unsaid_list
+    r_glued_ticket
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

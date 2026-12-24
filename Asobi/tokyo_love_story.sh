@@ -3771,6 +3771,14 @@ beat_walk_after_party() {
     pause 0.5
 }
 
+# チョークの石蹴り（エピローグ）
+beat_chalk_hopscotch() {
+    narrate "路地の入口に、白いチョークで、石蹴りの線が、描いてあった。子どもたちが、昼間に、遊んだのだろう。"
+    narrate "リカは、足元の線を見て、ふと、昔、横断歩道の白線だけを踏んで渡った日を、思い出した。"
+    narrate "誰もいない路地で、リカは、片足で、ひとつ、ふたつ、ぴょんと跳んだ。それから、周りを見て、少しだけ、照れた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4359,6 +4367,7 @@ epilogue() {
     beat_taxi_tune
     beat_walk_after_party
     beat_travel_magazine
+    beat_chalk_hopscotch
     beat_postcard
     beat_postcard_picture
     beat_one_match

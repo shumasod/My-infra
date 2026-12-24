@@ -2879,6 +2879,14 @@ beat_mikami_warm_beer() {
     pause 0.6
 }
 
+# 電話ボックスの雨宿り（第3話）
+beat_stray_cat() {
+    narrate "電話ボックスの庇の下で、一匹の猫が、雨宿りをしていた。"
+    narrate "濡れた毛を、舌でゆっくり整えながら、時々、通りの先を見つめている。"
+    narrate "誰かを待っているようにも、ただ雨が止むのを待っているようにも、見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3174,6 +3182,7 @@ scene_3() {
     beat_rainy_window
     beat_empty_fridge
     beat_satomi_tin_roof
+    beat_stray_cat
     beat_hairclip
     beat_under_tracks
     beat_window_fog

@@ -5,7 +5,7 @@ shopt -s extglob
 #
 # 東京ラブストーリー - カンチ！カンチ！カンチ！
 # 作成日: 2026-03-23
-# バージョン: 2.4
+# バージョン: 2.5
 #
 # 赤名リカが永尾完治（カンチ）を呼び続けるドラマ風シェルスクリプト
 # v2.0: 新カラー・演出ヘルパー関数を追加、描写を全面強化
@@ -13,6 +13,7 @@ shopt -s extglob
 # v2.2: 表示オプション（--no-color / --no-art / --speed / --from / --to / --synopsis）を追加、物語の細部をさらに拡充
 # v2.3: --reduced-motion / --plain / --seed / --check / --extras を追加、番外編（三上・さとみ）の枠を用意
 # v2.4: --menu / --step / --transcript / --theme / --cast / --credits / --no-clear / --random-beat / --quiet と環境変数 TLS_OPTS を追加
+# v2.5: --completion / --man / --stats / --verify-art / --repeat を追加、--scene のカンマ区切り指定、--check -q、--from の番外編対応
 #
 
 # 共通ライブラリの読み込み
@@ -20,7 +21,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/../lib/common.sh"
 
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
-readonly VERSION="2.4"
+readonly VERSION="2.5"
 
 # 高速モード（--fast）: 待機時間を省略する
 declare g_fast=false

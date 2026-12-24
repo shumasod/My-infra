@@ -4037,6 +4037,14 @@ c_crossing_wait() {
     pause 0.5
 }
 
+# ネオンの時間（番外編11）
+c_neon_hour() {
+    narrate "日が落ちると、看板たちが、順番に、目を覚ました。赤、青、紫。色が、路面の水たまりに、にじんで映る。"
+    narrate "ネオンの下を、人の影が、ゆっくり、通り過ぎていく。影は、色を、少しだけ、借りて、また、暗がりへ戻る。"
+    narrate "夜の街は、昼の街の、もうひとつの、顔だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4838,6 +4846,7 @@ scene_11() {
     c_cafe_window_afternoon
     c_first_drops
     c_crossing_wait
+    c_neon_hour
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -4380,6 +4380,7 @@ show_usage() {
   --theme <名前>       配色テーマ (classic|night|sepia。既定は classic)
   --transcript <ファイル>  セリフとナレーションをテキストの台本として書き出す
   --force              --transcript の出力先が既存ファイルでも上書きする
+  --repeat <回数>      再生するシーン（通し・--scene・--from/--to）を指定回数くり返す (1-9。既定は 1)
   --extras             番外編（シーン $((CORE_SCENE_COUNT + 1))〜${#SCENES[@]}）も通し再生に含める（--scene $((CORE_SCENE_COUNT + 1)) のように個別にも再生可）
   --fast               待機時間を省略して高速に再生
   --speed <倍率>       再生速度の倍率（2 で倍速、0.5 で半分。--fast 指定時は無効）
@@ -4407,6 +4408,7 @@ show_usage() {
   $PROG_NAME --scene 1,3,5        # シーン1・3・5を、この順に続けて再生
   $PROG_NAME --from 2 --to 4      # シーン2〜4を続けて再生
   $PROG_NAME --from 7             # 番外編をシーン7から最後まで再生
+  $PROG_NAME --scene 5 --repeat 3 # 最終話を 3 回くり返す
   $PROG_NAME --fast               # 待ち時間なしでフル再生
   $PROG_NAME --speed 2 --no-art   # 倍速・アートなしで再生
   $PROG_NAME --plain --fast       # 色・アート・点滅なしで素朴に再生
@@ -4435,7 +4437,7 @@ EOF
 # 補完の候補にするオプション一覧（新しいオプションを足したらここにも足す）
 declare -a COMPLETION_OPTIONS=(
     -h --help -v --version -q --loop --scene --from --to --list --cast --credits
-    --quiet --random-beat --synopsis --check --verify-art --stats --man --completion --menu --step --theme
+    --quiet --random-beat --synopsis --check --repeat --verify-art --stats --man --completion --menu --step --theme
     --transcript --force --extras --fast --speed --no-art --seed --reduced-motion
     --plain --no-clear --no-color
 )
@@ -4479,6 +4481,10 @@ _tokyo_love_story_complete() {
             ;;
         --transcript)
             COMPREPLY=( \$(compgen -f -- "\$cur") )
+            return 0
+            ;;
+        --repeat)
+            COMPREPLY=( \$(compgen -W "1 2 3 4 5 6 7 8 9" -- "\$cur") )
             return 0
             ;;
         --speed|--seed)
@@ -4649,6 +4655,7 @@ declare g_from=""
 declare g_to=""
 declare g_seed=""
 declare g_completion_shell=""
+declare -i g_repeat=1
 # 引数の出どころ（不明なオプションのエラー表示に使う）
 declare g_opt_source="コマンドライン"
 
@@ -4822,6 +4829,14 @@ parse_arguments() {
                 g_mode="verify_art"
                 shift
                 ;;
+            --repeat)
+                if [[ $# -lt 2 ]] || ! [[ "$2" =~ ^[1-9]$ ]]; then
+                    echo "エラー: --repeat には 1〜9 の整数が必要です" >&2
+                    exit 1
+                fi
+                g_repeat="$2"
+                shift 2
+                ;;
             --stats)
                 g_mode="stats"
                 shift
@@ -4909,6 +4924,19 @@ trap 'exit 130' INT
 trap 'exit 143' TERM
 
 # ===== メイン処理 =====
+
+# 渡されたシーン関数を順に再生する。--repeat の回数だけ全体をくり返す
+play_sequence() {
+    local pass fn
+    for ((pass = 1; pass <= g_repeat; pass++)); do
+        if (( g_repeat > 1 )); then
+            echo -e "${C_DIM}  ── ${pass}/${g_repeat} 回目 ──${C_RESET}"
+        fi
+        for fn in "$@"; do
+            "$fn"
+        done
+    done
+}
 
 main() {
     # 環境変数 TLS_OPTS の既定オプションを先に解釈する（eval は使わず、空白で分割するだけ）
@@ -5017,21 +5045,25 @@ main() {
                     exit 1
                 fi
             done
-            show_title
+            local -a play_fns=()
             for item in "${scene_list[@]}"; do
-                "${SCENES[$((10#$item - 1))]}"
+                play_fns+=("${SCENES[$((10#$item - 1))]}")
             done
+            show_title
+            play_sequence "${play_fns[@]}"
             echo ""
             ;;
         full)
             local idx
-            show_title
+            local -a full_fns=()
             for idx in "${!SCENES[@]}"; do
                 if (( idx >= CORE_SCENE_COUNT )) && [[ "$g_extras" != true ]]; then
                     break
                 fi
-                "${SCENES[$idx]}"
+                full_fns+=("${SCENES[$idx]}")
             done
+            show_title
+            play_sequence "${full_fns[@]}"
             ;;
         range)
             # --to を省略したときの終点: 通常は最終話・エピローグまで。
@@ -5049,10 +5081,12 @@ main() {
                 echo "エラー: --from は --to 以下の番号にしてください (${from} > ${to})" >&2
                 exit 1
             fi
-            show_title
+            local -a range_fns=()
             for ((idx = 10#$from; idx <= 10#$to; idx++)); do
-                "${SCENES[$((idx - 1))]}"
+                range_fns+=("${SCENES[$((idx - 1))]}")
             done
+            show_title
+            play_sequence "${range_fns[@]}"
             ;;
     esac
 }

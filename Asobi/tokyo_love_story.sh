@@ -2904,6 +2904,16 @@ beat_dial_tone() {
     pause 0.6
 }
 
+# 鏡の前の笑顔（第3話）
+beat_mirror_smile() {
+    narrate "翌朝、洗面所の鏡の前で、リカは、口の端を、指で軽く持ち上げてみた。"
+    narrate "少し引きつっている。もう一度。今度は、目も、一緒に細める。"
+    rika_says "……よし。いつもの顔。"
+    narrate "鏡の中の顔は、ちゃんと笑っていた。昨夜の跡は、顔のどこにも残っていなかった。"
+    narrate "ただ、目の縁だけは、化粧水でも、隠れなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3208,6 +3218,7 @@ scene_3() {
     beat_newspaper_bike
     beat_last_drop
     beat_puddle_sky
+    beat_mirror_smile
     beat_morning_smile
     beat_mug_washed
     beat_mikami_umbrella

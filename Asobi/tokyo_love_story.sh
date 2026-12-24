@@ -4069,6 +4069,14 @@ c_last_train_leaves() {
     pause 0.5
 }
 
+# 路地の屋台（番外編11）
+c_street_stall() {
+    narrate "路地の奥で、屋台の提灯が、ぽつりと灯っていた。湯気が、闇のなかを、細く、のぼっていく。"
+    narrate "のれんの内側で、箸を持つ手が、いくつか、静かに動いていた。誰も、多くは、話さない。"
+    narrate "どんぶりの底に、小さな夜景が、映っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4874,6 +4882,7 @@ scene_11() {
     c_phone_booth_row
     c_station_clock_night
     c_last_train_leaves
+    c_street_stall
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

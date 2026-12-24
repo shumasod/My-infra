@@ -3283,6 +3283,14 @@ r_quiet_dates() {
     pause 0.6
 }
 
+# 卵焼きの分量（番外編9）
+r_egg_recipe() {
+    narrate "料理のメモも、一枚だけあった。「卵焼き」の下に、砂糖の分量が、何度も書き直されている。"
+    narrate "「大さじ二」を消して「大さじ一」。また消して「大さじ一と半分」。"
+    narrate "最後に「甘い方が、好きそうな顔だった」と、ひとこと添えてあった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3979,6 +3987,7 @@ scene_9() {
     r_weather_column
     r_route_map
     r_quiet_dates
+    r_egg_recipe
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -2762,6 +2762,17 @@ beat_listening_booth() {
     pause 0.5
 }
 
+# 溶けるアイスキャンディー（第2話）
+beat_melting_ice() {
+    narrate "駅前の屋台で買ったアイスキャンディーは、思っていたよりも、ずっと早く溶けた。"
+    narrate "リカの指に、甘いしずくが、つうと垂れる。"
+    narrate "カンチは黙ってハンカチを差し出して、すぐに、視線を前に戻した。"
+    rika_says "ありがとう。……洗って、返すね。"
+    kanchi_says "いいですよ、そのまま。"
+    narrate "そう言ったのに、リカは、次の日、きちんとアイロンのかかったそれを、返してきた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2950,6 +2961,7 @@ scene_2() {
     pause 0.8
     beat_crowd_hands
     beat_listening_booth
+    beat_melting_ice
     beat_taxi_lights
     beat_taxi_window_faces
 

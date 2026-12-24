@@ -3084,6 +3084,15 @@ beat_notebook_name() {
     pause 0.6
 }
 
+# 一番星（最終話）
+beat_first_star() {
+    narrate "リカが顔を上げると、空の端に、一番星が、ひとつだけ光っていた。"
+    narrate "夕焼けは、とうに色を失って、街の灯りが、そのかわりに、増えていく。"
+    narrate "星は、きっと、昨日も、そこにあった。気づかなかっただけで。"
+    inner_voice "気づかなかっただけ、か。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3585,6 +3594,7 @@ scene_5() {
     beat_satomi_laundry
     beat_divider
     beat_hot_can
+    beat_first_star
     beat_lamps_off
     beat_dawn_umbrella
     beat_humming_stops

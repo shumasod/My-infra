@@ -3940,6 +3940,14 @@ d_hometown_morning() {
     pause 0.6
 }
 
+# さとみと歩いた道（番外編10）
+d_walk_with_satomi() {
+    narrate "さとみと歩いた道のことが、三行だけ、書かれていた。「川沿い。風。さとみは、前を見て歩く」。"
+    narrate "どこにも、「楽しかった」とも、「つらかった」とも、書いていない。ただ、見たものだけが、並んでいる。"
+    narrate "日記は、気持ちを書く場所だと、人は言う。けれど、見たものを書くことが、気持ちを書くことになる日も、ある。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4722,6 +4730,7 @@ scene_10() {
     d_station_ink_blot
     d_train_scrawl
     d_hometown_morning
+    d_walk_with_satomi
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

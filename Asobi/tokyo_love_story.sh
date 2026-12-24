@@ -3172,6 +3172,15 @@ beat_festival_lanterns() {
     pause 0.5
 }
 
+# 荷物の一番上のマグカップ（エピローグ）
+beat_packing_mug() {
+    narrate "引っ越しの荷造りをしていたリカは、食器棚の奥から、古いマグカップを見つけた。"
+    narrate "新宿の部屋で、最初に段ボールから出した、あのカップだった。"
+    narrate "新聞紙で包みかけて、ふと手を止める。そして、荷物の一番上に、そっと載せた。"
+    narrate "一番上なら、すぐに、取り出せるから。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3743,6 +3752,7 @@ epilogue() {
     beat_divider
     beat_rika_posts_card
     beat_rika_sugar
+    beat_packing_mug
     beat_divider
     beat_city_lights_close
     beat_final_dawn_bike

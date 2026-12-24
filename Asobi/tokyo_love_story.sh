@@ -4021,6 +4021,14 @@ c_cafe_window_afternoon() {
     pause 0.5
 }
 
+# 最初の雨粒（番外編11）
+c_first_drops() {
+    narrate "空が、ふいに、暗くなった。ビルの谷間に、湿った風が、吹き抜けていく。"
+    narrate "最初の一粒が、アスファルトに、黒い点を、ひとつ作った。次の一粒が、その隣に落ちた。"
+    narrate "やがて、街は、いっせいに、傘の色で、咲いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4820,6 +4828,7 @@ scene_11() {
     c_plaza_pigeons
     c_office_noon
     c_cafe_window_afternoon
+    c_first_drops
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

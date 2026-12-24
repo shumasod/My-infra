@@ -3714,6 +3714,14 @@ beat_bench_trembling() {
     pause 0.6
 }
 
+# 冷蔵庫の案内状（エピローグ）
+beat_invitation_card() {
+    narrate "同窓の集まりの案内状は、冷蔵庫に、マグネットで留めてあった。何度も折っては、開いた跡が、残っていた。"
+    narrate "日付の下に、手書きで「ご都合がつけば」とある。幹事の、角ばった字だった。"
+    narrate "行くとも、行かないとも、決めていない。ただ、その紙を、捨てられずにいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4271,6 +4279,7 @@ epilogue() {
     narrate "東京の街は変わっても、あの夏の記憶は変わらない。"
     narrate "リカの笑顔も、カンチを呼ぶ声も、ずっと鮮やかなまま。"
     beat_night_before_reunion
+    beat_invitation_card
     beat_shoe_polish
     beat_old_letter
     beat_quiet_home

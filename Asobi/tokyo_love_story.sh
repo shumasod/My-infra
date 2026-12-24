@@ -2974,6 +2974,14 @@ beat_trunk_nametag() {
     pause 0.6
 }
 
+# ホームの雑草（第4話）
+beat_platform_weed() {
+    narrate "ホームの端、コンクリートの割れ目から、小さな雑草が、一本だけ伸びていた。"
+    narrate "誰に踏まれても、折れずに、まっすぐ空を向いている。"
+    narrate "リカは、その草を見て、少しだけ、背筋を伸ばした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3377,6 +3385,7 @@ scene_4() {
     pause 1.0
     beat_wrapped_package
     beat_platform_clock
+    beat_platform_weed
     beat_conductor_whistle
     beat_before_doors_close
 

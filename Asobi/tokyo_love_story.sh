@@ -3779,6 +3779,14 @@ beat_chalk_hopscotch() {
     pause 0.5
 }
 
+# 初雪の葉書（エピローグ）
+beat_first_snow_postcard() {
+    narrate "その年の、初雪の日。郵便受けに、一枚の葉書が、湿った雪を、少しまとって届いていた。"
+    narrate "表の絵は、白い海だった。波の上に、雪が、静かに降っているような、淡い色。"
+    narrate "宛名の字を見て、カンチは、ゆっくりと、息を吐いた。あの頃より、少しだけ、丸くなったような気がした。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4370,6 +4378,7 @@ epilogue() {
     beat_chalk_hopscotch
     beat_postcard
     beat_postcard_picture
+    beat_first_snow_postcard
     beat_one_match
     beat_cassette_reveal
     beat_cassette_play

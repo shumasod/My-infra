@@ -3674,6 +3674,14 @@ beat_bag_slips() {
     pause 0.5
 }
 
+# 脇腹の痛み（最終話）
+beat_side_stitch() {
+    narrate "脇腹が、きりきりと痛んだ。喉の奥で、冷たい空気が、ひりひりと鳴った。"
+    narrate "それでも、リカは、足を止めなかった。止まったら、声が、届かなくなる気がした。"
+    inner_voice "あと、少し。あと、少しだけ。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4146,6 +4154,7 @@ scene_5() {
     beat_bag_slips
     beat_child_watches
     beat_white_breath
+    beat_side_stitch
     beat_tactile_blocks
 
     narrate "別れの日。リカは走った。走り続けた。"

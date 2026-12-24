@@ -5,13 +5,14 @@ shopt -s extglob
 #
 # 東京ラブストーリー - カンチ！カンチ！カンチ！
 # 作成日: 2026-03-23
-# バージョン: 2.3
+# バージョン: 2.4
 #
 # 赤名リカが永尾完治（カンチ）を呼び続けるドラマ風シェルスクリプト
 # v2.0: 新カラー・演出ヘルパー関数を追加、描写を全面強化
 # v2.1: --fast オプション追加、物語の細部（ストーリービート）を拡充
 # v2.2: 表示オプション（--no-color / --no-art / --speed / --from / --to / --synopsis）を追加、物語の細部をさらに拡充
 # v2.3: --reduced-motion / --plain / --seed / --check / --extras を追加、番外編（三上・さとみ）の枠を用意
+# v2.4: --menu / --step / --transcript / --theme / --cast / --credits / --no-clear / --random-beat / --quiet と環境変数 TLS_OPTS を追加
 #
 
 # 共通ライブラリの読み込み
@@ -19,7 +20,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/../lib/common.sh"
 
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
-readonly VERSION="2.3"
+readonly VERSION="2.4"
 
 # 高速モード（--fast）: 待機時間を省略する
 declare g_fast=false
@@ -64,6 +65,9 @@ declare C_SATOMI='\033[38;5;223m'  # さとみ（やわらかな桃色）
 declare C_MIKAMI='\033[38;5;108m'  # 三上（落ち着いた緑）
 
 # ===== ヘルパー関数 =====
+
+# セリフだけを表示する（--quiet）: ナレーション・アート・演出を省く
+declare g_quiet=false
 
 # 画面クリアを行わない（--no-clear）
 declare g_no_clear=false
@@ -168,6 +172,9 @@ chapter_title() {
 # ナレーション
 narrate() {
     transcript_line "＊ $1"
+    if [[ "$g_quiet" == true ]]; then
+        return 0
+    fi
     echo -ne "$C_NARR"
     typewriter "  ＊ $1 ＊" 0.04
     echo ""
@@ -276,7 +283,7 @@ flash_text() {
     local text="$1"
     local color="${2:-$C_HEART}"
     local times="${3:-3}"
-    if [[ "$g_reduced_motion" == true ]]; then
+    if [[ "$g_reduced_motion" == true || "$g_quiet" == true ]]; then
         echo -e "  ${color}${text}${C_RESET}"
         return 0
     fi
@@ -291,6 +298,9 @@ flash_text() {
 
 # 雨のアニメーション（悲しい場面）
 rain_animation() {
+    if [[ "$g_quiet" == true ]]; then
+        return 0
+    fi
     local lines="${1:-4}"
     echo ""
     if [[ "$g_reduced_motion" == true ]]; then
@@ -317,6 +327,9 @@ rain_animation() {
 
 # 夕焼けバー
 sunset_bar() {
+    if [[ "$g_quiet" == true ]]; then
+        return 0
+    fi
     echo ""
     echo -ne "  "
     for block in "████" "▓▓▓▓" "░░░░"; do
@@ -334,6 +347,9 @@ sunset_bar() {
 
 # キラキラエフェクト
 sparkle_effect() {
+    if [[ "$g_quiet" == true ]]; then
+        return 0
+    fi
     local text="$1"
     local color="${2:-$C_GOLD}"
     local sparkles=("✨" "⭐" "★" "☆" "✦")
@@ -346,6 +362,9 @@ sparkle_effect() {
 # 心の声（薄く・斜体・括弧つきでゆっくり表示）
 inner_voice() {
     transcript_line "（$1）"
+    if [[ "$g_quiet" == true ]]; then
+        return 0
+    fi
     local text="$1"
     local color="${2:-$C_NARR}"
     echo -ne "  "
@@ -359,6 +378,9 @@ silence() {
     local count="${1:-3}"
     local n
     transcript_line "……"
+    if [[ "$g_quiet" == true ]]; then
+        return 0
+    fi
     echo -ne "  ${C_SHADOW}"
     for ((n=0; n<count; n++)); do
         echo -ne "…"
@@ -369,6 +391,9 @@ silence() {
 
 # 場面の切れ目をさりげなく示す区切り（· · ·）
 beat_divider() {
+    if [[ "$g_quiet" == true ]]; then
+        return 0
+    fi
     echo -e "  ${C_SHADOW}   ·   ·   ·${C_RESET}"
     pause 0.4
 }
@@ -389,7 +414,7 @@ terminal_columns() {
 
 # アスキーアートを表示してよいか（--no-art、または端末の幅が 60 桁未満なら無効）
 art_enabled() {
-    [[ "$g_no_art" != true ]] && (( $(terminal_columns) >= 60 ))
+    [[ "$g_no_art" != true && "$g_quiet" != true ]] && (( $(terminal_columns) >= 60 ))
 }
 
 # アート表示（行ごとにフェードイン）
@@ -741,6 +766,9 @@ art_city_lights() {
 
 # ハートアニメーション
 heart_animation() {
+    if [[ "$g_quiet" == true ]]; then
+        return 0
+    fi
     local count="${1:-5}"
     echo ""
     if [[ "$g_reduced_motion" == true ]]; then
@@ -2580,6 +2608,9 @@ s_new_letter() {
 # ===== タイトル画面 =====
 
 show_title() {
+    if [[ "$g_quiet" == true ]]; then
+        return 0
+    fi
     clear
     echo ""
     echo ""
@@ -2790,7 +2821,9 @@ scene_3() {
     beat_kanchi_kettle
     beat_kanchi_by_phone
 
-    echo -e "${C_NARR}  ☎  プルルル… プルルル… プルルル…${C_RESET}"
+    if [[ "$g_quiet" != true ]]; then
+        echo -e "${C_NARR}  ☎  プルルル… プルルル… プルルル…${C_RESET}"
+    fi
     pause 1.2
     kanchi_says "もしもし…"
     pause 0.5
@@ -2907,7 +2940,9 @@ scene_4() {
     beat_pigeon_beam
 
     art_station
-    echo -e "${C_NARR}  📢 まもなく、4番線に電車が参ります。ご注意ください…${C_RESET}"
+    if [[ "$g_quiet" != true ]]; then
+        echo -e "${C_NARR}  📢 まもなく、4番線に電車が参ります。ご注意ください…${C_RESET}"
+    fi
     beat_count_windows
     pause 1.0
 
@@ -3060,14 +3095,16 @@ epilogue() {
     art_tokyo
     pause 0.5
 
-    echo -e "  ${C_HEART}♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥${C_RESET}"
-    echo ""
-    typewriter "    「カンチ」と呼ぶ声が、東京に響き渡る。" 0.06 "$C_PINK"
-    typewriter "    それは愛の叫びだった。" 0.06 "$C_PINK"
-    typewriter "    真っ直ぐで、眩しくて、少し痛い — それが愛だった。" 0.05 "$C_SAKURA"
-    echo ""
-    echo -e "  ${C_HEART}♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥${C_RESET}"
-    echo ""
+    if [[ "$g_quiet" != true ]]; then
+        echo -e "  ${C_HEART}♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥${C_RESET}"
+        echo ""
+        typewriter "    「カンチ」と呼ぶ声が、東京に響き渡る。" 0.06 "$C_PINK"
+        typewriter "    それは愛の叫びだった。" 0.06 "$C_PINK"
+        typewriter "    真っ直ぐで、眩しくて、少し痛い — それが愛だった。" 0.05 "$C_SAKURA"
+        echo ""
+        echo -e "  ${C_HEART}♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥${C_RESET}"
+        echo ""
+    fi
     pause 1.0
     beat_final_line
     beat_postcard_drawer
@@ -3079,7 +3116,9 @@ epilogue() {
     beat_city_lights_close
     beat_final_dawn_bike
 
-    show_credits
+    if [[ "$g_quiet" != true ]]; then
+        show_credits
+    fi
 }
 
 # ===== ランダムな場面（--random-beat） =====
@@ -3428,6 +3467,7 @@ show_usage() {
   --list               シーン一覧を表示
   --cast               登場人物の一覧を、セリフと同じ色で表示
   --credits            エンドクレジットだけを再生
+  --quiet              セリフと章見出しだけを表示（ナレーション・アート・演出を省く）
   --random-beat        場面（小さな出来事）をひとつ選んで再生（--seed で固定できる）
   --synopsis           シーンごとの一行あらすじを表示
   --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
@@ -3471,6 +3511,7 @@ show_usage() {
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --cast               # 登場人物の紹介
   $PROG_NAME --credits            # エンドクレジットだけを再生
+  $PROG_NAME --quiet --fast --scene 5 # セリフだけを追う
   $PROG_NAME --random-beat --seed 3   # ランダムな場面をひとつ（seed 固定）
   $PROG_NAME --menu               # メニューからシーンを選んで再生
   $PROG_NAME --step --scene 1     # 場面ごとにキーを押して進める
@@ -3634,6 +3675,10 @@ parse_arguments() {
                 ;;
             --random-beat)
                 g_mode="random_beat"
+                shift
+                ;;
+            --quiet)
+                g_quiet=true
                 shift
                 ;;
             --check)

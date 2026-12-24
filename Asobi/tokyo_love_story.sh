@@ -3183,6 +3183,35 @@ check_all() {
     fi
 }
 
+# ===== ステップ再生（--step） =====
+
+declare g_step=false
+
+# 場面（beat_* / m_* / s_*）の直前で、キー入力を待つ。q で終了。常に 0 を返す
+step_hook() {
+    local key=""
+    if [[ "$BASH_COMMAND" =~ ^(beat|m|s)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
+        printf '\033[2m  ── 何かキーで次の場面へ（q で終了） ──\033[0m\n' >&2
+        if ! read -rsn1 key </dev/tty; then
+            key="q"
+        fi
+        if [[ "$key" == "q" || "$key" == "Q" ]]; then
+            exit 0
+        fi
+    fi
+    return 0
+}
+
+# 場面ごとの一時停止を有効にする（端末でのみ使用可）
+enable_step() {
+    if [[ ! -t 0 || ! -t 1 ]]; then
+        echo "エラー: --step は端末（対話環境）でのみ使用できます" >&2
+        exit 1
+    fi
+    set -T
+    trap step_hook DEBUG
+}
+
 # ===== シーン選択メニュー（--menu） =====
 
 # 番号キーでシーンを選んで再生する（端末でのみ動作。q で終了）
@@ -3243,6 +3272,7 @@ show_usage() {
   --synopsis           シーンごとの一行あらすじを表示
   --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
   --menu               番号キーでシーンを選んで再生（端末のみ。q で終了。選べるのは 1-9 番まで）
+  --step               場面ごとにキー入力を待って進める（端末のみ。q で終了）
   --extras             番外編（シーン 7・8）も通し再生に含める（--scene 7 のように個別にも再生可）
   --fast               待機時間を省略して高速に再生
   --speed <倍率>       再生速度の倍率（2 で倍速、0.5 で半分。--fast 指定時は無効）
@@ -3270,6 +3300,7 @@ show_usage() {
   $PROG_NAME --scene 7            # 番外編「三上の視点」だけ再生
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --menu               # メニューからシーンを選んで再生
+  $PROG_NAME --step --scene 1     # 場面ごとにキーを押して進める
   NO_COLOR=1 $PROG_NAME           # 色なしで再生
 
 EOF
@@ -3423,6 +3454,10 @@ parse_arguments() {
                 g_mode="menu"
                 shift
                 ;;
+            --step)
+                g_step=true
+                shift
+                ;;
             --synopsis)
                 g_mode="synopsis"
                 shift
@@ -3482,6 +3517,16 @@ main() {
         if [[ "$mode" == "full" ]]; then
             mode="range"
         fi
+    fi
+
+    if [[ "$g_step" == true ]]; then
+        case "$mode" in
+            list|synopsis|check)
+                ;;
+            *)
+                enable_step
+                ;;
+        esac
     fi
 
     case "$mode" in

@@ -3650,6 +3650,14 @@ beat_platform_ticket_stub() {
     pause 0.5
 }
 
+# くもった車窓（第4話）
+beat_window_breath() {
+    narrate "動き出した車窓に、カンチの息が、白くくもった。ガラスが、冷たかった。"
+    narrate "指で、何か書こうとして、やめた。くもりは、すぐに、薄くなって、消えていく。"
+    narrate "消えたあとの窓に、遠ざかるホームが、小さく映っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4092,6 +4100,7 @@ scene_4() {
 
     narrate "電車の扉が、静かに閉まった。"
     beat_small_wave
+    beat_window_breath
     art_winter_farewell
     pause 0.5
     heart_animation 4

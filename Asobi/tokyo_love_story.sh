@@ -3690,6 +3690,14 @@ beat_wind_carries_back() {
     pause 0.5
 }
 
+# 車掌の鋏（最終話）
+beat_conductor_ticket() {
+    narrate "車掌が、通路をまわってきた。「切符を、拝見します」。声は、穏やかで、規則的だった。"
+    narrate "カンチは、ポケットを探って、切符を差し出した。指先が、少し震えていた。"
+    narrate "ぱちん、と、鋏が鳴る。その音で、カンチは、ようやく、自分が電車の中にいることを、思い出した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4208,6 +4216,7 @@ scene_5() {
     beat_notebook_name
     beat_girder_light
     beat_strap_sway
+    beat_conductor_ticket
     beat_package_lap
     beat_stranger_handkerchief
     beat_tail_lamp

@@ -2790,6 +2790,14 @@ beat_closed_beach_hut() {
     pause 0.5
 }
 
+# 始発の音（第2話）
+beat_first_train_sound() {
+    narrate "どこかの駅で、始発電車の走りだす音が、風に乗って、かすかに届いた。"
+    narrate "リカは、その音を聞いて、夜が終わるのだと知った。"
+    narrate "終わってほしくなかった。でも、終わってほしいとも、少しだけ思った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3006,6 +3014,7 @@ scene_2() {
     beat_seawall_jacket
     beat_watch_off
     beat_horizon_dawn
+    beat_first_train_sound
     beat_divider
     beat_mikami_tea
     beat_divider

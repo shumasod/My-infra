@@ -2949,6 +2949,15 @@ beat_ticket_corner() {
     pause 0.5
 }
 
+# ベンチの老夫婦（第4話）
+beat_old_couple_candy() {
+    narrate "ホームのベンチで、白髪の老夫婦が、並んで電車を待っていた。"
+    narrate "おばあさんが、鞄から飴を取り出して、おじいさんの掌に、ひとつ、のせる。"
+    narrate "二人は、何も話さない。ただ、同じ速さで、飴を舐めていた。"
+    narrate "リカは、その背中を、しばらく、目で追っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3320,6 +3329,7 @@ scene_4() {
     beat_porter_cart
     beat_matchbox_in_trunk
     beat_pigeon_beam
+    beat_old_couple_candy
 
     art_station
     if [[ "$g_quiet" != true ]]; then

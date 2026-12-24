@@ -3440,6 +3440,15 @@ beat_tower_between_buildings() {
     pause 0.5
 }
 
+# 暗い部屋のスイッチ（第1話）
+beat_dark_room_switch() {
+    narrate "引っ越したばかりの部屋は、夜になると、がらんとして見えた。リカは、壁を手探りで、スイッチを探した。"
+    narrate "かち、と音がして、蛍光灯が、二度またたいてから、ようやく点いた。"
+    rika_says "……ただいま。"
+    narrate "返事は、もちろん、なかった。リカは、自分の声がおかしくて、ひとりで小さく笑った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3557,6 +3566,7 @@ scene_1() {
     pause 0.5
     beat_divider
     beat_rika_boxes
+    beat_dark_room_switch
     beat_guidebook_tabs
     beat_divider
     beat_vending_walk

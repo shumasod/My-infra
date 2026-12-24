@@ -4101,6 +4101,14 @@ c_river_bridge() {
     pause 0.5
 }
 
+# 自動販売機の灯り（番外編11）
+c_vending_glow() {
+    narrate "住宅街の角で、自動販売機が、ひとつだけ、青白く光っていた。虫が、その周りを、ゆっくり、回っている。"
+    narrate "ときおり、コインの落ちる音と、缶の転がる音。それから、ふたたび、機械のうなりだけの、静けさ。"
+    narrate "光の輪の中だけ、夜が、少しだけ、やさしかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4910,6 +4918,7 @@ scene_11() {
     c_sea_before_dawn
     c_beach_after_season
     c_river_bridge
+    c_vending_glow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

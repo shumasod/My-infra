@@ -2613,6 +2613,14 @@ beat_commuter_pass() {
     pause 0.5
 }
 
+# 東京の歩く速さ（第1話）
+beat_city_pace() {
+    narrate "東京の人は、歩くのが速い。信号が青に変わる前から、もう足が動いている。"
+    narrate "カンチは何度も人の肩にぶつかりそうになって、そのたびに小さく頭を下げた。"
+    narrate "人波の中で、立ち止まっているのは、地図を握ったリカと、彼だけだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2662,6 +2670,7 @@ scene_1() {
     pause 0.8
     beat_rain_washed_street
     beat_city_sounds
+    beat_city_pace
     beat_card_case
     beat_commuter_pass
 

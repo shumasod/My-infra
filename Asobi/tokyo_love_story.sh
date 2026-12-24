@@ -3554,6 +3554,14 @@ beat_unplugged_phone() {
     pause 0.5
 }
 
+# 新聞紙を詰めた靴（第3話）
+beat_wet_shoes_newspaper() {
+    narrate "玄関の隅で、リカの靴が、新聞紙を詰められて、乾かされていた。ずぶ濡れになった片方が、まだ、重たそうだった。"
+    narrate "リカは、しゃがんで、新聞紙を一度、入れ替えた。インクが、薄く、爪の先に移った。"
+    narrate "明日も雨なら、この靴は、まだ、履けない。それでも、リカは、靴を捨てなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3864,6 +3872,7 @@ scene_3() {
     beat_answering_machine
     beat_unplugged_phone
     beat_laundry_rain
+    beat_wet_shoes_newspaper
     beat_rainy_window
     beat_empty_fridge
     beat_ceiling_stain

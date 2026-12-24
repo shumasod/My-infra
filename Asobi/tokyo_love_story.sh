@@ -3368,6 +3368,15 @@ r_fewer_entries() {
     pause 0.6
 }
 
+# 絵葉書の下書き（番外編9）
+r_postcard_drafts() {
+    narrate "手帳の後ろのほうに、絵葉書の下書きが、何行も、並んでいた。"
+    narrate "「元気ですか」「覚えていますか」「あの日は、ありがとう」。どれにも、斜線が引かれている。"
+    narrate "いちばん最後の行だけが、残っていた。「ちゃんと食べてる？」。"
+    narrate "リカは、その一行に、丸をつけた。"
+    pause 0.7
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4074,6 +4083,7 @@ scene_9() {
     r_new_town_map
     r_good_things
     r_fewer_entries
+    r_postcard_drafts
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

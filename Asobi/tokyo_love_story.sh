@@ -3101,6 +3101,14 @@ beat_tail_lamp() {
     pause 0.6
 }
 
+# 磨いた革靴（エピローグ）
+beat_shoe_polish() {
+    narrate "カンチは、玄関の灯りの下で、革靴を、丁寧に磨いていた。"
+    narrate "布で、ゆっくりと円を描く。つま先に、小さな明かりが、映りこむ。"
+    narrate "いつもなら、こんなに時間をかけない。カンチは、自分でも、それに気づいていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3620,6 +3628,7 @@ epilogue() {
     narrate "東京の街は変わっても、あの夏の記憶は変わらない。"
     narrate "リカの笑顔も、カンチを呼ぶ声も、ずっと鮮やかなまま。"
     beat_night_before_reunion
+    beat_shoe_polish
     beat_old_letter
     beat_quiet_home
     beat_satomi_note

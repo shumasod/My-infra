@@ -2705,6 +2705,15 @@ beat_cafeteria_tray() {
     pause 0.5
 }
 
+# ホワイトボードの太陽（第2話）
+beat_whiteboard_doodle() {
+    narrate "会議が終わったあとのホワイトボードの隅に、小さな太陽の落書きが残っていた。"
+    narrate "リカが、会議中、退屈しのぎに描いたものだった。"
+    narrate "消す係のカンチは、イレーザーを持ったまま、しばらく動かなかった。"
+    narrate "結局、太陽のまわりだけを避けて、ほかの文字を、きれいに消した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2843,6 +2852,7 @@ scene_2() {
     beat_cafeteria_tray
     beat_big_bento
     beat_blind_shadow
+    beat_whiteboard_doodle
     beat_desk_calendar
     beat_two_stamps
     beat_crooked_tie

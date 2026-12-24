@@ -4117,6 +4117,14 @@ c_rooftop_tanks() {
     pause 0.5
 }
 
+# ベランダの洗濯物（番外編11）
+c_balcony_laundry() {
+    narrate "団地のベランダに、洗濯物が、ずらりと、揺れていた。シャツ、タオル、小さな靴下。"
+    narrate "どれも、誰かの一日の、名残だった。風が通るたび、布が、ふわりと、空の色を、まとう。"
+    narrate "窓の奥で、湯気の立つ音。夕飯の準備が、静かに、はじまっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4928,6 +4936,7 @@ scene_11() {
     c_river_bridge
     c_vending_glow
     c_rooftop_tanks
+    c_balcony_laundry
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

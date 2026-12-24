@@ -4362,7 +4362,7 @@ show_usage() {
   -v, --version        バージョン情報を表示
   --loop               カンチ連呼モード（ボーナス）
   --scene <番号>       指定したシーンのみ実行 (1-${#SCENES[@]})。カンマ区切りで複数指定でき、指定した順に再生（例: 1,3,5）
-  --from <番号>        指定したシーンから再生 (1-${#SCENES[@]})
+  --from <番号>        指定したシーンから再生 (1-${#SCENES[@]})。番外編の番号なら --to 省略時は最後のシーンまで
   --to <番号>          指定したシーンまで再生 (1-${#SCENES[@]})
   --list               シーン一覧を表示
   --cast               登場人物の一覧を、セリフと同じ色で表示
@@ -4406,6 +4406,7 @@ show_usage() {
   $PROG_NAME --scene 4            # シーン4のみ
   $PROG_NAME --scene 1,3,5        # シーン1・3・5を、この順に続けて再生
   $PROG_NAME --from 2 --to 4      # シーン2〜4を続けて再生
+  $PROG_NAME --from 7             # 番外編をシーン7から最後まで再生
   $PROG_NAME --fast               # 待ち時間なしでフル再生
   $PROG_NAME --speed 2 --no-art   # 倍速・アートなしで再生
   $PROG_NAME --plain --fast       # 色・アート・点滅なしで素朴に再生
@@ -5033,8 +5034,12 @@ main() {
             done
             ;;
         range)
+            # --to を省略したときの終点: 通常は最終話・エピローグまで。
+            # --extras か、番外編の番号を --from に指定したときは最後のシーンまで
             local last="$CORE_SCENE_COUNT"
             if [[ "$g_extras" == true ]]; then
+                last="${#SCENES[@]}"
+            elif [[ "${g_from:-}" =~ ^[0-9]+$ ]] && (( 10#$g_from > CORE_SCENE_COUNT )); then
                 last="${#SCENES[@]}"
             fi
             local from="${g_from:-1}" to="${g_to:-$last}" idx

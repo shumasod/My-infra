@@ -4358,6 +4358,7 @@ show_usage() {
   --random-beat        場面（小さな出来事）をひとつ選んで再生（--seed で固定できる）
   --synopsis           シーンごとの一行あらすじを表示
   --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
+  --stats              シーン数・場面数・行数など、スクリプト自身から数えた統計を表示
   --man                マニュアルページ風の説明を表示（man 形式の短い解説）
   --completion <シェル>  シェル補完スクリプトを標準出力へ出す（対応: bash。例: source <($PROG_NAME --completion bash)）
   --menu               番号キーでシーンを選んで再生（端末のみ。q で終了。選べるのは 1-9 番まで）
@@ -4418,7 +4419,7 @@ EOF
 # 補完の候補にするオプション一覧（新しいオプションを足したらここにも足す）
 declare -a COMPLETION_OPTIONS=(
     -h --help -v --version --loop --scene --from --to --list --cast --credits
-    --quiet --random-beat --synopsis --check --man --completion --menu --step --theme
+    --quiet --random-beat --synopsis --check --stats --man --completion --menu --step --theme
     --transcript --force --extras --fast --speed --no-art --seed --reduced-motion
     --plain --no-clear --no-color
 )
@@ -4517,6 +4518,43 @@ ${PROG_NAME}(6)                    ゲームと娯楽                    ${PROG_
 
 バージョン ${VERSION}
 EOF
+}
+
+# ===== 統計表示（--stats） =====
+
+# シーン関数の中から呼ばれている場面（beat_ / m_ / s_ / r_ で始まる関数）の数を数える
+count_scene_beats() {
+    local fn="$1" line count=0
+    while IFS= read -r line; do
+        # declare -f の出力では、各行が「    関数名;」の形になる
+        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r)_[a-z0-9_]+\;$ && "$line" != *beat_divider* ]]; then
+            count=$((count + 1))
+        fi
+    done < <(declare -f "$fn")
+    echo "$count"
+}
+
+# スクリプト自身を読んで、シーン・場面・アート・行数を数えて表示する
+show_stats() {
+    local idx n fn beats total_beats=0 art_count=0 name total_lines
+    echo "統計（${PROG_NAME} version ${VERSION}）"
+    for idx in "${!SCENES[@]}"; do
+        n=$((idx + 1))
+        fn="${SCENES[$idx]}"
+        beats=$(count_scene_beats "$fn")
+        total_beats=$((total_beats + beats))
+        printf '  シーン %d  %-10s 場面 %3d  %s\n' "$n" "$fn" "$beats" "${SCENE_TITLES[$idx]}"
+    done
+    while IFS= read -r name; do
+        if [[ "$name" == art_* && "$name" != art_enabled ]]; then
+            art_count=$((art_count + 1))
+        fi
+    done < <(compgen -A function)
+    total_lines=$(wc -l < "${BASH_SOURCE[0]}")
+    echo "  シーン数      : ${#SCENES[@]}（通常 ${CORE_SCENE_COUNT} + 番外編 $((${#SCENES[@]} - CORE_SCENE_COUNT))）"
+    echo "  場面（呼び出し）: ${total_beats}"
+    echo "  アート関数    : ${art_count}"
+    echo "  スクリプト行数: ${total_lines}"
 }
 
 # ===== 引数解析 =====
@@ -4688,6 +4726,10 @@ parse_arguments() {
                 g_extras=true
                 shift
                 ;;
+            --stats)
+                g_mode="stats"
+                shift
+                ;;
             --man)
                 g_mode="man"
                 shift
@@ -4809,7 +4851,7 @@ main() {
 
     if [[ -n "$g_transcript_file" ]]; then
         case "$mode" in
-            list|synopsis|check|cast|credits|completion|man)
+            list|synopsis|check|cast|credits|completion|man|stats)
                 ;;
             *)
                 open_transcript
@@ -4819,7 +4861,7 @@ main() {
 
     if [[ "$g_step" == true ]]; then
         case "$mode" in
-            list|synopsis|check|cast|credits|completion|man)
+            list|synopsis|check|cast|credits|completion|man|stats)
                 ;;
             *)
                 enable_step
@@ -4833,6 +4875,9 @@ main() {
             ;;
         list)
             list_scenes
+            ;;
+        stats)
+            show_stats
             ;;
         man)
             show_man

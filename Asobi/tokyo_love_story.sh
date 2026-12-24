@@ -4358,6 +4358,7 @@ show_usage() {
   --random-beat        場面（小さな出来事）をひとつ選んで再生（--seed で固定できる）
   --synopsis           シーンごとの一行あらすじを表示
   --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
+  --man                マニュアルページ風の説明を表示（man 形式の短い解説）
   --completion <シェル>  シェル補完スクリプトを標準出力へ出す（対応: bash。例: source <($PROG_NAME --completion bash)）
   --menu               番号キーでシーンを選んで再生（端末のみ。q で終了。選べるのは 1-9 番まで）
   --step               場面ごとにキー入力を待って進める（端末のみ。q で終了）
@@ -4417,7 +4418,7 @@ EOF
 # 補完の候補にするオプション一覧（新しいオプションを足したらここにも足す）
 declare -a COMPLETION_OPTIONS=(
     -h --help -v --version --loop --scene --from --to --list --cast --credits
-    --quiet --random-beat --synopsis --check --completion --menu --step --theme
+    --quiet --random-beat --synopsis --check --man --completion --menu --step --theme
     --transcript --force --extras --fast --speed --no-art --seed --reduced-motion
     --plain --no-clear --no-color
 )
@@ -4471,6 +4472,50 @@ _tokyo_love_story_complete() {
     return 0
 }
 complete -F _tokyo_love_story_complete ${PROG_NAME} tokyo_love_story.sh
+EOF
+}
+
+# ===== マニュアル表示（--man） =====
+
+# man ページ風の短い解説を標準出力へ出す
+show_man() {
+    cat <<EOF
+${PROG_NAME}(6)                    ゲームと娯楽                    ${PROG_NAME}(6)
+
+名前
+    ${PROG_NAME} - 赤名リカがカンチを呼び続ける、東京ラブストーリー風シェルスクリプト
+
+書式
+    ${PROG_NAME} [オプション]
+
+説明
+    リカとカンチの物語を、端末の上で再生します。何も指定しなければ、
+    第1話から最終話、エピローグまでを通して再生します。番外編
+    （三上・さとみ・リカの手帳など）は --extras を付けると通し再生に含まれます。
+
+主なオプション
+    --scene <番号>     指定したシーンだけを再生します。
+    --from/--to <番号> 指定した範囲のシーンを続けて再生します。
+    --list, --synopsis シーンの一覧、一行あらすじを表示します。
+    --fast, --speed    待ち時間を省く、または再生速度を変えます。
+    --no-color, --no-art, --reduced-motion, --plain
+                       色・アート・動く演出を控えます。
+    --check            全シーンの自己診断（NG があれば終了コード 1）。
+    --completion bash  bash 補完スクリプトを出力します。
+
+環境変数
+    NO_COLOR           設定すると色を出力しません。
+    TLS_OPTS           既定のオプションを空白区切りで指定します。
+
+終了ステータス
+    0   正常終了
+    1   オプションや値の誤り、--check での NG
+    130 Ctrl-C による中断
+
+関連
+    詳しい一覧は --help を参照してください。
+
+バージョン ${VERSION}
 EOF
 }
 
@@ -4643,6 +4688,10 @@ parse_arguments() {
                 g_extras=true
                 shift
                 ;;
+            --man)
+                g_mode="man"
+                shift
+                ;;
             --completion)
                 if [[ $# -lt 2 ]]; then
                     echo "エラー: --completion にはシェル名が必要です (bash)" >&2
@@ -4760,7 +4809,7 @@ main() {
 
     if [[ -n "$g_transcript_file" ]]; then
         case "$mode" in
-            list|synopsis|check|cast|credits|completion)
+            list|synopsis|check|cast|credits|completion|man)
                 ;;
             *)
                 open_transcript
@@ -4770,7 +4819,7 @@ main() {
 
     if [[ "$g_step" == true ]]; then
         case "$mode" in
-            list|synopsis|check|cast|credits|completion)
+            list|synopsis|check|cast|credits|completion|man)
                 ;;
             *)
                 enable_step
@@ -4784,6 +4833,9 @@ main() {
             ;;
         list)
             list_scenes
+            ;;
+        man)
+            show_man
             ;;
         completion)
             print_completion "$g_completion_shell"

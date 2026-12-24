@@ -4380,7 +4380,7 @@ show_usage() {
   --theme <名前>       配色テーマ (classic|night|sepia。既定は classic)
   --transcript <ファイル>  セリフとナレーションをテキストの台本として書き出す
   --force              --transcript の出力先が既存ファイルでも上書きする
-  --extras             番外編（シーン 7〜9）も通し再生に含める（--scene 7 のように個別にも再生可）
+  --extras             番外編（シーン $((CORE_SCENE_COUNT + 1))〜${#SCENES[@]}）も通し再生に含める（--scene $((CORE_SCENE_COUNT + 1)) のように個別にも再生可）
   --fast               待機時間を省略して高速に再生
   --speed <倍率>       再生速度の倍率（2 で倍速、0.5 で半分。--fast 指定時は無効）
   --no-art             アスキーアートを表示しない
@@ -4398,7 +4398,7 @@ show_usage() {
 補足:
   端末の幅が 60 桁未満のときは、アスキーアートを自動で省略します。
   --scene と --from/--to は同時に指定できません。
-  シーン 7〜9 は番外編です。通し再生には --extras を付けたときだけ含まれます。
+  シーン $((CORE_SCENE_COUNT + 1))〜${#SCENES[@]} は番外編です。通し再生には --extras を付けたときだけ含まれます。
 
 例:
   $PROG_NAME                      # フル再生
@@ -4709,6 +4709,15 @@ list_scenes() {
         fi
         printf '  %d  %s%s\n' "$((idx + 1))" "${SCENE_TITLES[$idx]}" "$note"
     done
+    if (( ${#SCENES[@]} > CORE_SCENE_COUNT )); then
+        echo ""
+        echo "  番外編はシーン $((CORE_SCENE_COUNT + 1))〜${#SCENES[@]} です。"
+        if [[ "$g_extras" == true ]]; then
+            echo "  --extras が指定されているため、通し再生に含まれます。"
+        else
+            echo "  通し再生に含めるには --extras を付けます（--scene <番号> なら個別に再生できます）。"
+        fi
+    fi
 }
 
 parse_arguments() {

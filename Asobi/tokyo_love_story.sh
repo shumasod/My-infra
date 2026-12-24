@@ -3626,6 +3626,14 @@ beat_timetable_finger() {
     pause 0.5
 }
 
+# 二膳の割りばし（第4話）
+beat_two_chopsticks() {
+    narrate "駅の売店で、カンチは、駅弁をひとつ、買った。売り子の女性が、割りばしを、二膳、袋に入れてくれた。"
+    narrate "「あの、ひとつで」と言いかけて、カンチは、言葉を飲み込んだ。ありがとうございます、と、頭だけ下げた。"
+    narrate "袋の中の、もう一膳の割りばしが、かさり、と鳴った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3994,6 +4002,7 @@ scene_4() {
     beat_message_board
     beat_timetable_finger
     beat_kiosk_lady
+    beat_two_chopsticks
 
     narrate "夕暮れの東京駅。空が燃えるように赤かった。"
     sunset_bar

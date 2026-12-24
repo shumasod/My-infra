@@ -3386,6 +3386,15 @@ r_last_entry() {
     pause 0.7
 }
 
+# 手帳を閉じる（番外編9）
+r_close_notebook() {
+    narrate "リカは、手帳を、ぱたん、と閉じた。"
+    narrate "ゴムバンドを、ひとまわし。膝の上に置いて、窓の外の景色に、目を向ける。"
+    narrate "手帳の残りのページは、まだ、真っ白だった。"
+    inner_voice "これから、何を書こうかな。" "$C_RIKA"
+    pause 1.0
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4094,6 +4103,7 @@ scene_9() {
     r_fewer_entries
     r_postcard_drafts
     r_last_entry
+    r_close_notebook
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

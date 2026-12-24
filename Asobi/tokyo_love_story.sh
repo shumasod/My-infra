@@ -3578,6 +3578,14 @@ beat_convenience_light() {
     pause 0.5
 }
 
+# 冷たい側の枕（第3話）
+beat_cooling_pillow() {
+    narrate "寝返りを打つたび、枕が、じんわり温まっていく。カンチは、何度も、冷たい側を探して、裏返した。"
+    narrate "裏返した枕は、一瞬だけ、ひんやりする。それも、すぐに、同じ温度になる。"
+    narrate "目を閉じると、受話器の向こうの、小さな息の音が、また聞こえた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3884,6 +3892,7 @@ scene_3() {
     beat_second_hand
     beat_neighbor_tv
     beat_dial_tone
+    beat_cooling_pillow
     beat_kanchi_dials_back
     beat_answering_machine
     beat_unplugged_phone

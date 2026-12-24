@@ -3449,6 +3449,16 @@ beat_dark_room_switch() {
     pause 0.5
 }
 
+# 最後の青いペン（第2話）
+beat_last_blue_pen() {
+    narrate "文具棚の前で、リカとカンチの手が、同時に、最後の一本の青いペンに伸びた。"
+    narrate "先に引っ込めたのは、カンチだった。「どうぞ」と、小さく言った。"
+    rika_says "ううん、カンチが先。"
+    narrate "ペンは、結局、二人の間で、しばらく棚に残ったままだった。"
+    narrate "あとで、三上が、黙って、新しい箱を、棚に補充しておいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3594,6 +3604,7 @@ scene_2() {
     beat_big_bento
     beat_blind_shadow
     beat_whiteboard_doodle
+    beat_last_blue_pen
     beat_desk_calendar
     beat_two_stamps
     beat_souvenir_sweets

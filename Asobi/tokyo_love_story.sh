@@ -2966,6 +2966,14 @@ beat_hair_retie() {
     pause 0.5
 }
 
+# トランクの荷札（第4話）
+beat_trunk_nametag() {
+    narrate "トランクの持ち手に、小さな荷札が、結びつけられていた。"
+    narrate "カンチの字で、故郷の住所と、自分の名前。几帳面な、角ばった文字。"
+    narrate "リカは、その住所を、読んだ。覚えようとはしなかった。覚えても、使わないと、わかっていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3337,6 +3345,7 @@ scene_4() {
     beat_yellow_line
     beat_porter_cart
     beat_matchbox_in_trunk
+    beat_trunk_nametag
     beat_pigeon_beam
     beat_old_couple_candy
 

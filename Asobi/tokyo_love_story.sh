@@ -2714,6 +2714,16 @@ beat_whiteboard_doodle() {
     pause 0.5
 }
 
+# ひとつ多いお土産（第2話）
+beat_souvenir_sweets() {
+    narrate "出張帰りのカンチが、個包装のお菓子を、机の上に配って回った。"
+    narrate "リカの机には、一つ多く置かれていた。誰も気づかない、ほんの一つ。"
+    rika_says "あれ、私だけ二つ？"
+    kanchi_says "……数、間違えただけです。"
+    narrate "リカは「ふうん」と言って、二つめを、大切そうに引き出しにしまった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2855,6 +2865,7 @@ scene_2() {
     beat_whiteboard_doodle
     beat_desk_calendar
     beat_two_stamps
+    beat_souvenir_sweets
     beat_crooked_tie
     beat_ten_yen
     beat_rooftop_mikami

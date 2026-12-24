@@ -3521,6 +3521,14 @@ beat_used_book_same() {
     pause 0.5
 }
 
+# 赤くなった首筋（第2話）
+beat_sunburn_neck() {
+    narrate "朝の光の中で、リカは、カンチの首筋が、うっすら赤くなっているのに気づいた。昨日の海で、焼けたのだ。"
+    narrate "「痛くない？」と聞きかけて、やめた。心配している顔を、見せるのが、なんだか惜しかった。"
+    narrate "かわりに、リカは、自分のハンカチを、冷たい水で濡らして、カンチの鞄の上に、静かに置いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3754,6 +3762,7 @@ scene_2() {
     beat_unsaid_thanks
     beat_horizon_dawn
     beat_first_train_sound
+    beat_sunburn_neck
     beat_divider
     beat_mikami_tea
     beat_divider

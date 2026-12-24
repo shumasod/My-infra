@@ -3730,6 +3730,14 @@ beat_hall_corridor_mirror() {
     pause 0.5
 }
 
+# 他人行儀な挨拶（エピローグ）
+beat_formal_greeting() {
+    narrate "「ご無沙汰しています」と、カンチは、丁寧に頭を下げた。リカも、「こちらこそ」と、背筋を伸ばして返す。"
+    narrate "ふたりとも、笑わずに、数秒、そのまま立っていた。"
+    narrate "先に吹き出したのは、リカだった。つられて、カンチも、肩を揺らした。あの頃の笑い方だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4304,6 +4312,7 @@ epilogue() {
     beat_name_tag
     beat_grey_mikami
     beat_toast_glasses
+    beat_formal_greeting
     beat_old_group_photo
     beat_empty_chair
     beat_divider

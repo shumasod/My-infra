@@ -2834,6 +2834,15 @@ beat_phone_cord() {
     pause 0.5
 }
 
+# 蛍光灯の唸り（第3話）
+beat_fluorescent_hum() {
+    narrate "台所の蛍光灯が、ぶうん、と低く唸っていた。"
+    narrate "いつもは気にならない音が、今夜は、やけに大きい。"
+    narrate "やかんの湯が沸く音と、蛍光灯の唸りが、重なって、一つの音になっていく。"
+    narrate "カンチは、火を止めるのを、忘れていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3073,6 +3082,7 @@ scene_3() {
     beat_rika_hangs_up
     beat_phone_cord
     beat_kanchi_kettle
+    beat_fluorescent_hum
     beat_kanchi_by_phone
 
     if [[ "$g_quiet" != true ]]; then

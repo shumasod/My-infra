@@ -3529,6 +3529,15 @@ beat_sunburn_neck() {
     pause 0.5
 }
 
+# 海沿いの公衆電話（第2話）
+beat_seaside_phone_booth() {
+    narrate "海沿いの道の端に、緑色の公衆電話が、ぽつんと立っていた。波の音の中で、そこだけ、時間が止まっているようだった。"
+    narrate "カンチは、足を止めて、その電話を、しばらく見つめた。ポケットの小銭が、かすかに鳴った。"
+    inner_voice "今、かけたら、何を話せばいいんだろう。" "$C_KANCHI"
+    narrate "彼は、小銭を握ったまま、また歩き出した。電話は、波音のなかに、残された。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3739,6 +3748,7 @@ scene_2() {
     narrate "二人は深夜、湘南の海辺へ向かった。"
     art_seaside
     beat_closed_beach_hut
+    beat_seaside_phone_booth
     pause 0.3
 
     beat_two_cans

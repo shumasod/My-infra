@@ -3208,6 +3208,16 @@ beat_choosing_stamp() {
     pause 0.5
 }
 
+# 揃った歩幅（エピローグ）
+beat_matching_steps() {
+    narrate "夕方、カンチとさとみは、並んで、近所の川沿いを歩いた。"
+    narrate "ふと気づくと、二人の歩幅が、ぴたりと揃っていた。"
+    satomi_says "ねえ。私たち、歩くのが、同じ速さになったね。"
+    kanchi_says "……そうだな。いつからだろう。"
+    narrate "答えは、どちらも、知らなかった。ただ、足音が、同じ拍で、夕暮れの土手に、響いていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3778,6 +3788,7 @@ epilogue() {
     beat_final_line
     beat_postcard_drawer
     beat_wind_chime
+    beat_matching_steps
     beat_divider
     beat_choosing_stamp
     beat_rika_posts_card

@@ -2677,6 +2677,15 @@ beat_crosswalk_lines() {
     pause 0.5
 }
 
+# ほどけた靴ひも（第1話）
+beat_shoelace() {
+    narrate "店を出ようと立ち上がったカンチの靴ひもが、片方だけほどけていた。"
+    narrate "リカは「ほどけてるよ」と言いかけて、やめた。"
+    narrate "彼がしゃがんで、きゅっと結び直すのを、黙って待った。"
+    narrate "待つ時間が、思いのほか、悪くなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2770,6 +2779,7 @@ scene_1() {
     narrate "リカはまっすぐにカンチを見つめ、笑った。"
     narrate "その笑顔が、眩しすぎた。"
     beat_door_bell
+    beat_shoelace
     beat_streetlights_on
     beat_balloon_sky
     beat_parting_wave

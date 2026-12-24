@@ -3594,6 +3594,14 @@ beat_mikami_closes_window() {
     pause 0.5
 }
 
+# 柱時計のねじ（第3話）
+beat_satomi_winds_clock() {
+    narrate "さとみは、寝る前に、柱時計のねじを、いつものように巻いた。きり、きり、と、小さな音がする。"
+    narrate "巻き終わると、時計は、また、同じ調子で、時を刻みはじめる。昨日と、変わらない音だった。"
+    narrate "ただ、今夜は、その音が、少しだけ、遠くまで響いている気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3934,6 +3942,7 @@ scene_3() {
     beat_prepared_towel
     beat_divider
     beat_satomi_after_call
+    beat_satomi_winds_clock
     beat_mikami_asks
     beat_divider
     beat_onigiri

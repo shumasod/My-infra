@@ -3137,6 +3137,15 @@ beat_toast_glasses() {
     pause 0.6
 }
 
+# 会場のドアの前（エピローグ）
+beat_hall_door_breath() {
+    narrate "会場のドアの前で、カンチは、一度、立ち止まった。"
+    narrate "ノブに手をかけて、深く息を吸う。ドアの向こうから、人々の笑い声が、聞こえる。"
+    inner_voice "いなくても、いても、きっと、大丈夫だ。" "$C_KANCHI"
+    narrate "そう言い聞かせて、カンチは、ゆっくりと、ドアを押した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3665,6 +3674,7 @@ epilogue() {
     beat_new_announcement
     beat_laugh_on_street
     beat_hall_tie
+    beat_hall_door_breath
     beat_divider
     beat_cloak_tag
     beat_name_tag

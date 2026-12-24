@@ -3275,6 +3275,14 @@ r_route_map() {
     pause 0.5
 }
 
+# カレンダーにない日（番外編9）
+r_quiet_dates() {
+    narrate "カレンダーに載らない日が、ページの端に、いくつも書き留めてあった。"
+    narrate "「はじめて、並んで歩いた日」「お弁当を、全部食べてくれた日」「雨のあと、笑った日」。"
+    narrate "祝日でも、記念日でもない。リカだけが、覚えていればいい日々だった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3970,6 +3978,7 @@ scene_9() {
     r_margin_rabbit
     r_weather_column
     r_route_map
+    r_quiet_dates
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

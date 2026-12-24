@@ -3682,6 +3682,14 @@ beat_side_stitch() {
     pause 0.5
 }
 
+# 押し戻される声（最終話）
+beat_wind_carries_back() {
+    narrate "風は、向かい風だった。リカの声は、遠くへ行く前に、押し戻されて、足元に落ちた。"
+    narrate "それでも、リカは、もう一度、息を吸い込んだ。風が、止まる瞬間が、あるかもしれない。"
+    narrate "止まらなくても、構わなかった。声に出すことそのものが、大事だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4182,6 +4190,7 @@ scene_5() {
     narrate "それでもリカは叫び続けた。"
     beat_rails_end
     beat_unsaid_send_off
+    beat_wind_carries_back
     pause 0.5
 
     echo ""

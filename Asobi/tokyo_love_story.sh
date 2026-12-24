@@ -3642,6 +3642,14 @@ beat_sleeve_hand_stops() {
     pause 0.5
 }
 
+# 入場券の半券（第4話）
+beat_platform_ticket_stub() {
+    narrate "リカは、入場券を一枚だけ買って、改札を通ってきた。薄いボール紙の切符だった。"
+    narrate "ぱちん、と、鋏が入る。半券が、リカの手に残った。"
+    narrate "リカは、半券を、手帳に挟んだ。いつか、見返す日が、来るかもしれない。来ない日のほうが、多いかもしれない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4023,6 +4031,7 @@ scene_4() {
     narrate "背負っていたのは、大きなトランクだった。"
     beat_trunk_weight
     beat_ticket_corner
+    beat_platform_ticket_stub
     pause 0.8
 
     rika_says "カンチ、待って！"

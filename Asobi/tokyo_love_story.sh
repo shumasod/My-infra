@@ -2843,6 +2843,14 @@ beat_fluorescent_hum() {
     pause 0.5
 }
 
+# 壁越しの笑い声（第3話）
+beat_neighbor_tv() {
+    narrate "壁の向こうの隣室から、テレビの笑い声が、薄く漏れてくる。"
+    narrate "誰かが何かを言って、観客が、どっと笑う。そのたびに、リカの部屋の静けさが、際立った。"
+    narrate "笑い声が途切れたあとの、ほんの短い間が、いちばん、さみしかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3131,6 +3139,7 @@ scene_3() {
     pause 0.8
     narrate "それはリカが、泣くのを堪えている音だった。"
     beat_second_hand
+    beat_neighbor_tv
     beat_kanchi_dials_back
     beat_answering_machine
     beat_rainy_window

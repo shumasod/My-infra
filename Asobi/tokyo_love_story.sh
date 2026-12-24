@@ -3916,6 +3916,14 @@ d_timetable_page() {
     pause 0.5
 }
 
+# インクの染み（番外編10）
+d_station_ink_blot() {
+    narrate "駅の日のページには、インクの染みが、ひとつ、大きく広がっていた。ペンを、持ったまま、止まっていた跡。"
+    narrate "染みの横に、かろうじて、「ホーム」の三文字だけが、読める。そのあとは、続かなかった。"
+    narrate "染みは、乾いて、茶色に変わっていた。涙の跡と、見分けがつかなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4695,6 +4703,7 @@ scene_10() {
     d_empty_rain_page
     d_mikami_remark
     d_timetable_page
+    d_station_ink_blot
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

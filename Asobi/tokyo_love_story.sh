@@ -3050,6 +3050,15 @@ beat_child_watches() {
     pause 0.5
 }
 
+# 揺れるつり革（最終話）
+beat_strap_sway() {
+    narrate "電車の吊り革が、一斉に、同じ方向へ揺れた。"
+    narrate "カンチは、つり革につかまらず、窓際の手すりを、ぎゅっと握っていた。"
+    narrate "揺れるたびに、トランクが、足もとで、こつりと音をたてた。"
+    narrate "ひとつ揺れるたびに、駅が遠くなる。それが、ひどくわかりやすかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3530,6 +3539,7 @@ scene_5() {
     beat_name_through_glass
     beat_palm_on_glass
     beat_girder_light
+    beat_strap_sway
     beat_package_lap
     beat_stranger_handkerchief
 

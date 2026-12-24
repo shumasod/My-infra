@@ -3787,6 +3787,14 @@ beat_first_snow_postcard() {
     pause 0.6
 }
 
+# ふたつの湯呑み（エピローグ）
+beat_satomi_two_cups() {
+    narrate "さとみは、朝のお茶を、湯呑みに注いだ。気づくと、棚から、二つ、取り出していた。"
+    narrate "いつもの習慣だった。もう、ずっと、ふたり分の朝だった。"
+    narrate "ひとつの湯呑みを、カンチの前に置く。「熱いから、気をつけてね」。それだけ言って、さとみは、窓の外を眺めた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4383,6 +4391,7 @@ epilogue() {
     beat_cassette_reveal
     beat_cassette_play
     beat_satomi_notices
+    beat_satomi_two_cups
     beat_sow_seeds
     beat_balcony_windows
     beat_festival_lanterns

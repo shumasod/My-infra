@@ -2851,6 +2851,15 @@ beat_neighbor_tv() {
     pause 0.5
 }
 
+# 麦茶だけの冷蔵庫（第3話）
+beat_empty_fridge() {
+    narrate "喉が渇いて、冷蔵庫を開けた。中身は、麦茶のボトルと、調味料が少しだけ。"
+    narrate "お腹は、空いているはずなのに、何を食べたいのか、わからない。"
+    narrate "リカは麦茶をコップに注いで、立ったまま、半分だけ飲んだ。"
+    inner_voice "……明日は、ちゃんと、食べよう。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3143,6 +3152,7 @@ scene_3() {
     beat_kanchi_dials_back
     beat_answering_machine
     beat_rainy_window
+    beat_empty_fridge
     beat_satomi_tin_roof
     beat_hairclip
     beat_under_tracks

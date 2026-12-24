@@ -3023,6 +3023,15 @@ beat_memo_in_pocket() {
     pause 0.6
 }
 
+# 駅員さんの一言（第4話）
+beat_attendant_thanks() {
+    narrate "改札を出るとき、駅員さんが、入場券を受け取りながら、言った。"
+    narrate "「お気をつけて」。ただの、決まった言葉だった。"
+    narrate "リカは立ち止まって、小さく、頭を下げた。「ありがとうございます」。"
+    narrate "声が、ちゃんと出たことに、自分で少し、驚いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3443,6 +3452,7 @@ scene_4() {
     beat_memo_in_pocket
     beat_rika_alone_platform
     beat_sound_returns
+    beat_attendant_thanks
     beat_divider
     beat_satomi_timetable
     beat_rice_cooker_timer

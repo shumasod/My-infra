@@ -3267,6 +3267,14 @@ r_weather_column() {
     pause 0.6
 }
 
+# 遠回りの地図（番外編9）
+r_route_map() {
+    narrate "ある日のページに、通勤路の簡単な地図が、ボールペンで描かれていた。"
+    narrate "駅、会社、角の喫茶店。そして、遠回りの道に、点線が、ひとつ。"
+    narrate "点線の先には、何も描かれていない。リカは、ただ、その道を、歩いてみたかっただけなのだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3961,6 +3969,7 @@ scene_9() {
     r_sugar_note
     r_margin_rabbit
     r_weather_column
+    r_route_map
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

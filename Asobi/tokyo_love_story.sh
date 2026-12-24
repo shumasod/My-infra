@@ -4361,7 +4361,7 @@ show_usage() {
   -h, --help           このヘルプを表示
   -v, --version        バージョン情報を表示
   --loop               カンチ連呼モード（ボーナス）
-  --scene <番号>       指定したシーンのみ実行 (1-${#SCENES[@]})
+  --scene <番号>       指定したシーンのみ実行 (1-${#SCENES[@]})。カンマ区切りで複数指定でき、指定した順に再生（例: 1,3,5）
   --from <番号>        指定したシーンから再生 (1-${#SCENES[@]})
   --to <番号>          指定したシーンまで再生 (1-${#SCENES[@]})
   --list               シーン一覧を表示
@@ -4404,6 +4404,7 @@ show_usage() {
   $PROG_NAME                      # フル再生
   $PROG_NAME --loop               # カンチ連呼モード
   $PROG_NAME --scene 4            # シーン4のみ
+  $PROG_NAME --scene 1,3,5        # シーン1・3・5を、この順に続けて再生
   $PROG_NAME --from 2 --to 4      # シーン2〜4を続けて再生
   $PROG_NAME --fast               # 待ち時間なしでフル再生
   $PROG_NAME --speed 2 --no-art   # 倍速・アートなしで再生
@@ -5001,12 +5002,24 @@ main() {
             run_menu
             ;;
         scene)
-            if ! [[ "$scene_num" =~ ^[0-9]+$ ]] || (( 10#$scene_num < 1 || 10#$scene_num > ${#SCENES[@]} )); then
-                echo "シーン番号は 1〜${#SCENES[@]} で指定してください" >&2
+            # カンマ区切りで複数指定できる（例: 1,3,5。指定した順に再生する）
+            local -a scene_list=()
+            local item
+            mapfile -t scene_list < <(printf '%s\n' "${scene_num//,/$'\n'}")
+            if (( ${#scene_list[@]} == 0 || ${#scene_list[@]} > 20 )); then
+                echo "シーン番号は 1〜${#SCENES[@]} をカンマ区切りで 20 個まで指定してください" >&2
                 exit 1
             fi
+            for item in "${scene_list[@]}"; do
+                if ! [[ "$item" =~ ^[0-9]+$ ]] || (( 10#$item < 1 || 10#$item > ${#SCENES[@]} )); then
+                    echo "シーン番号は 1〜${#SCENES[@]} で指定してください（カンマ区切りで複数指定可）: ${item:-空}" >&2
+                    exit 1
+                fi
+            done
             show_title
-            "${SCENES[$((10#$scene_num - 1))]}"
+            for item in "${scene_list[@]}"; do
+                "${SCENES[$((10#$item - 1))]}"
+            done
             echo ""
             ;;
         full)

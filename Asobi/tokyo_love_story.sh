@@ -3495,6 +3495,14 @@ beat_late_birthday() {
     pause 0.6
 }
 
+# 非常階段の鼻歌（第2話）
+beat_stairwell_echo() {
+    narrate "非常階段の踊り場で、リカが、小さく鼻歌をうたっていた。誰もいないと思ったのだろう。"
+    narrate "ひとつ上の階段で、カンチは、足を止めた。降りれば、歌は、止まってしまう。"
+    narrate "彼は、書類を抱えたまま、最後の一節が終わるまで、壁にもたれて待った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3636,6 +3644,7 @@ scene_2() {
     beat_copier_jam
     beat_memo_smile
     beat_office_fan
+    beat_stairwell_echo
     beat_cafeteria_tray
     beat_big_bento
     beat_late_birthday

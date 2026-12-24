@@ -2982,6 +2982,14 @@ beat_platform_weed() {
     pause 0.5
 }
 
+# 炊飯器のタイマー（第4話）
+beat_rice_cooker_timer() {
+    narrate "その日の夕方、さとみは、炊飯器の予約タイマーを、いつもより一時間、遅くセットした。"
+    narrate "誰かの帰りを、確かめたわけではない。ただ、そうしたかっただけだ。"
+    narrate "ピッ、という小さな電子音が、台所に、やさしく響いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3400,6 +3408,7 @@ scene_4() {
     beat_sound_returns
     beat_divider
     beat_satomi_timetable
+    beat_rice_cooker_timer
     beat_satomi_entrance
     beat_mikami_empty_desk
 }

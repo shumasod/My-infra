@@ -3459,6 +3459,14 @@ beat_last_blue_pen() {
     pause 0.5
 }
 
+# 玄関の雨宿り（第2話）
+beat_entrance_rain_wait() {
+    narrate "夕方、急な雨で、二人は、会社の玄関で足止めになった。ひとつの庇の下に、少し距離をあけて立つ。"
+    narrate "リカは、傘を持っていた。けれど、鞄の底に押し込んだまま、取り出さなかった。"
+    narrate "雨は、いつのまにか、細くなり、やがて止んだ。どちらも、それを口にしなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3610,6 +3618,7 @@ scene_2() {
     beat_souvenir_sweets
     beat_crooked_tie
     beat_ten_yen
+    beat_entrance_rain_wait
     beat_rooftop_mikami
     beat_divider
     beat_mikami_window

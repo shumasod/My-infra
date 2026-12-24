@@ -3738,6 +3738,14 @@ beat_formal_greeting() {
     pause 0.5
 }
 
+# 窓際の二席（エピローグ）
+beat_window_seats_two() {
+    narrate "宴席の端の、窓際に、並んで空いている二席があった。気づくと、二人は、そこに腰を下ろしていた。"
+    narrate "窓の外には、夜の街の灯りが、ゆっくりにじんでいる。話すことは、いくらでもあるはずだった。"
+    narrate "けれど、ふたりは、しばらく、黙って外を見ていた。その沈黙は、少しも、気まずくなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4315,6 +4323,7 @@ epilogue() {
     beat_formal_greeting
     beat_old_group_photo
     beat_empty_chair
+    beat_window_seats_two
     beat_divider
     beat_old_cafe_gone
     beat_phone_booth_pass

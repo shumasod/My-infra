@@ -3908,6 +3908,14 @@ d_mikami_remark() {
     pause 0.5
 }
 
+# 書き写した時刻表（番外編10）
+d_timetable_page() {
+    narrate "ある日のページには、時刻表の数字が、びっしりと、書き写されていた。上り、下り、乗り換え。"
+    narrate "その中の、ひとつの時刻に、赤いペンで、丸がつけてある。それが、何の時刻なのか。説明は、ない。"
+    narrate "丸は、何度もなぞられて、少し、いびつな形になっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4686,6 +4694,7 @@ scene_10() {
     d_crossed_out_line
     d_empty_rain_page
     d_mikami_remark
+    d_timetable_page
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

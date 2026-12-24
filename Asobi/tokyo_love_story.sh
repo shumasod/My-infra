@@ -3485,6 +3485,16 @@ beat_elevator_mirror() {
     pause 0.5
 }
 
+# 一日遅れの贈り物（第2話）
+beat_late_birthday() {
+    narrate "リカの誕生日は、誰にも気づかれずに、前の日に過ぎていた。本人も、言わなかった。"
+    narrate "翌朝、リカの机に、小さな缶に入った紅茶が、一つだけ置いてあった。メモも、名前もない。"
+    narrate "缶の底に、かすかな消しゴムの跡が見えた。書きかけて、消した、あとだった。"
+    rika_says "……ばか。"
+    narrate "言葉とは裏腹に、リカは、缶を両手で包むように、しばらく持っていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3628,6 +3638,7 @@ scene_2() {
     beat_office_fan
     beat_cafeteria_tray
     beat_big_bento
+    beat_late_birthday
     beat_blind_shadow
     beat_whiteboard_doodle
     beat_last_blue_pen

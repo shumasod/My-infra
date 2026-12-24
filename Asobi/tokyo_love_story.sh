@@ -4061,6 +4061,14 @@ c_station_clock_night() {
     pause 0.5
 }
 
+# 終電が出るとき（番外編11）
+c_last_train_leaves() {
+    narrate "終電の扉が、閉まる直前、ホームを、駆け下りてくる足音がした。間に合ったのか、間に合わなかったのか。"
+    narrate "電車は、静かに、動き出した。窓に映る車内灯が、一つずつ、闇の中へ、流れていく。"
+    narrate "残されたホームの上で、風だけが、ゆっくり、向きを変えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4865,6 +4873,7 @@ scene_11() {
     c_neon_hour
     c_phone_booth_row
     c_station_clock_night
+    c_last_train_leaves
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

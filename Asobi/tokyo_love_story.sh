@@ -3006,6 +3006,15 @@ beat_ballast_stones() {
     pause 0.5
 }
 
+# 重ならない影（第4話）
+beat_long_shadows() {
+    narrate "傾いた日差しが、二人の影を、ホームの上に、長く伸ばしていた。"
+    narrate "影の先は、あと少しで、重なりそうだった。"
+    narrate "リカは、影を踏まないように、半歩だけ、後ろへ下がった。"
+    narrate "重ならなかった影が、ホームの端で、静かに揺れていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3408,6 +3417,7 @@ scene_4() {
     rika_says "でも…好きだよ。ずっと、好きだったよ。"
     beat_almost_said
     beat_train_wind
+    beat_long_shadows
     pause 1.0
     beat_wrapped_package
     beat_platform_clock

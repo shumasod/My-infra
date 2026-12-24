@@ -3900,6 +3900,14 @@ d_empty_rain_page() {
     pause 0.6
 }
 
+# 三上の一言（番外編10）
+d_mikami_remark() {
+    narrate "ページの端に、鉛筆で、小さな書き込みがあった。「三上さんに言われた。『焦るな』」。"
+    narrate "それだけ。何について、焦っていたのかは、書かれていない。"
+    narrate "けれど、その下に、同じ鉛筆で、もう一行。「焦ってない、つもり」と、足されていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4677,6 +4685,7 @@ scene_10() {
     d_sea_page
     d_crossed_out_line
     d_empty_rain_page
+    d_mikami_remark
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

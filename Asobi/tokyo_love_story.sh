@@ -3948,6 +3948,14 @@ d_walk_with_satomi() {
     pause 0.6
 }
 
+# 破り取ったページ（番外編10）
+d_torn_pages() {
+    narrate "日記の真ん中あたりに、ページを破り取った跡が、三枚ぶん、残っていた。綴じ目に、細い紙片が、ぎざぎざと、のぞいている。"
+    narrate "何を書いて、何を破ったのか。破られたページは、どこにも、見当たらない。"
+    narrate "ただ、破った日の翌日のページに、一行だけ。「軽くなった気がする」と、あった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4731,6 +4739,7 @@ scene_10() {
     d_train_scrawl
     d_hometown_morning
     d_walk_with_satomi
+    d_torn_pages
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

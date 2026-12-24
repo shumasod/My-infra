@@ -2724,6 +2724,15 @@ beat_souvenir_sweets() {
     pause 0.5
 }
 
+# エレベーターに残る匂い（第2話）
+beat_hand_cream() {
+    narrate "エレベーターの中に、ほのかな花の匂いが、残っていた。"
+    narrate "リカが使っているハンドクリームだった。カンチは、それが誰の匂いか、もう知っている。"
+    narrate "階数表示の数字が一つずつ増えるあいだ、カンチは、息を少しだけ浅くした。"
+    narrate "扉が開くと、匂いは、廊下の空気に溶けて、消えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2872,6 +2881,7 @@ scene_2() {
     beat_divider
     beat_mikami_window
     beat_elevator_numbers
+    beat_hand_cream
     narrate "カンチには、故郷に好きな人がいた。でもリカは、止まれなかった。"
     pause 0.8
     beat_satomi_letter

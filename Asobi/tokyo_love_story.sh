@@ -3146,6 +3146,14 @@ beat_hall_door_breath() {
     pause 0.5
 }
 
+# 旅行雑誌の海（エピローグ）
+beat_travel_magazine() {
+    narrate "帰り道、駅前の書店で、カンチは、旅行雑誌の棚の前に、足を止めた。"
+    narrate "表紙に、海辺の町の写真があった。波の色が、あの夜と、少しだけ似ていた。"
+    narrate "手に取って、値段を見て、そっと棚に戻した。買わなくても、もう、十分に、思い出せる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3686,6 +3694,7 @@ epilogue() {
     beat_old_cafe_gone
     beat_sugar_again
     beat_taxi_tune
+    beat_travel_magazine
     beat_postcard
     beat_postcard_picture
     beat_one_match

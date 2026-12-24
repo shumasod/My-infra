@@ -65,6 +65,17 @@ declare C_MIKAMI='\033[38;5;108m'  # 三上（落ち着いた緑）
 
 # ===== ヘルパー関数 =====
 
+# 画面クリアを行わない（--no-clear）
+declare g_no_clear=false
+
+# --no-clear のときは画面をクリアしない（組み込みの clear を関数で包む）
+clear() {
+    if [[ "$g_no_clear" == true ]]; then
+        return 0
+    fi
+    command clear "$@"
+}
+
 # 台本（--transcript）の出力先ファイル記述子。空のときは何も書かない
 declare g_transcript_fd=""
 
@@ -3408,6 +3419,7 @@ show_usage() {
   --seed <数値>        雨やキラキラの乱数を固定して、毎回同じ表示にする (0-32767)
   --reduced-motion     点滅・雨・ハートなどの動く演出を静止表示にする
   --plain              --no-color --no-art --reduced-motion をまとめて指定
+  --no-clear           画面をクリアしない（ログを残したいときやパイプ出力向け）
   --no-color           色指定を出力しない（環境変数 NO_COLOR でも有効）
 
 補足:
@@ -3423,6 +3435,7 @@ show_usage() {
   $PROG_NAME --fast               # 待ち時間なしでフル再生
   $PROG_NAME --speed 2 --no-art   # 倍速・アートなしで再生
   $PROG_NAME --plain --fast       # 色・アート・点滅なしで素朴に再生
+  $PROG_NAME --no-clear --scene 1 # 画面をクリアせずに再生
   $PROG_NAME --seed 7 --scene 3   # 乱数を固定して第3話を再生
   $PROG_NAME --extras             # 番外編（三上・さとみ）まで通して再生
   $PROG_NAME --scene 7            # 番外編「三上の視点」だけ再生
@@ -3527,6 +3540,10 @@ parse_arguments() {
                 ;;
             --no-color)
                 g_no_color=true
+                shift
+                ;;
+            --no-clear)
+                g_no_clear=true
                 shift
                 ;;
             --from)

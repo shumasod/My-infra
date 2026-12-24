@@ -3415,6 +3415,15 @@ beat_bread_halves() {
     pause 0.5
 }
 
+# レシートの裏の地図（第1話）
+beat_receipt_map() {
+    narrate "店を出る前に、リカは、レシートの裏に、ボールペンで地図を描いた。駅、交差点、郵便局。三本の線と、小さな丸がひとつ。"
+    rika_says "ここ。迷ったら、この丸を探して。"
+    narrate "カンチは、折りたたんだレシートを、財布のいちばん奥にしまった。"
+    narrate "使うかどうかは、わからない。ただ、捨てる気には、なれなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3510,6 +3519,7 @@ scene_1() {
     narrate "リカはまっすぐにカンチを見つめ、笑った。"
     narrate "その笑顔が、眩しすぎた。"
     beat_door_bell
+    beat_receipt_map
     beat_shoelace
     beat_streetlights_on
     beat_balloon_sky

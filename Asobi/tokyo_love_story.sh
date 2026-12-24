@@ -2990,6 +2990,14 @@ beat_rice_cooker_timer() {
     pause 0.5
 }
 
+# 持ち替える持ち手（第4話）
+beat_handle_switch() {
+    narrate "カンチは、トランクの持ち手を、右手から左手へ、持ち替えた。"
+    narrate "しばらくして、また、右手へ。何度も、何度も。"
+    narrate "重いわけではなかった。ただ、どちらの手で持っても、しっくりこなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3359,6 +3367,7 @@ scene_4() {
     narrate "電車の到着を告げるアナウンスが流れた。"
     pause 0.5
     beat_yellow_line
+    beat_handle_switch
     beat_porter_cart
     beat_matchbox_in_trunk
     beat_trunk_nametag

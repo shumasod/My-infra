@@ -2895,6 +2895,15 @@ beat_siren_far() {
     pause 0.5
 }
 
+# 発信音だけの受話器（第3話）
+beat_dial_tone() {
+    narrate "カンチは、受話器を持ち上げて、そのまま、耳に当てた。"
+    narrate "ツー、という発信音だけが、一定の高さで、続いている。"
+    narrate "ダイヤルを回せば、誰かに繋がる。回さなければ、何も起こらない。"
+    narrate "発信音が、やがて、ぷつりと切れて、不通の信号に変わるまで、カンチは動かなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3184,6 +3193,7 @@ scene_3() {
     narrate "それはリカが、泣くのを堪えている音だった。"
     beat_second_hand
     beat_neighbor_tv
+    beat_dial_tone
     beat_kanchi_dials_back
     beat_answering_machine
     beat_laundry_rain

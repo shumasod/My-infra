@@ -3511,6 +3511,16 @@ beat_crowded_train_corner() {
     pause 0.5
 }
 
+# 同じ背表紙（第2話）
+beat_used_book_same() {
+    narrate "古本屋の棚で、二人は、同じ背表紙に、同時に手を伸ばした。くたびれた、文庫本だった。"
+    narrate "どちらも、ゆずろうとして、結局、レジの前で、ふたりで笑った。"
+    rika_says "じゃあ、半分ずつ。私が前半、カンチが後半ね。"
+    kanchi_says "それ、途中で話が飛びますよ。"
+    narrate "リカは、にやりとして、レジに本を差し出した。代金は、割り勘だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3712,6 +3722,7 @@ scene_2() {
     pause 0.8
     beat_crowd_hands
     beat_listening_booth
+    beat_used_book_same
     beat_melting_ice
     beat_taxi_lights
     beat_taxi_window_faces

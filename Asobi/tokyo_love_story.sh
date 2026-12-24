@@ -3602,6 +3602,14 @@ beat_satomi_winds_clock() {
     pause 0.5
 }
 
+# 閉まらないファスナー（第4話）
+beat_zipper_shirt() {
+    narrate "出発の朝、カンチのトランクは、どうしても、ファスナーが閉まらなかった。シャツの袖が、噛んでいた。"
+    narrate "彼は、一度、全部を出して、シャツを畳み直した。折り目を、ていねいに揃えて、詰め直す。"
+    narrate "今度は、すっと閉まった。それが、かえって、少し、さみしかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3961,6 +3969,7 @@ scene_4() {
 
     beat_rika_lipstick
     beat_empty_room
+    beat_zipper_shirt
     beat_walk_to_station
     beat_station_smell
     beat_ticket_window

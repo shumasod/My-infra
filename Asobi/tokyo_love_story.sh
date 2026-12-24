@@ -3396,6 +3396,15 @@ r_close_notebook() {
     pause 1.0
 }
 
+# エスカレーターの立ち位置（第1話）
+beat_escalator_side() {
+    narrate "駅のエスカレーターで、リカは、立つ側を間違えた。後ろの人が、小さく息をついて、脇を抜けていった。"
+    narrate "リカは「すみません」と、誰にともなく頭を下げた。顔が、少し熱かった。"
+    narrate "ふと隣を見ると、見知らぬ青年が、同じ側に立っていた。彼も、立つ側を間違えたらしい。"
+    inner_voice "あ、私だけじゃなかった。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3446,6 +3455,7 @@ scene_1() {
     beat_rain_washed_street
     beat_city_sounds
     beat_city_pace
+    beat_escalator_side
     beat_card_case
     beat_commuter_pass
 

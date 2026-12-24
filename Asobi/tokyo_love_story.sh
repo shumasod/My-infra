@@ -2798,6 +2798,16 @@ beat_first_train_sound() {
     pause 0.5
 }
 
+# 白い流木（第2話）
+beat_driftwood() {
+    narrate "波打ち際に、白く乾いた流木が、一本、打ち上げられていた。"
+    narrate "リカは拾い上げて、朝の光にかざした。小さな枝が、鉤のように曲がっている。"
+    rika_says "ほら、見て。ハートに、見えなくもない。"
+    kanchi_says "……見えなくも、ないです。"
+    narrate "リカは笑って、流木を砂の上に、そっと元通りに置いた。持って帰らないと、決めたように。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3006,6 +3016,7 @@ scene_2() {
     pause 0.8
     beat_shonan_footprints
     beat_small_shell
+    beat_driftwood
     narrate "カンチに届けたい気持ちで、胸がいっぱいだった。"
     pause 0.5
     rika_kanchi 1 "loud"

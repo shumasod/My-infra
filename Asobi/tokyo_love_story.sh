@@ -3059,6 +3059,14 @@ beat_strap_sway() {
     pause 0.5
 }
 
+# 足の裏の点字ブロック（最終話）
+beat_tactile_blocks() {
+    narrate "ホームの端の黄色い点字ブロックを、リカは、足の裏で踏みしめた。"
+    narrate "ぼこぼこと、足の裏に伝わる凹凸が、これは夢じゃない、と教えてくれる。"
+    narrate "ここを踏んだとき、人は、立ち止まる。リカは、立ち止まらなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3498,6 +3506,7 @@ scene_5() {
     beat_commuters_part
     beat_child_watches
     beat_white_breath
+    beat_tactile_blocks
 
     narrate "別れの日。リカは走った。走り続けた。"
     narrate "カンチの名前を、喉が枯れるまで叫んだ。"

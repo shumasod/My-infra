@@ -2751,6 +2751,17 @@ beat_hachiko_waiting() {
     pause 0.5
 }
 
+# ひとつのヘッドホン（第2話）
+beat_listening_booth() {
+    narrate "駅へ向かう途中、レコード店の試聴コーナーで、二人は一つのヘッドホンを、片耳ずつ分けた。"
+    narrate "コードが短いので、頭と頭が、自然と近づく。"
+    narrate "流れてくるのは、聴いたことのない曲だった。リカは、リズムに合わせて、小さく足を揺らした。"
+    kanchi_says "……知らない曲です。"
+    rika_says "私も。でも、いい曲。"
+    narrate "曲が終わるまで、どちらも、ヘッドホンを外さなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2938,6 +2949,7 @@ scene_2() {
     rika_says "いいじゃん！ 夜の海！ カンチと！"
     pause 0.8
     beat_crowd_hands
+    beat_listening_booth
     beat_taxi_lights
     beat_taxi_window_faces
 

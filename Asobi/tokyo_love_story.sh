@@ -3190,6 +3190,15 @@ beat_phone_booth_pass() {
     pause 0.5
 }
 
+# ベンチの忘れ傘（エピローグ）
+beat_bench_umbrella() {
+    narrate "帰りの駅のベンチに、誰かの忘れ物の傘が、一本、立てかけてあった。"
+    narrate "骨が一本曲がっていて、持ち主は、きっと、新しいのを買ったのだろう。"
+    narrate "カンチは、傘を見つめて、それから、そっと、自分の傘を持ち直した。"
+    narrate "雨は、降っていない。それでも、傘は、手放さなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3729,6 +3738,7 @@ epilogue() {
     beat_divider
     beat_old_cafe_gone
     beat_phone_booth_pass
+    beat_bench_umbrella
     beat_sugar_again
     beat_taxi_tune
     beat_travel_magazine

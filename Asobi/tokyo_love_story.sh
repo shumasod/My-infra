@@ -3218,6 +3218,14 @@ beat_matching_steps() {
     pause 0.6
 }
 
+# 新しい葉（エピローグ）
+beat_new_leaf() {
+    narrate "窓辺の小さな観葉植物に、新しい葉が、一枚、広がっていた。"
+    narrate "昨日までは、くるりと巻いて、固く閉じていた葉だ。"
+    narrate "朝の光が、その薄い緑を、透かしている。季節が、ひとつ、静かに進んだ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3797,6 +3805,7 @@ epilogue() {
     beat_divider
     beat_city_lights_close
     beat_final_dawn_bike
+    beat_new_leaf
 
     if [[ "$g_quiet" != true ]]; then
         show_credits

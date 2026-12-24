@@ -3546,6 +3546,14 @@ beat_ceiling_stain() {
     pause 0.5
 }
 
+# 抜いた電話線（第3話）
+beat_unplugged_phone() {
+    narrate "カンチは、電話線を、壁のジャックから、そっと引き抜いた。鳴らない電話が、急に、ただの置物になった。"
+    narrate "部屋が、しんと静かになった。雨の音だけが、さっきより、大きく聞こえる。"
+    narrate "数分後、カンチは、無言のまま、線を差し込み直した。何も、変わらなかった。ただ、少しだけ、ほっとした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3854,6 +3862,7 @@ scene_3() {
     beat_dial_tone
     beat_kanchi_dials_back
     beat_answering_machine
+    beat_unplugged_phone
     beat_laundry_rain
     beat_rainy_window
     beat_empty_fridge

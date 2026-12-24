@@ -3251,6 +3251,14 @@ r_sugar_note() {
     pause 0.5
 }
 
+# 余白のうさぎ（番外編9）
+r_margin_rabbit() {
+    narrate "ページの余白には、耳の長いうさぎの落書きが、いくつも並んでいた。"
+    narrate "会議が長引いた日。電話を待っていた夜。ペン先が、勝手に動いた跡だった。"
+    narrate "どのうさぎも、少しだけ首を傾げて、遠くを見ている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3943,6 +3951,7 @@ scene_9() {
     r_cover
     r_first_page
     r_sugar_note
+    r_margin_rabbit
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

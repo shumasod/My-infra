@@ -2808,6 +2808,14 @@ beat_driftwood() {
     pause 0.5
 }
 
+# 郵便配達の自転車（第2話）
+beat_satomi_postman() {
+    narrate "遠い町の昼さがり。さとみは、郵便配達の自転車の音が、角を曲がってくるのを待っていた。"
+    narrate "ベルの音が、家の前を通りすぎるたびに、胸が、小さく鳴る。"
+    narrate "今日は、何も届かなかった。さとみは「そうよね」と、自分に向かって、うなずいた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3030,6 +3038,7 @@ scene_2() {
     beat_mikami_tea
     beat_divider
     beat_satomi_silent_phone
+    beat_satomi_postman
 }
 
 # ===== シーン3: 電話越しに =====

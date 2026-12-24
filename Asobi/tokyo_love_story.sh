@@ -3199,6 +3199,15 @@ beat_bench_umbrella() {
     pause 0.5
 }
 
+# 切手を選ぶ（エピローグ）
+beat_choosing_stamp() {
+    narrate "旅先の小さな郵便局の窓口で、リカは、切手の見本帳を、じっと眺めていた。"
+    narrate "花の絵、船の絵、記念切手。どれも少しずつ、違う気がして、決められない。"
+    narrate "結局リカが選んだのは、何の絵もない、いちばん普通の切手だった。"
+    inner_voice "普通でいい。普通の言葉を、普通に、届けたい。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3770,6 +3779,7 @@ epilogue() {
     beat_postcard_drawer
     beat_wind_chime
     beat_divider
+    beat_choosing_stamp
     beat_rika_posts_card
     beat_rika_sugar
     beat_packing_mug

@@ -3344,6 +3344,22 @@ run_menu() {
     done
 }
 
+# ===== 登場人物一覧（--cast） =====
+
+# 登場人物を、セリフと同じ色で紹介する
+show_cast() {
+    echo ""
+    echo -e "${C_TITLE}  ── 登場人物 ──${C_RESET}"
+    echo ""
+    echo -e "  ${C_RIKA}リカ${C_RESET}    赤名リカ。まっすぐで明るく、思ったことをそのまま口にする。「カンチ！」と呼ぶ人。"
+    echo -e "  ${C_KANCHI}カンチ${C_RESET}  永尾完治。故郷に大切な人を残して上京した、不器用で優しい青年。"
+    echo -e "  ${C_MIKAMI}三上${C_RESET}    同じ職場の同僚。口数は少ないが、二人のことをいつも静かに見ている。"
+    echo -e "  ${C_SATOMI}さとみ${C_RESET}  カンチの故郷の人。遠い町から、手紙で季節の便りを送り続ける。"
+    echo ""
+    echo -e "${C_DIM}  （色はセリフの表示色と同じです。--theme で変えられます）${C_RESET}"
+    echo ""
+}
+
 # ===== 使用方法 =====
 
 show_usage() {
@@ -3360,6 +3376,7 @@ show_usage() {
   --from <番号>        指定したシーンから再生 (1-${#SCENES[@]})
   --to <番号>          指定したシーンまで再生 (1-${#SCENES[@]})
   --list               シーン一覧を表示
+  --cast               登場人物の一覧を、セリフと同じ色で表示
   --synopsis           シーンごとの一行あらすじを表示
   --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
   --menu               番号キーでシーンを選んで再生（端末のみ。q で終了。選べるのは 1-9 番まで）
@@ -3393,6 +3410,7 @@ show_usage() {
   $PROG_NAME --extras             # 番外編（三上・さとみ）まで通して再生
   $PROG_NAME --scene 7            # 番外編「三上の視点」だけ再生
   $PROG_NAME --check              # 全シーンの自己診断
+  $PROG_NAME --cast               # 登場人物の紹介
   $PROG_NAME --menu               # メニューからシーンを選んで再生
   $PROG_NAME --step --scene 1     # 場面ごとにキーを押して進める
   $PROG_NAME --theme sepia --scene 6   # セピア調の配色でエピローグを再生
@@ -3538,6 +3556,10 @@ parse_arguments() {
                 g_mode="list"
                 shift
                 ;;
+            --cast)
+                g_mode="cast"
+                shift
+                ;;
             --check)
                 g_mode="check"
                 shift
@@ -3642,7 +3664,7 @@ main() {
 
     if [[ -n "$g_transcript_file" ]]; then
         case "$mode" in
-            list|synopsis|check)
+            list|synopsis|check|cast)
                 ;;
             *)
                 open_transcript
@@ -3652,7 +3674,7 @@ main() {
 
     if [[ "$g_step" == true ]]; then
         case "$mode" in
-            list|synopsis|check)
+            list|synopsis|check|cast)
                 ;;
             *)
                 enable_step
@@ -3666,6 +3688,9 @@ main() {
             ;;
         list)
             list_scenes
+            ;;
+        cast)
+            show_cast
             ;;
         synopsis)
             synopsis_scenes

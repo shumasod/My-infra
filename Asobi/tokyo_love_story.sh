@@ -3932,6 +3932,14 @@ d_train_scrawl() {
     pause 0.6
 }
 
+# 故郷の朝（番外編10）
+d_hometown_morning() {
+    narrate "故郷に帰った朝のページは、不思議なほど、落ち着いた字だった。「晴れ。土の匂い。戸のきしむ音」。"
+    narrate "見慣れた景色の描写が、短く、淡々と続く。感情を表す言葉は、ひとつも、出てこない。"
+    narrate "ただ、最後の行だけ。「ただいま、と、言えた」。その一行だけ、鉛筆の跡が、濃かった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4713,6 +4721,7 @@ scene_10() {
     d_timetable_page
     d_station_ink_blot
     d_train_scrawl
+    d_hometown_morning
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

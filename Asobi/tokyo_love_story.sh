@@ -2958,6 +2958,14 @@ beat_old_couple_candy() {
     pause 0.5
 }
 
+# 結び直した髪（第4話）
+beat_hair_retie() {
+    narrate "リカは、ほどけかけた髪を、結び直した。ゴムを口にくわえて、両手で、きゅっと。"
+    narrate "手が少し震えていたのを、髪を直しているせいにしたかった。"
+    narrate "結び目が、いつもより、きつくなった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3303,6 +3311,7 @@ scene_4() {
     narrate "夕暮れの東京駅。空が燃えるように赤かった。"
     sunset_bar
     beat_muffler
+    beat_hair_retie
     narrate "リカはカンチの背中を、遠くから見つけた。"
     beat_receipt_pocket
     beat_watch_hidden

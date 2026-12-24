@@ -3068,9 +3068,25 @@ epilogue() {
     beat_city_lights_close
     beat_final_dawn_bike
 
+    show_credits
+}
+
+# ===== エンドクレジット（エピローグの締め・--credits で単独再生） =====
+
+show_credits() {
+    local line
     echo -e "  ${C_GOLD}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C_RESET}"
     echo -e "  ${C_GOLD}  東 京 ラ ブ ス ト ー リ ー  〜 完 〜${C_RESET}"
     echo -e "  ${C_GOLD}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C_RESET}"
+    echo ""
+    for line in \
+        "リカ　　　赤名リカ" \
+        "カンチ　　永尾完治" \
+        "三上　　　同じ職場の人" \
+        "さとみ　　遠い町の人"; do
+        echo -e "  ${C_NARR}${line}${C_RESET}"
+        sleep 0.3
+    done
     echo ""
     echo -e "  ${C_NARR}原作：柴門ふみ  （シェル版 v${VERSION}：My-infra Entertainment）${C_RESET}"
     echo ""
@@ -3377,6 +3393,7 @@ show_usage() {
   --to <番号>          指定したシーンまで再生 (1-${#SCENES[@]})
   --list               シーン一覧を表示
   --cast               登場人物の一覧を、セリフと同じ色で表示
+  --credits            エンドクレジットだけを再生
   --synopsis           シーンごとの一行あらすじを表示
   --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
   --menu               番号キーでシーンを選んで再生（端末のみ。q で終了。選べるのは 1-9 番まで）
@@ -3411,6 +3428,7 @@ show_usage() {
   $PROG_NAME --scene 7            # 番外編「三上の視点」だけ再生
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --cast               # 登場人物の紹介
+  $PROG_NAME --credits            # エンドクレジットだけを再生
   $PROG_NAME --menu               # メニューからシーンを選んで再生
   $PROG_NAME --step --scene 1     # 場面ごとにキーを押して進める
   $PROG_NAME --theme sepia --scene 6   # セピア調の配色でエピローグを再生
@@ -3560,6 +3578,10 @@ parse_arguments() {
                 g_mode="cast"
                 shift
                 ;;
+            --credits)
+                g_mode="credits"
+                shift
+                ;;
             --check)
                 g_mode="check"
                 shift
@@ -3664,7 +3686,7 @@ main() {
 
     if [[ -n "$g_transcript_file" ]]; then
         case "$mode" in
-            list|synopsis|check|cast)
+            list|synopsis|check|cast|credits)
                 ;;
             *)
                 open_transcript
@@ -3674,7 +3696,7 @@ main() {
 
     if [[ "$g_step" == true ]]; then
         case "$mode" in
-            list|synopsis|check|cast)
+            list|synopsis|check|cast|credits)
                 ;;
             *)
                 enable_step
@@ -3691,6 +3713,9 @@ main() {
             ;;
         cast)
             show_cast
+            ;;
+        credits)
+            show_credits
             ;;
         synopsis)
             synopsis_scenes

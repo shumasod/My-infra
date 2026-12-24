@@ -2887,6 +2887,14 @@ beat_stray_cat() {
     pause 0.5
 }
 
+# 遠ざかるサイレン（第3話）
+beat_siren_far() {
+    narrate "遠くで、救急車のサイレンが、雨の中を、ゆっくりと遠ざかっていった。"
+    narrate "音が小さくなるにつれて、部屋の静けさが、ひと回り、大きくなる。"
+    narrate "サイレンが消えたあとも、しばらく、耳の奥で、音が鳴っているような気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3186,6 +3194,7 @@ scene_3() {
     beat_hairclip
     beat_under_tracks
     beat_window_fog
+    beat_siren_far
     beat_newspaper_bike
     beat_last_drop
     beat_puddle_sky

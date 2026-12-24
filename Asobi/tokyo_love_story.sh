@@ -3763,6 +3763,14 @@ beat_napkin_rabbit_again() {
     pause 0.5
 }
 
+# 宴のあとの帰り道（エピローグ）
+beat_walk_after_party() {
+    narrate "宴が終わって、二人は、同じ方向へ、歩きはじめた。並んで歩くでもなく、離れて歩くでもない、中途半端な距離で。"
+    narrate "街路樹の影が、街灯の下で、ゆっくり、長くなったり、短くなったりした。"
+    narrate "駅の手前の交差点で、信号が、赤に変わった。ふたりは、同時に足を止めた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4349,6 +4357,7 @@ epilogue() {
     beat_sugar_again
     beat_napkin_rabbit_again
     beat_taxi_tune
+    beat_walk_after_party
     beat_travel_magazine
     beat_postcard
     beat_postcard_picture

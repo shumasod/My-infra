@@ -2650,6 +2650,14 @@ beat_dialect_slip() {
     pause 0.5
 }
 
+# 遠くの花火（第1話）
+beat_distant_fireworks() {
+    narrate "二人が背を向けて歩きだしたあと、遠くのほうで、どん、と低い音がした。"
+    narrate "ビルの隙間から、花火の端だけが、ちらりと見えた。"
+    narrate "カンチも、リカも、別々の場所で、同じ夜空を見上げていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2745,6 +2753,7 @@ scene_1() {
     beat_streetlights_on
     beat_balloon_sky
     beat_parting_wave
+    beat_distant_fireworks
     beat_blinking_signal
     beat_map_upside_down
     beat_rika_hum_setup

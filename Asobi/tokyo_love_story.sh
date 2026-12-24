@@ -3118,6 +3118,15 @@ beat_satomi_collar() {
     pause 0.6
 }
 
+# 変わった車内アナウンス（エピローグ）
+beat_new_announcement() {
+    narrate "いつもの電車に乗ると、車内アナウンスの声が、変わっていた。"
+    narrate "昔の、少し鼻にかかった男の人の声は、もう、どこにもない。"
+    narrate "吊り革の広告も、中吊りの文字も、知らない言葉ばかり。"
+    narrate "変わらないのは、窓の外を、流れていく街の灯りだけだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3643,6 +3652,7 @@ epilogue() {
     beat_satomi_note
     beat_satomi_collar
     beat_ginkgo_morning
+    beat_new_announcement
     beat_laugh_on_street
     beat_hall_tie
     beat_divider

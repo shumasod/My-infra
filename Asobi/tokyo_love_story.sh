@@ -3706,6 +3706,14 @@ beat_station_clock_last() {
     pause 0.5
 }
 
+# ベンチの膝（最終話）
+beat_bench_trembling() {
+    narrate "リカは、ホームのベンチに、腰を下ろした。膝が、まだ、小さく震えていた。"
+    narrate "両手で、膝をおさえる。震えは、少しずつ、おさまった。呼吸も、静かになっていく。"
+    narrate "隣に座る人は、いない。けれど、不思議と、独りという感じは、しなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4241,6 +4249,7 @@ scene_5() {
     beat_voice_cracks
     beat_station_clock_last
     beat_tears_and_smile
+    beat_bench_trembling
     beat_divider
     beat_satomi_laundry
     beat_divider

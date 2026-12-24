@@ -3722,6 +3722,14 @@ beat_invitation_card() {
     pause 0.5
 }
 
+# 廊下の鏡（エピローグ）
+beat_hall_corridor_mirror() {
+    narrate "会場へ続く廊下に、細長い鏡があった。カンチは、前を通りかかって、足を止めた。"
+    narrate "ネクタイを直して、髪を撫でつける。映った顔は、あの夏より、少しだけ、疲れていて、少しだけ、穏やかだった。"
+    narrate "鏡の中の自分に、ひとつ、小さくうなずいて、彼は、会場の扉へ向かった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4289,6 +4297,7 @@ epilogue() {
     beat_new_announcement
     beat_laugh_on_street
     beat_hall_tie
+    beat_hall_corridor_mirror
     beat_hall_door_breath
     beat_divider
     beat_cloak_tag

@@ -2826,6 +2826,14 @@ beat_unsaid_thanks() {
     pause 0.6
 }
 
+# 指に巻いた電話のコード（第3話）
+beat_phone_cord() {
+    narrate "リカは、受話器のコードを、無意識に、人差し指に巻きつけていた。"
+    narrate "ぐるぐると、きつく。指先が白くなっても、ほどけなかった。"
+    narrate "会話が途切れるたびに、コードは、ほんの少しだけ、きしんだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3063,6 +3071,7 @@ scene_3() {
     art_phone
     beat_number_note
     beat_rika_hangs_up
+    beat_phone_cord
     beat_kanchi_kettle
     beat_kanchi_by_phone
 

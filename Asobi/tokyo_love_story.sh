@@ -2668,6 +2668,15 @@ beat_daijoubu() {
     pause 0.5
 }
 
+# 白線だけを踏む（第1話）
+beat_crosswalk_lines() {
+    narrate "横断歩道の白い線だけを選んで、カンチは歩いた。"
+    narrate "子どもの頃、故郷の道でも、よくこうして遊んだ。"
+    narrate "車は一台も来ない。それなのに、黒いところを踏まないように、最後まで慎重に渡りきった。"
+    inner_voice "こんなこと、東京でも、やってるんだな。" "$C_KANCHI"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2782,6 +2791,7 @@ scene_1() {
     beat_guidebook_tabs
     beat_divider
     beat_vending_walk
+    beat_crosswalk_lines
     beat_kanchi_room
     beat_mikami_phone
     beat_divider

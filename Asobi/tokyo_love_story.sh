@@ -4029,6 +4029,14 @@ c_first_drops() {
     pause 0.5
 }
 
+# 交差点の赤信号（番外編11）
+c_crossing_wait() {
+    narrate "渋谷の交差点で、信号が、赤に変わった。何百という足が、一斉に、止まる。"
+    narrate "巨大なスクリーンが、音のない映像を、流しつづけていた。ほとんどの人が、一度は、見上げた。"
+    narrate "青に変わる、その直前の、ほんの数秒。街は、息を、止めているように見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4829,6 +4837,7 @@ scene_11() {
     c_office_noon
     c_cafe_window_afternoon
     c_first_drops
+    c_crossing_wait
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

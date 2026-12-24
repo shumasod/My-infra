@@ -2914,6 +2914,15 @@ beat_mirror_smile() {
     pause 0.5
 }
 
+# 天気欄の「晴れ」（第3話）
+beat_forecast_clear() {
+    narrate "新聞の天気欄に、小さく「晴れ」の文字があった。"
+    narrate "リカは、その二文字を、人差し指でそっとなぞった。"
+    narrate "昨日の雨が嘘みたいに、今日の空は、きっと、青いのだろう。"
+    inner_voice "傘は、いらないかな。……持っていこうかな。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3216,6 +3225,7 @@ scene_3() {
     beat_window_fog
     beat_siren_far
     beat_newspaper_bike
+    beat_forecast_clear
     beat_last_drop
     beat_puddle_sky
     beat_mirror_smile

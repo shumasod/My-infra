@@ -3989,6 +3989,14 @@ c_shutters_rise() {
     pause 0.5
 }
 
+# 朝の人の波（番外編11）
+c_commuter_tide() {
+    narrate "七時を過ぎると、駅の階段は、人の波で、満ちていった。同じ色の鞄、同じ速さの歩幅。"
+    narrate "それでも、よく見れば、誰ひとり、同じ顔をしていない。眠そうな人。急ぐ人。何かを、思い出している人。"
+    narrate "波は、改札で、いくつにも、分かれていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4784,6 +4792,7 @@ scene_11() {
 
     c_dawn_shinjuku
     c_shutters_rise
+    c_commuter_tide
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -3503,6 +3503,14 @@ beat_stairwell_echo() {
     pause 0.5
 }
 
+# 満員電車の隅（第2話）
+beat_crowded_train_corner() {
+    narrate "朝の満員電車で、二人は、ドアのそばの隅に、押し込まれていた。"
+    narrate "カンチは、片腕を壁について、リカの前に、ほんの少しだけ、空間をつくった。"
+    narrate "車内広告を、二人とも、必要以上に熱心に読んでいた。駅に着くまで、一度も、目は合わなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3674,6 +3682,7 @@ scene_2() {
     beat_envelope_glimpse
 
     beat_phone_card
+    beat_crowded_train_corner
     beat_hachiko_waiting
     narrate "渋谷のスクランブル交差点。人の波の中でリカはカンチを見つけた。"
     art_shibuya

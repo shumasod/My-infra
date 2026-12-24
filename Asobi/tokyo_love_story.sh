@@ -4053,6 +4053,14 @@ c_phone_booth_row() {
     pause 0.5
 }
 
+# 夜の大時計（番外編11）
+c_station_clock_night() {
+    narrate "夜の駅の大時計は、昼間より、少し、大きく見えた。白い文字盤が、蛍光灯に、ぼんやり浮かんでいる。"
+    narrate "針は、乱れずに、動いていく。急ぐ人にも、立ち止まる人にも、同じ速さで。"
+    narrate "時計の下を、通り過ぎる人の足音が、少しずつ、まばらになっていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4856,6 +4864,7 @@ scene_11() {
     c_crossing_wait
     c_neon_hour
     c_phone_booth_row
+    c_station_clock_night
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

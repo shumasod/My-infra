@@ -3956,6 +3956,14 @@ d_torn_pages() {
     pause 0.6
 }
 
+# 新しい年の一行（番外編10）
+d_new_year_line() {
+    narrate "新しい年の、最初のページ。見出しの下に、一行だけ、書いてあった。「今年は、迷わない」。"
+    narrate "どこかで見たことのある言葉だった。誰かの手の甲に、青いペンで、書かれていた言葉と、同じだった。"
+    narrate "カンチは、その一行を、少し笑って、鉛筆で、小さく丸く囲んだ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4740,6 +4748,7 @@ scene_10() {
     d_hometown_morning
     d_walk_with_satomi
     d_torn_pages
+    d_new_year_line
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

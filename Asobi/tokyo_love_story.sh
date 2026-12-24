@@ -3032,6 +3032,15 @@ beat_attendant_thanks() {
     pause 0.5
 }
 
+# 脱いだ靴（最終話）
+beat_shoes_off() {
+    narrate "走るリカの靴の踵が、がくん、と傾いた。"
+    narrate "リカは立ち止まりもせず、片方ずつ、靴を脱いで、手に持った。"
+    narrate "ストッキングの足裏に、冷たいコンクリートの感触が、直接伝わってくる。"
+    narrate "痛かった。でも、不思議と、足は、さっきより軽くなった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3467,6 +3476,7 @@ scene_5() {
 
     beat_first_step
     beat_heels_echo
+    beat_shoes_off
     beat_commuters_part
     beat_white_breath
 

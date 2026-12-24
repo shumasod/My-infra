@@ -3658,6 +3658,14 @@ beat_window_breath() {
     pause 0.5
 }
 
+# 流れに逆らう歩み（第4話）
+beat_gate_flow_against() {
+    narrate "電車が出たあと、人の流れは、改札へ向かって、一斉に動きはじめた。"
+    narrate "リカは、その流れとは、逆の方向に、ゆっくり歩いた。ホームの端、さっきまで二人が立っていた、白線のほうへ。"
+    narrate "人の肩に、何度か、ぶつかった。そのたびに、小さく、頭を下げた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4110,6 +4118,7 @@ scene_4() {
     beat_rika_alone_platform
     beat_sound_returns
     beat_attendant_thanks
+    beat_gate_flow_against
     beat_divider
     beat_satomi_timetable
     beat_rice_cooker_timer

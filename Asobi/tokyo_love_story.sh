@@ -3154,6 +3154,16 @@ beat_travel_magazine() {
     pause 0.5
 }
 
+# 並んで蒔く朝顔（エピローグ）
+beat_sow_seeds() {
+    narrate "週末、さとみとカンチは、ベランダの鉢に、朝顔の種を、並んで蒔いた。"
+    satomi_says "芽が出るまで、毎朝、水をやらなきゃね。"
+    kanchi_says "毎朝って、大変だな。"
+    satomi_says "そのくらいが、ちょうどいいの。"
+    narrate "土の上に、小さな穴が、ひとつ、ふたつ。二人の指先が、同じ形に、土で汚れていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3701,6 +3711,7 @@ epilogue() {
     beat_cassette_reveal
     beat_cassette_play
     beat_satomi_notices
+    beat_sow_seeds
     beat_balcony_windows
     beat_light_rain_umbrella
     art_tokyo

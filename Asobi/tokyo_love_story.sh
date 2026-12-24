@@ -2605,6 +2605,14 @@ s_new_letter() {
     pause 0.8
 }
 
+# 定期券の写真（第1話）
+beat_commuter_pass() {
+    narrate "定期入れの中の写真は、緊張してこわばった顔をしていた。"
+    narrate "カンチは改札を通るたび、その顔をちらりと見ては、少しだけ目をそらした。"
+    inner_voice "この顔で、この街の人間になれるんだろうか。" "$C_KANCHI"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2655,6 +2663,7 @@ scene_1() {
     beat_rain_washed_street
     beat_city_sounds
     beat_card_case
+    beat_commuter_pass
 
     kanchi_says "あの…すみません、この辺に喫茶店はありますか？"
     pause 0.5

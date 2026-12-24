@@ -3754,6 +3754,15 @@ beat_old_song_speaker() {
     pause 0.5
 }
 
+# ナプキンのうさぎ（エピローグ）
+beat_napkin_rabbit_again() {
+    narrate "リカは、テーブルの紙ナプキンに、ボールペンで、さらさらと、うさぎを描いた。耳が、長い。首が、少し傾いている。"
+    narrate "カンチは、その絵を見て、息をのんだ。あの喫茶店の、あの日と、同じうさぎだった。"
+    kanchi_says "……まだ、描いてるんですね。"
+    rika_says "うん。癖になっちゃった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4338,6 +4347,7 @@ epilogue() {
     beat_phone_booth_pass
     beat_bench_umbrella
     beat_sugar_again
+    beat_napkin_rabbit_again
     beat_taxi_tune
     beat_travel_magazine
     beat_postcard

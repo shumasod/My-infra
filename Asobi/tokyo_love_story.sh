@@ -2658,6 +2658,16 @@ beat_distant_fireworks() {
     pause 0.5
 }
 
+# リカの口癖（第1話）
+beat_daijoubu() {
+    narrate "「大丈夫」。それがリカの口癖だった。"
+    narrate "道に迷っても、財布を忘れても、リカはいつも、まず先に、そう言って笑う。"
+    kanchi_says "本当に、大丈夫なんですか。"
+    rika_says "大丈夫、大丈夫。……たぶん。"
+    narrate "最後の「たぶん」だけが、小さな声だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2743,6 +2753,7 @@ scene_1() {
     beat_matchbox_pocketed
     beat_light_on_table
     beat_water_glass
+    beat_daijoubu
     beat_name_notebook
     beat_napkin_rabbit
     beat_window_reflection

@@ -4162,28 +4162,41 @@ run_check() {
     ! grep -qE 'unbound variable|command not found|syntax error|: line [0-9]+:' "$out"
 }
 
+# 診断の結果を 1 件ずつ表示する（--quiet のときは表示せず、要約だけにする）
+check_report() {
+    if [[ "$g_quiet" != true ]]; then
+        printf '  %s  %s  %s\n' "$1" "$2" "$3"
+    fi
+}
+
+# 終了コード: すべて OK なら 0、NG が 1 件でもあれば 1
 check_all() {
-    local idx n ng=0 total=0
+    local idx n ng=0 total=0 ng_list=""
     g_check_tmp=$(mktemp)
     for idx in "${!SCENES[@]}"; do
         n=$((idx + 1))
         total=$((total + 1))
         if run_check "$g_check_tmp" --scene "$n"; then
-            printf '  OK  %d  %s\n' "$n" "${SCENE_TITLES[$idx]}"
+            check_report OK "$n" "${SCENE_TITLES[$idx]}"
         else
-            printf '  NG  %d  %s\n' "$n" "${SCENE_TITLES[$idx]}"
+            check_report NG "$n" "${SCENE_TITLES[$idx]}"
             ng=$((ng + 1))
+            ng_list+="${ng_list:+,}${n}"
         fi
     done
     total=$((total + 1))
     if run_check "$g_check_tmp" --loop; then
-        printf '  OK  -  カンチ連呼モード (--loop)\n'
+        check_report OK - "カンチ連呼モード (--loop)"
     else
-        printf '  NG  -  カンチ連呼モード (--loop)\n'
+        check_report NG - "カンチ連呼モード (--loop)"
         ng=$((ng + 1))
+        ng_list+="${ng_list:+,}loop"
     fi
     echo "診断結果: ${total} 件中 ${ng} 件が NG"
     if (( ng > 0 )); then
+        if [[ "$g_quiet" == true ]]; then
+            echo "NG: ${ng_list}"
+        fi
         exit 1
     fi
 }
@@ -4354,10 +4367,10 @@ show_usage() {
   --list               シーン一覧を表示
   --cast               登場人物の一覧を、セリフと同じ色で表示
   --credits            エンドクレジットだけを再生
-  --quiet              セリフと章見出しだけを表示（ナレーション・アート・演出を省く）
+  -q, --quiet          セリフと章見出しだけを表示（ナレーション・アート・演出を省く）。--check と併用すると結果の要約だけを表示
   --random-beat        場面（小さな出来事）をひとつ選んで再生（--seed で固定できる）
   --synopsis           シーンごとの一行あらすじを表示
-  --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
+  --check              全シーンと連呼モードを高速再生して OK/NG を表示（終了コード: すべて OK なら 0、NG があれば 1）
   --stats              シーン数・場面数・行数など、スクリプト自身から数えた統計を表示
   --verify-art         すべての art_* 関数の表示幅が 60 桁以内か検査（超えたものがあれば終了コード 1）
   --man                マニュアルページ風の説明を表示（man 形式の短い解説）
@@ -4419,7 +4432,7 @@ EOF
 
 # 補完の候補にするオプション一覧（新しいオプションを足したらここにも足す）
 declare -a COMPLETION_OPTIONS=(
-    -h --help -v --version --loop --scene --from --to --list --cast --credits
+    -h --help -v --version -q --loop --scene --from --to --list --cast --credits
     --quiet --random-beat --synopsis --check --verify-art --stats --man --completion --menu --step --theme
     --transcript --force --extras --fast --speed --no-art --seed --reduced-motion
     --plain --no-clear --no-color
@@ -4782,7 +4795,7 @@ parse_arguments() {
                 g_mode="random_beat"
                 shift
                 ;;
-            --quiet)
+            -q|--quiet)
                 g_quiet=true
                 shift
                 ;;

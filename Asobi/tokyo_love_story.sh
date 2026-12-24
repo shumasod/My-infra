@@ -2932,6 +2932,15 @@ beat_prepared_towel() {
     pause 0.6
 }
 
+# 駅の伝言板（第4話）
+beat_message_board() {
+    narrate "改札の脇の伝言板に、白いチョークの文字が、いくつも残っていた。"
+    narrate "「先に行きます」「ごめん、遅れる」「元気でね」。見知らぬ人たちの、短い言葉。"
+    narrate "リカは、消されずに残っている一行に、目をとめた。「また、あした」。"
+    narrate "いい言葉だな、と思った。あしたがあるって、信じている言葉だ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3271,6 +3280,7 @@ scene_4() {
     beat_station_smell
     beat_ticket_window
     beat_gate_punch
+    beat_message_board
     beat_kiosk_lady
 
     narrate "夕暮れの東京駅。空が燃えるように赤かった。"

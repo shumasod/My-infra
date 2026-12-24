@@ -3164,6 +3164,14 @@ beat_sow_seeds() {
     pause 0.6
 }
 
+# 祭りの提灯（エピローグ）
+beat_festival_lanterns() {
+    narrate "商店街の軒先に、祭りの提灯が、ずらりと吊るされていた。"
+    narrate "夕闇の中で、赤い光が、ひとつずつ、ゆらゆらと灯っていく。"
+    narrate "どこかで、子どもたちの笑い声。リカの記憶の中の、夏の夜と、同じ匂いがした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3713,6 +3721,7 @@ epilogue() {
     beat_satomi_notices
     beat_sow_seeds
     beat_balcony_windows
+    beat_festival_lanterns
     beat_light_rain_umbrella
     art_tokyo
     pause 0.5

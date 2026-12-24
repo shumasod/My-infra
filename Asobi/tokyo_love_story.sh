@@ -4077,6 +4077,14 @@ c_street_stall() {
     pause 0.5
 }
 
+# 夜明け前の海（番外編11）
+c_sea_before_dawn() {
+    narrate "海は、夜明けの少し前が、いちばん静かだった。波の音が、遠くで、ゆっくり、息をしている。"
+    narrate "水平線の上に、薄い、桃色の線が、一本だけ、にじんできた。"
+    narrate "砂浜には、昨夜の、誰かの足跡が、波に洗われて、かすかに、残っていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4883,6 +4891,7 @@ scene_11() {
     c_station_clock_night
     c_last_train_leaves
     c_street_stall
+    c_sea_before_dawn
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

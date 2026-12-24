@@ -2923,6 +2923,15 @@ beat_forecast_clear() {
     pause 0.5
 }
 
+# 使われなかったタオル（第3話）
+beat_prepared_towel() {
+    narrate "電話のあと、カンチはふと、押し入れから、乾いたタオルを一枚、出した。"
+    narrate "もしも、リカが本当に、今から来たら。そんな「もしも」のために。"
+    narrate "来るはずがないのに。それでもタオルを、玄関のそばに、そっと置いた。"
+    narrate "そのタオルは、朝まで、使われなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3237,6 +3246,7 @@ scene_3() {
     beat_spare_button
     beat_blank_letter_paper
     beat_night_radio
+    beat_prepared_towel
     beat_divider
     beat_satomi_after_call
     beat_mikami_asks

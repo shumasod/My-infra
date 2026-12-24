@@ -2782,6 +2782,14 @@ beat_taxi_shoulder() {
     pause 0.6
 }
 
+# 閉じた海の家（第2話）
+beat_closed_beach_hut() {
+    narrate "砂浜の端に、海の家が、板戸を閉めて、静まり返っていた。"
+    narrate "貼り紙の文字は、潮風でかすれている。「今年も、ありがとうございました」。"
+    narrate "夏が終わったことを、街より先に、海辺のほうが知っていたのだと、リカは思った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2977,6 +2985,7 @@ scene_2() {
 
     narrate "二人は深夜、湘南の海辺へ向かった。"
     art_seaside
+    beat_closed_beach_hut
     pause 0.3
 
     beat_two_cans

@@ -3334,6 +3334,15 @@ r_mikami_words() {
     pause 0.6
 }
 
+# 新しいペン（番外編9）
+r_new_pen() {
+    narrate "ページの途中から、インクの色が、青から黒に変わっていた。"
+    narrate "リカが、新しいペンに、替えた日だった。"
+    narrate "「気分を変えよう」と、その日のページの上に、小さく書いてある。"
+    narrate "変えられるものは、変えよう。変えられないものは、そのまま、持っていこう。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4036,6 +4045,7 @@ scene_9() {
     r_blotted_page
     r_pressed_leaf
     r_mikami_words
+    r_new_pen
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

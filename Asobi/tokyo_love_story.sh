@@ -3041,6 +3041,15 @@ beat_shoes_off() {
     pause 0.5
 }
 
+# 走る人を見る子ども（最終話）
+beat_child_watches() {
+    narrate "改札の脇で、母親の手を握った小さな男の子が、走るリカを、目で追っていた。"
+    narrate "「あのお姉ちゃん、どうしてあんなに急いでるの？」"
+    narrate "母親は、答えずに、男の子の手を、少しだけ強く握った。"
+    narrate "大人になると、答えられないことが、増える。リカの背中が、人波の向こうに、消えていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3478,6 +3487,7 @@ scene_5() {
     beat_heels_echo
     beat_shoes_off
     beat_commuters_part
+    beat_child_watches
     beat_white_breath
 
     narrate "別れの日。リカは走った。走り続けた。"

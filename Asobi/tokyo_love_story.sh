@@ -3183,6 +3183,47 @@ check_all() {
     fi
 }
 
+# ===== シーン選択メニュー（--menu） =====
+
+# 番号キーでシーンを選んで再生する（端末でのみ動作。q で終了）
+run_menu() {
+    if [[ ! -t 0 || ! -t 1 ]]; then
+        echo "エラー: --menu は端末（対話環境）でのみ使用できます" >&2
+        exit 1
+    fi
+    local idx n key selectable="${#SCENES[@]}"
+    if (( selectable > 9 )); then
+        selectable=9
+    fi
+    while true; do
+        echo ""
+        echo -e "${C_TITLE}  ▼ 観たいシーンの番号を押してください ▼${C_RESET}"
+        for ((idx = 0; idx < selectable; idx++)); do
+            printf '  %d  %s\n' "$((idx + 1))" "${SCENE_TITLES[$idx]}"
+        done
+        echo "  q  終了"
+        if ! read -rsn1 key; then
+            break
+        fi
+        case "$key" in
+            q|Q)
+                break
+                ;;
+            [1-9])
+                n=$((10#$key))
+                if (( n <= selectable )); then
+                    "${SCENES[$((n - 1))]}"
+                    echo ""
+                    echo -e "${C_DIM}  （何かキーを押すとメニューに戻ります）${C_RESET}"
+                    read -rsn1 key || break
+                fi
+                ;;
+            *)
+                ;;
+        esac
+    done
+}
+
 # ===== 使用方法 =====
 
 show_usage() {
@@ -3201,6 +3242,7 @@ show_usage() {
   --list               シーン一覧を表示
   --synopsis           シーンごとの一行あらすじを表示
   --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
+  --menu               番号キーでシーンを選んで再生（端末のみ。q で終了。選べるのは 1-9 番まで）
   --extras             番外編（シーン 7・8）も通し再生に含める（--scene 7 のように個別にも再生可）
   --fast               待機時間を省略して高速に再生
   --speed <倍率>       再生速度の倍率（2 で倍速、0.5 で半分。--fast 指定時は無効）
@@ -3227,6 +3269,7 @@ show_usage() {
   $PROG_NAME --extras             # 番外編（三上・さとみ）まで通して再生
   $PROG_NAME --scene 7            # 番外編「三上の視点」だけ再生
   $PROG_NAME --check              # 全シーンの自己診断
+  $PROG_NAME --menu               # メニューからシーンを選んで再生
   NO_COLOR=1 $PROG_NAME           # 色なしで再生
 
 EOF
@@ -3376,6 +3419,10 @@ parse_arguments() {
                 g_extras=true
                 shift
                 ;;
+            --menu)
+                g_mode="menu"
+                shift
+                ;;
             --synopsis)
                 g_mode="synopsis"
                 shift
@@ -3428,6 +3475,10 @@ main() {
             echo "エラー: --scene と --from/--to は同時に指定できません" >&2
             exit 1
         fi
+        if [[ "$mode" == "menu" ]]; then
+            echo "エラー: --menu と --from/--to は同時に指定できません" >&2
+            exit 1
+        fi
         if [[ "$mode" == "full" ]]; then
             mode="range"
         fi
@@ -3445,6 +3496,9 @@ main() {
             ;;
         check)
             check_all
+            ;;
+        menu)
+            run_menu
             ;;
         scene)
             if ! [[ "$scene_num" =~ ^[0-9]+$ ]] || (( 10#$scene_num < 1 || 10#$scene_num > ${#SCENES[@]} )); then

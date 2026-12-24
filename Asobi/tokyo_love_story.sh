@@ -2998,6 +2998,14 @@ beat_handle_switch() {
     pause 0.5
 }
 
+# 夕日の砂利（第4話）
+beat_ballast_stones() {
+    narrate "線路の脇の砂利が、夕日を受けて、一粒ずつ、金色に光っていた。"
+    narrate "リカは、ホームの端から、それをじっと見つめた。"
+    narrate "ここを、何千人もの人が、通りすぎていった。そのうちの何人が、振り返ったのだろう。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3379,6 +3387,7 @@ scene_4() {
         echo -e "${C_NARR}  📢 まもなく、4番線に電車が参ります。ご注意ください…${C_RESET}"
     fi
     beat_count_windows
+    beat_ballast_stones
     pause 1.0
 
     rika_kanchi 1 "normal"

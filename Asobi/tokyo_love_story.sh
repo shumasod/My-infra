@@ -3209,7 +3209,7 @@ declare g_check_tmp=""
 run_check() {
     local out="$1"
     shift
-    TERM="${TERM:-dumb}" bash "${BASH_SOURCE[0]}" --fast --no-color "$@" >"$out" 2>&1 || return 1
+    TLS_OPTS="" TERM="${TERM:-dumb}" bash "${BASH_SOURCE[0]}" --fast --no-color "$@" >"$out" 2>&1 || return 1
     ! grep -qE 'unbound variable|command not found|syntax error|: line [0-9]+:' "$out"
 }
 
@@ -3422,6 +3422,11 @@ show_usage() {
   --no-clear           画面をクリアしない（ログを残したいときやパイプ出力向け）
   --no-color           色指定を出力しない（環境変数 NO_COLOR でも有効）
 
+環境変数:
+  TLS_OPTS             既定のオプションを空白区切りで指定（例: TLS_OPTS="--fast --no-art"）。
+                       コマンドラインの引数は TLS_OPTS より後に処理され、同じ項目は上書きされます。
+                       値に空白は含められません（eval は使いません）。
+
 補足:
   端末の幅が 60 桁未満のときは、アスキーアートを自動で省略します。
   --scene と --from/--to は同時に指定できません。
@@ -3447,6 +3452,7 @@ show_usage() {
   $PROG_NAME --theme sepia --scene 6   # セピア調の配色でエピローグを再生
   $PROG_NAME --fast --transcript script.txt   # 台本を script.txt に書き出す
   NO_COLOR=1 $PROG_NAME           # 色なしで再生
+  TLS_OPTS="--no-art --seed 7" $PROG_NAME --scene 3   # 既定オプションを環境変数で指定
 
 EOF
 }
@@ -3459,6 +3465,8 @@ declare g_scene_num=""
 declare g_from=""
 declare g_to=""
 declare g_seed=""
+# 引数の出どころ（不明なオプションのエラー表示に使う）
+declare g_opt_source="コマンドライン"
 
 # シーン一覧（順番どおりに再生される）
 declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8)
@@ -3650,7 +3658,7 @@ parse_arguments() {
                 shift 2
                 ;;
             *)
-                echo "不明なオプション: $1" >&2
+                echo "不明なオプション: $1 （${g_opt_source}）" >&2
                 show_usage
                 exit 1
                 ;;
@@ -3679,6 +3687,18 @@ trap 'exit 143' TERM
 # ===== メイン処理 =====
 
 main() {
+    # 環境変数 TLS_OPTS の既定オプションを先に解釈する（eval は使わず、空白で分割するだけ）
+    if [[ -n "${TLS_OPTS:-}" ]]; then
+        if [[ "$TLS_OPTS" == *$'\n'* || "$TLS_OPTS" == *$'\r'* ]]; then
+            echo "エラー: TLS_OPTS に改行は使用できません" >&2
+            exit 1
+        fi
+        local -a env_opts=()
+        read -r -a env_opts <<< "$TLS_OPTS" || true
+        g_opt_source="環境変数 TLS_OPTS"
+        parse_arguments ${env_opts[@]+"${env_opts[@]}"}
+        g_opt_source="コマンドライン"
+    fi
     parse_arguments "$@"
     apply_theme
     if [[ -n "$g_seed" ]]; then

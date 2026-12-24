@@ -3317,6 +3317,14 @@ r_blotted_page() {
     pause 0.6
 }
 
+# 栞になった葉（番外編9）
+r_pressed_leaf() {
+    narrate "秋のページに、薄く乾いた葉が、一枚、挟んであった。街路樹から、拾ったものだ。"
+    narrate "押し花のように、きれいには、仕上がっていない。ところどころ、ひびが入っている。"
+    narrate "それでも、リカは、その葉を、栞にした。完璧でないものほど、手放せない気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4017,6 +4025,7 @@ scene_9() {
     r_unsaid_list
     r_glued_ticket
     r_blotted_page
+    r_pressed_leaf
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -3093,6 +3093,14 @@ beat_first_star() {
     pause 0.5
 }
 
+# 最後尾の赤いランプ（最終話）
+beat_tail_lamp() {
+    narrate "電車の最後尾の赤いランプが、線路の先で、小さな点になっていく。"
+    narrate "リカは、その点が見えなくなるまで、目を逸らさなかった。"
+    narrate "消えたあとも、赤い残像が、まぶたの裏に、しばらく、残っていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3578,6 +3586,7 @@ scene_5() {
     beat_strap_sway
     beat_package_lap
     beat_stranger_handkerchief
+    beat_tail_lamp
 
     pause 0.5
     rika_kanchi 1 "echo"

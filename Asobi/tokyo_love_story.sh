@@ -3477,6 +3477,14 @@ beat_wrong_coffee() {
     pause 0.5
 }
 
+# エレベーターの鏡（第2話）
+beat_elevator_mirror() {
+    narrate "エレベーターの奥の壁は、鏡になっていた。二人は、同じ方向を向いて、並んで立った。"
+    narrate "目を合わせるのが、なんとなく気恥ずかしくて、互いに、鏡の中の相手を見ていた。"
+    narrate "ふと、鏡の中で、目が合った。ふたりは、同時に、階数表示へ視線を逃がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3635,6 +3643,7 @@ scene_2() {
     beat_mikami_window
     beat_mikami_bookmark
     beat_elevator_numbers
+    beat_elevator_mirror
     beat_hand_cream
     narrate "カンチには、故郷に好きな人がいた。でもリカは、止まれなかった。"
     pause 0.8

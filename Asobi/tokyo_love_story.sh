@@ -3618,6 +3618,14 @@ beat_station_florist() {
     pause 0.5
 }
 
+# 時刻表をなぞる指（第4話）
+beat_timetable_finger() {
+    narrate "時刻表の前で、カンチは、人差し指で、数字の列をなぞっていた。上から、下へ。そして、ある時刻で、止まる。"
+    narrate "その数字は、ほかの数字と、何も変わらない。けれど、その時刻に、この街を、離れる。"
+    narrate "指を離すと、紙の上に、うっすら、指の跡が残った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3984,6 +3992,7 @@ scene_4() {
     beat_ticket_window
     beat_gate_punch
     beat_message_board
+    beat_timetable_finger
     beat_kiosk_lady
 
     narrate "夕暮れの東京駅。空が燃えるように赤かった。"

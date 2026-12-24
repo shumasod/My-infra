@@ -3746,6 +3746,14 @@ beat_window_seats_two() {
     pause 0.6
 }
 
+# 流れてきた古い曲（エピローグ）
+beat_old_song_speaker() {
+    narrate "会場のスピーカーから、古い曲が、小さく流れだした。あの頃、どこかの店で、よく耳にした曲だった。"
+    narrate "誰かが、「懐かしいな」と呟いた。リカとカンチは、同時に、口元で、そっと拍子をとった。"
+    narrate "二人は、そのことに、気づいていなかった。三上だけが、少し離れた席から、黙って、それを見ていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4322,6 +4330,7 @@ epilogue() {
     beat_toast_glasses
     beat_formal_greeting
     beat_old_group_photo
+    beat_old_song_speaker
     beat_empty_chair
     beat_window_seats_two
     beat_divider

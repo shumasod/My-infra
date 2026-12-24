@@ -3127,6 +3127,16 @@ beat_new_announcement() {
     pause 0.5
 }
 
+# 訊かない乾杯（エピローグ）
+beat_toast_glasses() {
+    narrate "三上が、黙って、カンチのグラスに、ビールを注いだ。"
+    mikami_says "乾杯、だな。何にかは、訊くなよ。"
+    kanchi_says "……訊かない。"
+    narrate "グラスが、こつん、と小さく鳴った。泡が、静かに立ちのぼっていく。"
+    narrate "二人は、それ以上、何も言わなかった。それで、十分だった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3659,6 +3669,7 @@ epilogue() {
     beat_cloak_tag
     beat_name_tag
     beat_grey_mikami
+    beat_toast_glasses
     beat_old_group_photo
     beat_empty_chair
     beat_divider

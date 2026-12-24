@@ -4005,6 +4005,14 @@ c_plaza_pigeons() {
     pause 0.5
 }
 
+# 正午のオフィス街（番外編11）
+c_office_noon() {
+    narrate "正午のオフィス街は、ふいに、静かになる。ビルの扉が開き、人が、昼を求めて、散っていく。"
+    narrate "定食屋の暖簾が、風に揺れる。食券の機械の音と、箸の音。湯気が、ガラスに、白く貼りついた。"
+    narrate "昼の街には、昼の街だけの、小さな幸せが、いくつも、転がっている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4802,6 +4810,7 @@ scene_11() {
     c_shutters_rise
     c_commuter_tide
     c_plaza_pigeons
+    c_office_noon
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

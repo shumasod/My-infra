@@ -3432,6 +3432,14 @@ beat_sleeve_rolled() {
     pause 0.5
 }
 
+# ビルの隙間の東京タワー（第1話）
+beat_tower_between_buildings() {
+    narrate "駅へ向かう道で、ビルとビルの隙間から、東京タワーが、ちらりと見えた。夕焼けの端で、橙色に灯っていた。"
+    narrate "二人は、同じ瞬間に、同じ方向を見上げた。そして、同じ瞬間に、目をそらした。"
+    narrate "何も言わなかった。言わなくても、同じものを見たことだけは、お互いに、わかっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3532,6 +3540,7 @@ scene_1() {
     beat_shoelace
     beat_streetlights_on
     beat_balloon_sky
+    beat_tower_between_buildings
     beat_parting_wave
     beat_distant_fireworks
     beat_blinking_signal

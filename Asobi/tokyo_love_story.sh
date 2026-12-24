@@ -3892,6 +3892,14 @@ d_crossed_out_line() {
     pause 0.6
 }
 
+# 雨の夜の空白（番外編10）
+d_empty_rain_page() {
+    narrate "雨の夜のページは、日付と、天気の欄だけが、埋まっていた。「雨」。その下は、空白だった。"
+    narrate "空白の真ん中に、ペンの先で、ぽつりと、点が打たれている。インクが、にじんで、小さな丸になっていた。"
+    narrate "書きたいことが、ありすぎて。あるいは、何も、書けなくて。どちらでも、同じ空白になる。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4668,6 +4676,7 @@ scene_10() {
     d_letter_draft
     d_sea_page
     d_crossed_out_line
+    d_empty_rain_page
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

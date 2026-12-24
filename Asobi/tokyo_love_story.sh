@@ -2686,6 +2686,15 @@ beat_shoelace() {
     pause 0.5
 }
 
+# 十分だけ早い目覚まし（第1話）
+beat_alarm_early() {
+    narrate "寝る前に、カンチは目覚まし時計のつまみを、いつもより十分だけ早めた。"
+    narrate "理由は、自分でもよくわからなかった。ただ、明日は、少しだけゆっくり歩きたい気がした。"
+    narrate "ゆっくり歩けば、あの喫茶店の前を、通れるかもしれない。"
+    inner_voice "……そんな理由じゃない。たぶん。" "$C_KANCHI"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2803,6 +2812,7 @@ scene_1() {
     beat_vending_walk
     beat_crosswalk_lines
     beat_kanchi_room
+    beat_alarm_early
     beat_mikami_phone
     beat_divider
     beat_satomi_far_town

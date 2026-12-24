@@ -3586,6 +3586,14 @@ beat_cooling_pillow() {
     pause 0.5
 }
 
+# 鍵をかけない窓（第3話）
+beat_mikami_closes_window() {
+    narrate "三上は、窓を閉めようとして、手を止めた。隣の部屋の、小さな笑い声が、雨の隙間から聞こえた。"
+    narrate "笑い声は、すぐに止んだ。続きの静けさが、かえって、長く感じられた。"
+    narrate "三上は、窓を、ゆっくりと閉めた。鍵は、かけなかった。夜風が、少し入るくらいが、ちょうどよかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3918,6 +3926,7 @@ scene_3() {
     beat_mug_washed
     beat_mikami_umbrella
     beat_mikami_warm_beer
+    beat_mikami_closes_window
     beat_satomi_call
     beat_spare_button
     beat_blank_letter_paper

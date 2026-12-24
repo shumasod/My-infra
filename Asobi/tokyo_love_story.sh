@@ -3067,6 +3067,14 @@ beat_tactile_blocks() {
     pause 0.5
 }
 
+# 飛び立つ雀（最終話）
+beat_sparrows_rise() {
+    narrate "声が響いた瞬間、屋根の上の雀が、一斉に空へ飛び立った。"
+    narrate "ばさばさ、という羽音が、夕空に、細かな影を散らす。"
+    narrate "鳥たちは、迷いもせず、まっすぐに西へ飛んでいった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3557,6 +3565,7 @@ scene_5() {
     pause 1.0
 
     beat_mikami_footbridge
+    beat_sparrows_rise
     narrate "声が、東京の空に吸い込まれていった。"
     narrate "その声は、きっとカンチの心の奥深くに届いていた。"
     pause 1.0

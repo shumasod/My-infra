@@ -4109,6 +4109,14 @@ c_vending_glow() {
     pause 0.5
 }
 
+# 屋上の給水塔（番外編11）
+c_rooftop_tanks() {
+    narrate "ビルの屋上には、給水塔が、いくつも、黙って立っていた。錆びた梯子と、色あせた旗。"
+    narrate "風が、洗濯物のように、旗を、ばたつかせる。見上げる人は、ほとんど、いない。"
+    narrate "それでも、屋上は、毎日、同じ空を、いちばん近くで、見上げていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4919,6 +4927,7 @@ scene_11() {
     c_beach_after_season
     c_river_bridge
     c_vending_glow
+    c_rooftop_tanks
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

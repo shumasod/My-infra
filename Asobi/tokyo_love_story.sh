@@ -3812,6 +3812,14 @@ beat_last_train_window() {
     pause 0.6
 }
 
+# 日記帳の表紙（番外編10）
+d_cover() {
+    narrate "カンチの日記帳は、文具店で買った、ごく普通の、大学ノートだった。表紙の隅に、小さく「1991」と書いてある。"
+    narrate "上京した日の夜、床に座って、最初の一行を書いた。ペンの先が、少し、震えていた。"
+    narrate "これは、カンチが、誰にも見せなかった日記の話。書かれたことと、書かれなかったことの、話。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4455,7 +4463,7 @@ play_random_beat() {
     local fn
     local -a beats=()
     while IFS= read -r fn; do
-        if [[ "$fn" =~ ^(beat|m|s|r)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
+        if [[ "$fn" =~ ^(beat|m|s|r|d)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
             beats+=("$fn")
         fi
     done < <(compgen -A function)
@@ -4571,6 +4579,14 @@ scene_9() {
     r_postcard_drafts
     r_last_entry
     r_close_notebook
+}
+
+# ===== 番外編10: カンチの日記 =====
+
+scene_10() {
+    chapter_title "【番外編】 カンチの日記 — 書かれたことと、書かれなかったこと"
+
+    d_cover
 }
 
 # ===== ボーナスモード: カンチ連呼 =====
@@ -4737,7 +4753,7 @@ declare g_step=false
 # 場面（beat_* / m_* / s_*）の直前で、キー入力を待つ。q で終了。常に 0 を返す
 step_hook() {
     local key=""
-    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
+    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r|d)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
         printf '\033[2m  ── 何かキーで次の場面へ（q で終了） ──\033[0m\n' >&2
         if ! read -rsn1 key </dev/tty; then
             key="q"
@@ -4762,20 +4778,23 @@ enable_step() {
 # ===== シーン選択メニュー（--menu） =====
 
 # 番号キーでシーンを選んで再生する（端末でのみ動作。q で終了）
+# メニューのキー文字: 1〜9 番は数字、10 番目以降は英小文字（a=10, b=11, ...。q は終了に使うので飛ばす）
+declare -r MENU_KEYS="123456789abcdefghijklmnoprstuvwxyz"
+
 run_menu() {
     if [[ ! -t 0 || ! -t 1 ]]; then
         echo "エラー: --menu は端末（対話環境）でのみ使用できます" >&2
         exit 1
     fi
-    local idx n key selectable="${#SCENES[@]}"
-    if (( selectable > 9 )); then
-        selectable=9
+    local idx key pos selectable="${#SCENES[@]}"
+    if (( selectable > ${#MENU_KEYS} )); then
+        selectable=${#MENU_KEYS}
     fi
     while true; do
         echo ""
-        echo -e "${C_TITLE}  ▼ 観たいシーンの番号を押してください ▼${C_RESET}"
+        echo -e "${C_TITLE}  ▼ 観たいシーンのキーを押してください ▼${C_RESET}"
         for ((idx = 0; idx < selectable; idx++)); do
-            printf '  %d  %s\n' "$((idx + 1))" "${SCENE_TITLES[$idx]}"
+            printf '  %s  %s\n' "${MENU_KEYS:idx:1}" "${SCENE_TITLES[$idx]}"
         done
         echo "  q  終了"
         if ! read -rsn1 key; then
@@ -4785,10 +4804,12 @@ run_menu() {
             q|Q)
                 break
                 ;;
-            [1-9])
-                n=$((10#$key))
-                if (( n <= selectable )); then
-                    "${SCENES[$((n - 1))]}"
+            [1-9a-pr-z])
+                # キーの位置がそのままシーンの位置になる
+                pos="${MENU_KEYS%%"$key"*}"
+                idx=${#pos}
+                if (( idx < selectable )); then
+                    "${SCENES[$idx]}"
                     echo ""
                     echo -e "${C_DIM}  （何かキーを押すとメニューに戻ります）${C_RESET}"
                     read -rsn1 key || break
@@ -4842,7 +4863,7 @@ show_usage() {
   --verify-art         すべての art_* 関数の表示幅が 60 桁以内か検査（超えたものがあれば終了コード 1）
   --man                マニュアルページ風の説明を表示（man 形式の短い解説）
   --completion <シェル>  シェル補完スクリプトを標準出力へ出す（対応: bash。例: source <($PROG_NAME --completion bash)）
-  --menu               番号キーでシーンを選んで再生（端末のみ。q で終了。選べるのは 1-9 番まで）
+  --menu               キーでシーンを選んで再生（端末のみ。1-9 は数字、10 番目以降は a, b, ... のキー。q で終了）
   --step               場面ごとにキー入力を待って進める（端末のみ。q で終了）
   --theme <名前>       配色テーマ (classic|night|sepia。既定は classic)
   --transcript <ファイル>  セリフとナレーションをテキストの台本として書き出す
@@ -4884,6 +4905,7 @@ show_usage() {
   $PROG_NAME --extras             # 番外編（三上・さとみ・リカの手帳）まで通して再生
   $PROG_NAME --scene 7            # 番外編「三上の視点」だけ再生
   $PROG_NAME --scene 9            # 番外編「リカの手帳」だけ再生
+  $PROG_NAME --scene 10           # 番外編「カンチの日記」だけ再生
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --cast               # 登場人物の紹介
   $PROG_NAME --credits            # エンドクレジットだけを再生
@@ -5015,8 +5037,8 @@ EOF
 count_scene_beats() {
     local fn="$1" line count=0
     while IFS= read -r line; do
-        # declare -f の出力では、各行が「    関数名;」の形になる
-        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r)_[a-z0-9_]+\;$ && "$line" != *beat_divider* ]]; then
+        # declare -f の出力では、各行が「    関数名;」の形になる（関数の最後の行だけ「;」がつかない）
+        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r|d)_[a-z0-9_]+\;?$ && "$line" != *beat_divider* ]]; then
             count=$((count + 1))
         fi
     done < <(declare -f "$fn")
@@ -5032,7 +5054,7 @@ show_stats() {
         fn="${SCENES[$idx]}"
         beats=$(count_scene_beats "$fn")
         total_beats=$((total_beats + beats))
-        printf '  シーン %d  %-10s 場面 %3d  %s\n' "$n" "$fn" "$beats" "${SCENE_TITLES[$idx]}"
+        printf '  シーン %2d  %-10s 場面 %3d  %s\n' "$n" "$fn" "$beats" "${SCENE_TITLES[$idx]}"
     done
     while IFS= read -r name; do
         if [[ "$name" == art_* && "$name" != art_enabled ]]; then
@@ -5127,7 +5149,7 @@ declare -i g_repeat=1
 declare g_opt_source="コマンドライン"
 
 # シーン一覧（順番どおりに再生される）
-declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9)
+declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9 scene_10)
 # 通常の再生に含めるシーン数（これより後ろは --extras のときだけ再生する番外編）
 declare -ri CORE_SCENE_COUNT=6
 declare g_extras=false
@@ -5141,6 +5163,7 @@ declare -a SCENE_TITLES=(
     "番外編 三上の視点 — 言わなかったこと"
     "番外編 さとみの手紙 — 遠い町から"
     "番外編 リカの手帳 — 余白に書いたこと"
+    "番外編 カンチの日記 — 書かれたことと、書かれなかったこと"
 )
 
 # --from / --to の値が 1〜シーン数の整数か確認する
@@ -5163,6 +5186,7 @@ declare -a SCENE_SYNOPSES=(
     "同じ職場で、二人を静かに見守っていた三上。口にしなかった思いを、彼の目から辿る。"
     "遠い町で手紙を書き続けたさとみ。季節が巡るなかで、彼女が自分の足で立つまで。"
     "リカが鞄の底に入れていた小さな手帳。声に出さなかった言葉が、余白に残っている。"
+    "カンチが誰にも見せなかった大学ノートの日記。書かれた一行と、書かれなかった一行。"
 )
 
 synopsis_scenes() {
@@ -5172,7 +5196,7 @@ synopsis_scenes() {
         if (( idx >= CORE_SCENE_COUNT )); then
             note="  （--extras で通し再生に含む）"
         fi
-        printf '  %d  %s%s\n       %s\n' "$((idx + 1))" "${SCENE_TITLES[$idx]}" "$note" "${SCENE_SYNOPSES[$idx]}"
+        printf '  %2d  %s%s\n        %s\n' "$((idx + 1))" "${SCENE_TITLES[$idx]}" "$note" "${SCENE_SYNOPSES[$idx]}"
     done
 }
 
@@ -5183,7 +5207,7 @@ list_scenes() {
         if (( idx >= CORE_SCENE_COUNT )); then
             note="  （--extras で通し再生に含む）"
         fi
-        printf '  %d  %s%s\n' "$((idx + 1))" "${SCENE_TITLES[$idx]}" "$note"
+        printf '  %2d  %s%s\n' "$((idx + 1))" "${SCENE_TITLES[$idx]}" "$note"
     done
     if (( ${#SCENES[@]} > CORE_SCENE_COUNT )); then
         echo ""

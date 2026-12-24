@@ -2621,6 +2621,16 @@ beat_city_pace() {
     pause 0.5
 }
 
+# 手の甲のメモ（第1話）
+beat_hand_memo() {
+    narrate "リカの左手の甲に、青いボールペンで、小さな文字が書いてあった。"
+    narrate "「新宿　迷わない」。紙がなかったので、朝の自分への言いつけを、そのまま手に書いたのだ。"
+    kanchi_says "……それ、あんまり効いてないですね。"
+    rika_says "うるさいなあ。"
+    narrate "コーヒーカップを持ち上げるたび、その文字が、ちらちらと見えた。リカは、消さなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2701,6 +2711,7 @@ scene_1() {
     beat_kanchi_nickname
     beat_two_sugars
     beat_scuffed_heel
+    beat_hand_memo
     beat_matchbox_pocketed
     beat_light_on_table
     beat_water_glass

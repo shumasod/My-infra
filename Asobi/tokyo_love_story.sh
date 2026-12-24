@@ -3405,6 +3405,16 @@ beat_escalator_side() {
     pause 0.5
 }
 
+# 半分のトースト（第1話）
+beat_bread_halves() {
+    narrate "運ばれてきたトーストを、リカは、ナイフでふたつに切った。少しだけ大きいほうを、カンチの皿へ滑らせる。"
+    kanchi_says "いや、僕は……"
+    narrate "言いかけたところで、カンチのお腹が、正直に鳴った。"
+    rika_says "ほら。"
+    narrate "リカは、それ以上、何も言わずに、自分の分をかじった。カンチも、小さく頭を下げて、手をのばした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3491,6 +3501,7 @@ scene_1() {
     beat_matchbox_pocketed
     beat_light_on_table
     beat_water_glass
+    beat_bread_halves
     beat_daijoubu
     beat_name_notebook
     beat_napkin_rabbit

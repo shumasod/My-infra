@@ -4013,6 +4013,14 @@ c_office_noon() {
     pause 0.5
 }
 
+# 午後の喫茶店（番外編11）
+c_cafe_window_afternoon() {
+    narrate "午後の喫茶店の窓際は、少しだけ、時間が遅い。カップの底に、砂糖が、ゆっくりと溶けていく。"
+    narrate "窓の外を、人が、次々と、通り過ぎていく。誰も、中を、のぞかなかった。"
+    narrate "ガラス越しの光が、テーブルの木目を、静かに、なぞっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4811,6 +4819,7 @@ scene_11() {
     c_commuter_tide
     c_plaza_pigeons
     c_office_noon
+    c_cafe_window_afternoon
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

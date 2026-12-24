@@ -65,6 +65,17 @@ readonly C_MIKAMI='\033[38;5;108m'  # 三上（落ち着いた緑）
 
 # ===== ヘルパー関数 =====
 
+# 台本（--transcript）の出力先ファイル記述子。空のときは何も書かない
+declare g_transcript_fd=""
+
+# 台本に 1 行追記する（色指定は取り除く。eval は使わない）
+transcript_line() {
+    if [[ -n "$g_transcript_fd" ]]; then
+        printf '%s\n' "${1//\\033\[+([0-9;])m/}" >&"$g_transcript_fd"
+    fi
+    return 0
+}
+
 # 高速モード時は待機を省略する（組み込みの sleep を関数で包む）
 sleep() {
     if [[ "$g_fast" == true ]]; then
@@ -136,6 +147,8 @@ scene_break() {
 
 # 章見出し（上下に区切り線を引いて見出しを表示する）
 chapter_title() {
+    transcript_line ""
+    transcript_line "■ $1"
     scene_break
     echo -e "${C_SCENE}  $1${C_RESET}"
     scene_break
@@ -143,6 +156,7 @@ chapter_title() {
 
 # ナレーション
 narrate() {
+    transcript_line "＊ $1"
     echo -ne "$C_NARR"
     typewriter "  ＊ $1 ＊" 0.04
     echo ""
@@ -151,6 +165,7 @@ narrate() {
 
 # リカのセリフ
 rika_says() {
+    transcript_line "リカ：$1"
     echo -ne "${C_RIKA}リカ：${C_RESET}"
     typewriter "$1" 0.06 "$C_RIKA"
     pause 0.3
@@ -161,6 +176,13 @@ rika_kanchi() {
     local count="${1:-1}"
     local intensity="${2:-normal}"
 
+    case "$intensity" in
+        soft)      transcript_line "リカ：カンチ…" ;;
+        normal)    transcript_line "リカ：$(printf 'カンチ！%.0s' $(seq 1 "$count"))" ;;
+        loud)      transcript_line "リカ：$(printf 'カンチ！！%.0s' $(seq 1 "$count"))" ;;
+        desperate) transcript_line "リカ：カンチ！！！" ;;
+        echo)      transcript_line "リカ：カンチ！！ カンチ… かんち…" ;;
+    esac
     echo -ne "${C_RIKA}リカ：${C_RESET}"
 
     case "$intensity" in
@@ -213,6 +235,7 @@ rika_kanchi() {
 
 # カンチのセリフ
 kanchi_says() {
+    transcript_line "カンチ：$1"
     echo -ne "${C_KANCHI}カンチ：${C_RESET}"
     typewriter "$1" 0.06 "$C_KANCHI"
     pause 0.3
@@ -220,6 +243,7 @@ kanchi_says() {
 
 # さとみのセリフ
 satomi_says() {
+    transcript_line "さとみ：$1"
     echo -ne "${C_SATOMI}さとみ：${C_RESET}"
     typewriter "$1" 0.06 "$C_SATOMI"
     pause 0.3
@@ -227,6 +251,7 @@ satomi_says() {
 
 # 三上のセリフ
 mikami_says() {
+    transcript_line "三上：$1"
     echo -ne "${C_MIKAMI}三上：${C_RESET}"
     typewriter "$1" 0.06 "$C_MIKAMI"
     pause 0.3
@@ -236,6 +261,7 @@ mikami_says() {
 
 # テキストフラッシュ（ドラマチック強調）
 flash_text() {
+    transcript_line "★ $1"
     local text="$1"
     local color="${2:-$C_HEART}"
     local times="${3:-3}"
@@ -308,6 +334,7 @@ sparkle_effect() {
 
 # 心の声（薄く・斜体・括弧つきでゆっくり表示）
 inner_voice() {
+    transcript_line "（$1）"
     local text="$1"
     local color="${2:-$C_NARR}"
     echo -ne "  "
@@ -320,6 +347,7 @@ inner_voice() {
 silence() {
     local count="${1:-3}"
     local n
+    transcript_line "……"
     echo -ne "  ${C_SHADOW}"
     for ((n=0; n<count; n++)); do
         echo -ne "…"
@@ -3135,6 +3163,7 @@ kanchi_loop() {
     )
 
     for line in "${kanchi_list[@]}"; do
+        transcript_line "リカ：$line"
         echo -ne "  ${C_RIKA}リカ：${C_RESET}"
         typewriter "$line" 0.08 "$C_RIKA"
         pause "0.$(( RANDOM % 4 + 2 ))"
@@ -3181,6 +3210,38 @@ check_all() {
     if (( ng > 0 )); then
         exit 1
     fi
+}
+
+# ===== 台本の書き出し（--transcript） =====
+
+declare g_transcript_file=""
+declare g_force=false
+
+# 台本ファイルを開く。既存ファイルは --force なしでは上書きしない
+open_transcript() {
+    local file="$g_transcript_file"
+    if [[ -d "$file" ]]; then
+        echo "エラー: --transcript にはファイルを指定してください（ディレクトリです）: ${file}" >&2
+        exit 1
+    fi
+    if [[ "$g_force" == true ]]; then
+        if ! { exec {g_transcript_fd}>|"$file"; } 2>/dev/null; then
+            g_transcript_fd=""
+            echo "エラー: 台本ファイルを開けません: ${file}" >&2
+            exit 1
+        fi
+    else
+        set -o noclobber
+        if ! { exec {g_transcript_fd}>"$file"; } 2>/dev/null; then
+            set +o noclobber
+            g_transcript_fd=""
+            echo "エラー: 台本ファイルを作成できません（既存のファイルは --force で上書き。保存先のフォルダも確認してください）: ${file}" >&2
+            exit 1
+        fi
+        set +o noclobber
+    fi
+    transcript_line "東京ラブストーリー 台本 (v${VERSION})"
+    transcript_line ""
 }
 
 # ===== ステップ再生（--step） =====
@@ -3273,6 +3334,8 @@ show_usage() {
   --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
   --menu               番号キーでシーンを選んで再生（端末のみ。q で終了。選べるのは 1-9 番まで）
   --step               場面ごとにキー入力を待って進める（端末のみ。q で終了）
+  --transcript <ファイル>  セリフとナレーションをテキストの台本として書き出す
+  --force              --transcript の出力先が既存ファイルでも上書きする
   --extras             番外編（シーン 7・8）も通し再生に含める（--scene 7 のように個別にも再生可）
   --fast               待機時間を省略して高速に再生
   --speed <倍率>       再生速度の倍率（2 で倍速、0.5 で半分。--fast 指定時は無効）
@@ -3301,6 +3364,7 @@ show_usage() {
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --menu               # メニューからシーンを選んで再生
   $PROG_NAME --step --scene 1     # 場面ごとにキーを押して進める
+  $PROG_NAME --fast --transcript script.txt   # 台本を script.txt に書き出す
   NO_COLOR=1 $PROG_NAME           # 色なしで再生
 
 EOF
@@ -3458,6 +3522,22 @@ parse_arguments() {
                 g_step=true
                 shift
                 ;;
+            --transcript)
+                if [[ $# -lt 2 || -z "$2" ]]; then
+                    echo "エラー: --transcript にはファイル名が必要です" >&2
+                    exit 1
+                fi
+                if [[ "$2" == *$'\n'* || "$2" == *$'\r'* ]]; then
+                    echo "エラー: --transcript のファイル名に改行は使用できません" >&2
+                    exit 1
+                fi
+                g_transcript_file="$2"
+                shift 2
+                ;;
+            --force)
+                g_force=true
+                shift
+                ;;
             --synopsis)
                 g_mode="synopsis"
                 shift
@@ -3517,6 +3597,16 @@ main() {
         if [[ "$mode" == "full" ]]; then
             mode="range"
         fi
+    fi
+
+    if [[ -n "$g_transcript_file" ]]; then
+        case "$mode" in
+            list|synopsis|check)
+                ;;
+            *)
+                open_transcript
+                ;;
+        esac
     fi
 
     if [[ "$g_step" == true ]]; then

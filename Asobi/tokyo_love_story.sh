@@ -4125,6 +4125,14 @@ c_balcony_laundry() {
     pause 0.5
 }
 
+# また夜が明ける（番外編11）
+c_first_light_again() {
+    narrate "夜が、また、明けた。新宿の高いビルの縁が、群青から、灰色へ、そして、淡い金色へ、変わっていく。"
+    narrate "最初の電車の音が、遠くの線路から、ゆっくりと、近づいてくる。"
+    narrate "街は、今日も、誰にも知られない小さな物語を、そっと、抱えたまま、目を覚ました。"
+    pause 1.0
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4937,6 +4945,7 @@ scene_11() {
     c_vending_glow
     c_rooftop_tanks
     c_balcony_laundry
+    c_first_light_again
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

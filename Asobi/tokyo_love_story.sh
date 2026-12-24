@@ -3973,6 +3973,14 @@ d_last_page_kanchi() {
     pause 0.8
 }
 
+# 新宿の夜明け前（番外編11）
+c_dawn_shinjuku() {
+    narrate "夜が、ほんの少し、薄まりはじめた頃。新宿の高いビルの縁が、群青から、灰色に変わっていく。"
+    narrate "まだ、街は、眠っていた。清掃車が、遠くの交差点を、ゆっくり曲がっていく。"
+    narrate "最初の電車が、まだ見えない線路の向こうで、目を覚まそうとしていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4616,7 +4624,7 @@ play_random_beat() {
     local fn
     local -a beats=()
     while IFS= read -r fn; do
-        if [[ "$fn" =~ ^(beat|m|s|r|d)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
+        if [[ "$fn" =~ ^(beat|m|s|r|d|c)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
             beats+=("$fn")
         fi
     done < <(compgen -A function)
@@ -4759,6 +4767,14 @@ scene_10() {
     d_torn_pages
     d_new_year_line
     d_last_page_kanchi
+}
+
+# ===== 番外編11: 街のスケッチ =====
+
+scene_11() {
+    chapter_title "【番外編】 街のスケッチ — 名前を呼ばれない街の、ひとまわり"
+
+    c_dawn_shinjuku
 }
 
 # ===== ボーナスモード: カンチ連呼 =====
@@ -4925,7 +4941,7 @@ declare g_step=false
 # 場面（beat_* / m_* / s_*）の直前で、キー入力を待つ。q で終了。常に 0 を返す
 step_hook() {
     local key=""
-    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r|d)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
+    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r|d|c)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
         printf '\033[2m  ── 何かキーで次の場面へ（q で終了） ──\033[0m\n' >&2
         if ! read -rsn1 key </dev/tty; then
             key="q"
@@ -5078,6 +5094,7 @@ show_usage() {
   $PROG_NAME --scene 7            # 番外編「三上の視点」だけ再生
   $PROG_NAME --scene 9            # 番外編「リカの手帳」だけ再生
   $PROG_NAME --scene 10           # 番外編「カンチの日記」だけ再生
+  $PROG_NAME --scene 11           # 番外編「街のスケッチ」だけ再生
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --cast               # 登場人物の紹介
   $PROG_NAME --credits            # エンドクレジットだけを再生
@@ -5210,7 +5227,7 @@ count_scene_beats() {
     local fn="$1" line count=0
     while IFS= read -r line; do
         # declare -f の出力では、各行が「    関数名;」の形になる（関数の最後の行だけ「;」がつかない）
-        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r|d)_[a-z0-9_]+\;?$ && "$line" != *beat_divider* ]]; then
+        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r|d|c)_[a-z0-9_]+\;?$ && "$line" != *beat_divider* ]]; then
             count=$((count + 1))
         fi
     done < <(declare -f "$fn")
@@ -5321,7 +5338,7 @@ declare -i g_repeat=1
 declare g_opt_source="コマンドライン"
 
 # シーン一覧（順番どおりに再生される）
-declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9 scene_10)
+declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9 scene_10 scene_11)
 # 通常の再生に含めるシーン数（これより後ろは --extras のときだけ再生する番外編）
 declare -ri CORE_SCENE_COUNT=6
 declare g_extras=false
@@ -5336,6 +5353,7 @@ declare -a SCENE_TITLES=(
     "番外編 さとみの手紙 — 遠い町から"
     "番外編 リカの手帳 — 余白に書いたこと"
     "番外編 カンチの日記 — 書かれたことと、書かれなかったこと"
+    "番外編 街のスケッチ — 名前を呼ばれない街の、ひとまわり"
 )
 
 # --from / --to の値が 1〜シーン数の整数か確認する
@@ -5359,6 +5377,7 @@ declare -a SCENE_SYNOPSES=(
     "遠い町で手紙を書き続けたさとみ。季節が巡るなかで、彼女が自分の足で立つまで。"
     "リカが鞄の底に入れていた小さな手帳。声に出さなかった言葉が、余白に残っている。"
     "カンチが誰にも見せなかった大学ノートの日記。書かれた一行と、書かれなかった一行。"
+    "誰の台詞もない、東京の短い幕間。夜明け前から次の夜明けまで、街だけを静かに見つめる。"
 )
 
 synopsis_scenes() {

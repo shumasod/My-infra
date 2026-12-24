@@ -3562,6 +3562,14 @@ beat_wet_shoes_newspaper() {
     pause 0.5
 }
 
+# 停電の蝋燭（第3話）
+beat_power_cut_candle() {
+    narrate "午前三時、街の灯りが、いっせいに消えた。停電だった。窓の外は、墨を流したように、暗かった。"
+    narrate "リカは、引っ越しの荷物の底から、非常用の蝋燭を見つけて、マッチを擦った。小さな炎が、壁に影を揺らした。"
+    narrate "炎のそばで、リカは、膝を抱えた。ぬくもりより、明るさが、ありがたかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3878,6 +3886,7 @@ scene_3() {
     beat_ceiling_stain
     beat_satomi_tin_roof
     beat_stray_cat
+    beat_power_cut_candle
     beat_hairclip
     beat_under_tracks
     beat_window_fog

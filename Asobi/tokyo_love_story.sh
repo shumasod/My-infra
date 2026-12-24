@@ -2733,6 +2733,15 @@ beat_hand_cream() {
     pause 0.5
 }
 
+# 映画の半券の栞（第2話）
+beat_mikami_bookmark() {
+    narrate "三上は、読みかけの文庫本の栞に、古い映画の半券を使っていた。"
+    narrate "ページをめくるたびに、それが机の上で、ひらりと揺れる。"
+    mikami_says "終わったあとで、ふと思う。誰と観たのか、もう思い出せないって。"
+    narrate "誰に言うでもなく、三上は、そう呟いて、また文字の続きに目を落とした。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2880,6 +2889,7 @@ scene_2() {
     beat_rooftop_mikami
     beat_divider
     beat_mikami_window
+    beat_mikami_bookmark
     beat_elevator_numbers
     beat_hand_cream
     narrate "カンチには、故郷に好きな人がいた。でもリカは、止まれなかった。"

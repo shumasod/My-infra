@@ -3325,6 +3325,15 @@ r_pressed_leaf() {
     pause 0.5
 }
 
+# 書き写した言葉（番外編9）
+r_mikami_words() {
+    narrate "手帳の隅に、他人の言葉を、書き写した跡があった。"
+    narrate "「ちゃんと食べてるか」。三上が、給湯室で言った、あの一言だ。"
+    narrate "その下に、リカの字で、「はい」とだけ、小さく返事が書いてある。"
+    narrate "誰に聞かせるでもない返事を、リカは、ときどき、手帳に、書き残した。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4026,6 +4035,7 @@ scene_9() {
     r_glued_ticket
     r_blotted_page
     r_pressed_leaf
+    r_mikami_words
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

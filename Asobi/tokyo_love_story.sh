@@ -3924,6 +3924,14 @@ d_station_ink_blot() {
     pause 0.6
 }
 
+# 揺れる字（番外編10）
+d_train_scrawl() {
+    narrate "揺れる電車の中で書いたページは、字が、ひどく乱れていた。「窓。景色。トンネル」。単語だけが、散らばっている。"
+    narrate "線が、ところどころ、ぶれていた。電車の揺れのせいだけでは、ないのかもしれない。"
+    narrate "ページの最後に、小さく、読めない字が、ひとつ。何度、見返しても、何と書いたのか、わからなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4704,6 +4712,7 @@ scene_10() {
     d_mikami_remark
     d_timetable_page
     d_station_ink_blot
+    d_train_scrawl
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

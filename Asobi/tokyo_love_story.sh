@@ -2816,6 +2816,16 @@ beat_satomi_postman() {
     pause 0.6
 }
 
+# 言いそびれたお礼（第2話）
+beat_unsaid_thanks() {
+    narrate "帰りぎわ、カンチは「ありがとう」と、言いかけた。"
+    narrate "海へ連れてきてくれたことも、笑わせてくれたことも。全部まとめて、その一言に、入れたかった。"
+    narrate "けれど、口から出たのは「……寒くなってきましたね」だった。"
+    rika_says "うん。寒いね。"
+    narrate "リカは、その言葉の奥にあるものを、ちゃんと聞き取っていた。聞き取ったことを、言わなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3032,6 +3042,7 @@ scene_2() {
     narrate "リカの笑い声が、夜の波に混じって消えた。"
     beat_seawall_jacket
     beat_watch_off
+    beat_unsaid_thanks
     beat_horizon_dawn
     beat_first_train_sound
     beat_divider

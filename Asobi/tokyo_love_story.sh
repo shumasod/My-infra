@@ -3964,6 +3964,15 @@ d_new_year_line() {
     pause 0.6
 }
 
+# 最後のページ（番外編10）
+d_last_page_kanchi() {
+    narrate "日記の最後のページは、まだ、半分ほど、白かった。ページの端に、鉛筆で、短く、書いてある。"
+    narrate "「また、書く」。それだけ。日付も、天気も、ない。"
+    narrate "ノートを閉じる前、カンチは、ペンのキャップを、ぱちりと、はめた。それから、ゆっくりと、表紙を閉じた。"
+    narrate "表紙の小さな「1991」が、机の灯りに、静かに光っていた。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4749,6 +4758,7 @@ scene_10() {
     d_walk_with_satomi
     d_torn_pages
     d_new_year_line
+    d_last_page_kanchi
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

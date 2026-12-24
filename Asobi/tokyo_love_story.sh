@@ -3997,6 +3997,14 @@ c_commuter_tide() {
     pause 0.5
 }
 
+# 広場の鳩（番外編11）
+c_plaza_pigeons() {
+    narrate "広場の噴水の縁に、鳩が、何羽か、並んでいた。風が吹くと、いっせいに、同じ方向へ、羽を向ける。"
+    narrate "パンくずを撒く人は、いない。鳩たちは、それでも、そこに、立っていた。"
+    narrate "朝の光が、羽の縁を、少しだけ、金色に染めていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4793,6 +4801,7 @@ scene_11() {
     c_dawn_shinjuku
     c_shutters_rise
     c_commuter_tide
+    c_plaza_pigeons
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -3377,6 +3377,15 @@ r_postcard_drafts() {
     pause 0.7
 }
 
+# 最後の書き込み（番外編9）
+r_last_entry() {
+    narrate "最後の書き込みは、短かった。日付と、天気と、それだけ。"
+    narrate "「晴れ。歩いた。」"
+    narrate "その横に、いつもなら添えていた、ひとことが、今日は、なかった。"
+    narrate "かわりに、小さなうさぎが、真っすぐ前を向いて、描いてあった。"
+    pause 0.7
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4084,6 +4093,7 @@ scene_9() {
     r_good_things
     r_fewer_entries
     r_postcard_drafts
+    r_last_entry
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

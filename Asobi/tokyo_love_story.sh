@@ -4358,6 +4358,7 @@ show_usage() {
   --random-beat        場面（小さな出来事）をひとつ選んで再生（--seed で固定できる）
   --synopsis           シーンごとの一行あらすじを表示
   --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
+  --completion <シェル>  シェル補完スクリプトを標準出力へ出す（対応: bash。例: source <($PROG_NAME --completion bash)）
   --menu               番号キーでシーンを選んで再生（端末のみ。q で終了。選べるのは 1-9 番まで）
   --step               場面ごとにキー入力を待って進める（端末のみ。q で終了）
   --theme <名前>       配色テーマ (classic|night|sepia。既定は classic)
@@ -4411,6 +4412,68 @@ show_usage() {
 EOF
 }
 
+# ===== シェル補完（--completion） =====
+
+# 補完の候補にするオプション一覧（新しいオプションを足したらここにも足す）
+declare -a COMPLETION_OPTIONS=(
+    -h --help -v --version --loop --scene --from --to --list --cast --credits
+    --quiet --random-beat --synopsis --check --completion --menu --step --theme
+    --transcript --force --extras --fast --speed --no-art --seed --reduced-motion
+    --plain --no-clear --no-color
+)
+
+# bash 用の補完スクリプトを標準出力へ出す（eval は使わない。出力を source して使う）
+print_completion() {
+    local shell_name="$1"
+    case "$shell_name" in
+        bash)
+            ;;
+        *)
+            echo "エラー: --completion が対応しているのは bash のみです: ${shell_name}" >&2
+            exit 1
+            ;;
+    esac
+    local scene_numbers="" idx
+    for idx in "${!SCENES[@]}"; do
+        scene_numbers+="$((idx + 1)) "
+    done
+    cat <<EOF
+# ${PROG_NAME} の bash 補完（source <(${PROG_NAME} --completion bash) で有効になります）
+_tokyo_love_story_complete() {
+    local cur prev
+    cur="\${COMP_WORDS[COMP_CWORD]}"
+    prev=""
+    if (( COMP_CWORD > 0 )); then
+        prev="\${COMP_WORDS[COMP_CWORD-1]}"
+    fi
+    case "\$prev" in
+        --scene|--from|--to)
+            COMPREPLY=( \$(compgen -W "${scene_numbers}" -- "\$cur") )
+            return 0
+            ;;
+        --theme)
+            COMPREPLY=( \$(compgen -W "classic night sepia" -- "\$cur") )
+            return 0
+            ;;
+        --completion)
+            COMPREPLY=( \$(compgen -W "bash" -- "\$cur") )
+            return 0
+            ;;
+        --transcript)
+            COMPREPLY=( \$(compgen -f -- "\$cur") )
+            return 0
+            ;;
+        --speed|--seed)
+            return 0
+            ;;
+    esac
+    COMPREPLY=( \$(compgen -W "${COMPLETION_OPTIONS[*]}" -- "\$cur") )
+    return 0
+}
+complete -F _tokyo_love_story_complete ${PROG_NAME} tokyo_love_story.sh
+EOF
+}
+
 # ===== 引数解析 =====
 
 # グローバル変数として設定
@@ -4419,6 +4482,7 @@ declare g_scene_num=""
 declare g_from=""
 declare g_to=""
 declare g_seed=""
+declare g_completion_shell=""
 # 引数の出どころ（不明なオプションのエラー表示に使う）
 declare g_opt_source="コマンドライン"
 
@@ -4579,6 +4643,15 @@ parse_arguments() {
                 g_extras=true
                 shift
                 ;;
+            --completion)
+                if [[ $# -lt 2 ]]; then
+                    echo "エラー: --completion にはシェル名が必要です (bash)" >&2
+                    exit 1
+                fi
+                g_completion_shell="$2"
+                g_mode="completion"
+                shift 2
+                ;;
             --menu)
                 g_mode="menu"
                 shift
@@ -4687,7 +4760,7 @@ main() {
 
     if [[ -n "$g_transcript_file" ]]; then
         case "$mode" in
-            list|synopsis|check|cast|credits)
+            list|synopsis|check|cast|credits|completion)
                 ;;
             *)
                 open_transcript
@@ -4697,7 +4770,7 @@ main() {
 
     if [[ "$g_step" == true ]]; then
         case "$mode" in
-            list|synopsis|check|cast|credits)
+            list|synopsis|check|cast|credits|completion)
                 ;;
             *)
                 enable_step
@@ -4711,6 +4784,9 @@ main() {
             ;;
         list)
             list_scenes
+            ;;
+        completion)
+            print_completion "$g_completion_shell"
             ;;
         cast)
             show_cast

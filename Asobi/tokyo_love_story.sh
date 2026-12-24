@@ -4359,6 +4359,7 @@ show_usage() {
   --synopsis           シーンごとの一行あらすじを表示
   --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
   --stats              シーン数・場面数・行数など、スクリプト自身から数えた統計を表示
+  --verify-art         すべての art_* 関数の表示幅が 60 桁以内か検査（超えたものがあれば終了コード 1）
   --man                マニュアルページ風の説明を表示（man 形式の短い解説）
   --completion <シェル>  シェル補完スクリプトを標準出力へ出す（対応: bash。例: source <($PROG_NAME --completion bash)）
   --menu               番号キーでシーンを選んで再生（端末のみ。q で終了。選べるのは 1-9 番まで）
@@ -4419,7 +4420,7 @@ EOF
 # 補完の候補にするオプション一覧（新しいオプションを足したらここにも足す）
 declare -a COMPLETION_OPTIONS=(
     -h --help -v --version --loop --scene --from --to --list --cast --credits
-    --quiet --random-beat --synopsis --check --stats --man --completion --menu --step --theme
+    --quiet --random-beat --synopsis --check --verify-art --stats --man --completion --menu --step --theme
     --transcript --force --extras --fast --speed --no-art --seed --reduced-motion
     --plain --no-clear --no-color
 )
@@ -4555,6 +4556,73 @@ show_stats() {
     echo "  場面（呼び出し）: ${total_beats}"
     echo "  アート関数    : ${art_count}"
     echo "  スクリプト行数: ${total_lines}"
+}
+
+# ===== アート幅の検査（--verify-art） =====
+
+# アートの最大幅（端末が 60 桁以上のときだけ表示するため、行頭の余白を含めて 60 桁以内にする）
+declare -ri ART_MAX_COLUMNS=60
+
+# 1 行の表示幅を g_display_width に入れる（全角など幅の広い文字は 2 桁、それ以外は 1 桁。制御文字は数えない）
+declare -i g_display_width=0
+measure_display_width() {
+    local text="$1" ch cp
+    local -i width=0 i
+    g_display_width=0
+    for ((i = 0; i < ${#text}; i++)); do
+        ch="${text:i:1}"
+        printf -v cp '%d' "'$ch"
+        if (( (cp >= 0x1100 && cp <= 0x115F) || (cp >= 0x2E80 && cp <= 0x303E) \
+            || (cp >= 0x3041 && cp <= 0x33FF) || (cp >= 0x3400 && cp <= 0x4DBF) \
+            || (cp >= 0x4E00 && cp <= 0x9FFF) || (cp >= 0xAC00 && cp <= 0xD7A3) \
+            || (cp >= 0xF900 && cp <= 0xFAFF) || (cp >= 0xFE30 && cp <= 0xFE6F) \
+            || (cp >= 0xFF01 && cp <= 0xFF60) || (cp >= 0xFFE0 && cp <= 0xFFE6) \
+            || cp == 0x2728 || cp == 0x2B50 \
+            || (cp >= 0x1F300 && cp <= 0x1F64F) || (cp >= 0x1F900 && cp <= 0x1F9FF) )); then
+            width=$((width + 2))
+        elif (( cp >= 0x20 )); then
+            width=$((width + 1))
+        fi
+    done
+    g_display_width=$width
+}
+
+# すべての art_* 関数を実行し、各行の表示幅が上限以内かを調べる（超過があれば終了コード 1）
+verify_art() {
+    # 文字数で数えるため、UTF-8 でないロケールのときは C.UTF-8 に切り替える
+    local LC_ALL="${LC_ALL:-C.UTF-8}"
+    if [[ "${LC_ALL,,}" != *utf-8* && "${LC_ALL,,}" != *utf8* ]]; then
+        LC_ALL="C.UTF-8"
+    fi
+    local name out line widest ng=0 total=0
+    local -a names=()
+    while IFS= read -r name; do
+        if [[ "$name" == art_* && "$name" != art_enabled ]]; then
+            names+=("$name")
+        fi
+    done < <(compgen -A function | sort)
+    for name in "${names[@]}"; do
+        total=$((total + 1))
+        out=$(COLUMNS=200 g_no_art=false g_quiet=false g_fast=true "$name" 2>/dev/null || true)
+        out="${out//$'\033'\[*([0-9;?])[A-Za-z]/}"
+        widest=0
+        while IFS= read -r line; do
+            measure_display_width "$line"
+            if (( g_display_width > widest )); then
+                widest=$g_display_width
+            fi
+        done <<< "$out"
+        if (( widest > ART_MAX_COLUMNS )); then
+            printf '  NG  %-24s 最大 %d 桁（上限 %d 桁）\n' "$name" "$widest" "$ART_MAX_COLUMNS"
+            ng=$((ng + 1))
+        else
+            printf '  OK  %-24s 最大 %d 桁\n' "$name" "$widest"
+        fi
+    done
+    echo "アート検査: ${total} 件中 ${ng} 件が上限（${ART_MAX_COLUMNS} 桁）超え"
+    if (( ng > 0 )); then
+        exit 1
+    fi
 }
 
 # ===== 引数解析 =====
@@ -4726,6 +4794,10 @@ parse_arguments() {
                 g_extras=true
                 shift
                 ;;
+            --verify-art)
+                g_mode="verify_art"
+                shift
+                ;;
             --stats)
                 g_mode="stats"
                 shift
@@ -4851,7 +4923,7 @@ main() {
 
     if [[ -n "$g_transcript_file" ]]; then
         case "$mode" in
-            list|synopsis|check|cast|credits|completion|man|stats)
+            list|synopsis|check|cast|credits|completion|man|stats|verify_art)
                 ;;
             *)
                 open_transcript
@@ -4861,7 +4933,7 @@ main() {
 
     if [[ "$g_step" == true ]]; then
         case "$mode" in
-            list|synopsis|check|cast|credits|completion|man|stats)
+            list|synopsis|check|cast|credits|completion|man|stats|verify_art)
                 ;;
             *)
                 enable_step
@@ -4875,6 +4947,9 @@ main() {
             ;;
         list)
             list_scenes
+            ;;
+        verify_art)
+            verify_art
             ;;
         stats)
             show_stats

@@ -2773,6 +2773,15 @@ beat_melting_ice() {
     pause 0.5
 }
 
+# 動かさなかった肩（第2話）
+beat_taxi_shoulder() {
+    narrate "タクシーの後部座席は、思ったよりも、狭かった。"
+    narrate "カーブのたびに、リカの肩が、カンチの腕に、こつんと当たる。"
+    narrate "いつのまにか、リカは目を閉じていた。眠ったのか、眠ったふりなのか、カンチにはわからない。"
+    narrate "カンチは、次のカーブが来ても、肩を動かさなかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2964,6 +2973,7 @@ scene_2() {
     beat_melting_ice
     beat_taxi_lights
     beat_taxi_window_faces
+    beat_taxi_shoulder
 
     narrate "二人は深夜、湘南の海辺へ向かった。"
     art_seaside

@@ -3075,6 +3075,15 @@ beat_sparrows_rise() {
     pause 0.5
 }
 
+# 手帳の二つの名前（最終話）
+beat_notebook_name() {
+    narrate "カンチは、ふと、胸ポケットの手帳を開いた。"
+    narrate "初めて会った日に、自分で書いた「赤名」「リカ」の文字が、そこにあった。"
+    narrate "一画ずつ、確かめるように書いた、あの日の自分の、不器用な字。"
+    narrate "指でなぞると、インクは、とうに乾いていた。それなのに、指先が、温かくなった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3555,6 +3564,7 @@ scene_5() {
     echo ""
     beat_name_through_glass
     beat_palm_on_glass
+    beat_notebook_name
     beat_girder_light
     beat_strap_sway
     beat_package_lap

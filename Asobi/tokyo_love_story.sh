@@ -3570,6 +3570,14 @@ beat_power_cut_candle() {
     pause 0.6
 }
 
+# 夜のコンビニ（第3話）
+beat_convenience_light() {
+    narrate "眠れなくなって、リカは、上着を羽織って、夜道へ出た。角のコンビニだけが、白く、明るかった。"
+    narrate "雑誌の棚の前で、何も買わずに、ページをめくる。レジの店員は、あくびを噛み殺していた。"
+    narrate "店を出るとき、リカは、小さな声で「ありがとうございました」と言った。店員は、少し驚いて、会釈を返した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3891,6 +3899,7 @@ scene_3() {
     beat_under_tracks
     beat_window_fog
     beat_siren_far
+    beat_convenience_light
     beat_newspaper_bike
     beat_forecast_clear
     beat_last_drop

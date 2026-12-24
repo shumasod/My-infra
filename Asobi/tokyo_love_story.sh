@@ -3803,6 +3803,15 @@ beat_mikami_checks_list() {
     pause 0.5
 }
 
+# 終電の窓（エピローグ）
+beat_last_train_window() {
+    narrate "最後の電車は、がらんとしていた。カンチは、窓ぎわに座って、流れていく街の灯りを、ぼんやりと追った。"
+    narrate "ガラスに映った自分の顔の向こうで、見覚えのある看板が、ちらりと通り過ぎた。"
+    narrate "もう、あの頃には、戻らない。けれど、あの頃が、確かにあったことは、変わらない。"
+    narrate "電車は、静かに、次の駅へ、滑りこんでいった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4405,6 +4414,7 @@ epilogue() {
     beat_balcony_windows
     beat_festival_lanterns
     beat_light_rain_umbrella
+    beat_last_train_window
     art_tokyo
     pause 0.5
 

@@ -2742,6 +2742,15 @@ beat_mikami_bookmark() {
     pause 0.6
 }
 
+# 待ち合わせの人波（第2話）
+beat_hachiko_waiting() {
+    narrate "待ち合わせの人で、像のまわりはいつも、ぎゅうぎゅうだった。"
+    narrate "腕時計を見る人。連絡の手段もなく、ただ、遠くの人混みに、目をこらす人。"
+    narrate "ひとり、またひとりと、誰かが誰かを見つけて、笑顔になって、人波の中へ消えていく。"
+    narrate "待たれる側に回る日が、いつか、自分にもくるだろうか。リカは、ふと、そんなことを思った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2901,6 +2910,7 @@ scene_2() {
     beat_envelope_glimpse
 
     beat_phone_card
+    beat_hachiko_waiting
     narrate "渋谷のスクランブル交差点。人の波の中でリカはカンチを見つけた。"
     art_shibuya
     beat_crossing_neon

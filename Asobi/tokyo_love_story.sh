@@ -3259,6 +3259,14 @@ r_margin_rabbit() {
     pause 0.5
 }
 
+# 天気の欄（番外編9）
+r_weather_column() {
+    narrate "リカは、毎日の天気を、ページの隅に、小さく書き留めていた。「はれ」「くもり」「雨」。"
+    narrate "その横に、ときどき、ひとことだけ、書き添えてある。「声、聞けた」「今日は話せなかった」。"
+    narrate "天気の話をしているふりをして、本当は、別のことを、記録していた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3952,6 +3960,7 @@ scene_9() {
     r_first_page
     r_sugar_note
     r_margin_rabbit
+    r_weather_column
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

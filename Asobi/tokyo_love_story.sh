@@ -3181,6 +3181,15 @@ beat_packing_mug() {
     pause 0.6
 }
 
+# 残っていた公衆電話（エピローグ）
+beat_phone_booth_pass() {
+    narrate "喫茶店のあった通りの角に、緑の公衆電話が、まだ、一台だけ残っていた。"
+    narrate "カンチは、通りすぎかけて、一歩だけ、立ち止まった。"
+    narrate "財布の中の十円玉を、確かめる。でも、かける番号は、もう、頭のどこにも、なかった。"
+    narrate "カンチは、笑って、歩き出した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3719,6 +3728,7 @@ epilogue() {
     beat_empty_chair
     beat_divider
     beat_old_cafe_gone
+    beat_phone_booth_pass
     beat_sugar_again
     beat_taxi_tune
     beat_travel_magazine

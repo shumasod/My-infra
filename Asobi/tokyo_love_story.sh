@@ -4093,6 +4093,14 @@ c_beach_after_season() {
     pause 0.5
 }
 
+# 橋の上の川（番外編11）
+c_river_bridge() {
+    narrate "橋の上から見る川は、街の灯りを、ゆるやかに、溶かして流していた。ビルの窓が、水面で、ほどけていく。"
+    narrate "電車が、橋を渡る音が、遠くから、近づいて、また、遠くなった。鉄の響きは、しばらく、水の上に残る。"
+    narrate "欄干に、誰かが置き忘れた、片方の手袋が、そっと、風に揺れていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4901,6 +4909,7 @@ scene_11() {
     c_street_stall
     c_sea_before_dawn
     c_beach_after_season
+    c_river_bridge
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

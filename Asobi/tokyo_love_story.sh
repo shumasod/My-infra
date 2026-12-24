@@ -3309,6 +3309,14 @@ r_glued_ticket() {
     pause 0.6
 }
 
+# にじんだページ（番外編9）
+r_blotted_page() {
+    narrate "雨の夜のページは、インクが、ところどころ、にじんでいた。"
+    narrate "水滴のあとなのか、それとも別の何かなのか、リカは、確かめなかった。"
+    narrate "にじんだ文字を、読み返す必要は、なかった。何を書いたのか、ちゃんと、覚えていたから。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4008,6 +4016,7 @@ scene_9() {
     r_egg_recipe
     r_unsaid_list
     r_glued_ticket
+    r_blotted_page
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

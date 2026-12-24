@@ -3015,6 +3015,14 @@ beat_long_shadows() {
     pause 0.6
 }
 
+# 手帳に挟んだメモ（第4話）
+beat_memo_in_pocket() {
+    narrate "ポケットの中の手帳の、あいだに挟んだものが、指先に触れた。"
+    narrate "丸い顔と、くるくるの髪の毛を描いた、小さなメモ用紙。「今日もよろしく」。"
+    narrate "カンチは、それを取り出さなかった。取り出したら、胸がいっぱいになってしまう気がしたからだ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3432,6 +3440,7 @@ scene_4() {
     heart_animation 4
     beat_knot_thumb
     beat_empty_seat
+    beat_memo_in_pocket
     beat_rika_alone_platform
     beat_sound_returns
     beat_divider

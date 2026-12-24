@@ -3360,6 +3360,14 @@ r_good_things() {
     pause 0.6
 }
 
+# 減っていく書き込み（番外編9）
+r_fewer_entries() {
+    narrate "ページをめくるにつれて、書き込みは、少しずつ、減っていった。"
+    narrate "日付と、天気と、ひとこと。ひとことが、ふたことになり、また、一行に戻る。"
+    narrate "空白が増えるのは、忘れたからではない。書かなくても、平気になったからだ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4065,6 +4073,7 @@ scene_9() {
     r_new_pen
     r_new_town_map
     r_good_things
+    r_fewer_entries
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

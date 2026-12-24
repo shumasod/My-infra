@@ -2695,6 +2695,16 @@ beat_alarm_early() {
     pause 0.6
 }
 
+# 食堂の向かいの席（第2話）
+beat_cafeteria_tray() {
+    narrate "社員食堂の昼どき。カンチがトレイを持って空席を探していると、背後から声がした。"
+    rika_says "ここ、空いてるよ。"
+    narrate "リカは、自分の向かいの椅子を、足でそっと引いてみせた。"
+    narrate "ほかにも空席はあった。カンチはそれに気づいていたが、黙って、そこに座った。"
+    narrate "味噌汁の湯気ごしに、リカの笑った顔が、少しだけにじんで見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2830,6 +2840,7 @@ scene_2() {
     beat_copier_jam
     beat_memo_smile
     beat_office_fan
+    beat_cafeteria_tray
     beat_big_bento
     beat_blind_shadow
     beat_desk_calendar

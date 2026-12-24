@@ -2631,6 +2631,15 @@ beat_hand_memo() {
     pause 0.5
 }
 
+# 付箋だらけのガイドブック（第1話）
+beat_guidebook_tabs() {
+    narrate "段ボールの底から、ガイドブックが一冊出てきた。付箋が、ページの端からぞろぞろとはみ出している。"
+    narrate "ぱらぱらとめくる。行ったことのない場所に、赤いペンで丸がしてあった。"
+    inner_voice "いつか、誰かと行けたらいいな。" "$C_RIKA"
+    narrate "リカは本を、いちばん手の届きやすい棚に立てた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -2739,6 +2748,7 @@ scene_1() {
     pause 0.5
     beat_divider
     beat_rika_boxes
+    beat_guidebook_tabs
     beat_divider
     beat_vending_walk
     beat_kanchi_room

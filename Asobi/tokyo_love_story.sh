@@ -3082,6 +3082,29 @@ epilogue() {
     show_credits
 }
 
+# ===== ランダムな場面（--random-beat） =====
+
+# 場面関数（beat_* / m_* / s_*）からひとつ選んで再生する（--seed で固定可能）
+play_random_beat() {
+    local fn
+    local -a beats=()
+    while IFS= read -r fn; do
+        if [[ "$fn" =~ ^(beat|m|s)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
+            beats+=("$fn")
+        fi
+    done < <(compgen -A function)
+    if (( ${#beats[@]} == 0 )); then
+        echo "エラー: 再生できる場面が見つかりません" >&2
+        exit 1
+    fi
+    fn="${beats[$((RANDOM % ${#beats[@]}))]}"
+    echo ""
+    echo -e "${C_SCENE}  ── ランダムな場面: ${fn} ──${C_RESET}"
+    echo ""
+    "$fn"
+    echo ""
+}
+
 # ===== エンドクレジット（エピローグの締め・--credits で単独再生） =====
 
 show_credits() {
@@ -3405,6 +3428,7 @@ show_usage() {
   --list               シーン一覧を表示
   --cast               登場人物の一覧を、セリフと同じ色で表示
   --credits            エンドクレジットだけを再生
+  --random-beat        場面（小さな出来事）をひとつ選んで再生（--seed で固定できる）
   --synopsis           シーンごとの一行あらすじを表示
   --check              全シーンと連呼モードを高速再生して OK/NG を表示（NG があれば終了コード 1）
   --menu               番号キーでシーンを選んで再生（端末のみ。q で終了。選べるのは 1-9 番まで）
@@ -3447,6 +3471,7 @@ show_usage() {
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --cast               # 登場人物の紹介
   $PROG_NAME --credits            # エンドクレジットだけを再生
+  $PROG_NAME --random-beat --seed 3   # ランダムな場面をひとつ（seed 固定）
   $PROG_NAME --menu               # メニューからシーンを選んで再生
   $PROG_NAME --step --scene 1     # 場面ごとにキーを押して進める
   $PROG_NAME --theme sepia --scene 6   # セピア調の配色でエピローグを再生
@@ -3607,6 +3632,10 @@ parse_arguments() {
                 g_mode="credits"
                 shift
                 ;;
+            --random-beat)
+                g_mode="random_beat"
+                shift
+                ;;
             --check)
                 g_mode="check"
                 shift
@@ -3712,8 +3741,8 @@ main() {
             echo "エラー: --scene と --from/--to は同時に指定できません" >&2
             exit 1
         fi
-        if [[ "$mode" == "menu" ]]; then
-            echo "エラー: --menu と --from/--to は同時に指定できません" >&2
+        if [[ "$mode" == "menu" || "$mode" == "random_beat" ]]; then
+            echo "エラー: --menu / --random-beat と --from/--to は同時に指定できません" >&2
             exit 1
         fi
         if [[ "$mode" == "full" ]]; then
@@ -3753,6 +3782,9 @@ main() {
             ;;
         credits)
             show_credits
+            ;;
+        random_beat)
+            play_random_beat
             ;;
         synopsis)
             synopsis_scenes

@@ -3795,6 +3795,14 @@ beat_satomi_two_cups() {
     pause 0.5
 }
 
+# 出欠表の丸（エピローグ）
+beat_mikami_checks_list() {
+    narrate "会がはねたあと、三上は、出欠表の最後に、鉛筆で、小さく丸をつけた。三つの名前の横に。"
+    narrate "三つ目の丸を描いたとき、鉛筆の芯が、ぽきりと折れた。三上は、短くなった芯を、しばらく、眺めた。"
+    narrate "それから、表を、封筒へ入れて、糊で、静かに閉じた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4368,6 +4376,7 @@ epilogue() {
     beat_cloak_tag
     beat_name_tag
     beat_grey_mikami
+    beat_mikami_checks_list
     beat_toast_glasses
     beat_formal_greeting
     beat_old_group_photo

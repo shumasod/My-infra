@@ -3538,6 +3538,14 @@ beat_seaside_phone_booth() {
     pause 0.6
 }
 
+# 天井のしみ（第3話）
+beat_ceiling_stain() {
+    narrate "布団に横になると、天井に、薄いしみが見えた。何かの地図のような形だった。"
+    narrate "リカは、そのしみを、指でなぞるように、目で追った。川に見える。島に見える。知らない国にも見えた。"
+    narrate "眠れない夜は、天井が、ずいぶん近くなる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3849,6 +3857,7 @@ scene_3() {
     beat_laundry_rain
     beat_rainy_window
     beat_empty_fridge
+    beat_ceiling_stain
     beat_satomi_tin_roof
     beat_stray_cat
     beat_hairclip

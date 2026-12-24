@@ -3610,6 +3610,14 @@ beat_zipper_shirt() {
     pause 0.5
 }
 
+# 駅前の花屋（第4話）
+beat_station_florist() {
+    narrate "駅前の花屋の前で、リカは、足を止めた。バケツの中の、白い花が、朝露をまとっていた。"
+    narrate "買おうか、と、財布に手がのびる。そして、手が、止まる。花は、重すぎる気がした。"
+    narrate "リカは、花の香りだけを、胸いっぱいに吸い込んで、また歩き出した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3972,6 +3980,7 @@ scene_4() {
     beat_zipper_shirt
     beat_walk_to_station
     beat_station_smell
+    beat_station_florist
     beat_ticket_window
     beat_gate_punch
     beat_message_board

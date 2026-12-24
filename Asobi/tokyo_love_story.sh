@@ -4085,6 +4085,14 @@ c_sea_before_dawn() {
     pause 0.6
 }
 
+# 季節の終わりの浜（番外編11）
+c_beach_after_season() {
+    narrate "夏の終わりの浜辺には、花火の燃えがらと、色あせたビーチサンダルが、片方だけ、取り残されていた。"
+    narrate "海の家の板戸が、ぱたり、ぱたりと、風に鳴っている。貼り紙の、日に焼けた文字が、読めなくなっていた。"
+    narrate "季節は、いつも、誰にも告げずに、次の場所へ、行ってしまう。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4892,6 +4900,7 @@ scene_11() {
     c_last_train_leaves
     c_street_stall
     c_sea_before_dawn
+    c_beach_after_season
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -3634,6 +3634,14 @@ beat_two_chopsticks() {
     pause 0.5
 }
 
+# 袖口の手前で止まる指（第4話）
+beat_sleeve_hand_stops() {
+    narrate "ホームの白線の手前で、リカの手が、カンチの袖口へ、ふっと上がった。"
+    narrate "指先は、布に触れる、ほんの少し手前で、止まった。風が、二人のあいだを、通り抜けていった。"
+    narrate "リカは、その手を、何もなかったように、自分の鞄の肩紐へ戻した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4031,6 +4039,7 @@ scene_4() {
     narrate "電車の到着を告げるアナウンスが流れた。"
     pause 0.5
     beat_yellow_line
+    beat_sleeve_hand_stops
     beat_handle_switch
     beat_porter_cart
     beat_matchbox_in_trunk

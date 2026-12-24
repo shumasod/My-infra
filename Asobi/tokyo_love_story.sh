@@ -3666,6 +3666,14 @@ beat_gate_flow_against() {
     pause 0.5
 }
 
+# 滑り落ちた鞄（最終話）
+beat_bag_slips() {
+    narrate "走るリカの肩から、鞄が、ずるりと滑り落ちた。中身が、ひとつ、コンクリートの上に転がった。"
+    narrate "拾う時間は、なかった。リカは、振り返らずに、そのまま走り続けた。"
+    narrate "あとで、誰かが、それを拾い上げたかどうか。今は、どうでもよかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4135,6 +4143,7 @@ scene_5() {
     beat_heels_echo
     beat_shoes_off
     beat_commuters_part
+    beat_bag_slips
     beat_child_watches
     beat_white_breath
     beat_tactile_blocks

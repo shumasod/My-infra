@@ -2941,6 +2941,14 @@ beat_message_board() {
     pause 0.5
 }
 
+# 切符の折れた角（第4話）
+beat_ticket_corner() {
+    narrate "カンチは、手の中の切符の角を、親指で、無意識に折り曲げていた。"
+    narrate "折って、伸ばして、また折る。小さく、小さく。"
+    narrate "出発までの時間を、そうやって少しずつ、削っているようだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3292,6 +3300,7 @@ scene_4() {
     pause 0.5
     narrate "背負っていたのは、大きなトランクだった。"
     beat_trunk_weight
+    beat_ticket_corner
     pause 0.8
 
     rika_says "カンチ、待って！"

@@ -3424,6 +3424,14 @@ beat_receipt_map() {
     pause 0.5
 }
 
+# ちぐはぐな袖（第1話）
+beat_sleeve_rolled() {
+    narrate "カンチのシャツの袖は、左と右で、長さがちぐはぐだった。急いで巻いたのだろう。"
+    narrate "リカの指が、一瞬、そこへ伸びかけて、コーヒーカップの取っ手に、すり替わった。"
+    narrate "言えば、すぐに直る。けれど、直すのは、もう少し先でもいい気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3509,6 +3517,7 @@ scene_1() {
     beat_hand_memo
     beat_matchbox_pocketed
     beat_light_on_table
+    beat_sleeve_rolled
     beat_water_glass
     beat_bread_halves
     beat_daijoubu

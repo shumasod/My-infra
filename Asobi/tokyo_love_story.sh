@@ -2869,6 +2869,16 @@ beat_laundry_rain() {
     pause 0.5
 }
 
+# ぬるくなる缶ビール（第3話）
+beat_mikami_warm_beer() {
+    narrate "同じ雨の夜。三上は、部屋で、缶ビールを一本、開けた。"
+    narrate "一口飲んで、机に置く。それきり、手をつけなかった。"
+    narrate "缶の表面に、水滴が、静かに増えていく。"
+    mikami_says "……余計なことは、言わない。それでいい。"
+    narrate "そう呟いて、三上は、缶が温くなるまで、窓の外の雨を見ていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -3173,6 +3183,7 @@ scene_3() {
     beat_morning_smile
     beat_mug_washed
     beat_mikami_umbrella
+    beat_mikami_warm_beer
     beat_satomi_call
     beat_spare_button
     beat_blank_letter_paper

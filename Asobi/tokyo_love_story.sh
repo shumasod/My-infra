@@ -6216,6 +6216,32 @@ k_into_bag() {
     pause 0.5
 }
 
+# 集配車（番外編16）
+art_mail_van() {
+    art_enabled || return 0
+    local lines=(
+        "      ______________"
+        "     |              |__"
+        "     |    MAIL      |__|"
+        "     |______________|__|"
+        "       (o)      (o)"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 集配車（番外編16）
+k_mail_van() {
+    art_mail_van
+    narrate "袋は、小さな車の荷台へ積まれる。扉が閉まり、エンジンが、低く唸った。"
+    narrate "街の外れの、大きな建物へ。夜の続きのような、朝の道を。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7286,6 +7312,7 @@ scene_16() {
     k_collect_morning
     k_key_turn
     k_into_bag
+    k_mail_van
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

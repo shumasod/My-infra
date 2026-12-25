@@ -11032,6 +11032,13 @@ f_outdoor_crate() {
     pause 0.5
 }
 
+# 見るだけの客（番外編27）
+f_regular_browser() {
+    narrate "毎日、午後になると、同じ人が来て、棚を、端から端まで、眺めていく。"
+    narrate "何も買わない。けれど、帳場の人は、湯呑みを、もうひとつ、用意している。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12717,6 +12724,7 @@ scene_27() {
     f_faded_spines
     f_cat_shelf
     f_outdoor_crate
+    f_regular_browser
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

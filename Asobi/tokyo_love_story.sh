@@ -10947,6 +10947,13 @@ f_dust_light() {
     pause 0.5
 }
 
+# 帳場の主（番外編27）
+f_counter() {
+    narrate "帳場に座る人は、老眼鏡の奥で、いつも、本を読んでいる。"
+    narrate "顔を上げなくても、客の足音で、誰が来たか、だいたい、わかるらしい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12626,6 +12633,7 @@ scene_27() {
     f_door_bell
     f_paper_smell
     f_dust_light
+    f_counter
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

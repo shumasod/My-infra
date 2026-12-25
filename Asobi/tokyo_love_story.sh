@@ -10712,6 +10712,13 @@ y_night_laundry() {
     pause 0.5
 }
 
+# 高くなった空（番外編26）
+y_autumn_sky() {
+    narrate "秋になって、空が、ぐんと高くなった。"
+    narrate "紐の位置は、同じなのに、洗濯物は、ずっと、小さく見える。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12357,6 +12364,7 @@ scene_26() {
     y_bigger_clothes
     y_summer_dress
     y_night_laundry
+    y_autumn_sky
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

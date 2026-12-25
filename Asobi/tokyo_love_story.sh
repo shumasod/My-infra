@@ -9117,6 +9117,14 @@ t_last_exposure() {
     pause 0.8
 }
 
+# 戸を閉める（番外編22）
+t_door_closing() {
+    narrate "戸を閉める前に、主人は、鈴を、ひとつ、鳴らしてみた。"
+    narrate "ちりん。小さな音が、空っぽの撮影室に、まあるく、ひろがる。"
+    narrate "鍵のまわる音のあと、路地は、ただの路地に、もどっていった。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10556,6 +10564,7 @@ scene_22() {
     t_closing_notice
     t_uncollected_prints
     t_last_exposure
+    t_door_closing
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

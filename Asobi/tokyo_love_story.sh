@@ -10213,6 +10213,13 @@ w_rain_roof() {
     pause 0.5
 }
 
+# 水たまりの灯り（番外編25）
+w_puddle_light() {
+    narrate "出口の外の水たまりに、駅の灯りが、ひとつ、ゆらゆらと映っている。"
+    narrate "雨粒が落ちるたびに、灯りは、小さく、くずれて、また、まとまる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11796,6 +11803,7 @@ scene_25() {
     w_rail_ticking
     w_platform_wind
     w_rain_roof
+    w_puddle_light
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

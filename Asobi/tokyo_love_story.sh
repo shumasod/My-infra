@@ -11952,6 +11952,13 @@ e_ice() {
     pause 0.5
 }
 
+# 昼寝（番外編29）
+e_afternoon_nap() {
+    narrate "昼下がり、縁側の板の上に、そのまま、ごろりと横になる。"
+    narrate "頬に、木目の跡がつくのも、夏の、勲章のようなものだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13756,6 +13763,7 @@ scene_29() {
     e_seeds
     e_barley_tea
     e_ice
+    e_afternoon_nap
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -9774,6 +9774,34 @@ v_fan_turn() {
     pause 0.5
 }
 
+# 牛乳びん（番外編24）
+art_milk_bottle() {
+    art_enabled || return 0
+    local lines=(
+        "       __       __       __"
+        "      [__]     [__]     [__]"
+        "      |  |     |  |     |  |"
+        "      |牛|     |珈|     |果|"
+        "      |乳|     |琲|     |実|"
+        "      |__|     |__|     |__|"
+        "        ~ よく冷えたびん ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_TEAR}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 冷たい牛乳びん（番外編24）
+v_milk_bottle() {
+    art_milk_bottle
+    narrate "風呂上がりの冷蔵庫には、よく冷えたびんが、整列している。"
+    narrate "コーヒー牛乳、フルーツ牛乳、白い牛乳。選ぶ時間も、楽しみのうち。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11301,6 +11329,7 @@ scene_24() {
     v_summer_afternoon
     v_cold_tub
     v_fan_turn
+    v_milk_bottle
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

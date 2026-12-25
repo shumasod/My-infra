@@ -6584,6 +6584,32 @@ l_shake() {
     pause 0.5
 }
 
+# 玄関の鉤（番外編17）
+art_umbrella_hook() {
+    art_enabled || return 0
+    local lines=(
+        "    ________________"
+        "   |   o      o     |"
+        "   |   |      |     |"
+        "   |   J      J     |"
+        "   |________________|"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SHADOW}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 玄関の鉤（番外編17）
+l_hook() {
+    art_umbrella_hook
+    narrate "傘は、玄関の壁の、鉤にかけられた。ほかの上着や、帽子と、並んで。"
+    narrate "その家の、一員になった、最初の夜だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7704,6 +7730,7 @@ scene_17() {
     l_first_step
     l_new_smell
     l_shake
+    l_hook
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

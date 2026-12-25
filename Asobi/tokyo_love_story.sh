@@ -4690,6 +4690,14 @@ h_hand_me_down_bike() {
     pause 0.5
 }
 
+# 草いきれ（番外編13）
+h_grass_smell() {
+    narrate "夏の土手は、草いきれで、むせるようだった。少年は、背中を、草の上に、預けた。"
+    narrate "目を閉じると、まぶたの裏が、明るいオレンジ色に、染まる。遠くで、蝉が、鳴いている。"
+    narrate "このまま、眠ってしまえたら、いい。そう思っているうちに、本当に、少し、眠った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5575,6 +5583,7 @@ scene_13() {
     h_pencil_shavings
     h_eraser_swap
     h_hand_me_down_bike
+    h_grass_smell
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

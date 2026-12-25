@@ -12341,6 +12341,36 @@ x_chalk_price() {
     pause 0.5
 }
 
+# 朝市の古い秤（番外編30）
+art_market_scale() {
+    art_enabled || return 0
+    local lines=(
+        ".-------------------."
+        "|         |         |"
+        "|    .----+----.    |"
+        "|    |    |    |    |"
+        "|   ( )   |   ( )   |"
+        "|    '-.__|__.-'    |"
+        "|      [_____]      |"
+        "'-------------------'"
+        "  ~ 古い秤 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 秤（番外編30）
+x_scale() {
+    art_market_scale
+    narrate "古い秤の針が、ことん、と揺れて、止まる。"
+    narrate "いつもの重さに、おまけの分だけ、そっと上乗せされた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14198,6 +14228,7 @@ scene_30() {
     x_tarp
     x_stall_setup
     x_chalk_price
+    x_scale
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

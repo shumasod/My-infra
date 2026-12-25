@@ -9054,6 +9054,14 @@ t_new_machine_talk() {
     pause 0.5
 }
 
+# 色のついた写真（番外編22）
+t_first_color() {
+    narrate "はじめて、色のついた写真が、仕上がってきた。"
+    narrate "赤い着物の赤が、いまにも、紙から、にじみ出しそうだった。"
+    narrate "主人は、しばらく、黙って、見入っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10485,6 +10493,7 @@ scene_22() {
     t_hold_to_light
     t_dust_sunbeam
     t_new_machine_talk
+    t_first_color
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

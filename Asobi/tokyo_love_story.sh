@@ -9305,6 +9305,13 @@ u_lantern_hanging() {
     pause 0.6
 }
 
+# 祭りの前の夜（番外編23）
+u_festival_eve() {
+    narrate "祭りの前の夜は、いつもより、少しだけ、遅くまで、店が開いている。"
+    narrate "誰も、急がない。誰も、早く、帰りたがらない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10771,6 +10778,7 @@ scene_23() {
     u_barber_pole
     u_faded_banner
     u_lantern_hanging
+    u_festival_eve
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

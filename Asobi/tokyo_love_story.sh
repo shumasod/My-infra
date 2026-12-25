@@ -8102,6 +8102,15 @@ p_first_frost() {
     pause 0.5
 }
 
+# 雪の到来（番外編20）
+p_first_snow() {
+    narrate "音もなく、雪が、降りはじめた。"
+    narrate "公園の輪郭が、すこしずつ、ぼやけていく。"
+    silence 2
+    narrate "ベンチも、白い、ひとつの形になった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9418,6 +9427,7 @@ scene_20() {
     p_game_board
     p_dusk_bell
     p_first_frost
+    p_first_snow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

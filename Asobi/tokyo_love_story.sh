@@ -5861,6 +5861,14 @@ j_water_sprinkle() {
     pause 0.5
 }
 
+# 待合室の扇風機（番外編15）
+j_station_fan() {
+    narrate "待合室の、古い扇風機は、音が、大きい。それでも、夏は、手放せない。"
+    narrate "老婦人が、扇風機の前に、座って、目を閉じていた。風が、白い髪を、ゆっくり、揺らす。"
+    narrate "駅員は、窓口から、その姿を、見て、扇風機の、音を、少し、いとおしく、思った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6886,6 +6894,7 @@ scene_15() {
     j_logbook_pen
     j_heat_haze
     j_water_sprinkle
+    j_station_fan
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -6122,6 +6122,13 @@ k_stamp_press() {
     pause 0.5
 }
 
+# 手のなかの温度（番外編16）
+k_warm_hands() {
+    narrate "葉書を、すぐには出さずに、しばらく、両手で持っていた。"
+    narrate "紙が、手の温度を、少しずつ、吸っていく。まるで、気持ちまで、写り込むように。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7182,6 +7189,7 @@ scene_16() {
     k_address
     k_stamp_choose
     k_stamp_press
+    k_warm_hands
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

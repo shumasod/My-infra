@@ -6115,6 +6115,13 @@ k_stamp_choose() {
     pause 0.6
 }
 
+# 切手を貼る（番外編16）
+k_stamp_press() {
+    narrate "切手の裏を、ほんの少し、湿らせて、右上の角に、そっと貼る。"
+    narrate "斜めにならないように、息を止めて。指で押さえると、小さな鳥が、紙にとまった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7174,6 +7181,7 @@ scene_16() {
     k_unsaid
     k_address
     k_stamp_choose
+    k_stamp_press
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

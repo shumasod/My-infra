@@ -8942,6 +8942,14 @@ t_passerby_pause() {
     pause 0.5
 }
 
+# 雨で客のない日（番外編22）
+t_rainy_quiet() {
+    narrate "雨の日は、客が、ほとんど、来ない。"
+    narrate "主人は、幕の埃を、はたきで、ていねいに、払う。"
+    narrate "ぱたぱた、ぱたぱた。雨音と、拍子が、すこし、合っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10361,6 +10369,7 @@ scene_22() {
     t_display_window
     t_faded_sample
     t_passerby_pause
+    t_rainy_quiet
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

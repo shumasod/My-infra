@@ -11404,6 +11404,13 @@ b_seat_number() {
     pause 0.5
 }
 
+# カーテンの隙間（番外編28）
+b_curtain() {
+    narrate "カーテンを、少しだけ、閉める。"
+    narrate "全部は閉めない。外の夜を、細い線ほど、残しておく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13142,6 +13149,7 @@ scene_28() {
     b_ticket
     b_luggage
     b_seat_number
+    b_curtain
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

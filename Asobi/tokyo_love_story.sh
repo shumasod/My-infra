@@ -7961,6 +7961,13 @@ p_melting_ice() {
     pause 0.5
 }
 
+# うちわの風（番外編20）
+p_paper_fan() {
+    narrate "うちわで、ゆっくり、あおぐ人がいる。"
+    narrate "ぱた、ぱた、ぱた。一定の風が、蝉の声に、よくなじむ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9261,6 +9268,7 @@ scene_20() {
     p_cicada
     p_shade
     p_melting_ice
+    p_paper_fan
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

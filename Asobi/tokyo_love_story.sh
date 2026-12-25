@@ -9715,6 +9715,14 @@ v_mild_tub() {
     pause 0.5
 }
 
+# はじめての銭湯（番外編24）
+v_childs_first() {
+    narrate "祖父に手を引かれた小さな子が、広い浴場に、入ってきた。"
+    narrate "天井の高さと、湯気の白さに、目が、まんまるになる。"
+    narrate "「こわくないよ。」と祖父が言うと、子は、ぎゅっと、手を握りかえした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11234,6 +11242,7 @@ scene_24() {
     v_first_splash
     v_hot_tub
     v_mild_tub
+    v_childs_first
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

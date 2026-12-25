@@ -6166,6 +6166,14 @@ k_post_box() {
     pause 0.6
 }
 
+# 半分だけ（番外編16）
+k_half_slot() {
+    narrate "投函口に、葉書を、半分だけ、差し込む。そこで、手が、止まった。"
+    narrate "半分は外、半分は中。まだ、引き返せる、位置。"
+    silence 3
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7229,6 +7237,7 @@ scene_16() {
     k_warm_hands
     k_walk_out
     k_post_box
+    k_half_slot
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

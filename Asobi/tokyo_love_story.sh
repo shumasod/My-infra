@@ -9458,6 +9458,13 @@ u_snow_shoveling() {
     pause 0.5
 }
 
+# 春の売り出し（番外編23）
+u_spring_flags() {
+    narrate "春になると、赤い旗が、風に、はたはたと、鳴る。"
+    narrate "売り出しの声は、冬のあいだより、ひとまわり、軽かった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10941,6 +10948,7 @@ scene_23() {
     u_mochi_steam
     u_snow_morning
     u_snow_shoveling
+    u_spring_flags
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -11103,6 +11103,14 @@ f_haggle() {
     pause 0.5
 }
 
+# 紙片の買い物メモ（番外編27）
+f_grocery_list() {
+    narrate "ページのあいだから、折りたたまれた紙が、出てきた。"
+    narrate "「牛乳、電池、卵。」と、急いで書いた字で。"
+    narrate "誰かの、ふつうの一日が、本の中で、眠っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12795,6 +12803,7 @@ scene_27() {
     f_dedication
     f_sticker_war
     f_haggle
+    f_grocery_list
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -5017,6 +5017,15 @@ h_first_night_alone() {
     pause 0.6
 }
 
+# 家への電話（番外編13）
+h_call_home() {
+    narrate "三日目の夜、少年は、公衆電話の前に、立った。十円玉を、何枚か、握りしめている。"
+    narrate "受話器の向こうで、母の声が、「もしもし」と言った。喉が、一瞬、詰まった。"
+    kanchi_says "うん、元気。……ご飯、食べてる。"
+    narrate "話すことは、それだけだった。受話器を置くと、十円玉は、まだ、二枚、手の中に、残っていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5940,6 +5949,7 @@ scene_13() {
     h_window_seat
     h_tunnel_dark
     h_first_night_alone
+    h_call_home
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

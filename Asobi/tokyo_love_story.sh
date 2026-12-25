@@ -4356,6 +4356,14 @@ g_shared_umbrella() {
     pause 0.5
 }
 
+# 借りた鉛筆（番外編12）
+g_borrowed_pencil() {
+    narrate "隣の席の子から借りた鉛筆は、先が、ていねいに削られていた。リカの鉛筆は、いつも、少し丸い。"
+    narrate "返そうと思いながら、一日、また一日と、過ぎた。気づけば、鉛筆は、短くなっていた。"
+    narrate "学期の終わりの日。リカは、新しい鉛筆を一本添えて、そっと、その子の机に置いた。理由は、書かなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5200,6 +5208,7 @@ scene_12() {
     g_grandma_hands
     g_rain_promise
     g_shared_umbrella
+    g_borrowed_pencil
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -6313,6 +6313,13 @@ k_back_on_track() {
     pause 0.5
 }
 
+# 夜明け前（番外編16）
+k_before_dawn() {
+    narrate "区分室の窓の外が、うっすらと、青くなってくる。夜の仕事が、少しずつ、朝の仕事に、変わっていく。"
+    narrate "箱に詰められた言葉たちは、積み込みを、待っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7394,6 +7401,7 @@ scene_16() {
     k_wrong_tray
     k_noticed
     k_back_on_track
+    k_before_dawn
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

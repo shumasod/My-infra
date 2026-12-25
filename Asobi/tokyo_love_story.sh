@@ -4244,6 +4244,14 @@ g_veranda_fireworks() {
     pause 0.6
 }
 
+# 日焼けの境目（番外編12）
+g_sunburn_line() {
+    narrate "夏休みが終わるころ、リカの腕には、袖の長さのまま、日焼けの境目が、くっきりついていた。"
+    narrate "お風呂で、石けんの泡を立てながら、その線を、指で、何度もなぞった。"
+    narrate "線は、消えない。冬になるころ、やっと、薄れていくのだろう。夏が終わったことを、体のほうが先に知っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5077,6 +5085,7 @@ scene_12() {
     g_seed_spitting
     g_paddling_pool
     g_veranda_fireworks
+    g_sunburn_line
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

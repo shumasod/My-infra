@@ -12611,6 +12611,13 @@ x_leftover() {
     pause 0.5
 }
 
+# 溶けた氷（番外編30）
+x_ice_melt() {
+    narrate "氷は、いつのまにか、小さな丸い石になっていた。"
+    narrate "ひとかけらを、指で、つまむと、あっという間に水になる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14500,6 +14507,7 @@ scene_30() {
     x_noon_horn
     x_thin_crowd
     x_leftover
+    x_ice_melt
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

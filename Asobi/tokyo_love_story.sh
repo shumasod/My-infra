@@ -9473,6 +9473,14 @@ u_new_shop_open() {
     pause 0.5
 }
 
+# 閉まる店の貼り紙（番外編23）
+u_closing_thanks() {
+    narrate "別の一軒には、ささやかな、お礼の貼り紙が、貼られていた。"
+    narrate "長いあいだ、ありがとうございました、と、少し、かすれた字で。"
+    narrate "通る人は、みんな、足を、ゆるめて、読んでいく。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10958,6 +10966,7 @@ scene_23() {
     u_snow_shoveling
     u_spring_flags
     u_new_shop_open
+    u_closing_thanks
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

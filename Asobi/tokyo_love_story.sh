@@ -10997,6 +10997,34 @@ f_faded_spines() {
     pause 0.5
 }
 
+# 棚の上の猫（番外編27）
+art_cat_shelf() {
+    art_enabled || return 0
+    local lines=(
+        "   ___________________________"
+        "  |[][][][][][][][][][][][]  |"
+        "  |==========================|"
+        "  |   (=^.^=)   zzz          |"
+        "  |  (_)(_)                  |"
+        "  |__________________________|"
+        "        ~ 棚の上の猫 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_PINK}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 歴史の棚の猫（番外編27）
+f_cat_shelf() {
+    art_cat_shelf
+    narrate "歴史の棚の、いちばん低い段に、猫が、丸くなっている。"
+    narrate "背表紙の上を、尻尾で、そっとなでながら、まぶたを、半分だけ、あけている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12680,6 +12708,7 @@ scene_27() {
     f_step_stool
     f_tall_shelves
     f_faded_spines
+    f_cat_shelf
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

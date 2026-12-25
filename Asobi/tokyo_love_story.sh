@@ -4193,6 +4193,15 @@ g_puddle_morning() {
     pause 0.5
 }
 
+# 朝顔の種（番外編12）
+g_seed_packet() {
+    narrate "祖母にもらった朝顔の種は、黒くて、小さな、豆のかたちをしていた。"
+    narrate "ベランダの鉢に、指でひとつずつ、穴をあける。深さは、第二関節まで。祖母が、そう教えてくれた。"
+    rika_says "いつ、咲くの？"
+    narrate "祖母は、笑って、「待つのも、仕事のうちだよ」と言った。リカは、毎朝、鉢をのぞくようになった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5020,6 +5029,7 @@ scene_12() {
     g_green_sun
     g_name_tag_upside
     g_puddle_morning
+    g_seed_packet
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

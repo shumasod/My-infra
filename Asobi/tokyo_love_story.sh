@@ -6242,6 +6242,13 @@ k_mail_van() {
     pause 0.5
 }
 
+# 朝の道（番外編16）
+k_morning_road() {
+    narrate "車は、まだ誰もいない交差点を、ゆっくり曲がる。信号は、誰のためでもなく、青に変わった。"
+    narrate "荷台の袋の中で、葉書は、小さく、揺れていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7313,6 +7320,7 @@ scene_16() {
     k_key_turn
     k_into_bag
     k_mail_van
+    k_morning_road
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

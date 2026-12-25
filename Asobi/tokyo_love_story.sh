@@ -8862,6 +8862,13 @@ t_darkroom_lamp() {
     pause 0.5
 }
 
+# 現像液の盆（番外編22）
+t_developer_tray() {
+    narrate "浅い盆に、薬液が、静かに、ゆれている。"
+    narrate "紙をそっと沈めると、水面が、ひとつ、息をした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10273,6 +10280,7 @@ scene_22() {
     t_blinked_shot
     t_retake_offer
     t_darkroom_lamp
+    t_developer_tray
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

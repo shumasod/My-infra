@@ -10568,6 +10568,13 @@ y_spring_wind() {
     pause 0.5
 }
 
+# 手すりの雀（番外編26）
+y_sparrow() {
+    narrate "手すりの上に、雀が一羽、とまっている。"
+    narrate "洗濯物を、じっと見て、首を、かしげて、また、どこかへ飛んでいった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12193,6 +12200,7 @@ scene_26() {
     y_first_sheet
     y_pegs
     y_spring_wind
+    y_sparrow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

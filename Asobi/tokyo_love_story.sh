@@ -7688,6 +7688,13 @@ o_foggy_glass() {
     pause 0.5
 }
 
+# 眠っている季節（番外編19）
+o_resting() {
+    narrate "冬の鉢は、あまり、水を飲まない。ほとんど、大きくならない。"
+    narrate "眠っているのだと、思うことにした。春を、待っている眠り。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8951,6 +8958,7 @@ scene_19() {
     o_low_sun
     o_cold_night
     o_foggy_glass
+    o_resting
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

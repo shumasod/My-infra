@@ -8633,6 +8633,34 @@ q_switch_off() {
     pause 0.5
 }
 
+# 朝の窓（番外編21）
+art_dawn_window() {
+    art_enabled || return 0
+    local lines=(
+        "    .----------------."
+        "    |  \   |   /     |"
+        "    |   \  |  /      |"
+        "    |----( o )-------|"
+        "    |    /  |  \     |"
+        "    '----------------'"
+        "      ~ 朝の窓 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 朝の台所（番外編21）
+q_dawn_window() {
+    art_dawn_window
+    narrate "台所に、朝の光が、さしこんでくる。"
+    narrate "ラジオは、静かに、棚の上で、次の夜を、待っている。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10015,6 +10043,7 @@ scene_21() {
     q_final_song
     q_off_air
     q_switch_off
+    q_dawn_window
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

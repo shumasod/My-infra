@@ -11910,6 +11910,13 @@ e_mosquito_coil() {
     pause 0.5
 }
 
+# うちわ（番外編29）
+e_fan() {
+    narrate "うちわの柄は、手の脂で、すべすべに光っている。"
+    narrate "ゆっくり、あおぐたび、風が、袖口から、入ってくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13708,6 +13715,7 @@ scene_29() {
     e_morning_glory
     e_sprinkler
     e_mosquito_coil
+    e_fan
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

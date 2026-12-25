@@ -10768,6 +10768,33 @@ y_early_dusk() {
     pause 0.5
 }
 
+# 霜の降りた紐（番外編26）
+art_frost_line() {
+    art_enabled || return 0
+    local lines=(
+        "   *   .   *    .   *   .   *"
+        "  o----------------------------o"
+        "  |  *   *   *   *   *   *   *  |"
+        "     |   |   |   |   |   |   |"
+        "     *   *   *   *   *   *   *"
+        "         ~ 霜の降りた紐 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_TEAR}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 初霜（番外編26）
+y_first_frost() {
+    art_frost_line
+    narrate "ある朝、紐に、うっすらと、白い霜がおりていた。"
+    narrate "触れると、指先に、針で刺したような、冷たさが残る。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12421,6 +12448,7 @@ scene_26() {
     y_futon
     y_small_boots
     y_early_dusk
+    y_first_frost
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

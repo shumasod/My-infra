@@ -9520,6 +9520,14 @@ u_five_chime() {
     pause 0.5
 }
 
+# 一軒ずつ灯る（番外編23）
+u_lights_in_turn() {
+    narrate "夕闇が、濃くなるにつれて、店の灯りが、一軒ずつ、ともっていく。"
+    narrate "最初は、豆腐屋。つぎに、花屋。それから、パン屋。"
+    narrate "順番は、毎日、ほとんど、変わらない。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11011,6 +11019,7 @@ scene_23() {
     u_cat_nap
     u_town_announce
     u_five_chime
+    u_lights_in_turn
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

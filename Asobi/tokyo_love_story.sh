@@ -5877,6 +5877,14 @@ j_cicada_voice() {
     pause 0.5
 }
 
+# 花火大会の夜（番外編15）
+j_fireworks_night() {
+    narrate "花火大会の夜。駅は、浴衣の人たちで、いっぱいになった。"
+    narrate "下駄の音。うちわの風。誰かが、笑う声。ホームの、誘導に、駅員は、何度も、頭を下げた。"
+    narrate "空に、遠くで、花火が、ひとつ、咲く。音が、少し、遅れて、届く。ほんの一瞬、全員が、同じほうを、向いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6904,6 +6912,7 @@ scene_15() {
     j_water_sprinkle
     j_station_fan
     j_cicada_voice
+    j_fireworks_night
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

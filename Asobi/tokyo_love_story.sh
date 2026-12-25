@@ -4321,6 +4321,15 @@ g_recital_row() {
     pause 0.5
 }
 
+# 湯気のむこうの背中（番外編12）
+g_kitchen_steam() {
+    narrate "夕方の台所は、湯気で、少し白かった。鍋の前に立つ母の背中が、ぼんやりと、にじんでいる。"
+    narrate "リカは、宿題をするふりをして、その背中を、ずっと見ていた。"
+    narrate "どうして、大人の背中は、あんなに、まっすぐなんだろう。いつか、自分も、あんなふうに立つのだろうか。"
+    inner_voice "まだ、わからない。" "$C_RIKA"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5161,6 +5170,7 @@ scene_12() {
     g_corridor_run
     g_acorn_pocket
     g_recital_row
+    g_kitchen_steam
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

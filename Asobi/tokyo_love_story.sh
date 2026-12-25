@@ -12625,6 +12625,13 @@ x_wash_down() {
     pause 0.5
 }
 
+# シートをたたむ（番外編30）
+x_fold_tarp() {
+    narrate "青いシートが、ばさりと、はがされる。"
+    narrate "端と端を合わせて、二人で、歩み寄りながら、たたんだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14516,6 +14523,7 @@ scene_30() {
     x_leftover
     x_ice_melt
     x_wash_down
+    x_fold_tarp
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -11196,6 +11196,13 @@ f_cool_floor() {
     pause 0.5
 }
 
+# 昼寝の客（番外編27）
+f_nap_reader() {
+    narrate "奥の椅子で、本を開いたまま、居眠りしている人がいる。"
+    narrate "帳場の人は、ベルの音が、鳴らないように、そっと、戸を、手で押さえた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12901,6 +12908,7 @@ scene_27() {
     f_umbrella_stand
     f_fan
     f_cool_floor
+    f_nap_reader
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

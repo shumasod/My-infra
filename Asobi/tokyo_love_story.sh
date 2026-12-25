@@ -11025,6 +11025,13 @@ f_cat_shelf() {
     pause 0.5
 }
 
+# 外の百円箱（番外編27）
+f_outdoor_crate() {
+    narrate "軒先には、百円の本ばかり入った、木の箱が、ならんでいる。"
+    narrate "雨よけのビニールの下で、どの本も、少しだけ、背筋を伸ばしている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12709,6 +12716,7 @@ scene_27() {
     f_tall_shelves
     f_faded_spines
     f_cat_shelf
+    f_outdoor_crate
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

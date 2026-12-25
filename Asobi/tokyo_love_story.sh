@@ -11295,6 +11295,13 @@ f_year_end_tidy() {
     pause 0.5
 }
 
+# 本をかぞえる（番外編27）
+f_inventory() {
+    narrate "帳面を片手に、帳場の人が、棚の本を、数えている。"
+    narrate "数が、合っても、合わなくても、棚の顔ぶれは、毎年、少しだけ、入れ替わる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13014,6 +13021,7 @@ scene_27() {
     f_scarf_visitor
     f_snow_window
     f_year_end_tidy
+    f_inventory
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

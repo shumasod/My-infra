@@ -8010,6 +8010,13 @@ p_lamp_on() {
     pause 0.6
 }
 
+# 灯りに集まる虫（番外編20）
+p_moths() {
+    narrate "街灯のまわりを、小さな虫が、輪になって飛んでいる。"
+    narrate "光のなかだけが、にぎやか。ベンチは、少し離れた、静かな席。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9314,6 +9321,7 @@ scene_20() {
     p_evening_cool
     p_night_walker
     p_lamp_on
+    p_moths
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

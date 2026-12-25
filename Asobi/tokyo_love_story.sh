@@ -6029,6 +6029,13 @@ k_stationery_shelf() {
     pause 0.5
 }
 
+# 紙の手ざわり（番外編16）
+k_paper_feel() {
+    narrate "指先で、葉書の縁を、なぞる。少しざらりとして、でも、角は、きちんと立っている。"
+    narrate "この紙の上なら、気持ちを、こぼさずに置ける気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7079,6 +7086,7 @@ scene_16() {
 
     k_cover
     k_stationery_shelf
+    k_paper_feel
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

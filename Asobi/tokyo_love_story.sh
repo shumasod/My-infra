@@ -8192,6 +8192,14 @@ p_spring_again() {
     pause 0.5
 }
 
+# ベンチの一年（番外編20）
+p_bench_end() {
+    narrate "一年が、ひとまわりした。"
+    narrate "何人が座ったのかは、ベンチは、数えていない。"
+    narrate "ただ、また、誰かが、座りにくるのを、待っている。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9517,6 +9525,7 @@ scene_20() {
     p_repaint
     p_new_plank
     p_spring_again
+    p_bench_end
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

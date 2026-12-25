@@ -10874,6 +10874,14 @@ y_wave_neighbor() {
     pause 0.5
 }
 
+# 二度目の春の風（番外編26）
+y_second_spring() {
+    narrate "また、春の風が、吹いてきた。"
+    narrate "あの日と、同じ方向から、同じ、やわらかさで。"
+    narrate "そして、紐の上の布は、あの日より、少し、背が高い。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12539,6 +12547,7 @@ scene_26() {
     y_size_row
     y_line_shadow
     y_wave_neighbor
+    y_second_spring
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

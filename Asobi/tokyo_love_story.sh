@@ -7402,6 +7402,13 @@ o_sill() {
     pause 0.5
 }
 
+# 最初の水（番外編19）
+o_first_water() {
+    narrate "最初の水は、ゆっくり、ゆっくり、注いだ。"
+    narrate "土が、水を飲む音が、したような気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8627,6 +8634,7 @@ scene_19() {
     o_doorway
     o_soil
     o_sill
+    o_first_water
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

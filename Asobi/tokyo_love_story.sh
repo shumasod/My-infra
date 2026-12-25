@@ -7046,6 +7046,13 @@ n_rain_season() {
     pause 0.5
 }
 
+# ビニール袋（番外編18）
+n_plastic_bag() {
+    narrate "雨の日は、一部ずつ、ビニール袋に、入れていく。"
+    narrate "指先が、ふやけて、袋の口が、うまくつかめない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8223,6 +8230,7 @@ scene_18() {
     n_porch_lamp
     n_dawn_blue
     n_rain_season
+    n_plastic_bag
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

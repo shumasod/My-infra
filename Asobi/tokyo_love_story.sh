@@ -6771,6 +6771,13 @@ l_window_rain() {
     pause 0.5
 }
 
+# 棚の整理（番外編17）
+l_cleaning() {
+    narrate "月の終わりに、駅員は、棚の整理を始めた。引き取り手のない物は、決まりで、別の場所へ、送られる。"
+    narrate "傘の荷札を、じっと見つめて、その手が、止まった。まだ、新しい布だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7912,6 +7919,7 @@ scene_17() {
     l_shelf_neighbors
     l_counting_days
     l_window_rain
+    l_cleaning
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

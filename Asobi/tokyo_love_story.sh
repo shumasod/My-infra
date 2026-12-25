@@ -10192,6 +10192,13 @@ w_cat_spot() {
     pause 0.5
 }
 
+# レールのきしみ（番外編25）
+w_rail_ticking() {
+    narrate "冷えていく線路が、ときどき、ちき、と、小さな音をたてる。"
+    narrate "鉄が、一日の熱を、ゆっくり、手ばなしていく音だ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11772,6 +11779,7 @@ scene_25() {
     w_vending_hum
     w_station_cat
     w_cat_spot
+    w_rail_ticking
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

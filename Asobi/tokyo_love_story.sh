@@ -9396,6 +9396,14 @@ u_dark_voices() {
     pause 0.5
 }
 
+# 灯りのもどる瞬間（番外編23）
+u_light_returns() {
+    narrate "ぱっと、電気が、もどった。看板が、いっせいに、まばたきする。"
+    narrate "みんな、まぶしそうに、目を細めて、すこし、笑った。"
+    narrate "誰も、蝋燭を、すぐには、吹き消さなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10871,6 +10879,7 @@ scene_23() {
     u_power_cut
     u_candle_lit
     u_dark_voices
+    u_light_returns
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

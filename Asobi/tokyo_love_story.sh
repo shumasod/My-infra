@@ -8354,6 +8354,13 @@ q_listener_call() {
     pause 0.5
 }
 
+# ふたりの笑い声（番外編21）
+q_shared_laugh() {
+    narrate "ラジオのなかで、ふたつの笑い声が、重なった。"
+    narrate "つられて、台所でも、思わず、ひとり、笑ってしまった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9705,6 +9712,7 @@ scene_21() {
     q_night_shift
     q_window_view
     q_listener_call
+    q_shared_laugh
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

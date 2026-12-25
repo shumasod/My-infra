@@ -11503,6 +11503,13 @@ b_toll_gate() {
     pause 0.5
 }
 
+# 高速道路の夜（番外編28）
+b_expressway() {
+    narrate "高速道路に入ると、揺れが、ひとつのリズムに変わる。"
+    narrate "等間隔の街灯が、時計の針のように、窓を横切っていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13252,6 +13259,7 @@ scene_28() {
     b_phone_glow
     b_cough
     b_toll_gate
+    b_expressway
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

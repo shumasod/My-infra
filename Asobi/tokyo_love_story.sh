@@ -8377,6 +8377,14 @@ q_small_hand() {
     pause 0.5
 }
 
+# 祖母のラジオ（番外編21）
+q_grandma_radio() {
+    narrate "このラジオは、もとは、祖母の家に、あったもの。"
+    narrate "ダイヤルの角が、すこし、すり減っているのは、祖母の指のせいだ。"
+    narrate "同じ場所を、いま、別の指が、なぞっている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9731,6 +9739,7 @@ scene_21() {
     q_shared_laugh
     q_between_songs
     q_small_hand
+    q_grandma_radio
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

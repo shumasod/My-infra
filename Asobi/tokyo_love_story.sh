@@ -11645,6 +11645,13 @@ b_dream() {
     pause 0.5
 }
 
+# トンネルのオレンジ（番外編28）
+b_tunnel_orange() {
+    narrate "長いトンネルに入ると、窓が、すべて、橙色に染まった。"
+    narrate "ひとの顔も、毛布も、みんな、同じあたたかい色になる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13408,6 +13415,7 @@ scene_28() {
     b_fog_glass
     b_finger_draw
     b_dream
+    b_tunnel_orange
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

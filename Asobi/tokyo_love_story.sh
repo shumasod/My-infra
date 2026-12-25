@@ -6723,6 +6723,32 @@ l_tag() {
     pause 0.5
 }
 
+# 忘れ物の棚（番外編17）
+art_lost_found_shelf() {
+    art_enabled || return 0
+    local lines=(
+        "   +----------------------+"
+        "   |  [h]    (g)     |    |"
+        "   +----------------------+"
+        "   |   |      |      [_]  |"
+        "   +----------------------+"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 忘れ物の棚（番外編17）
+l_lost_shelf() {
+    art_lost_found_shelf
+    narrate "駅員室の奥に、忘れ物を並べた、細長い棚がある。傘は、その一番下の段に、立てかけられた。"
+    narrate "ここに来た傘たちは、持ち主の、迎えを、待っている。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7860,6 +7886,7 @@ scene_17() {
     l_terminal
     l_attendant_hand
     l_tag
+    l_lost_shelf
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

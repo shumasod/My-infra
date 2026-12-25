@@ -11973,6 +11973,13 @@ e_gecko() {
     pause 0.5
 }
 
+# 遠い雷（番外編29）
+e_thunder_far() {
+    narrate "遠くの山のほうで、雷が、低く、ごろごろと鳴った。"
+    narrate "空の端だけが、墨を流したように、暗くなっている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13780,6 +13787,7 @@ scene_29() {
     e_afternoon_nap
     e_shadow_edge
     e_gecko
+    e_thunder_far
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

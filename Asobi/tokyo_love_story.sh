@@ -13079,6 +13079,13 @@ z_reply() {
     pause 0.5
 }
 
+# また春（番外編31）
+z_spring_again() {
+    narrate "春の海が、また、やさしい色を、取り戻す。"
+    narrate "岩のすきまに、小さな花が、ひとつ、遅れて、咲いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15026,6 +15033,7 @@ scene_31() {
     z_desk
     z_reread
     z_reply
+    z_spring_again
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

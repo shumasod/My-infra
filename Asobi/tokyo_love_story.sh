@@ -10292,6 +10292,13 @@ w_summer_heat() {
     pause 0.5
 }
 
+# 灯りに集まる虫（番外編25）
+w_moth_lamp() {
+    narrate "照明の下に、小さな虫たちが、輪になって、集まっている。"
+    narrate "同じ円を、同じ速さで、夜じゅう、えがいている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11886,6 +11893,7 @@ scene_25() {
     w_shop_glow
     w_star_gap
     w_summer_heat
+    w_moth_lamp
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

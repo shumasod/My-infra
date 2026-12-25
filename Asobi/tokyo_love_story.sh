@@ -11701,6 +11701,13 @@ b_cold_air() {
     pause 0.5
 }
 
+# 早朝の停車（番外編28）
+b_second_stop() {
+    narrate "空がまだ暗いうちに、バスが、小さな停留所で停まった。"
+    narrate "扉が開くと、湿った朝の匂いが、車内に、すっと入ってくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13472,6 +13479,7 @@ scene_28() {
     b_distant_town
     b_hum_song
     b_cold_air
+    b_second_stop
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

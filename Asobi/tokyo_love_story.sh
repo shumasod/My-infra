@@ -8769,6 +8769,14 @@ t_count_three() {
     pause 0.5
 }
 
+# 笑わない子（番外編22）
+t_serious_child() {
+    narrate "椅子に座った男の子は、口をきゅっと結んで、どうしても、笑わない。"
+    narrate "お母さんが、何度も、顔の前で、手をひらひらさせる。"
+    narrate "男の子は、ますます、まじめな顔に、なっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10168,6 +10176,7 @@ scene_22() {
     t_black_cloth
     t_flash_bulb
     t_count_three
+    t_serious_child
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

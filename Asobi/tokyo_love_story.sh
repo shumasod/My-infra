@@ -11980,6 +11980,13 @@ e_thunder_far() {
     pause 0.5
 }
 
+# 夕立（番外編29）
+e_evening_shower() {
+    narrate "風が、急に、冷たくなったかと思うと、大粒の雨が、落ちてきた。"
+    narrate "庭の土が、いっせいに、音を立てて、色を変える。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13788,6 +13795,7 @@ scene_29() {
     e_shadow_edge
     e_gecko
     e_thunder_far
+    e_evening_shower
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

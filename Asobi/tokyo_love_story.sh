@@ -11267,6 +11267,13 @@ f_kerosene_stove() {
     pause 0.5
 }
 
+# やかんの湯気（番外編27）
+f_kettle_steam() {
+    narrate "ストーブの上の、やかんが、しゅんしゅん、鳴っている。"
+    narrate "湯気が、窓ガラスを、うっすら、くもらせていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12982,6 +12989,7 @@ scene_27() {
     f_brown_paper
     f_coin_change
     f_kerosene_stove
+    f_kettle_steam
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

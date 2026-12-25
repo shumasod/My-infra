@@ -6334,6 +6334,13 @@ k_long_road() {
     pause 0.5
 }
 
+# 線路のそば（番外編16）
+k_beside_rails() {
+    narrate "道は、ときどき、線路と並んだ。朝の電車が、反対側を、すれ違っていく。"
+    narrate "車窓の人たちは、トラックの荷台に、何が入っているかなんて、知らない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7418,6 +7425,7 @@ scene_16() {
     k_before_dawn
     k_truck
     k_long_road
+    k_beside_rails
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12527,6 +12527,13 @@ x_sun_up() {
     pause 0.5
 }
 
+# 庇の影（番外編30）
+x_awning_shadow() {
+    narrate "庇の影が、少しずつ、台の上を、動いていく。"
+    narrate "魚の上に光が当たらないよう、店の人が、そっと台を引いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14404,6 +14411,7 @@ scene_30() {
     x_traveller
     x_sample
     x_sun_up
+    x_awning_shadow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -6827,6 +6827,32 @@ l_tools() {
     pause 0.5
 }
 
+# 継いだ骨（番外編17）
+art_mended_rib() {
+    art_enabled || return 0
+    local lines=(
+        "       .-~~~~~-."
+        "     .~~~~~~~~~~~."
+        "    ~~~~~~[#]~~~~~~"
+        "         / |"
+        "          |"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_TEAR}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# つなぎ足した骨（番外編17）
+l_mended() {
+    art_mended_rib
+    narrate "一本だけ、骨の色が、ほんの少し、違う。そこだけ、銀色の金具が、光っている。"
+    narrate "それは、傷の跡であり、同時に、もう一度、立ち上がった、印でもあった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7976,6 +8002,7 @@ scene_17() {
     l_broken_rib
     l_repair_shop
     l_tools
+    l_mended
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

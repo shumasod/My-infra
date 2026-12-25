@@ -11309,6 +11309,14 @@ f_new_year_open() {
     pause 0.5
 }
 
+# 戻ってきた献辞（番外編27）
+f_dedication_again() {
+    narrate "あの、見返しに一行の書かれた本を、ひとりの客が、手に取った。"
+    narrate "「誕生日に。ゆっくり読んでね。」を、静かに読んで、少し笑って、棚に、戻した。"
+    narrate "本は、もう少し、ここで、待つことにしたらしい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13030,6 +13038,7 @@ scene_27() {
     f_year_end_tidy
     f_inventory
     f_new_year_open
+    f_dedication_again
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

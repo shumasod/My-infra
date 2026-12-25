@@ -5272,6 +5272,14 @@ i_umbrella_stand() {
     pause 0.5
 }
 
+# エプロンのポケット（番外編14）
+i_apron_pocket() {
+    narrate "エプロンのポケットには、いつも、小さな鉛筆と、メモが、入っている。"
+    narrate "客の好みを、ときどき、書きとめる。「砂糖なし」「熱め」「ミルクは後で」。"
+    narrate "メモは、ひと月で、くしゃくしゃになる。それでも、捨てるのは、いつも、最後にした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6226,6 +6234,7 @@ scene_14() {
     i_wrong_order
     i_first_pair
     i_umbrella_stand
+    i_apron_pocket
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -9109,6 +9109,14 @@ t_uncollected_prints() {
     pause 0.5
 }
 
+# 最後の一枚（番外編22）
+t_last_exposure() {
+    narrate "最後の日、主人は、ひとりで、幕の前に、座ってみた。"
+    narrate "カメラは、タイマーに、まかせた。"
+    narrate "三つ数える声は、今日は、店じゅうの、静けさが、かわりに、言ってくれた。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10547,6 +10555,7 @@ scene_22() {
     t_after_tea
     t_closing_notice
     t_uncollected_prints
+    t_last_exposure
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

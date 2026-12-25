@@ -9983,6 +9983,34 @@ v_cat_on_wall() {
     pause 0.5
 }
 
+# 桶の山（番外編24）
+art_bucket_stack() {
+    art_enabled || return 0
+    local lines=(
+        "        [=====]"
+        "        [=====]"
+        "        [=====]"
+        "        [=====]"
+        "       [=======]"
+        "      [=========]"
+        "     ~ 桶の山 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 桶の山（番外編24）
+v_bucket_stack() {
+    art_bucket_stack
+    narrate "閉店のあと。洗い場の桶が、ひとつずつ、積み重ねられていく。"
+    narrate "やがて、背の高い塔になって、明日の出番を、待つ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11533,6 +11561,7 @@ scene_24() {
     v_plumber_visit
     v_patched_tile
     v_cat_on_wall
+    v_bucket_stack
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

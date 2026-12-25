@@ -7548,6 +7548,13 @@ o_curtain() {
     pause 0.5
 }
 
+# 夕方の水（番外編19）
+o_evening_water() {
+    narrate "水やりは、日が傾いてからにする。夕方の水は、土に、ゆっくり、しみていく。"
+    narrate "窓の外で、蝉の声が、少しずつ、小さくなっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8791,6 +8798,7 @@ scene_19() {
     o_recovers
     o_strong_sun
     o_curtain
+    o_evening_water
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

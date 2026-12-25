@@ -10677,6 +10677,13 @@ y_summer_heat() {
     pause 0.5
 }
 
+# 日よけのシーツ（番外編26）
+y_shade_sheet() {
+    narrate "ふたつの支柱のあいだに、シーツを、ひろげて、日よけにした。"
+    narrate "その下だけ、風がよく通って、ほんの少しだけ、涼しい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12317,6 +12324,7 @@ scene_26() {
     y_line_drops
     y_rehang
     y_summer_heat
+    y_shade_sheet
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

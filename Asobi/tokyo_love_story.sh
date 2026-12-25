@@ -5669,6 +5669,14 @@ j_footstep_ear() {
     pause 0.5
 }
 
+# 切符を握る子ども（番外編15）
+j_child_ticket() {
+    narrate "小さな男の子が、切符を、両手で、握りしめて、改札に、やってきた。"
+    narrate "背伸びをして、機械に、差し込む。かちゃん、と音がして、切符が、出てくる。"
+    narrate "男の子は、誇らしげに、母親の顔を、見上げた。駅員は、窓口の中で、目を細めた。日誌には、書かなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6670,6 +6678,7 @@ scene_15() {
     j_lost_umbrella
     j_timetable_swap
     j_footstep_ear
+    j_child_ticket
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

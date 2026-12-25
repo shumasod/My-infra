@@ -12134,6 +12134,13 @@ e_brain_freeze() {
     pause 0.5
 }
 
+# 畳の匂い（番外編29）
+e_tatami() {
+    narrate "座敷の畳は、夏の湿気を吸って、いつもより、濃い匂いがする。"
+    narrate "い草の匂いは、嗅いだ瞬間に、どこかの夏へ、連れて帰ってくれる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13958,6 +13965,7 @@ scene_29() {
     e_straw_hat
     e_shaved_ice
     e_brain_freeze
+    e_tatami
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

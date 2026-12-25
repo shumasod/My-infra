@@ -12846,6 +12846,13 @@ z_hot_rail() {
     pause 0.5
 }
 
+# 遠い水泳（番外編31）
+z_swimmers() {
+    narrate "岬の向こうの砂浜で、小さな影が、波と遊んでいる。"
+    narrate "歓声は、風に千切られて、笑い声の欠片だけ、届いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14766,6 +14773,7 @@ scene_31() {
     z_driftwood
     z_summer_sea
     z_hot_rail
+    z_swimmers
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

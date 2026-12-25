@@ -12092,6 +12092,13 @@ e_diary() {
     pause 0.5
 }
 
+# 色鉛筆（番外編29）
+e_crayon() {
+    narrate "色鉛筆の缶の中で、緑だけが、極端に、短くなっている。"
+    narrate "夏の絵は、どうしても、緑が、足りなくなる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13910,6 +13917,7 @@ scene_29() {
     e_sparkler
     e_firefly
     e_diary
+    e_crayon
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

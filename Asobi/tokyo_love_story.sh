@@ -7769,6 +7769,14 @@ p_morning_dew() {
     pause 0.5
 }
 
+# 最初に座る人（番外編20）
+p_first_sitter() {
+    narrate "いちばん早く来るのは、魔法瓶を提げた、おじいさん。"
+    narrate "毎朝、おなじ端に、おなじ重さで、腰をおろす。"
+    narrate "ベンチは、その重さで、季節のかわりを知る。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9047,6 +9055,7 @@ scene_20() {
 
     p_cover
     p_morning_dew
+    p_first_sitter
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

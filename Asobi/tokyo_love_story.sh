@@ -7265,6 +7265,13 @@ n_year_end() {
     pause 0.5
 }
 
+# 元日の朝刊（番外編18）
+n_new_year() {
+    narrate "元日の朝刊は、いつもより、ずっと、厚い。"
+    narrate "街はしんと静まって、自転車の音だけが、道に、よく響いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8470,6 +8477,7 @@ scene_18() {
     n_white_breath
     n_icy_slope
     n_year_end
+    n_new_year
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

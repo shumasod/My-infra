@@ -4766,6 +4766,14 @@ h_grandfather_watch() {
     pause 0.6
 }
 
+# 祭りの灯籠（番外編13）
+h_lantern_night() {
+    narrate "祭りの夜。道の両側に、紙の灯籠が、ずらりと並んだ。中のろうそくが、風に、ゆらゆら、揺れている。"
+    narrate "友だちは、屋台のほうへ、走っていった。少年は、灯籠の下に、ひとり、立ったまま、動かなかった。"
+    narrate "灯りが、ひとつ、風で消えた。隣の灯りが、すこしだけ、明るくなった気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5658,6 +5666,7 @@ scene_13() {
     h_father_back
     h_kitchen_phone
     h_grandfather_watch
+    h_lantern_night
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

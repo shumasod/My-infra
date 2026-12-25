@@ -4202,6 +4202,14 @@ g_seed_packet() {
     pause 0.5
 }
 
+# 本に挟んだ花びら（番外編12）
+g_petal_in_book() {
+    narrate "校庭の桜の下で、リカは、いちばん形のきれいな花びらを、一枚、拾った。"
+    narrate "家に帰って、いちばん分厚い国語辞典の、まんなかあたりに、そっと挟んだ。"
+    narrate "どのページだったか、翌日には、もうわからなくなっていた。辞書を引くたびに、思いがけず、薄桃色が顔を出す。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5030,6 +5038,7 @@ scene_12() {
     g_name_tag_upside
     g_puddle_morning
     g_seed_packet
+    g_petal_in_book
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

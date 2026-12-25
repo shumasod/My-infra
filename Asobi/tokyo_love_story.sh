@@ -10526,6 +10526,34 @@ y_two_poles() {
     pause 0.5
 }
 
+# 風をはらむシーツ（番外編26）
+art_hanging_sheet() {
+    art_enabled || return 0
+    local lines=(
+        "     o----------------------o"
+        "     |  ~~~~~~~~~~~~~~~~~~  |"
+        "     |  |                |  |"
+        "     |  |                |  |"
+        "     |  |________________|  |"
+        "     |                      |"
+        "        ~ 風をはらむシーツ ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_TEAR}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 最初のシーツ（番外編26）
+y_first_sheet() {
+    art_hanging_sheet
+    narrate "広げられた白いシーツが、風を受けて、ふくらんだ。"
+    narrate "帆のように、一度だけ、大きくふくらんで、それから、静かに落ち着く。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12148,6 +12176,7 @@ scene_26() {
     y_iron_door
     y_basket
     y_two_poles
+    y_first_sheet
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

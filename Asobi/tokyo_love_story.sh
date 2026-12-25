@@ -8369,6 +8369,14 @@ q_between_songs() {
     pause 0.5
 }
 
+# 小さな手（番外編21）
+q_small_hand() {
+    narrate "ある夜、眠れない子が、台所にやってきた。"
+    narrate "背のびをして、ダイヤルに、小さな指を、のせる。"
+    narrate "回しすぎて、声が、遠くなった。もう一度、そっと、戻した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9722,6 +9730,7 @@ scene_21() {
     q_listener_call
     q_shared_laugh
     q_between_songs
+    q_small_hand
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -9078,6 +9078,13 @@ t_apprentice_hands() {
     pause 0.5
 }
 
+# 主人の背中（番外編22）
+t_owner_back() {
+    narrate "黒い布の中へ、もぐりこむ主人の背中が、前より、丸くなった。"
+    narrate "それでも、シャッターを押す指だけは、昔と、変わらない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10512,6 +10519,7 @@ scene_22() {
     t_first_color
     t_rush_order
     t_apprentice_hands
+    t_owner_back
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

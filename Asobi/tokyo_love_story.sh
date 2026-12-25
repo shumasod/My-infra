@@ -4288,6 +4288,14 @@ g_scraped_knee() {
     pause 0.5
 }
 
+# 当たり棒（番外編12）
+g_ice_pop_stick() {
+    narrate "駄菓子屋で買ったアイスの棒に、「あたり」の文字が、焼き印のように浮かんでいた。"
+    narrate "交換すれば、もう一本もらえる。けれど、リカは、棒を、水で洗って、ハンカチに包んだ。"
+    narrate "もらえる一本より、当たったという事実のほうが、大事に思えた。棒は、そのまま、筆箱の底で、夏を過ごした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5124,6 +5132,7 @@ scene_12() {
     g_sunburn_line
     g_training_wheels
     g_scraped_knee
+    g_ice_pop_stick
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -7953,6 +7953,14 @@ p_shade() {
     pause 0.5
 }
 
+# 溶けるアイス（番外編20）
+p_melting_ice() {
+    narrate "座面に、アイスが、ひとしずく、落ちた。"
+    narrate "白い線が、板目にそって、ゆっくり、流れていく。"
+    narrate "持ち主は、笑いながら、ハンカチで、ていねいに拭いてくれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9252,6 +9260,7 @@ scene_20() {
     p_summer_heat
     p_cicada
     p_shade
+    p_melting_ice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

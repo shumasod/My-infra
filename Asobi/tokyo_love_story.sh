@@ -9263,6 +9263,14 @@ u_shoe_repair() {
     pause 0.5
 }
 
+# 理髪店の赤と青（番外編23）
+u_barber_pole() {
+    narrate "理髪店の前で、赤と青の縞が、ゆっくり、回っている。"
+    narrate "上へ上へと、登っていくように見えて、どこへも、行かない。"
+    narrate "それが、なんとなく、安心だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10726,6 +10734,7 @@ scene_23() {
     u_futon_cotton
     u_rice_scale
     u_shoe_repair
+    u_barber_pole
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

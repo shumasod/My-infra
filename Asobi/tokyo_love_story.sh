@@ -10048,6 +10048,13 @@ w_tail_lights() {
     pause 0.5
 }
 
+# 静まった改札（番外編25）
+w_gate_quiet() {
+    narrate "さっきまで、人を通していた改札機が、静かになった。"
+    narrate "ランプの色だけが、規則正しく、ひとつずつ、まばたきしている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11611,6 +11618,7 @@ scene_25() {
 
     w_cover
     w_tail_lights
+    w_gate_quiet
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

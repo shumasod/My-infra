@@ -10719,6 +10719,13 @@ y_autumn_sky() {
     pause 0.5
 }
 
+# からりとした風（番外編26）
+y_crisp_air() {
+    narrate "秋の風は、からりとしていて、洗濯物が、ぴんと、乾く。"
+    narrate "シーツをはたく音も、夏より、少し澄んでいる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12365,6 +12372,7 @@ scene_26() {
     y_summer_dress
     y_night_laundry
     y_autumn_sky
+    y_crisp_air
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

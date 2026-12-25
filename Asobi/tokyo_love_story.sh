@@ -8162,6 +8162,14 @@ p_new_year() {
     pause 0.5
 }
 
+# 雪どけ（番外編20）
+p_thaw() {
+    narrate "雪が、とけはじめた。"
+    narrate "ぽたり、ぽたり、と、水が、板のあいだに、染みこんでいく。"
+    narrate "春の音が、まだ、冬のなかに、混じっている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9483,6 +9491,7 @@ scene_20() {
     p_footprints
     p_snowball_voices
     p_new_year
+    p_thaw
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

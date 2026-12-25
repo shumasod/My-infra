@@ -12597,6 +12597,13 @@ x_noon_horn() {
     pause 0.5
 }
 
+# まばらになる人（番外編30）
+x_thin_crowd() {
+    narrate "人影が、少しずつ、まばらになっていく。"
+    narrate "台の上の魚も、ひとつ、またひとつ、数が減る。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14484,6 +14491,7 @@ scene_30() {
     x_wet_floor
     x_wind_turn
     x_noon_horn
+    x_thin_crowd
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

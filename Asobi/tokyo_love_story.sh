@@ -7116,6 +7116,13 @@ n_towel() {
     pause 0.5
 }
 
+# 庭の水まき（番外編18）
+n_sprinkler() {
+    narrate "早起きの人が、庭に、水をまいている。霧のような水が、朝日を、細かく割った。"
+    narrate "目が合って、お互い、少しだけ、頭を下げた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8303,6 +8310,7 @@ scene_18() {
     n_short_night
     n_dew
     n_towel
+    n_sprinkler
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

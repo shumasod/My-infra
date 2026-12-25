@@ -12015,6 +12015,13 @@ e_snail() {
     pause 0.5
 }
 
+# 垣根ごしの声（番外編29）
+e_neighbor_voice() {
+    narrate "垣根のむこうから、隣の人の声が、ふわりと届く。"
+    narrate "「今年は、暑いねえ」。同じ挨拶が、毎年、少しずつ違う意味で、返ってくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13828,6 +13835,7 @@ scene_29() {
     e_dripping_eaves
     e_cool_after
     e_snail
+    e_neighbor_voice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

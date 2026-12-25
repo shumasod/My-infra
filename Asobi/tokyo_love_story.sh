@@ -12769,6 +12769,13 @@ z_supply_boat() {
     pause 0.5
 }
 
+# やかん（番外編31）
+z_kettle() {
+    narrate "小さなやかんが、窓辺で、細く、湯気をあげる。"
+    narrate "海の見える部屋の湯は、なぜか、いつも、少しだけ、おいしい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14678,6 +14685,7 @@ scene_31() {
     z_lens_polish
     z_spring_sea
     z_supply_boat
+    z_kettle
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

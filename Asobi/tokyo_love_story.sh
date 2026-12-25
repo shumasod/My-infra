@@ -9881,6 +9881,13 @@ v_cold_tile() {
     pause 0.5
 }
 
+# 冬至のゆず（番外編24）
+v_citrus_bath() {
+    narrate "冬至の日。湯船いっぱいに、ゆずが、浮かんでいる。"
+    narrate "ぶつかりあって、ころころ、と小さな音をたてる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11417,6 +11424,7 @@ scene_24() {
     v_boiler_keeper
     v_chimney_smoke
     v_cold_tile
+    v_citrus_bath
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

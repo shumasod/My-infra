@@ -8494,6 +8494,14 @@ q_drift_station() {
     pause 0.5
 }
 
+# また見つける（番外編21）
+q_found_again() {
+    narrate "ダイヤルを、ほんの少し、戻した。"
+    narrate "声が、ふたたび、はっきりと、聞こえてくる。"
+    narrate "見つけたときの安心は、思っていたより、ずっと、大きかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9858,6 +9866,7 @@ scene_21() {
     q_rain_drip
     q_old_radio
     q_drift_station
+    q_found_again
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

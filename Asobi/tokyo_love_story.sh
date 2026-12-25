@@ -7437,6 +7437,13 @@ o_friend_remark() {
     pause 0.5
 }
 
+# 最初の新芽（番外編19）
+o_first_shoot() {
+    narrate "ある朝、葉のつけ根に、小さな、淡い色の芽が、のぞいていた。"
+    narrate "気づいたのは、同居人のほうが、先だった。「ねえ、見て」と、小声で呼ばれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8667,6 +8674,7 @@ scene_19() {
     o_morning_sun
     o_no_name
     o_friend_remark
+    o_first_shoot
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

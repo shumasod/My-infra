@@ -11880,6 +11880,36 @@ e_sprinkler() {
     pause 0.5
 }
 
+# 縁側の蚊取り線香（番外編29）
+art_mosquito_coil() {
+    art_enabled || return 0
+    local lines=(
+        ".----------------."
+        "|     ~   ~      |"
+        "|   ~   ~        |"
+        "|    .------.    |"
+        "|   ( ( @ )  )   |"
+        "|    '------'    |"
+        "|  [==========]  |"
+        "'----------------'"
+        "  ~ 蚊取り線香 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 蚊取り線香（番外編29）
+e_mosquito_coil() {
+    art_mosquito_coil
+    narrate "夕方になると、縁側の端で、蚊取り線香に、火がともる。"
+    narrate "細い煙が、ゆっくり、ねじれながら、軒の外へ出ていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13677,6 +13707,7 @@ scene_29() {
     e_cicada
     e_morning_glory
     e_sprinkler
+    e_mosquito_coil
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

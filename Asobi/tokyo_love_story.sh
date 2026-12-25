@@ -9093,6 +9093,14 @@ t_after_tea() {
     pause 0.5
 }
 
+# 閉店の貼り紙（番外編22）
+t_closing_notice() {
+    narrate "ある朝、ガラス戸に、一枚の貼り紙が、貼られた。"
+    narrate "文字は、短い。丁寧に、まっすぐに、書いてある。"
+    narrate "読んだ人は、みんな、すこし、黙った。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10529,6 +10537,7 @@ scene_22() {
     t_apprentice_hands
     t_owner_back
     t_after_tea
+    t_closing_notice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

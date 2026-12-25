@@ -11147,6 +11147,13 @@ f_ten_yen_box() {
     pause 0.5
 }
 
+# 屋根をたたく雨（番外編27）
+f_rain_on_roof() {
+    narrate "午後から、雨が、トタン屋根を、たたきはじめた。"
+    narrate "店の中は、急に、静かになって、雨音だけが、天井を、渡っていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12845,6 +12852,7 @@ scene_27() {
     f_spring_window
     f_student_coins
     f_ten_yen_box
+    f_rain_on_roof
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

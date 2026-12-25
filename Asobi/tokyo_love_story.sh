@@ -10128,6 +10128,14 @@ w_bench_sleeper() {
     pause 0.5
 }
 
+# あたたかい缶（番外編25）
+w_warm_can() {
+    narrate "目をさました人に、駅員は、あたたかい缶のお茶を、渡した。"
+    narrate "「少し、温まってから、行ってください。」"
+    narrate "缶は、両手のなかで、ゆっくり、ほどけるように、あたたかい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11702,6 +11710,7 @@ scene_25() {
     w_broom_rhythm
     w_cleaner_radio
     w_bench_sleeper
+    w_warm_can
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

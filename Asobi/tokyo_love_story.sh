@@ -13016,6 +13016,13 @@ z_small_stove() {
     pause 0.5
 }
 
+# 冬の小包（番外編31）
+z_winter_parcel() {
+    narrate "補給船が、ひとつの小さな包みを、運んできた。"
+    narrate "差出人の名前は、うすく、にじんで、読めなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14957,6 +14964,7 @@ scene_31() {
     z_ice_rail
     z_snow_sea
     z_small_stove
+    z_winter_parcel
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12988,6 +12988,13 @@ z_repaint() {
     pause 0.5
 }
 
+# 冬の入り口（番外編31）
+z_winter_door() {
+    narrate "朝の水たまりに、薄い氷が、張っていた。"
+    narrate "靴の先で、そっと割ると、ちいさな、鈴のような音がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14925,6 +14932,7 @@ scene_31() {
     z_far_ship
     z_rust
     z_repaint
+    z_winter_door
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

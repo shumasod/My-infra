@@ -8877,6 +8877,13 @@ t_face_appears() {
     pause 0.6
 }
 
+# 洗濯ばさみの列（番外編22）
+t_clothespin_line() {
+    narrate "水で洗った写真が、細い紐に、洗濯ばさみで、吊るされていく。"
+    narrate "ぽたり、ぽたりと、しずくが、床のたらいを、鳴らした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10290,6 +10297,7 @@ scene_22() {
     t_darkroom_lamp
     t_developer_tray
     t_face_appears
+    t_clothespin_line
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -4399,6 +4399,14 @@ g_snowman_scarf() {
     pause 0.6
 }
 
+# こたつの中の足（番外編12）
+g_kotatsu_feet() {
+    narrate "こたつの中は、毛布と、足と、みかんの皮の匂いで、いっぱいだった。"
+    narrate "リカの足先が、誰かの足に触れた。祖父か、従兄か、わからない。どちらも、何も言わない。"
+    narrate "動かないまま、そっと、足を引っこめなかった。あたたかさを、少しだけ、分けてもらうことにした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5246,6 +5254,7 @@ scene_12() {
     g_borrowed_pencil
     g_white_breath
     g_snowman_scarf
+    g_kotatsu_feet
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

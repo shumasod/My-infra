@@ -11189,6 +11189,13 @@ f_fan() {
     pause 0.5
 }
 
+# 土間の冷たさ（番外編27）
+f_cool_floor() {
+    narrate "土間の床は、夏でも、ひんやりしている。"
+    narrate "靴を脱ぎたくなるのを、みんな、少しだけ、がまんして、棚の前に立つ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12893,6 +12900,7 @@ scene_27() {
     f_fanned_books
     f_umbrella_stand
     f_fan
+    f_cool_floor
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

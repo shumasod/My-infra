@@ -8824,6 +8824,14 @@ t_trembling_bouquet() {
     pause 0.5
 }
 
+# 並んで座る二人（番外編22）
+t_old_couple() {
+    narrate "白髪の二人が、ひとつの長椅子に、並んで座った。"
+    narrate "肩の間に、拳ひとつぶんの、すきまがある。"
+    narrate "主人が何も言わないうちに、そのすきまは、ゆっくり、なくなった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10230,6 +10238,7 @@ scene_22() {
     t_stiff_collar
     t_wedding_group
     t_trembling_bouquet
+    t_old_couple
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

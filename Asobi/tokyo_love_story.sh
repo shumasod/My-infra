@@ -10299,6 +10299,13 @@ w_moth_lamp() {
     pause 0.5
 }
 
+# 冬の夜の冷え（番外編25）
+w_winter_cold() {
+    narrate "冬の夜は、金属の手すりが、触れるまえから、冷たさを伝えてくる。"
+    narrate "駅員は、手袋の指先を、ぎゅっと、ひとつ、握りなおした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11894,6 +11901,7 @@ scene_25() {
     w_star_gap
     w_summer_heat
     w_moth_lamp
+    w_winter_cold
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

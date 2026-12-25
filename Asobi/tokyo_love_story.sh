@@ -9047,6 +9047,13 @@ t_dust_sunbeam() {
     pause 0.5
 }
 
+# 新しい機械の話（番外編22）
+t_new_machine_talk() {
+    narrate "ある日、問屋の人が、軽くて小さな、新しい機械の話を、していった。"
+    narrate "主人は、うなずきながら、三脚の脚を、そっと、なでた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10477,6 +10484,7 @@ scene_22() {
     t_negative_drawer
     t_hold_to_light
     t_dust_sunbeam
+    t_new_machine_talk
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

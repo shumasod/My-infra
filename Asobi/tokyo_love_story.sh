@@ -5829,6 +5829,14 @@ j_new_staff() {
     pause 0.5
 }
 
+# 先輩の一言（番外編15）
+j_senior_advice() {
+    narrate "「駅員は、見ているだけでいいんだ」と、先輩が、言った。"
+    narrate "意味が、よく、わからなかった。見ているだけで、何が、できるのかと。"
+    inner_voice "何年か経って、ようやく、わかった。見ているだけで、守れるものが、あるのだと。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6850,6 +6858,7 @@ scene_15() {
     j_cold_hands
     j_petals
     j_new_staff
+    j_senior_advice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

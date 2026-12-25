@@ -11118,6 +11118,13 @@ f_desk_lamp() {
     pause 0.5
 }
 
+# 冷めたお茶（番外編27）
+f_forgotten_tea() {
+    narrate "湯呑みのお茶は、いつのまにか、冷めている。"
+    narrate "帳場の人は、本に夢中で、一口も、飲んでいないらしい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12812,6 +12819,7 @@ scene_27() {
     f_haggle
     f_grocery_list
     f_desk_lamp
+    f_forgotten_tea
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

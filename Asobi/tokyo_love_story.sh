@@ -11418,6 +11418,13 @@ b_recline() {
     pause 0.5
 }
 
+# 薄い毛布（番外編28）
+b_blanket() {
+    narrate "座席に、薄い毛布が、きちんと畳まれて置かれている。"
+    narrate "広げると、洗剤の匂いと、少し古い布の匂いがした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13158,6 +13165,7 @@ scene_28() {
     b_seat_number
     b_curtain
     b_recline
+    b_blanket
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

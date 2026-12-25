@@ -6535,6 +6535,13 @@ l_waiting() {
     pause 0.5
 }
 
+# 雨の気配（番外編17）
+l_rain_sign() {
+    narrate "ある朝、店の人が、空を見上げて、言った。「今日は、降りそうだね」。"
+    narrate "傘は、その一言で、ぴんと、背筋を伸ばした気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7648,6 +7655,7 @@ scene_17() {
     l_shelf
     l_price_tag
     l_waiting
+    l_rain_sign
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

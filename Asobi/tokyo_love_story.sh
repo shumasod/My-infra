@@ -9888,6 +9888,13 @@ v_citrus_bath() {
     pause 0.5
 }
 
+# 湯気にまじる香り（番外編24）
+v_citrus_scent() {
+    narrate "湯気にまじった、ゆずの香りが、窓のすきまから、外へ出ていく。"
+    narrate "寒い路地を歩く人が、ふと、立ちどまって、鼻をひくつかせる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11425,6 +11432,7 @@ scene_24() {
     v_chimney_smoke
     v_cold_tile
     v_citrus_bath
+    v_citrus_scent
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

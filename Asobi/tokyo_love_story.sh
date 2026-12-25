@@ -8301,6 +8301,14 @@ q_postcard_read() {
     pause 0.5
 }
 
+# リクエスト（番外編21）
+q_request_read() {
+    narrate "リクエストが、読まれた。曲の名前は、ここには、書かない。"
+    narrate "誰かが、誰かのために、えらんだ一曲。"
+    narrate "送り主も、受けとる人も、きっと、同じ夜を、起きている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9645,6 +9653,7 @@ scene_21() {
     q_cup_steam
     q_program_opening
     q_postcard_read
+    q_request_read
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

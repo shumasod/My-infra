@@ -5,7 +5,7 @@ shopt -s extglob
 #
 # 東京ラブストーリー - カンチ！カンチ！カンチ！
 # 作成日: 2026-03-23
-# バージョン: 2.9
+# バージョン: 3.0
 #
 # 赤名リカが永尾完治（カンチ）を呼び続けるドラマ風シェルスクリプト
 # v2.0: 新カラー・演出ヘルパー関数を追加、描写を全面強化
@@ -18,6 +18,7 @@ shopt -s extglob
 # v2.7: 番外編14「喫茶店の主人」・番外編15「駅員の日誌」を追加
 # v2.8: 番外編16「手紙の旅」・番外編17「傘の旅」を追加
 # v2.9: 番外編18「新聞配達の朝」・番外編19「窓辺の植木鉢」を追加
+# v3.0: 番外編20「公園のベンチ」・番外編21「ラジオの夜」を追加
 #
 
 # 共通ライブラリの読み込み
@@ -25,7 +26,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/../lib/common.sh"
 
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
-readonly VERSION="2.9"
+readonly VERSION="3.0"
 
 # 高速モード（--fast）: 待機時間を省略する
 declare g_fast=false
@@ -7753,6 +7754,14 @@ o_morning_end() {
     pause 0.8
 }
 
+# 公園の隅のベンチ（番外編20）
+p_cover() {
+    narrate "公園のいちばん奥、木の下に、ベンチがひとつ置かれている。"
+    narrate "座る人も、通りすぎる人も、ここでは、ただ、ベンチの目に映るだけ。"
+    narrate "これは、ある一年の、ベンチから見た公園の話。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8396,7 +8405,7 @@ play_random_beat() {
     local fn
     local -a beats=()
     while IFS= read -r fn; do
-        if [[ "$fn" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
+        if [[ "$fn" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
             beats+=("$fn")
         fi
     done < <(compgen -A function)
@@ -9024,6 +9033,14 @@ scene_19() {
     o_morning_end
 }
 
+# ===== 番外編20: 公園のベンチ =====
+
+scene_20() {
+    chapter_title "【番外編】 公園のベンチ — 一年のあいだ、ひとつの席が見つづけたもの"
+
+    p_cover
+}
+
 # ===== ボーナスモード: カンチ連呼 =====
 
 kanchi_loop() {
@@ -9188,7 +9205,7 @@ declare g_step=false
 # 場面（beat_* / m_* / s_*）の直前で、キー入力を待つ。q で終了。常に 0 を返す
 step_hook() {
     local key=""
-    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
+    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
         printf '\033[2m  ── 何かキーで次の場面へ（q で終了） ──\033[0m\n' >&2
         if ! read -rsn1 key </dev/tty; then
             key="q"
@@ -9350,6 +9367,7 @@ show_usage() {
   $PROG_NAME --scene 17         # 番外編「傘の旅」だけ再生
   $PROG_NAME --scene 18         # 番外編「新聞配達の朝」だけ再生
   $PROG_NAME --scene 19         # 番外編「窓辺の植木鉢」だけ再生
+  $PROG_NAME --scene 20         # 番外編「公園のベンチ」だけ再生
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --cast               # 登場人物の紹介
   $PROG_NAME --credits            # エンドクレジットだけを再生
@@ -9482,7 +9500,7 @@ count_scene_beats() {
     local fn="$1" line count=0
     while IFS= read -r line; do
         # declare -f の出力では、各行が「    関数名;」の形になる（関数の最後の行だけ「;」がつかない）
-        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r|d|c|g|h|i|j|k|l|n|o)_[a-z0-9_]+\;?$ && "$line" != *beat_divider* ]]; then
+        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p)_[a-z0-9_]+\;?$ && "$line" != *beat_divider* ]]; then
             count=$((count + 1))
         fi
     done < <(declare -f "$fn")
@@ -9593,7 +9611,7 @@ declare -i g_repeat=1
 declare g_opt_source="コマンドライン"
 
 # シーン一覧（順番どおりに再生される）
-declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9 scene_10 scene_11 scene_12 scene_13 scene_14 scene_15 scene_16 scene_17 scene_18 scene_19)
+declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9 scene_10 scene_11 scene_12 scene_13 scene_14 scene_15 scene_16 scene_17 scene_18 scene_19 scene_20)
 # 通常の再生に含めるシーン数（これより後ろは --extras のときだけ再生する番外編）
 declare -ri CORE_SCENE_COUNT=6
 declare g_extras=false
@@ -9617,6 +9635,7 @@ declare -a SCENE_TITLES=(
     "番外編 傘の旅 — 紺色の一本が、雨のなかを通りぬけたこと"
     "番外編 新聞配達の朝 — 夜と朝のあいだを、自転車で走りぬける"
     "番外編 窓辺の植木鉢 — 小さな鉢が、四つの季節をすごすこと"
+    "番外編 公園のベンチ — 一年のあいだ、ひとつの席が見つづけたもの"
 )
 
 # --from / --to の値が 1〜シーン数の整数か確認する
@@ -9649,6 +9668,7 @@ declare -a SCENE_SYNOPSES=(
     "ある紺色の傘の一生。店の棚から持ち主の手へ、忘れ物の棚と小さな修理店を経て、また雨の中へ。"
     "新聞配達の一年。暗いうちに目覚め、自転車で同じ街を走りぬけ、雨も雪も、窓から振られる小さな手も、すべて朝の中にある。"
     "共同の部屋の窓辺に置かれた小さな植木鉢。水やり、雨、夏の日差し、植え替え、冬の眠り、そして最初の花まで。"
+    "公園の隅の古いベンチが見ていた一年。朝露、花びら、にわか雨、夏の熱、落ちていた手袋、雪をのせた座面と、通りすぎていく人たち。"
 )
 
 synopsis_scenes() {

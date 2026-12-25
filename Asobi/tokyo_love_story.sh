@@ -12385,6 +12385,13 @@ x_first_customer() {
     pause 0.5
 }
 
+# 呼び声（番外編30）
+x_patter() {
+    narrate "今朝の呼び声は、少し、かすれていた。"
+    narrate "それでも、声が出ると、周りの店も、つられて、張り上げる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14245,6 +14252,7 @@ scene_30() {
     x_scale
     x_hose
     x_first_customer
+    x_patter
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

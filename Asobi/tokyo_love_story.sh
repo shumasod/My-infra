@@ -13030,6 +13030,13 @@ z_year_end() {
     pause 0.5
 }
 
+# 点けた夜の数（番外編31）
+z_count_nights() {
+    narrate "日誌の余白に、今年、灯りを点けた夜の数を、数えてみる。"
+    narrate "数字にすると、思ったより、ずっと、ささやかだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14973,6 +14980,7 @@ scene_31() {
     z_small_stove
     z_winter_parcel
     z_year_end
+    z_count_nights
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

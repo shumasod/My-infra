@@ -7898,6 +7898,14 @@ p_young_leaves() {
     pause 0.5
 }
 
+# 昼休みの人たち（番外編20）
+p_lunch_workers() {
+    narrate "正午。上着をかかえた人が、ベンチに、やってくる。"
+    narrate "パンをひとつ、缶のお茶をひとつ。昼休みは、思ったより、みじかい。"
+    narrate "食べ終えると、空を一度、見上げてから、立ちあがった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9190,6 +9198,7 @@ scene_20() {
     p_wet_seat
     p_sparrow_bath
     p_young_leaves
+    p_lunch_workers
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

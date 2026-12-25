@@ -11602,6 +11602,35 @@ b_count_heads() {
     pause 0.5
 }
 
+# くもったガラス窓（番外編28）
+art_fogged_window() {
+    art_enabled || return 0
+    local lines=(
+        ".---------------------------."
+        "|  . . . . . . . . . . . .  |"
+        "|   . . . . . . . . . . . . |"
+        "|  . . . . .  :)  . . . . . |"
+        "|   . . . . . . . . . . . . |"
+        "|  . . . . . . . . . . . .  |"
+        "'---------------------------'"
+        "  ~ くもった窓 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_TEAR}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# くもる窓（番外編28）
+b_fog_glass() {
+    art_fogged_window
+    narrate "車内の暖かさで、窓が、うっすらとくもっていた。"
+    narrate "外の灯りは、にじんだ光の粒になって、ガラスのむこうで、ゆれる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13362,6 +13391,7 @@ scene_28() {
     b_vending
     b_return_bus
     b_count_heads
+    b_fog_glass
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

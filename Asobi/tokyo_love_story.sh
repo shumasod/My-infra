@@ -11673,6 +11673,13 @@ b_wake_midnight() {
     pause 0.5
 }
 
+# 橋の上の闇（番外編28）
+b_bridge() {
+    narrate "橋を渡るとき、窓の外が、ぜんぶ、黒くなる。"
+    narrate "その下を、見えない川が、同じ向きに、流れているはずだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13440,6 +13447,7 @@ scene_28() {
     b_tunnel_hum
     b_loose_curtain
     b_wake_midnight
+    b_bridge
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

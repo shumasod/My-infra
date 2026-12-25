@@ -7060,6 +7060,13 @@ n_rain_cape() {
     pause 0.5
 }
 
+# 水たまり（番外編18）
+n_puddle() {
+    narrate "街灯の光が、水たまりに映って、ふたつに、揺れている。"
+    narrate "タイヤが、そのふたつを、まとめて、踏みこわした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8239,6 +8246,7 @@ scene_18() {
     n_rain_season
     n_plastic_bag
     n_rain_cape
+    n_puddle
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10092,6 +10092,13 @@ w_shutter_down() {
     pause 0.5
 }
 
+# 半分の灯り（番外編25）
+w_light_half() {
+    narrate "照明が、ひとつおきに、消されていく。"
+    narrate "明るい場所と、暗い場所が、縞もように、ならんだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11661,6 +11668,7 @@ scene_25() {
     w_clock_click
     w_staff_bow
     w_shutter_down
+    w_light_half
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -7975,6 +7975,13 @@ p_evening_cool() {
     pause 0.5
 }
 
+# 夜の散歩（番外編20）
+p_night_walker() {
+    narrate "夜ふけ。散歩の途中の人が、ひと息つきに、座った。"
+    narrate "足もとの影が、ふたつに、のびている。ひとつは、街灯の影。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9277,6 +9284,7 @@ scene_20() {
     p_melting_ice
     p_paper_fan
     p_evening_cool
+    p_night_walker
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

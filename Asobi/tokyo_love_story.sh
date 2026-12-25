@@ -8435,6 +8435,14 @@ q_time_signal() {
     pause 0.6
 }
 
+# 午前二時（番外編21）
+q_two_oclock() {
+    narrate "針は、とうに、真上を越えた。午前二時。"
+    narrate "部屋の音が、ひとつずつ、小さくなっていく。"
+    narrate "ラジオの声だけが、同じ大きさで、そこに、いてくれる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9794,6 +9802,7 @@ scene_21() {
     q_sleepless
     q_unsent_letter
     q_time_signal
+    q_two_oclock
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

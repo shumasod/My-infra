@@ -4280,6 +4280,14 @@ g_training_wheels() {
     pause 0.6
 }
 
+# すりむいた膝（番外編12）
+g_scraped_knee() {
+    narrate "自転車は、五メートルほど進んで、傾いた。アスファルトに、膝が、ざらりと擦れた。"
+    narrate "痛みが来る前に、リカは、笑ってしまった。笑ってから、遅れて、涙が、ひとつぶ出た。"
+    narrate "絆創膏を貼ってくれた母は、「泣くか笑うか、どっちかにしなさい」と言いながら、少し、笑っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5115,6 +5123,7 @@ scene_12() {
     g_veranda_fireworks
     g_sunburn_line
     g_training_wheels
+    g_scraped_knee
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

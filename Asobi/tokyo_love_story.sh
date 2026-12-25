@@ -11638,6 +11638,13 @@ b_finger_draw() {
     pause 0.5
 }
 
+# 夢のかけら（番外編28）
+b_dream() {
+    narrate "浅い眠りのなかで、見たことのない台所の夢を見た。"
+    narrate "湯気の立つ鍋の匂いだけが、目覚めたあとも、少し残っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13400,6 +13407,7 @@ scene_28() {
     b_count_heads
     b_fog_glass
     b_finger_draw
+    b_dream
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

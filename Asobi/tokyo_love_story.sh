@@ -10610,6 +10610,14 @@ y_small_socks() {
     pause 0.5
 }
 
+# 片方だけの靴下（番外編26）
+y_one_sock() {
+    narrate "靴下が、片方だけ、足りない。"
+    narrate "かごの底も、紐の下も、二度ずつ、探したけれど、見つからなかった。"
+    narrate "どこかに、もう片方の行き先が、あるはずだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12241,6 +12249,7 @@ scene_26() {
     y_towel_row
     y_sun_smell
     y_small_socks
+    y_one_sock
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12953,6 +12953,13 @@ z_fog_night() {
     pause 0.5
 }
 
+# 霧笛の返事（番外編31）
+z_fog_horn() {
+    narrate "霧笛を、一定の間隔で、鳴らしつづける。"
+    narrate "しばらくして、遠くから、細い汽笛が、ひとつ、返ってきた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14885,6 +14892,7 @@ scene_31() {
     z_migrating
     z_first_fog
     z_fog_night
+    z_fog_horn
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

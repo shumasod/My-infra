@@ -4348,6 +4348,14 @@ g_rain_promise() {
     pause 0.6
 }
 
+# 傘をひとつ分け合う（番外編12）
+g_shared_umbrella() {
+    narrate "傘は、ひとつしかなかった。リカと友だちは、肩を寄せて、同じ傘に入った。"
+    narrate "どちらかの肩が、少し濡れる。友だちが、傘を、リカのほうへ傾けた。リカも、傘を、友だちのほうへ傾け返した。"
+    narrate "結局、傘は、まっすぐになった。二人とも、同じだけ濡れて、同じだけ、笑った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5191,6 +5199,7 @@ scene_12() {
     g_kitchen_steam
     g_grandma_hands
     g_rain_promise
+    g_shared_umbrella
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -11959,6 +11959,13 @@ e_afternoon_nap() {
     pause 0.5
 }
 
+# 縁側の影（番外編29）
+e_shadow_edge() {
+    narrate "軒の影が、午後のあいだに、すこしずつ、縁側の奥へ、伸びてくる。"
+    narrate "日なたと日かげの境目が、ゆっくり、座布団の上を、通りすぎた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13764,6 +13771,7 @@ scene_29() {
     e_barley_tea
     e_ice
     e_afternoon_nap
+    e_shadow_edge
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -6044,6 +6044,14 @@ k_pen_choice() {
     pause 0.5
 }
 
+# 最初の一行（番外編16）
+k_first_line() {
+    narrate "机に葉書を置いて、ペンのキャップを外す。けれど、最初の一行が、どうしても、落ちてこない。"
+    narrate "天気のことから書こうか。元気かどうか、から書こうか。"
+    narrate "ペン先が、紙の上で、わずかに浮いたまま、止まっていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7096,6 +7104,7 @@ scene_16() {
     k_stationery_shelf
     k_paper_feel
     k_pen_choice
+    k_first_line
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

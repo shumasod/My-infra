@@ -7088,6 +7088,13 @@ n_kitchen_light() {
     pause 0.5
 }
 
+# ポケットの飴（番外編18）
+n_candy() {
+    narrate "雨の朝のために、ポケットには、飴をひとつ、入れてある。"
+    narrate "舌の上で、ゆっくり溶けるあいだに、いくつかの角を、曲がった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8271,6 +8278,7 @@ scene_18() {
     n_wet_edge
     n_under_eaves
     n_kitchen_light
+    n_candy
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

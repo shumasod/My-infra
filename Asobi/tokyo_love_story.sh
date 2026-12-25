@@ -9002,6 +9002,36 @@ t_ledger_names() {
     pause 0.5
 }
 
+# 原板の引き出し（番外編22）
+art_negative_drawer() {
+    art_enabled || return 0
+    local lines=(
+        "   +-------------------+"
+        "   | [ ------ ]    (o) |"
+        "   +-------------------+"
+        "   | [ ------ ]    (o) |"
+        "   +-------------------+"
+        "   | [ ------ ]    (o) |"
+        "   +-------------------+"
+        "     ~ 年ごとの引き出し ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_TEAR}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 引き出しの原板（番外編22）
+t_negative_drawer() {
+    art_negative_drawer
+    narrate "棚の引き出しには、原板が、年ごとに、仕分けて、しまわれている。"
+    narrate "ひとつの引き出しが、ひとつの年。"
+    narrate "どれも、光に透かさなければ、顔は、見えない。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10429,6 +10459,7 @@ scene_22() {
     t_leaving_town
     t_caption_ink
     t_ledger_names
+    t_negative_drawer
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

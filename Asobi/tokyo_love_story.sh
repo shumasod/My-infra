@@ -10199,6 +10199,13 @@ w_rail_ticking() {
     pause 0.5
 }
 
+# ホームの風（番外編25）
+w_platform_wind() {
+    narrate "誰もいないホームを、どこからか来た風が、ひとりで、歩いていく。"
+    narrate "掲示の紙の端が、ぱたぱた、と、少しだけ、お辞儀をした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11780,6 +11787,7 @@ scene_25() {
     w_station_cat
     w_cat_spot
     w_rail_ticking
+    w_platform_wind
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

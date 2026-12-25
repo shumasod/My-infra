@@ -5264,6 +5264,14 @@ i_first_pair() {
     pause 0.6
 }
 
+# 傘立ての一本（番外編14）
+i_umbrella_stand() {
+    narrate "傘立ての底に、一本だけ、持ち主の来ない傘が、残っていた。"
+    narrate "取りに来ないまま、季節が、ひとつ、過ぎた。マスターは、それを、捨てずに、奥へ、しまった。"
+    narrate "いつか、取りに来る。そう、決めたわけでもないのに、傘は、乾いたまま、そこに、あった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6217,6 +6225,7 @@ scene_14() {
     i_black_phone
     i_wrong_order
     i_first_pair
+    i_umbrella_stand
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

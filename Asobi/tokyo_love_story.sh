@@ -12225,6 +12225,13 @@ e_diary_last() {
     pause 0.5
 }
 
+# 秋のはじまり（番外編29）
+e_autumn_air() {
+    narrate "夕方の空気に、どこか、澄んだ匂いが、混ざりはじめた。"
+    narrate "ガラス戸を、半分だけ閉めて、ちょうどいい、と思う。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14062,6 +14069,7 @@ scene_29() {
     e_chime_store
     e_red_dragonfly
     e_diary_last
+    e_autumn_air
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10990,6 +10990,13 @@ f_tall_shelves() {
     pause 0.5
 }
 
+# 日焼けした背表紙（番外編27）
+f_faded_spines() {
+    narrate "窓ぎわの背表紙は、日に焼けて、どれも、同じ、うすい色になっている。"
+    narrate "もとの色が、何色だったのか、本たち自身も、もう、覚えていない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12672,6 +12679,7 @@ scene_27() {
     f_counter
     f_step_stool
     f_tall_shelves
+    f_faded_spines
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

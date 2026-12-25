@@ -10257,6 +10257,13 @@ w_notice_board() {
     pause 0.5
 }
 
+# タクシーの列（番外編25）
+w_taxi_line() {
+    narrate "駅前で、タクシーが、何台か、ライトを消して、順番を待っている。"
+    narrate "エンジンの低い音が、夜の空気のなかで、まるく、ふくらんでいる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11846,6 +11853,7 @@ scene_25() {
     w_ticket_machine
     w_coin_return
     w_notice_board
+    w_taxi_line
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

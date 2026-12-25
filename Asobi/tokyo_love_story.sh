@@ -12967,6 +12967,13 @@ z_lonely_supper() {
     pause 0.5
 }
 
+# 遠い船の灯（番外編31）
+z_far_ship() {
+    narrate "水平線の近くを、遠い船の灯が、ゆっくり横切っていく。"
+    narrate "あの灯の下にも、誰かの、夜食が、あるのだろう。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14901,6 +14908,7 @@ scene_31() {
     z_fog_night
     z_fog_horn
     z_lonely_supper
+    z_far_ship
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

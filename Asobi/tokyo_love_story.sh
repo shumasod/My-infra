@@ -11852,6 +11852,13 @@ e_wind_chime() {
     pause 0.5
 }
 
+# 磨かれた縁板（番外編29）
+e_wooden_floor() {
+    narrate "縁側の板は、長い年月で、あめ色に光っている。"
+    narrate "素足で歩くと、日なたの温度が、足の裏から、のぼってくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13645,6 +13652,7 @@ scene_29() {
     e_sliding_door
     e_cushion
     e_wind_chime
+    e_wooden_floor
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

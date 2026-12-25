@@ -11475,6 +11475,13 @@ b_city_lights() {
     pause 0.5
 }
 
+# 隣の席の人（番外編28）
+b_neighbor() {
+    narrate "隣の席に、知らない人が、静かに座った。"
+    narrate "肘かけを、どちらが先に使うか、目だけで、譲り合う。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13220,6 +13227,7 @@ scene_28() {
     b_door_close
     b_pull_out
     b_city_lights
+    b_neighbor
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

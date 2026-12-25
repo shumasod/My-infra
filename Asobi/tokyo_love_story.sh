@@ -7827,6 +7827,13 @@ p_cherry_petals() {
     pause 0.6
 }
 
+# となりの敷物（番外編20）
+p_picnic_sheet() {
+    narrate "ベンチのとなりに、色あせた敷物が、広げられた。"
+    narrate "弁当箱が、ひとつ、ふたつ。ふたを開ける音が、春の空気に、よく響く。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9110,6 +9117,7 @@ scene_20() {
     p_pigeon
     p_cherry_buds
     p_cherry_petals
+    p_picnic_sheet
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

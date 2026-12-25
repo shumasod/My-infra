@@ -11994,6 +11994,13 @@ e_rain_smell() {
     pause 0.5
 }
 
+# 軒のしずく（番外編29）
+e_dripping_eaves() {
+    narrate "軒先から、しずくが、一定の間をあけて、落ちている。"
+    narrate "落ちるたびに、石の上で、小さな、丸い音がする。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13804,6 +13811,7 @@ scene_29() {
     e_thunder_far
     e_evening_shower
     e_rain_smell
+    e_dripping_eaves
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

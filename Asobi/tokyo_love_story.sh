@@ -11517,6 +11517,13 @@ b_lights_out() {
     pause 0.5
 }
 
+# タイヤの子守歌（番外編28）
+b_tyre_hum() {
+    narrate "タイヤが、路面を撫でる音が、低く、続いている。"
+    narrate "それは、誰にも歌われない、子守歌のようだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13268,6 +13275,7 @@ scene_28() {
     b_toll_gate
     b_expressway
     b_lights_out
+    b_tyre_hum
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

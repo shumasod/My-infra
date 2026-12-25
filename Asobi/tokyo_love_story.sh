@@ -9916,6 +9916,13 @@ v_soap_box() {
     pause 0.5
 }
 
+# 古いドライヤー（番外編24）
+v_old_dryer() {
+    narrate "壁のドライヤーは、重くて、少し、うなる。"
+    narrate "でも、髪の根もとまで、ちゃんと、あたたかい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11457,6 +11464,7 @@ scene_24() {
     v_snow_window
     v_red_cheeks
     v_soap_box
+    v_old_dryer
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

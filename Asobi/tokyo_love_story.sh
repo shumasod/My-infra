@@ -12036,6 +12036,34 @@ e_sparkler() {
     pause 0.5
 }
 
+# 庭のほたる（番外編29）
+art_firefly_dusk() {
+    art_enabled || return 0
+    local lines=(
+        ".---------------------------."
+        "|   .    *      .      *    |"
+        "|        .  *         .     |"
+        "|    *         .    *       |"
+        "|   w W w  W  w w  W w  w W |"
+        "'---------------------------'"
+        "  ~ ほたる ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# ほたる（番外編29）
+e_firefly() {
+    art_firefly_dusk
+    narrate "庭の暗がりに、ほたるが、ひとつ、ふたつ、灯りはじめた。"
+    narrate "ゆっくりした点滅は、まるで、誰かの、小さな呼吸のようだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13852,6 +13880,7 @@ scene_29() {
     e_neighbor_voice
     e_cicada_evening
     e_sparkler
+    e_firefly
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

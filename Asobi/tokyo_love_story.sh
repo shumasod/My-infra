@@ -10662,6 +10662,14 @@ y_line_drops() {
     pause 0.5
 }
 
+# 掛けなおし（番外編26）
+y_rehang() {
+    narrate "雲の切れ間から、日が差した。"
+    narrate "取りこんだ布を、また、一枚ずつ、掛けなおす。"
+    narrate "二度目の洗濯物は、さっきより、少し、誇らしげに見える。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12300,6 +12308,7 @@ scene_26() {
     y_rain_rush
     y_wet_footprints
     y_line_drops
+    y_rehang
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

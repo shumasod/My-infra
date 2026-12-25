@@ -9271,6 +9271,14 @@ u_barber_pole() {
     pause 0.5
 }
 
+# 色あせた幟（番外編23）
+u_faded_banner() {
+    narrate "天井の梁から、色あせた幟が、何本も、さがっている。"
+    narrate "大売出しの文字は、もう、ほとんど、読めない。"
+    narrate "それでも、風が通ると、みんな、いっせいに、揺れた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10735,6 +10743,7 @@ scene_23() {
     u_rice_scale
     u_shoe_repair
     u_barber_pole
+    u_faded_banner
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

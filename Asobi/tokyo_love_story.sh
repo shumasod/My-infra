@@ -8594,6 +8594,14 @@ q_first_birds() {
     pause 0.5
 }
 
+# 最後の一時間（番外編21）
+q_last_hour() {
+    narrate "番組の、最後の一時間。"
+    narrate "声が、ほんの少し、名残りおしそうに、聞こえる。"
+    narrate "終わりを知っている夜は、いつもより、すこし、やさしい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9971,6 +9979,7 @@ scene_21() {
     q_new_battery
     q_dawn_near
     q_first_birds
+    q_last_hour
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

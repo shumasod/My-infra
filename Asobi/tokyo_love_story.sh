@@ -11238,6 +11238,14 @@ f_leaf_in_book() {
     pause 0.5
 }
 
+# 探していた一冊（番外編27）
+f_long_search() {
+    narrate "ひとりの客が、棚の途中で、動かなくなった。"
+    narrate "背表紙を、指で、そっとなぞり、小さく、息を、のんだ。"
+    narrate "何年も、探していた一冊が、そこにあった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12949,6 +12957,7 @@ scene_27() {
     f_street_sale
     f_hand_cart
     f_leaf_in_book
+    f_long_search
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12974,6 +12974,13 @@ z_far_ship() {
     pause 0.5
 }
 
+# 錆止め（番外編31）
+z_rust() {
+    narrate "手すりの錆を、ブラシで、そっと落とす。"
+    narrate "海風は、毎年、同じ場所から、静かに、爪を立てる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14909,6 +14916,7 @@ scene_31() {
     z_fog_horn
     z_lonely_supper
     z_far_ship
+    z_rust
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

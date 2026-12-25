@@ -12618,6 +12618,13 @@ x_ice_melt() {
     pause 0.5
 }
 
+# 洗い流す（番外編30）
+x_wash_down() {
+    narrate "店の人たちが、水を撒いて、床を洗いはじめる。"
+    narrate "鱗が、小さな光になって、排水溝へ、流れていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14508,6 +14515,7 @@ scene_30() {
     x_thin_crowd
     x_leftover
     x_ice_melt
+    x_wash_down
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

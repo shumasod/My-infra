@@ -7499,6 +7499,13 @@ o_droop() {
     pause 0.5
 }
 
+# 指で確かめる（番外編19）
+o_finger_test() {
+    narrate "土に、指を第一関節まで、差し入れて、湿り気を、確かめてみる。"
+    narrate "まだ、濡れている。今日は、水をやらないことに、した。待つことも、世話のひとつ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8735,6 +8742,7 @@ scene_19() {
     o_too_much_water
     o_snail
     o_droop
+    o_finger_test
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

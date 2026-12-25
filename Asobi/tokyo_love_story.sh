@@ -11866,6 +11866,13 @@ e_cicada() {
     pause 0.5
 }
 
+# 朝顔（番外編29）
+e_morning_glory() {
+    narrate "垣根に、朝顔が、青い花を、いくつも開いている。"
+    narrate "昼になる前に、もう、しぼみかけているのが、少し、惜しい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13661,6 +13668,7 @@ scene_29() {
     e_wind_chime
     e_wooden_floor
     e_cicada
+    e_morning_glory
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

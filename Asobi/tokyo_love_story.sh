@@ -7444,6 +7444,13 @@ o_first_shoot() {
     pause 0.5
 }
 
+# 雨の窓（番外編19）
+o_rain_window() {
+    narrate "梅雨に入って、窓の外は、毎日、灰色になった。"
+    narrate "窓ガラスを、雨粒がつたう。鉢は、その内側で、静かに、立っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8675,6 +8682,7 @@ scene_19() {
     o_no_name
     o_friend_remark
     o_first_shoot
+    o_rain_window
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

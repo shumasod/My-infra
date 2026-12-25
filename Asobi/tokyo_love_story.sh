@@ -9242,6 +9242,13 @@ u_bookshop_reader() {
     pause 0.5
 }
 
+# 布団屋の綿（番外編23）
+u_futon_cotton() {
+    narrate "布団屋の奥で、綿を、ほぐす音が、ふわり、ふわりと、続いている。"
+    narrate "道に、ほんの少しだけ、やわらかい匂いが、ただよってくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10702,6 +10709,7 @@ scene_23() {
     u_shop_television
     u_clock_shop
     u_bookshop_reader
+    u_futon_cotton
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

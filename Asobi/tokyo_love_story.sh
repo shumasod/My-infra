@@ -7032,6 +7032,13 @@ n_porch_lamp() {
     pause 0.5
 }
 
+# 藍色の空（番外編18）
+n_dawn_blue() {
+    narrate "東の空の、いちばん低いところが、藍色から、少しずつ薄れていく。"
+    narrate "新しい季節の、新しい朝は、いつも、静かに始まる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8207,6 +8214,7 @@ scene_18() {
     n_first_street
     n_mail_slot
     n_porch_lamp
+    n_dawn_blue
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -7279,6 +7279,34 @@ n_snow() {
     pause 0.5
 }
 
+# 雪の朝の一本道（番外編18）
+art_snowy_road() {
+    art_enabled || return 0
+    local lines=(
+        "      *     .    *      .     *"
+        "   .      *     .    *      ."
+        "     ___________________________"
+        "    /  .   .   .   .   .   .   /"
+        "   /___________________________/"
+        "        =o=o=o=o=o=o=o=o=o"
+        "       ~ 雪の朝の一本道 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_TEAR}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# ひとすじの跡（番外編18）
+n_tracks() {
+    art_snowy_road
+    narrate "白い道に、自分のタイヤの跡だけが、ひとすじ、のびていく。"
+    narrate "ふり返ると、さっき通った場所が、もう、うすく埋まりはじめていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8486,6 +8514,7 @@ scene_18() {
     n_year_end
     n_new_year
     n_snow
+    n_tracks
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

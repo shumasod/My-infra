@@ -5592,6 +5592,33 @@ j_whistle() {
     pause 0.5
 }
 
+# 改札機（番外編15）
+art_ticket_gate() {
+    art_enabled || return 0
+    local lines=(
+        "     ______    ______"
+        "    |      |  |      |"
+        "    | -->  |  | -->  |"
+        "    |______|  |______|"
+        "     ||  ||    ||  ||"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_CYAN}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 改札機の回転（番外編15）
+j_gate_rotation() {
+    art_ticket_gate
+    narrate "改札の、回転する、小さな音。人は、ひとりずつ、通り抜けていく。"
+    narrate "駅員は、窓口から、その音を、数えるともなく、聞いている。"
+    narrate "たくさんの足音の中から、急いでいるもの、迷っているもの、帰りたくないものを、聞き分けられる気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6588,6 +6615,7 @@ scene_15() {
     j_lamp_check
     j_dew_rails
     j_whistle
+    j_gate_rotation
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

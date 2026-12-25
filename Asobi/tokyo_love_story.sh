@@ -10633,6 +10633,13 @@ y_kite_string() {
     pause 0.5
 }
 
+# 西の雲（番外編26）
+y_dark_cloud() {
+    narrate "西の空が、急に、灰色になってきた。"
+    narrate "紐の上の布が、いっせいに、同じ方向へ、なびきはじめる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12267,6 +12274,7 @@ scene_26() {
     y_one_sock
     y_stiff_shirt
     y_kite_string
+    y_dark_cloud
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

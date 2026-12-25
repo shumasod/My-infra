@@ -8533,6 +8533,13 @@ q_lonely_listener() {
     pause 0.5
 }
 
+# 誕生日のメッセージ（番外編21）
+q_birthday_message() {
+    narrate "今日が誕生日の人へ、と、声が、言った。"
+    narrate "名前も、年も、知らない。それでも、台所で、小さく、拍手をした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9902,6 +9909,7 @@ scene_21() {
     q_throat_clear
     q_thank_you_note
     q_lonely_listener
+    q_birthday_message
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -4545,6 +4545,14 @@ g_through_sliding_door() {
     pause 0.6
 }
 
+# 卒業式の歌（番外編12）
+g_graduation_song() {
+    narrate "卒業式の歌は、毎年、同じだった。練習のときは、大きな声で歌えた。本番では、喉の奥が、急に、狭くなった。"
+    narrate "口だけ、動かした。隣の子の声が、リカの分まで、体育館に響いていた。"
+    narrate "歌が終わると、静けさが、一拍、おいて、広がった。その静けさの中に、リカの声も、ちゃんと、入っているような気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5410,6 +5418,7 @@ scene_12() {
     g_platform_stranger
     g_short_bangs
     g_through_sliding_door
+    g_graduation_song
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

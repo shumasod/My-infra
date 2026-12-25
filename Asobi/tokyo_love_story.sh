@@ -12327,6 +12327,13 @@ x_tarp() {
     pause 0.5
 }
 
+# 店先を整える（番外編30）
+x_stall_setup() {
+    narrate "台の上に、魚が、種類ごとに、並べられていく。"
+    narrate "目と目の向きまで、なんとなく、そろえてある。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14182,6 +14189,7 @@ scene_30() {
     x_boat_in
     x_unload
     x_tarp
+    x_stall_setup
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10438,6 +10438,14 @@ w_first_beep() {
     pause 0.5
 }
 
+# 始発の最初の人（番外編25）
+w_first_rider() {
+    narrate "始発を待つ、いちばん最初の人が、改札に、近づいてくる。"
+    narrate "まだ、眠そうな顔のまま、そっと、カードを、かざす。"
+    narrate "ぴ、と音がして、扉が、静かに、開いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12047,6 +12055,7 @@ scene_25() {
     w_first_check
     w_gate_power
     w_first_beep
+    w_first_rider
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

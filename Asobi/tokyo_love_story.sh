@@ -4985,6 +4985,14 @@ h_river_goodbye() {
     pause 0.6
 }
 
+# 空っぽの部屋（番外編13）
+h_last_room_look() {
+    narrate "出発の朝、少年は、自分の部屋を、もう一度、見回した。机と、椅子と、カーテンだけが、残っていた。"
+    narrate "壁の、ポスターを貼っていた跡が、四角く、白く、浮いている。"
+    narrate "そこに、自分が、いたことの跡だった。電気を消すとき、スイッチの音が、いつもより、大きく聞こえた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5904,6 +5912,7 @@ scene_13() {
     h_first_ticket
     h_platform_mother
     h_river_goodbye
+    h_last_room_look
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

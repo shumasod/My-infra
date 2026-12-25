@@ -9154,6 +9154,13 @@ u_fish_ice() {
     pause 0.5
 }
 
+# 値引きのシール（番外編23）
+u_bargain_sticker() {
+    narrate "夕方のはじまりに、惣菜屋の店先で、赤い値引きのシールが、貼られる。"
+    narrate "貼る手と、待つ人の目が、同じ速さで、動いていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10605,6 +10612,7 @@ scene_23() {
     u_shutters_rise
     u_tofu_bell
     u_fish_ice
+    u_bargain_sticker
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

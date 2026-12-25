@@ -9360,6 +9360,34 @@ u_power_cut() {
     pause 0.5
 }
 
+# 蝋燭の灯（番外編23）
+art_candle_stall() {
+    art_enabled || return 0
+    local lines=(
+        "          )"
+        "         ( )"
+        "         |#|"
+        "       .-----."
+        "       | ___ |"
+        "       '-----'"
+        "     ~ 小さな炎 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 蝋燭の灯（番外編23）
+u_candle_lit() {
+    art_candle_stall
+    narrate "どこかの店で、誰かが、蝋燭を、一本、ともした。"
+    narrate "小さな炎が、棚の影を、ゆらゆらと、壁に、のばしていく。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10833,6 +10861,7 @@ scene_23() {
     u_rain_on_roof
     u_leak_bucket
     u_power_cut
+    u_candle_lit
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

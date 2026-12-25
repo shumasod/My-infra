@@ -10817,6 +10817,13 @@ y_gloves() {
     pause 0.5
 }
 
+# 重いコート（番外編26）
+y_heavy_coats() {
+    narrate "冬の濡れた上着は、水を含んで、驚くほど、重い。"
+    narrate "紐は、ゆっくり、たるんで、まん中が、ほとんど、手すりに届きそうだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12474,6 +12481,7 @@ scene_26() {
     y_frozen_sheet
     y_pegging_breath
     y_gloves
+    y_heavy_coats
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -9040,6 +9040,13 @@ t_hold_to_light() {
     pause 0.5
 }
 
+# 日だまりの埃（番外編22）
+t_dust_sunbeam() {
+    narrate "午後の斜めの光が、撮影室の床に、四角い日だまりを、つくる。"
+    narrate "舞いあがる埃が、ひとつずつ、金色に、光った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10469,6 +10476,7 @@ scene_22() {
     t_ledger_names
     t_negative_drawer
     t_hold_to_light
+    t_dust_sunbeam
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12667,6 +12667,13 @@ x_fold_awning() {
     pause 0.5
 }
 
+# 小銭を数える（番外編30）
+x_count_coins() {
+    narrate "缶の中の小銭を、掌に、あけて、数える。"
+    narrate "音で数えると、今日の朝が、だいたい、わかる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14561,6 +14568,7 @@ scene_30() {
     x_fold_tarp
     x_last_customer
     x_fold_awning
+    x_count_coins
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

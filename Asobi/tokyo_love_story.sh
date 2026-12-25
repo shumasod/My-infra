@@ -5653,6 +5653,14 @@ j_lost_umbrella() {
     pause 0.5
 }
 
+# 時刻表の貼り替え（番外編15）
+j_timetable_swap() {
+    narrate "ダイヤ改正の日。壁の時刻表を、古い紙から、新しい紙に、貼り替える。"
+    narrate "数字が、ほんの少し、変わる。三分早く。二分遅く。たった、それだけで、誰かの朝の習慣が、変わる。"
+    narrate "貼り終えて、少し離れて、眺めた。紙の端が、まっすぐ、揃っているのを、確かめて、日誌を、閉じた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6652,6 +6660,7 @@ scene_15() {
     j_gate_rotation
     j_announce_script
     j_lost_umbrella
+    j_timetable_swap
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

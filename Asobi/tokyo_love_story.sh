@@ -10670,6 +10670,13 @@ y_rehang() {
     pause 0.5
 }
 
+# 夏の熱（番外編26）
+y_summer_heat() {
+    narrate "夏の屋上は、足の裏が、熱い。"
+    narrate "洗ったものは、一時間もたたないうちに、からりと、乾いてしまう。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12309,6 +12316,7 @@ scene_26() {
     y_wet_footprints
     y_line_drops
     y_rehang
+    y_summer_heat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10363,6 +10363,13 @@ w_patrol_lamp() {
     pause 0.6
 }
 
+# 線路の作業員（番外編25）
+w_track_crew() {
+    narrate "夜の遅い時間。線路の脇に、作業の人たちが、集まってくる。"
+    narrate "ヘルメットの灯りが、ひとつずつ、暗闇に、星座のように、ともった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11964,6 +11971,7 @@ scene_25() {
     w_night_note
     w_alarm_ring
     w_patrol_lamp
+    w_track_crew
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

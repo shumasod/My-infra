@@ -8229,6 +8229,33 @@ q_switch_click() {
     pause 0.5
 }
 
+# ラジオのダイヤル（番外編21）
+art_radio_dial() {
+    art_enabled || return 0
+    local lines=(
+        "   .----------------------."
+        "   | 80  85  90  95 100   |"
+        "   |  |   |   |   |   |   |"
+        "   |  =========^=======  |"
+        "   '----------------------'"
+        "       ~ ダイヤル ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# ダイヤルを回す（番外編21）
+q_dial() {
+    art_radio_dial
+    narrate "指先で、目盛りを、ゆっくり、なぞっていく。"
+    narrate "ざわ、ざわ、と、波のような音のなかに、人の声が、まぎれている。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9566,6 +9593,7 @@ scene_21() {
     q_shelf
     q_antenna
     q_switch_click
+    q_dial
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

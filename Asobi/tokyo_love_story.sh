@@ -9535,6 +9535,13 @@ u_glass_reflection() {
     pause 0.5
 }
 
+# 屋根の隙間の空（番外編23）
+u_sky_gap() {
+    narrate "アーケードの継ぎ目から、細く、夕空が、のぞいている。"
+    narrate "藍色が、ほんの少し、混ざりはじめた空に、いちばん星が、ひとつ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11028,6 +11035,7 @@ scene_23() {
     u_five_chime
     u_lights_in_turn
     u_glass_reflection
+    u_sky_gap
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

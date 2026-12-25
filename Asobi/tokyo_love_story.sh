@@ -8285,6 +8285,14 @@ q_cup_steam() {
     pause 0.5
 }
 
+# 番組のはじまり（番外編21）
+q_program_opening() {
+    narrate "短いオープニングの音が、流れる。"
+    narrate "番組の名前は、ここには、書かない。誰の夜にも、ある番組だから。"
+    narrate "声が、今夜も、ゆっくりと、語りはじめる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9627,6 +9635,7 @@ scene_21() {
     q_first_voice
     q_kettle
     q_cup_steam
+    q_program_opening
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

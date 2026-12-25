@@ -7745,6 +7745,14 @@ o_first_flower() {
     pause 0.6
 }
 
+# 窓辺の朝（番外編19）
+o_morning_end() {
+    narrate "光が、窓から、さしこむ。鉢の花が、その光を、ひとつ分だけ、受けとめている。"
+    narrate "名前は、まだ、つけていない。けれど、もう、呼ぶ声は、決まっているような気がした。"
+    narrate "今日も、窓辺の朝が、はじまる。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9013,6 +9021,7 @@ scene_19() {
     o_still_green
     o_bud
     o_first_flower
+    o_morning_end
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

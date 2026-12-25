@@ -11446,6 +11446,35 @@ b_pull_out() {
     pause 0.5
 }
 
+# 窓を流れる街の灯（番外編28）
+art_bus_city_lights() {
+    art_enabled || return 0
+    local lines=(
+        ".--------------------------------."
+        "|  *     .      *      .     *   |"
+        "|       _        __       _      |"
+        "|      | |  _   |  |     | |  _  |"
+        "|    __| |_| |__|  |__ __| |_|   |"
+        "|  ____________________________  |"
+        "'--------------------------------'"
+        "  ~ 窓の外を流れる街の灯 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 流れる街の灯（番外編28）
+b_city_lights() {
+    art_bus_city_lights
+    narrate "街の灯が、窓の端から、反対の端へ、流れていく。"
+    narrate "ひとつひとつの灯りの下に、誰かの、今夜がある。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13190,6 +13219,7 @@ scene_28() {
     b_driver_voice
     b_door_close
     b_pull_out
+    b_city_lights
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

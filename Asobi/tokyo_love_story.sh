@@ -4888,6 +4888,14 @@ h_friend_moves() {
     pause 0.6
 }
 
+# 返事のない手紙（番外編13）
+h_unanswered_letter() {
+    narrate "引っ越した友だちに、手紙を、出した。三日待って、一週間待って、ふた月、待った。"
+    narrate "郵便受けを開けるたびに、広告だけが、並んでいた。少年は、そのたびに、ちいさく、肩を落とした。"
+    narrate "それでも、手紙を出したことは、後悔しなかった。返事が来ないことも、手紙の一部なのだと、あとで、わかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5795,6 +5803,7 @@ scene_13() {
     h_night_study
     h_telescope_stars
     h_friend_moves
+    h_unanswered_letter
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

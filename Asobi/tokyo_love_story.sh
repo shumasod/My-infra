@@ -8185,6 +8185,13 @@ p_new_plank() {
     pause 0.5
 }
 
+# また春（番外編20）
+p_spring_again() {
+    narrate "頭の上の枝に、ふたたび、つぼみが、ふくらみはじめた。"
+    narrate "ベンチは、ちゃんと、覚えている。この次に、何が、来るのかを。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9509,6 +9516,7 @@ scene_20() {
     p_thaw
     p_repaint
     p_new_plank
+    p_spring_again
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

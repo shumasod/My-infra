@@ -7095,6 +7095,13 @@ n_candy() {
     pause 0.5
 }
 
+# 短い夜（番外編18）
+n_short_night() {
+    narrate "夏は、夜が短い。四時には、もう、空が白みはじめる。"
+    narrate "朝は、遠くから来るのではなく、すぐそこから、立ち上がってくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8279,6 +8286,7 @@ scene_18() {
     n_under_eaves
     n_kitchen_light
     n_candy
+    n_short_night
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

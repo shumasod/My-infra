@@ -10838,6 +10838,13 @@ y_snow_dust() {
     pause 0.5
 }
 
+# 干せない日（番外編26）
+y_cold_empty_day() {
+    narrate "寒くて、風が強すぎて、洗濯物を干せない日もある。"
+    narrate "そんな日の屋上では、空の紐だけが、からん、と、鳴っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12498,6 +12505,7 @@ scene_26() {
     y_heavy_coats
     y_retie
     y_snow_dust
+    y_cold_empty_day
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

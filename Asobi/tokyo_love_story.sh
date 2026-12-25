@@ -5765,6 +5765,14 @@ j_stray_cat() {
     pause 0.5
 }
 
+# 雨のホーム（番外編15）
+j_rain_platform() {
+    narrate "雨の日の、ホームには、傘の、水滴の音が、増える。"
+    narrate "乗客の靴の先が、濡れて、黒く光っている。電車の窓は、曇る。"
+    narrate "そんな日は、駅員の声も、少し、小さくなる。雨に、溶けるように、アナウンスを、読む。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6778,6 +6786,7 @@ scene_15() {
     j_last_car_check
     j_night_round
     j_stray_cat
+    j_rain_platform
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

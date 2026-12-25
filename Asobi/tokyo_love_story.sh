@@ -8839,6 +8839,14 @@ t_family_of_five() {
     pause 0.5
 }
 
+# 目をつむった一枚（番外編22）
+t_blinked_shot() {
+    narrate "現像してみると、おじいさんだけが、目をつむっていた。"
+    narrate "主人は、その一枚を、捨てずに、別の袋に入れておく。"
+    narrate "あとで、きっと、誰かが、笑って、欲しがるから。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10247,6 +10255,7 @@ scene_22() {
     t_trembling_bouquet
     t_old_couple
     t_family_of_five
+    t_blinked_shot
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -7834,6 +7834,14 @@ p_picnic_sheet() {
     pause 0.5
 }
 
+# 絵を描く子（番外編20）
+p_sketch_child() {
+    narrate "ベンチの端で、膝に画用紙をのせた子が、木を描いている。"
+    narrate "幹は、まっすぐ。枝は、あんまり、まっすぐじゃない。"
+    narrate "それでも、描き終えた絵を、ベンチに、立てかけて見せてくれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9118,6 +9126,7 @@ scene_20() {
     p_cherry_buds
     p_cherry_petals
     p_picnic_sheet
+    p_sketch_child
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

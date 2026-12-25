@@ -12555,6 +12555,13 @@ x_bell() {
     pause 0.5
 }
 
+# 値切り（番外編30）
+x_bargain() {
+    narrate "値切る声と、渋る声が、軽く、ぶつかりあう。"
+    narrate "最後は、笑い声で、ちょうど真ん中に、落ち着いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14436,6 +14443,7 @@ scene_30() {
     x_boots
     x_loudspeaker
     x_bell
+    x_bargain
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

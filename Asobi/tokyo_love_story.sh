@@ -12378,6 +12378,13 @@ x_hose() {
     pause 0.5
 }
 
+# 最初のお客（番外編30）
+x_first_customer() {
+    narrate "最初のお客は、いつもの、早起きの常連さん。"
+    narrate "財布から小銭を出す前に、まず、魚の顔を、眺めている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14237,6 +14244,7 @@ scene_30() {
     x_chalk_price
     x_scale
     x_hose
+    x_first_customer
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

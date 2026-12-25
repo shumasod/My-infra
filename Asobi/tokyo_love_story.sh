@@ -8785,6 +8785,14 @@ t_bird_whistle() {
     pause 0.5
 }
 
+# 添えられた手（番外編22）
+t_parent_hand() {
+    narrate "後ろから、お母さんの手が、そっと、男の子の肩にのった。"
+    narrate "写真には、手だけが、すこし、写りこんだ。"
+    narrate "あとで、その手のほうを、いつまでも見ている人がいる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10186,6 +10194,7 @@ scene_22() {
     t_count_three
     t_serious_child
     t_bird_whistle
+    t_parent_hand
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

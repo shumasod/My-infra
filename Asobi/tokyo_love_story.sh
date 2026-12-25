@@ -6263,6 +6263,13 @@ k_sorting_room() {
     pause 0.5
 }
 
+# 仕分けの機械（番外編16）
+k_machine() {
+    narrate "ベルトの上を、葉書が、流れていく。細い光が、宛名の上を、一瞬で、なぞる。"
+    narrate "人の手ではとても追いつかない速さで、言葉は、行き先ごとに、振り分けられた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7337,6 +7344,7 @@ scene_16() {
     k_morning_road
     k_big_building
     k_sorting_room
+    k_machine
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -5995,6 +5995,14 @@ j_signal_green() {
     pause 0.5
 }
 
+# 今日の締め（番外編15）
+j_daily_close() {
+    narrate "夜、日誌の最後に、署名をする。名前を、書いて、日付を、書いて、判を押す。"
+    narrate "ほとんど、同じ一日の、繰り返し。けれど、ひとつとして、同じ日は、ない。"
+    inner_voice "ページを閉じる。黒い表紙が、手のひらに、やわらかく、馴染んだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7034,6 +7042,7 @@ scene_15() {
     j_morning_frost
     j_blank_column
     j_signal_green
+    j_daily_close
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

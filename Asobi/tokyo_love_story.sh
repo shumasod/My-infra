@@ -12783,6 +12783,13 @@ z_gull_nest() {
     pause 0.5
 }
 
+# 灯台日誌（番外編31）
+z_logbook() {
+    narrate "その日の天気と、風の向きを、日誌に、書きとめる。"
+    narrate "同じ言葉が並ぶ頁ほど、ほんとうは、静かな日々の証だ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14694,6 +14701,7 @@ scene_31() {
     z_supply_boat
     z_kettle
     z_gull_nest
+    z_logbook
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

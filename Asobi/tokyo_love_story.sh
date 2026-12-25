@@ -4415,6 +4415,14 @@ g_first_new_year_card() {
     pause 0.5
 }
 
+# 熱を出した夜（番外編12）
+g_fever_night() {
+    narrate "熱を出した夜は、天井が、いつもより低く見えた。額の上に、濡れタオルが、載っている。"
+    narrate "ぬるくなると、母が、そっと取り替えてくれる。眠っているふりをして、リカは、その手の音を、聞いていた。"
+    narrate "布団の中は、とても、遠かった。それでも、タオルを替える音がするたび、まだ、ここに戻れる気がした。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5264,6 +5272,7 @@ scene_12() {
     g_snowman_scarf
     g_kotatsu_feet
     g_first_new_year_card
+    g_fever_night
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

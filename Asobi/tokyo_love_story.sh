@@ -5950,6 +5950,14 @@ j_meeting_pillar() {
     pause 0.5
 }
 
+# 霜の朝（番外編15）
+j_morning_frost() {
+    narrate "霜の降りた朝、ホームの、屋根の端が、白く、光っていた。"
+    narrate "息を吸うと、鼻の奥が、つんと、痛い。遠くで、始発の、音が、聞こえる。"
+    narrate "日誌に、「霜」と、一言、書いた。それだけで、その朝の、すべてが、伝わる気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6986,6 +6994,7 @@ scene_15() {
     j_wave_goodbye
     j_returning_face
     j_meeting_pillar
+    j_morning_frost
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

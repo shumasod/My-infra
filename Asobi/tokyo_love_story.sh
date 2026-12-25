@@ -8154,6 +8154,14 @@ p_snowball_voices() {
     pause 0.5
 }
 
+# 元日の朝（番外編20）
+p_new_year() {
+    narrate "元日の朝。まだ暗いうちに、人が、ひとり、やってきた。"
+    narrate "ベンチの端で、手をこすりあわせながら、東の空を待っている。"
+    narrate "空が、すこしずつ、明るくなっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9474,6 +9482,7 @@ scene_20() {
     p_snow_seat
     p_footprints
     p_snowball_voices
+    p_new_year
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -5901,6 +5901,14 @@ j_typhoon_stop() {
     pause 0.5
 }
 
+# 待つ人たちの沈黙（番外編15）
+j_waiting_silence() {
+    narrate "運転見合わせの、待合室は、不思議なほど、静かだった。"
+    narrate "誰も、声を、荒げない。それぞれが、窓の外の、雨を、見ている。"
+    narrate "待つことの、重さと、やさしさを、駅員は、そこで、同時に、見た気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6931,6 +6939,7 @@ scene_15() {
     j_fireworks_night
     j_fall_leaf
     j_typhoon_stop
+    j_waiting_silence
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -7465,6 +7465,32 @@ o_too_much_water() {
     pause 0.5
 }
 
+# 葉の上のかたつむり（番外編19）
+art_snail_leaf() {
+    art_enabled || return 0
+    local lines=(
+        "      ,-~~~-."
+        "     ( @   ) )~~"
+        "      '-___-'"
+        "   =================="
+        "      ~ 葉の上の客 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_TEAR}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 葉の上の客（番外編19）
+o_snail() {
+    art_snail_leaf
+    narrate "雨あがりの朝、葉の上に、小さなかたつむりが、のっていた。"
+    narrate "ゆっくり、ゆっくり、光る道を、残しながら、すすんでいく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8699,6 +8725,7 @@ scene_19() {
     o_rain_window
     o_damp_air
     o_too_much_water
+    o_snail
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -6716,6 +6716,13 @@ l_attendant_hand() {
     pause 0.5
 }
 
+# 荷札（番外編17）
+l_tag() {
+    narrate "傘の柄に、白い荷札が、結ばれた。日付と、場所と、車両の番号。几帳面な字が、そこに並ぶ。"
+    narrate "名前のない傘は、ここで、初めて、「忘れ物」という、名前を、もらった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7852,6 +7859,7 @@ scene_17() {
     l_door_closed
     l_terminal
     l_attendant_hand
+    l_tag
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

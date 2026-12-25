@@ -7165,6 +7165,13 @@ n_leaf_road() {
     pause 0.5
 }
 
+# 柿の木（番外編18）
+n_persimmon() {
+    narrate "古い家の庭に、柿の木がある。葉が落ちて、実だけが、枝に残っていた。"
+    narrate "夜明け前の薄い青のなかで、橙色が、小さな灯りのように見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8359,6 +8366,7 @@ scene_18() {
     n_summer_return
     n_cool_wind
     n_leaf_road
+    n_persimmon
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -8609,6 +8609,14 @@ q_goodbye_words() {
     pause 0.5
 }
 
+# 最後の曲（番外編21）
+q_final_song() {
+    narrate "今夜の、最後の曲が、流れはじめた。"
+    narrate "曲の名前は、ここには、書かない。誰の朝にも、ある、曲だから。"
+    narrate "音が、ゆっくり、窓の外の光に、溶けていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9988,6 +9996,7 @@ scene_21() {
     q_first_birds
     q_last_hour
     q_goodbye_words
+    q_final_song
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

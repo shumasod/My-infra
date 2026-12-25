@@ -8271,6 +8271,13 @@ q_first_voice() {
     pause 0.5
 }
 
+# やかんの音（番外編21）
+q_kettle() {
+    narrate "ラジオの声のそばで、やかんが、しゅんしゅん、鳴りはじめた。"
+    narrate "二つの音が、重なって、ひとつの夜のBGMになる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9611,6 +9618,7 @@ scene_21() {
     q_dial
     q_static
     q_first_voice
+    q_kettle
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

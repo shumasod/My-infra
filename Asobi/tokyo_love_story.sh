@@ -8735,6 +8735,33 @@ t_black_cloth() {
     pause 0.5
 }
 
+# フラッシュ（番外編22）
+art_flash_bulb() {
+    art_enabled || return 0
+    local lines=(
+        "      .   .  |  .   ."
+        "        .  .-|-.  ."
+        "       --- (     ) ---"
+        "        .  '-|-'  ."
+        "      .   .  |  .   ."
+        "        ~ ぱっと白い光 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# フラッシュの光（番外編22）
+t_flash_bulb() {
+    art_flash_bulb
+    narrate "白い光が、ぱっと、部屋の隅まで走った。"
+    narrate "ほんの一瞬のことなのに、目を閉じたあとも、光のかたちが、残っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10132,6 +10159,7 @@ scene_22() {
     t_round_stool
     t_tall_tripod
     t_black_cloth
+    t_flash_bulb
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

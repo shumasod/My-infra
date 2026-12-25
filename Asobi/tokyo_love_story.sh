@@ -11524,6 +11524,13 @@ b_tyre_hum() {
     pause 0.5
 }
 
+# うとうと（番外編28）
+b_first_doze() {
+    narrate "まぶたが、重くなってきた。"
+    narrate "眠るつもりはないのに、景色が、すこしずつ、ほどけていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13276,6 +13283,7 @@ scene_28() {
     b_expressway
     b_lights_out
     b_tyre_hum
+    b_first_doze
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

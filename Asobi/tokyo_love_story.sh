@@ -9607,6 +9607,13 @@ v_shoe_lockers() {
     pause 0.5
 }
 
+# 番台の人（番外編24）
+v_counter_seat() {
+    narrate "高い番台に座る人は、入ってくる顔を、ひとりずつ、見おぼえている。"
+    narrate "「今日は、ちょっと、早いね。」それだけで、挨拶は、すんでしまう。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11114,6 +11121,7 @@ scene_24() {
     v_cover
     v_noren
     v_shoe_lockers
+    v_counter_seat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

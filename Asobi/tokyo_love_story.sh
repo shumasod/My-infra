@@ -4774,6 +4774,14 @@ h_lantern_night() {
     pause 0.5
 }
 
+# 作文の賞（番外編13）
+h_composition_prize() {
+    narrate "夏休みの作文が、学校の代表に、選ばれた。題は、「川のこと」。川沿いの道の話を、三枚、書いた。"
+    narrate "全校の前で、賞状を、受け取る。壇上は、思ったより高くて、足が、少し震えた。"
+    narrate "席に戻ると、友だちが、小声で「よかったな」と言った。少年は、うつむいたまま、小さく、頷いた。顔が、熱かった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5667,6 +5675,7 @@ scene_13() {
     h_kitchen_phone
     h_grandfather_watch
     h_lantern_night
+    h_composition_prize
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

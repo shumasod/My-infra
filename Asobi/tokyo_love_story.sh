@@ -12890,6 +12890,13 @@ z_paper_boat() {
     pause 0.5
 }
 
+# クレヨンの絵（番外編31）
+z_crayon() {
+    narrate "紙の裏に、赤と黄色のクレヨンで、灯台が描かれていた。"
+    narrate "光の線だけが、画用紙の外まで、はみ出している。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14813,6 +14820,7 @@ scene_31() {
     z_swimmers
     z_child_visit
     z_paper_boat
+    z_crayon
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

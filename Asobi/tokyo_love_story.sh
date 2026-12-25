@@ -10626,6 +10626,13 @@ y_stiff_shirt() {
     pause 0.5
 }
 
+# 引っかかった糸（番外編26）
+y_kite_string() {
+    narrate "どこから来たのか、凧の糸が、一本、支柱に絡まっている。"
+    narrate "風が吹くたびに、空のどこかを、ほんの少し、引っぱっている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12259,6 +12266,7 @@ scene_26() {
     y_small_socks
     y_one_sock
     y_stiff_shirt
+    y_kite_string
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

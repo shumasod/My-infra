@@ -8571,6 +8571,14 @@ q_battery_fade() {
     pause 0.5
 }
 
+# 新しい電池（番外編21）
+q_new_battery() {
+    narrate "引き出しから、新しい電池を、取りだした。"
+    narrate "ふたを開けて、入れかえる、短い音。"
+    narrate "声が、ふたたび、くっきりと、よみがえった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9945,6 +9953,7 @@ scene_21() {
     q_snow_news
     q_old_tune_hum
     q_battery_fade
+    q_new_battery
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

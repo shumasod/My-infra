@@ -11708,6 +11708,13 @@ b_second_stop() {
     pause 0.5
 }
 
+# ひとり降りる人（番外編28）
+b_lone_passenger() {
+    narrate "後ろの席から、ひとり、静かに降りていく。"
+    narrate "荷物を受け取って、振り返らずに、暗い道へ、歩きだした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13480,6 +13487,7 @@ scene_28() {
     b_hum_song
     b_cold_air
     b_second_stop
+    b_lone_passenger
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

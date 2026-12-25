@@ -8041,6 +8041,14 @@ p_acorns() {
     pause 0.5
 }
 
+# 落ちていた手袋（番外編20）
+p_dropped_glove() {
+    narrate "背もたれの陰に、小さな手袋が、片方だけ、落ちていた。"
+    narrate "毛糸の編み目が、ほんの少し、ほつれている。"
+    narrate "ベンチは、持ち主の足音を、待つことにした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9349,6 +9357,7 @@ scene_20() {
     p_night_reader
     p_autumn_wind
     p_acorns
+    p_dropped_glove
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

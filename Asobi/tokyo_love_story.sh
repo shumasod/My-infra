@@ -12674,6 +12674,14 @@ x_count_coins() {
     pause 0.5
 }
 
+# 静かな岸壁（番外編30）
+x_empty_harbor() {
+    narrate "岸壁は、ふたたび、波の音だけになった。"
+    narrate "水の上に、朝の名残の羽根が、ひとつ、ゆらゆら、浮かんでいる。"
+    narrate "あしたも、ここで、朝が、始まる。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14569,6 +14577,7 @@ scene_30() {
     x_last_customer
     x_fold_awning
     x_count_coins
+    x_empty_harbor
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

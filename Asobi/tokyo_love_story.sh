@@ -6709,6 +6709,13 @@ l_terminal() {
     pause 0.5
 }
 
+# 拾い上げる手（番外編17）
+l_attendant_hand() {
+    narrate "車内を見回っていた駅員が、網棚の傘に、気づいた。手袋の手が、そっと伸びて、傘を、持ち上げた。"
+    narrate "「忘れ物だな」と、ひとり言のように、つぶやいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7844,6 +7851,7 @@ scene_17() {
     l_forgotten
     l_door_closed
     l_terminal
+    l_attendant_hand
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

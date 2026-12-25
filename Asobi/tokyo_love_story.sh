@@ -6570,6 +6570,13 @@ l_first_step() {
     pause 0.6
 }
 
+# 新しい布（番外編17）
+l_new_smell() {
+    narrate "新しい布の匂いが、雨の匂いと、混じった。それは、少しだけ、特別な、午後の匂いだった。"
+    narrate "持ち主は、傘の柄を、軽く握り直した。手のひらに、ひんやりした、木の感触。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7688,6 +7695,7 @@ scene_17() {
     l_test_open
     l_paper_bag
     l_first_step
+    l_new_smell
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

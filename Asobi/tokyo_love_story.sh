@@ -8957,6 +8957,13 @@ t_window_cat() {
     pause 0.5
 }
 
+# 夏の暑さ（番外編22）
+t_summer_heat() {
+    narrate "夏の撮影室は、光の熱で、むっとする。"
+    narrate "お客の額に、汗が、うっすら浮く。主人は、そっと、団扇で、風を送った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10378,6 +10385,7 @@ scene_22() {
     t_passerby_pause
     t_rainy_quiet
     t_window_cat
+    t_summer_heat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

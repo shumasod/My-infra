@@ -11161,6 +11161,13 @@ f_damp_box() {
     pause 0.5
 }
 
+# 表紙を拭く（番外編27）
+f_wiping_covers() {
+    narrate "帳場の人は、一冊ずつ、乾いた布で、表紙を、拭いていく。"
+    narrate "急がずに、同じ強さで、同じ向きに。それが、この店の、雨の日の仕事だ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12861,6 +12868,7 @@ scene_27() {
     f_ten_yen_box
     f_rain_on_roof
     f_damp_box
+    f_wiping_covers
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

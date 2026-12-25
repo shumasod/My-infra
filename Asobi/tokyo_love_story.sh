@@ -13065,6 +13065,13 @@ z_desk() {
     pause 0.5
 }
 
+# 読み返す束（番外編31）
+z_reread() {
+    narrate "書き溜めた便せんを、一枚ずつ、読み返す。"
+    narrate "同じ海の話ばかりなのに、どの頁も、色が違って見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15010,6 +15017,7 @@ scene_31() {
     z_year_end
     z_count_nights
     z_desk
+    z_reread
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

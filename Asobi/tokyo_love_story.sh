@@ -4236,6 +4236,14 @@ g_paddling_pool() {
     pause 0.5
 }
 
+# 縁側の花火（番外編12）
+g_veranda_fireworks() {
+    narrate "夏の終わりの夜。縁側に、手持ち花火が、ひと袋、置かれた。"
+    narrate "最後の一本は、細い線香花火だった。リカは、息を止めて、先の赤い玉を、見つめた。"
+    narrate "ぽとり、と玉が落ちた。誰も、何も言わなかった。暗くなった庭に、火薬の匂いだけが、しばらく残った。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5068,6 +5076,7 @@ scene_12() {
     g_cicada_shell
     g_seed_spitting
     g_paddling_pool
+    g_veranda_fireworks
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

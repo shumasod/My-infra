@@ -12413,6 +12413,36 @@ x_change() {
     pause 0.5
 }
 
+# 朝の屋台の湯気（番外編30）
+art_steam_stall() {
+    art_enabled || return 0
+    local lines=(
+        ".-------------------."
+        "|      ~  ~  ~      |"
+        "|     (  (  (       |"
+        "|   .-----------.   |"
+        "|   | o  o  o   |   |"
+        "|   |___________|   |"
+        "|    |_|     |_|    |"
+        "'-------------------'"
+        "  ~ 朝の屋台 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 湯気の屋台（番外編30）
+x_steam_stall() {
+    art_steam_stall
+    narrate "市場の端で、屋台の鍋が、白い湯気を立てはじめた。"
+    narrate "寒い朝ほど、あの湯気は、遠くからでも、よく見える。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14277,6 +14307,7 @@ scene_30() {
     x_fish_eye
     x_wrap_paper
     x_change
+    x_steam_stall
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

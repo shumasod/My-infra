@@ -7590,6 +7590,13 @@ o_visitor_remark() {
     pause 0.5
 }
 
+# 伸びる茎（番外編19）
+o_stretching() {
+    narrate "茎が、光を求めて、ぐん、と、伸びた。少し、頼りないくらいに、細く。"
+    narrate "支えの棒を、そっと、添えた。縛らずに、寄りかからせるだけ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8839,6 +8846,7 @@ scene_19() {
     o_neighbor_note
     o_return
     o_visitor_remark
+    o_stretching
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -4570,6 +4570,33 @@ g_first_packing() {
     pause 0.5
 }
 
+# 風呂敷のお弁当（番外編12）
+art_lunch_box() {
+    art_enabled || return 0
+    local lines=(
+        "    ______"
+        "   /______/|"
+        "  |  ~~~~ ||"
+        "  |______|/"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 持たされたお弁当（番外編12）
+g_lunch_box_handed() {
+    art_lunch_box
+    narrate "旅立ちの朝。玄関で、母が、風呂敷包みを、リカの腕に、そっと乗せた。"
+    narrate "結び目の中は、お弁当だった。まだ、あたたかい。卵焼きの甘い匂いが、かすかに、ほどけて漂った。"
+    rika_says "いってきます。"
+    narrate "母は、「いってらっしゃい」とだけ言った。その一言の中に、言わなかったことが、全部、詰まっていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5438,6 +5465,7 @@ scene_12() {
     g_graduation_song
     g_dog_goodbye
     g_first_packing
+    g_lunch_box_handed
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

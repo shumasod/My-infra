@@ -11680,6 +11680,13 @@ b_bridge() {
     pause 0.5
 }
 
+# 遠くの町のあかり（番外編28）
+b_distant_town() {
+    narrate "遠くの山すそに、小さな町のあかりが、ぽつぽつと固まっている。"
+    narrate "あの灯りの下では、今、誰かが、まだ起きているのだろうか。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13448,6 +13455,7 @@ scene_28() {
     b_loose_curtain
     b_wake_midnight
     b_bridge
+    b_distant_town
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -4252,6 +4252,34 @@ g_sunburn_line() {
     pause 0.5
 }
 
+# 小さな自転車（番外編12）
+art_small_bicycle() {
+    art_enabled || return 0
+    local lines=(
+        "      ___"
+        "     /   o/"
+        "   _(_)__(_)_"
+        "  ( )      ( )"
+        "   -        -"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 補助輪を外す日（番外編12）
+g_training_wheels() {
+    art_small_bicycle
+    narrate "補助輪を外した自転車は、急に、背が高く見えた。サドルに座ると、地面が、遠かった。"
+    narrate "荷台を、父が、後ろから持っている。「離さないでね」と、リカは何度も言った。"
+    rika_says "離してない？ ねえ、離してない？"
+    narrate "父は、「持ってるよ」と答えた。本当は、とっくに、手を離していた。リカは、そのことを、ずっとあとになって知る。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5086,6 +5114,7 @@ scene_12() {
     g_paddling_pool
     g_veranda_fireworks
     g_sunburn_line
+    g_training_wheels
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

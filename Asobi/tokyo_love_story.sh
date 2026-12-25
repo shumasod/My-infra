@@ -12443,6 +12443,13 @@ x_steam_stall() {
     pause 0.5
 }
 
+# 味噌汁の紙コップ（番外編30）
+x_soup_cup() {
+    narrate "紙コップの味噌汁を、両手で、包みこむ。"
+    narrate "指の先から、ゆっくり、朝が、あたたまってくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14308,6 +14315,7 @@ scene_30() {
     x_wrap_paper
     x_change
     x_steam_stall
+    x_soup_cup
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

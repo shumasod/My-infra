@@ -7597,6 +7597,13 @@ o_stretching() {
     pause 0.5
 }
 
+# 夜の窓辺（番外編19）
+o_night_window() {
+    narrate "夜の窓辺には、街の明かりが、遠い星のように、ちらばっている。"
+    narrate "その光を、鉢の葉が、すこしだけ、受けとめていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8847,6 +8854,7 @@ scene_19() {
     o_return
     o_visitor_remark
     o_stretching
+    o_night_window
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

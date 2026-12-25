@@ -4432,6 +4432,14 @@ g_bedtime_sequel() {
     pause 0.5
 }
 
+# 制服の袖（番外編12）
+g_uniform_sleeves() {
+    narrate "中学の制服は、袖が、手の甲まで、はみ出していた。リカは、袖口を、二回、折り返した。"
+    narrate "鏡の前で、少し大人びた顔を、してみる。似合っているのか、無理をしているのか、自分でも、わからない。"
+    narrate "ただ、袖を折るたびに、小学校の自分が、少しずつ、遠ざかっていくような気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5283,6 +5291,7 @@ scene_12() {
     g_first_new_year_card
     g_fever_night
     g_bedtime_sequel
+    g_uniform_sleeves
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

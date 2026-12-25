@@ -11581,6 +11581,13 @@ b_stretch() {
     pause 0.5
 }
 
+# 自動販売機の缶（番外編28）
+b_vending() {
+    narrate "自動販売機の前に、小さな列ができる。"
+    narrate "取り出し口に落ちた缶の、あたたかさを、両手でしばらく、包んだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13338,6 +13345,7 @@ scene_28() {
     b_stranger_sleep
     b_service_area
     b_stretch
+    b_vending
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

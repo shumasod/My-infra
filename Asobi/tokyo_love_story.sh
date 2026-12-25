@@ -9161,6 +9161,33 @@ u_bargain_sticker() {
     pause 0.5
 }
 
+# 木箱の猫（番外編23）
+art_cat_crate() {
+    art_enabled || return 0
+    local lines=(
+        "      ( =^.^= )"
+        "      (   ~   )"
+        "     .---------."
+        "     | 八百屋  |"
+        "     '---------'"
+        "     ~ 木箱の店番 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 木箱の猫（番外編23）
+u_crate_cat() {
+    art_cat_crate
+    narrate "八百屋の前の木箱の上に、猫が、ひとつ、ごろりと、座っている。"
+    narrate "誰も、どかさない。猫は、たぶん、この店の、いちばん古い店番だ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10613,6 +10640,7 @@ scene_23() {
     u_tofu_bell
     u_fish_ice
     u_bargain_sticker
+    u_crate_cat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12204,6 +12204,13 @@ e_first_cool() {
     pause 0.5
 }
 
+# 風鈴をしまう（番外編29）
+e_chime_store() {
+    narrate "軒先の風鈴が、外されて、紙に、そっとくるまれる。"
+    narrate "ガラスの音は、また来年まで、箱の中で、眠る。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14038,6 +14045,7 @@ scene_29() {
     e_end_of_august
     e_cicada_fewer
     e_first_cool
+    e_chime_store
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -5853,6 +5853,14 @@ j_heat_haze() {
     pause 0.5
 }
 
+# ホームの打ち水（番外編15）
+j_water_sprinkle() {
+    narrate "夕方、ホームの、端に、水を、撒く。柄杓で、ひとすくい、ふたすくい。"
+    narrate "乾いた、コンクリートが、濃い色に、変わる。涼しい風が、ほんの少し、起こる。"
+    narrate "待っている人たちが、ほっと、した顔になる。駅員の、小さな、夏の仕事だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6877,6 +6885,7 @@ scene_15() {
     j_senior_advice
     j_logbook_pen
     j_heat_haze
+    j_water_sprinkle
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

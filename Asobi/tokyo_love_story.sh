@@ -9953,6 +9953,13 @@ v_new_year_bath() {
     pause 0.5
 }
 
+# 入口の飾り（番外編24）
+v_new_year_deco() {
+    narrate "入口の戸には、小さな飾りが、ひとつ、結ばれている。"
+    narrate "出入りする人の肩が、そっと、かすめていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11499,6 +11506,7 @@ scene_24() {
     v_quiet_night
     v_left_behind
     v_new_year_bath
+    v_new_year_deco
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -9211,6 +9211,14 @@ u_school_bags() {
     pause 0.5
 }
 
+# コロッケの匂い（番外編23）
+u_croquette_smell() {
+    narrate "肉屋の揚げ場から、コロッケの匂いが、流れてくる。"
+    narrate "紙に包まれた、熱い塊を、立ったまま、ふうふうして食べる人がいる。"
+    narrate "商店街の、いちばん、正直な、夕ごはん。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10667,6 +10675,7 @@ scene_23() {
     u_flower_buckets
     u_bicycle_bell
     u_school_bags
+    u_croquette_smell
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

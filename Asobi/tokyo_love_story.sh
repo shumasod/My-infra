@@ -11822,6 +11822,36 @@ e_cushion() {
     pause 0.5
 }
 
+# 軒先の風鈴（番外編29）
+art_veranda_chime() {
+    art_enabled || return 0
+    local lines=(
+        ".-------------."
+        "|     ___     |"
+        "|    (___)    |"
+        "|     | |     |"
+        "|     | |     |"
+        "|     |_|     |"
+        "|    [   ]    |"
+        "'-------------'"
+        "  ~ 風鈴 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 風鈴（番外編29）
+e_wind_chime() {
+    art_veranda_chime
+    narrate "軒先に、ガラスの風鈴が、ひとつ、ぶら下がっている。"
+    narrate "風が通ると、涼しさだけが、ちりん、と、鳴った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13614,6 +13644,7 @@ scene_29() {
     e_cover
     e_sliding_door
     e_cushion
+    e_wind_chime
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

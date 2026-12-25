@@ -7314,6 +7314,13 @@ n_door_can() {
     pause 0.5
 }
 
+# あたたかい手（番外編18）
+n_warm_hands() {
+    narrate "缶を、両手で、包む。手袋の上からでも、ぬくもりが、しみてきた。"
+    narrate "飲むのが、もったいなくて、しばらく、持ったまま、走った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8523,6 +8530,7 @@ scene_18() {
     n_snow
     n_tracks
     n_door_can
+    n_warm_hands
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

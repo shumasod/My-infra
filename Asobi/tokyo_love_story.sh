@@ -6645,6 +6645,13 @@ l_shared() {
     pause 0.6
 }
 
+# 濡れた肩（番外編17）
+l_wet_shoulder() {
+    narrate "傘が、片側に傾いていた。濡れていたのは、持つ人の、肩の方だった。"
+    narrate "傘は、何も言えなかった。ただ、骨の一本一本に、力を込めた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7771,6 +7778,7 @@ scene_17() {
     l_morning_sky
     l_carried
     l_shared
+    l_wet_shoulder
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

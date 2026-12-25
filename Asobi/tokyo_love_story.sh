@@ -5523,6 +5523,15 @@ i_usual_coffee() {
     pause 0.5
 }
 
+# 灯りを落とす（番外編14）
+i_last_light() {
+    narrate "最後に、レジの上の、小さなランプだけを、残して、他の灯りを、消した。"
+    narrate "店は、暗がりの中に、静かに、溶けていく。カウンターの木目だけが、ぼんやり、光っている。"
+    narrate "明日も、豆を挽く。同じ手で。同じ時刻に。そう思って、マスターは、ランプを、消した。"
+    silence 3
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6506,6 +6515,7 @@ scene_14() {
     i_spring_door
     i_door_bell
     i_usual_coffee
+    i_last_light
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

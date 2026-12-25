@@ -11694,6 +11694,13 @@ b_hum_song() {
     pause 0.5
 }
 
+# 冷房の風（番外編28）
+b_cold_air() {
+    narrate "座席の上から、冷たい風が、細く降りてくる。"
+    narrate "毛布を、あごの下まで、引き上げた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13464,6 +13471,7 @@ scene_28() {
     b_bridge
     b_distant_town
     b_hum_song
+    b_cold_air
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

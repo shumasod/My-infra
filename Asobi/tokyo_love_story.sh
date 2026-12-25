@@ -7569,6 +7569,13 @@ o_leaving() {
     pause 0.5
 }
 
+# 隣への頼みごと（番外編19）
+o_neighbor_note() {
+    narrate "隣の部屋の人に、鉢の水やりを、お願いする紙を、ドアに貼った。"
+    narrate "「窓辺の小さな鉢に、コップ一杯の水を」と、それだけ、書いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8815,6 +8822,7 @@ scene_19() {
     o_evening_water
     o_fan
     o_leaving
+    o_neighbor_note
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12853,6 +12853,13 @@ z_swimmers() {
     pause 0.5
 }
 
+# 子どもの訪問（番外編31）
+z_child_visit() {
+    narrate "補給船に乗って、小さな子どもが、一緒に、のぼってきた。"
+    narrate "階段の数を、大きな声で数えて、八十七で、やめてしまった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14774,6 +14781,7 @@ scene_31() {
     z_summer_sea
     z_hot_rail
     z_swimmers
+    z_child_visit
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

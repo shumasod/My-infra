@@ -7074,6 +7074,13 @@ n_wet_edge() {
     pause 0.5
 }
 
+# 軒下へ（番外編18）
+n_under_eaves() {
+    narrate "低い軒の下の、郵便受けには、紙を、いちばん奥まで、差し入れる。"
+    narrate "朝になって、手を伸ばした人の指先が、濡れないように。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8255,6 +8262,7 @@ scene_18() {
     n_rain_cape
     n_puddle
     n_wet_edge
+    n_under_eaves
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

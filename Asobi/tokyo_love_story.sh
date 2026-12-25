@@ -10684,6 +10684,13 @@ y_shade_sheet() {
     pause 0.5
 }
 
+# ホースの水（番外編26）
+y_hose() {
+    narrate "鉢植えに、ホースで水をやると、土の匂いが立ちのぼる。"
+    narrate "水しぶきの向こうで、紐の布が、きらきら光る。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12325,6 +12332,7 @@ scene_26() {
     y_rehang
     y_summer_heat
     y_shade_sheet
+    y_hose
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

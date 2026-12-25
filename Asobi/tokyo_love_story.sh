@@ -4423,6 +4423,15 @@ g_fever_night() {
     pause 0.6
 }
 
+# 寝る前の続き話（番外編12）
+g_bedtime_sequel() {
+    narrate "寝る前に、母が語る話は、いつも、途中で終わった。続きは、また、明日の夜。"
+    rika_says "ねえ、いま、続き話して。"
+    narrate "母は、「また、明日」と笑う。リカは、その「また、明日」を、聞くために、続きをねだっているのかもしれなかった。"
+    narrate "話の結末は、結局、聞かなかった。続きが、ずっと続くほうが、よかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5273,6 +5282,7 @@ scene_12() {
     g_kotatsu_feet
     g_first_new_year_card
     g_fever_night
+    g_bedtime_sequel
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

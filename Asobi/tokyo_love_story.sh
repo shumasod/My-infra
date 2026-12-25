@@ -13093,6 +13093,13 @@ z_lamp_check() {
     pause 0.5
 }
 
+# 通り過ぎる船（番外編31）
+z_ship_pass() {
+    narrate "夕暮れの沖を、一隻の船が、静かに通り過ぎる。"
+    narrate "名前は読めない。でも、同じ夜を、行く、仲間だ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15042,6 +15049,7 @@ scene_31() {
     z_reply
     z_spring_again
     z_lamp_check
+    z_ship_pass
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

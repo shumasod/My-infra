@@ -11588,6 +11588,13 @@ b_vending() {
     pause 0.5
 }
 
+# バスを探す背中（番外編28）
+b_return_bus() {
+    narrate "同じ形のバスが、並んでいる。"
+    narrate "ナンバーを確かめながら歩く背中は、みんな、少しだけ心細そうだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13346,6 +13353,7 @@ scene_28() {
     b_service_area
     b_stretch
     b_vending
+    b_return_bus
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

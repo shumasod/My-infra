@@ -9968,6 +9968,14 @@ v_plumber_visit() {
     pause 0.5
 }
 
+# つぎはぎのタイル（番外編24）
+v_patched_tile() {
+    narrate "割れたタイルのところだけ、少し違う色の、タイルがはまっている。"
+    narrate "誰かが、きれいに、直してくれた跡だ。"
+    narrate "その色の違いを、みんな、なんとなく、気に入っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11516,6 +11524,7 @@ scene_24() {
     v_new_year_bath
     v_new_year_deco
     v_plumber_visit
+    v_patched_tile
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

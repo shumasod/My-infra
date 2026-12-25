@@ -6066,6 +6066,13 @@ k_handwriting() {
     pause 0.5
 }
 
+# 短い言葉（番外編16）
+k_short_words() {
+    narrate "葉書の余白は、思ったより、狭かった。長い言葉は、入らない。"
+    narrate "だから、いちばん言いたいことだけを、残すことにした。短く、でも、嘘のないように。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7121,6 +7128,7 @@ scene_16() {
     k_first_line
     k_crossed_out
     k_handwriting
+    k_short_words
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

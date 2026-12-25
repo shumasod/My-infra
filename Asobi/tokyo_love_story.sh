@@ -11217,6 +11217,13 @@ f_child_reader() {
     pause 0.5
 }
 
+# 秋の路上市（番外編27）
+f_street_sale() {
+    narrate "秋になると、店の前に、台が出て、路上の古本市が、はじまる。"
+    narrate "いつもは、棚の中にいる本たちが、風と、光を、久しぶりに、受ける。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12925,6 +12932,7 @@ scene_27() {
     f_nap_reader
     f_barley_tea
     f_child_reader
+    f_street_sale
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

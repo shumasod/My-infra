@@ -10939,6 +10939,14 @@ f_paper_smell() {
     pause 0.5
 }
 
+# 光のなかのほこり（番外編27）
+f_dust_light() {
+    narrate "午後の光が、窓から、斜めに、差しこんでいる。"
+    narrate "その中を、ほこりが、ゆっくり、ゆっくり、のぼっていく。"
+    narrate "時間が、目に見えるとしたら、きっと、こんなふうに見える。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12617,6 +12625,7 @@ scene_27() {
     f_cover
     f_door_bell
     f_paper_smell
+    f_dust_light
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

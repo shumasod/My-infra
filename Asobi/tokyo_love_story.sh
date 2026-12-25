@@ -12825,6 +12825,13 @@ z_morning_after() {
     pause 0.5
 }
 
+# 打ち上げられた物（番外編31）
+z_driftwood() {
+    narrate "波打ち際に、木片や、縄や、小さな瓶が、打ち上げられていた。"
+    narrate "どれも、遠い誰かの、昨日の、続きだったものだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14742,6 +14749,7 @@ scene_31() {
     z_storm_night
     z_ship_horn
     z_morning_after
+    z_driftwood
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

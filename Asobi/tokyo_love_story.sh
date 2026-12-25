@@ -4464,6 +4464,14 @@ g_locked_diary() {
     pause 0.5
 }
 
+# 焦げたオムレツ（番外編12）
+g_burnt_omelet() {
+    narrate "調理実習で、リカの班のオムレツは、片面が、すっかり焦げた。フライパンの上で、煙が、細く上がる。"
+    narrate "誰も、責めなかった。班の四人は、焦げた部分を、順番に、半分ずつ、引き受けた。"
+    narrate "苦い味は、口の中で、すぐ、消えた。最後に、笑い声だけが、教室の天井まで、残っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5319,6 +5327,7 @@ scene_12() {
     g_corridor_whispers
     g_hill_bicycle
     g_locked_diary
+    g_burnt_omelet
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

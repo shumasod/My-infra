@@ -11089,6 +11089,13 @@ f_dedication() {
     pause 0.5
 }
 
+# 値札シールの重なり（番外編27）
+f_sticker_war() {
+    narrate "値札のシールが、何枚も、重ねて貼られている。"
+    narrate "いちばん新しい値段の下に、古い値段が、透けて見えて、少しだけ、おかしい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12779,6 +12786,7 @@ scene_27() {
     f_dog_ear
     f_pressed_flower
     f_dedication
+    f_sticker_war
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

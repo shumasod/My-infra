@@ -12797,6 +12797,13 @@ z_rain_window() {
     pause 0.5
 }
 
+# 最初の嵐（番外編31）
+z_first_storm() {
+    narrate "夏のはじめ、最初の嵐が、岬を、まるごと包んだ。"
+    narrate "塔の壁が、波のたびに、低く、うなずくように、鳴った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14710,6 +14717,7 @@ scene_31() {
     z_gull_nest
     z_logbook
     z_rain_window
+    z_first_storm
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

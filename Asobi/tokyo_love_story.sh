@@ -11182,6 +11182,13 @@ f_umbrella_stand() {
     pause 0.5
 }
 
+# 扇風機の首振り（番外編27）
+f_fan() {
+    narrate "夏の店には、古い扇風機が、ひとつ、首を振っている。"
+    narrate "風が、通るたびに、棚の上の紙ものが、ふわ、と持ち上がって、また、落ち着く。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12885,6 +12892,7 @@ scene_27() {
     f_wiping_covers
     f_fanned_books
     f_umbrella_stand
+    f_fan
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

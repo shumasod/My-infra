@@ -8170,6 +8170,14 @@ p_thaw() {
     pause 0.5
 }
 
+# 塗り直す人（番外編20）
+p_repaint() {
+    narrate "ある日、ハケを持った人が、やってきた。"
+    narrate "剥げたところに、深い緑を、ていねいに、重ねていく。"
+    narrate "ベンチは、じっとして、されるがままに、塗られている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9492,6 +9500,7 @@ scene_20() {
     p_snowball_voices
     p_new_year
     p_thaw
+    p_repaint
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

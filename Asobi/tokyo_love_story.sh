@@ -11531,6 +11531,13 @@ b_first_doze() {
     pause 0.5
 }
 
+# 肩にもたれる重み（番外編28）
+b_shoulder() {
+    narrate "いつのまにか、隣の人の頭が、そっと、肩に触れていた。"
+    narrate "起こさないように、呼吸を、ひとつ、浅くする。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13284,6 +13291,7 @@ scene_28() {
     b_lights_out
     b_tyre_hum
     b_first_doze
+    b_shoulder
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

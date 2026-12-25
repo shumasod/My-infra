@@ -8450,6 +8450,14 @@ q_dog_sigh() {
     pause 0.5
 }
 
+# 雨だれの音（番外編21）
+q_rain_drip() {
+    narrate "窓の外で、雨だれが、ぽつ、ぽつ、と、鳴っている。"
+    narrate "ラジオの声と、すこしずれた、リズム。"
+    narrate "ずれているのに、不思議と、心地よい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9811,6 +9819,7 @@ scene_21() {
     q_time_signal
     q_two_oclock
     q_dog_sigh
+    q_rain_drip
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

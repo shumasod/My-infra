@@ -10733,6 +10733,13 @@ y_dragonfly() {
     pause 0.5
 }
 
+# セーターの平干し（番外編26）
+y_knit_flat() {
+    narrate "毛糸のセーターは、網の上に、広げて、平らに干す。"
+    narrate "袖を、きちんと、そろえて置くのは、誰かの、大事な決まりごとだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12381,6 +12388,7 @@ scene_26() {
     y_autumn_sky
     y_crisp_air
     y_dragonfly
+    y_knit_flat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

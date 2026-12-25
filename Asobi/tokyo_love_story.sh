@@ -6987,6 +6987,13 @@ n_basket() {
     pause 0.5
 }
 
+# 最初の通り（番外編18）
+n_first_street() {
+    narrate "シャッターの並ぶ通りを、ゆっくりと、ペダルでこぐ。"
+    narrate "聞こえるのは、タイヤの音と、自分の息の音だけ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8159,6 +8166,7 @@ scene_18() {
     n_count
     n_bike_check
     n_basket
+    n_first_street
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

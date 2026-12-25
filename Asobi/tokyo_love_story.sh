@@ -9226,6 +9226,14 @@ u_shop_television() {
     pause 0.5
 }
 
+# 時計屋の古い時計（番外編23）
+u_clock_shop() {
+    narrate "時計屋のガラスの向こうで、古い柱時計が、ゆっくり、振り子をふっている。"
+    narrate "どの時計も、ほんの少しずつ、違う時刻を、さしていた。"
+    narrate "それでも、誰も、困らない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10684,6 +10692,7 @@ scene_23() {
     u_school_bags
     u_croquette_smell
     u_shop_television
+    u_clock_shop
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -6348,6 +6348,13 @@ k_other_town_room() {
     pause 0.5
 }
 
+# 朝の鞄（番外編16）
+k_morning_bag() {
+    narrate "配達の人が、革の鞄に、手紙を入れていく。順番は、道順に合わせて、前から、後ろへ。"
+    narrate "葉書は、鞄の中ほどに、落ち着いた。もうすぐ、目的の通りだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7434,6 +7441,7 @@ scene_16() {
     k_long_road
     k_beside_rails
     k_other_town_room
+    k_morning_bag
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

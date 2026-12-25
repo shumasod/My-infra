@@ -11785,6 +11785,13 @@ b_folding_blanket() {
     pause 0.5
 }
 
+# 到着の案内（番外編28）
+b_arrival_announce() {
+    narrate "マイクが、もうすぐ到着します、と、やわらかく告げる。"
+    narrate "夜のあいだ、ずっと同じ声だったことに、いまさら、気づいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13565,6 +13572,7 @@ scene_28() {
     b_sunrise
     b_wake_cabin
     b_folding_blanket
+    b_arrival_announce
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10063,6 +10063,14 @@ w_last_footsteps() {
     pause 0.5
 }
 
+# 間に合わなかった人（番外編25）
+w_late_runner() {
+    narrate "ひとりの人が、階段を、駆けおりてきた。"
+    narrate "もう、誰もいないホームを見て、膝に手をついて、息を整える。"
+    narrate "「間に合わなかったなあ。」と、小さく笑って、空を見あげた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11628,6 +11636,7 @@ scene_25() {
     w_tail_lights
     w_gate_quiet
     w_last_footsteps
+    w_late_runner
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

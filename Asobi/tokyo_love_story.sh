@@ -5208,6 +5208,14 @@ i_quiet_afternoon() {
     pause 0.5
 }
 
+# カウンターを拭く（番外編14）
+i_wipe_counter() {
+    narrate "カウンターの木目は、長い年月で、少しずつ、色が濃くなった。"
+    narrate "毎日、同じ方向に、同じ力で、拭く。拭くたびに、誰かの肘の跡が、薄く、消えていく。"
+    narrate "それでも、翌日には、また、新しい跡が、ついた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6154,6 +6162,7 @@ scene_14() {
     i_notice_board
     i_lunch_rush
     i_quiet_afternoon
+    i_wipe_counter
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

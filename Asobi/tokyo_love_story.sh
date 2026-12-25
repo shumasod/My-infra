@@ -9753,6 +9753,13 @@ v_echo_hum() {
     pause 0.5
 }
 
+# 夏のまだ明るい時間（番外編24）
+v_summer_afternoon() {
+    narrate "夏は、まだ、空が青いうちに、のれんが出る。"
+    narrate "高い窓から、四角い光が、湯面へ、ななめに、さしこんでいる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11277,6 +11284,7 @@ scene_24() {
     v_towel_on_head
     v_tub_talk
     v_echo_hum
+    v_summer_afternoon
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

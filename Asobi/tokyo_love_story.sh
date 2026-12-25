@@ -6938,6 +6938,13 @@ n_ink_smell() {
     pause 0.5
 }
 
+# 折り込みのチラシ（番外編18）
+n_inserts() {
+    narrate "チラシを、一部ずつ、新聞のあいだに、はさんでいく。"
+    narrate "紙の端で、指先が、すっと切れた。小さな痛みは、すぐに、忘れる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8106,6 +8113,7 @@ scene_18() {
     n_old_jacket
     n_depot
     n_ink_smell
+    n_inserts
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

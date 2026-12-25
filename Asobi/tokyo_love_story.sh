@@ -12818,6 +12818,13 @@ z_ship_horn() {
     pause 0.5
 }
 
+# 嵐のあと（番外編31）
+z_morning_after() {
+    narrate "夜が明けると、海は、嘘のように、凪いでいた。"
+    narrate "岩の上に、昨夜の波の跡が、白く、残っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14734,6 +14741,7 @@ scene_31() {
     z_first_storm
     z_storm_night
     z_ship_horn
+    z_morning_after
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

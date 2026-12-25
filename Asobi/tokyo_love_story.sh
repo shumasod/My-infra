@@ -7702,6 +7702,13 @@ o_dust() {
     pause 0.5
 }
 
+# それでも緑（番外編19）
+o_still_green() {
+    narrate "窓の外は、色の少ない、冬景色。"
+    narrate "その中で、窓辺の緑だけが、小さく、けれど、はっきりと、そこにあった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8967,6 +8974,7 @@ scene_19() {
     o_foggy_glass
     o_resting
     o_dust
+    o_still_green
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

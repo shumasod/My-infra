@@ -10954,6 +10954,13 @@ f_counter() {
     pause 0.5
 }
 
+# 踏み台（番外編27）
+f_step_stool() {
+    narrate "高い棚の前には、小さな踏み台が、ひとつ置いてある。"
+    narrate "二段目だけが、深くへこんでいるのは、ずっと、同じ足が乗ってきたからだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12634,6 +12641,7 @@ scene_27() {
     f_paper_smell
     f_dust_light
     f_counter
+    f_step_stool
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

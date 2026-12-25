@@ -11966,6 +11966,13 @@ e_shadow_edge() {
     pause 0.5
 }
 
+# やもり（番外編29）
+e_gecko() {
+    narrate "ガラス戸の外側に、やもりが、一匹、貼りついている。"
+    narrate "白い腹が、ひんやりと、透けて見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13772,6 +13779,7 @@ scene_29() {
     e_ice
     e_afternoon_nap
     e_shadow_edge
+    e_gecko
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12392,6 +12392,13 @@ x_patter() {
     pause 0.5
 }
 
+# 魚の目（番外編30）
+x_fish_eye() {
+    narrate "澄んだ目の魚を、指さして、これ、とお客が言う。"
+    narrate "売るほうも、買うほうも、目だけは、嘘をつかないと知っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14253,6 +14260,7 @@ scene_30() {
     x_hose
     x_first_customer
     x_patter
+    x_fish_eye
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

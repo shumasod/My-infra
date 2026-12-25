@@ -8964,6 +8964,14 @@ t_summer_heat() {
     pause 0.5
 }
 
+# 扇風機の首ふり（番外編22）
+t_fan_swing() {
+    narrate "古い扇風機が、ゆっくり、首をふっている。"
+    narrate "右を向くたびに、幕が、ふわりと、息をする。"
+    narrate "撮影の合間の、短い、涼しさ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10386,6 +10394,7 @@ scene_22() {
     t_rainy_quiet
     t_window_cat
     t_summer_heat
+    t_fan_swing
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

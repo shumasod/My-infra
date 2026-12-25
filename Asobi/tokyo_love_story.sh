@@ -10055,6 +10055,14 @@ w_gate_quiet() {
     pause 0.5
 }
 
+# 最後の足音（番外編25）
+w_last_footsteps() {
+    narrate "階段をおりてくる足音が、ひとつ、また、ひとつ。"
+    narrate "出口へ向かうほど、少しずつ、音が、小さくなる。"
+    narrate "最後の足音が消えると、駅は、息をひそめるように、静まった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11619,6 +11627,7 @@ scene_25() {
     w_cover
     w_tail_lights
     w_gate_quiet
+    w_last_footsteps
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

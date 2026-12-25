@@ -9767,6 +9767,13 @@ v_cold_tub() {
     pause 0.5
 }
 
+# 首ふりの扇風機（番外編24）
+v_fan_turn() {
+    narrate "脱衣所の扇風機は、ゆっくり、首をふっている。"
+    narrate "順番に、ひとりずつ、風を分けてあげるみたいに。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11293,6 +11300,7 @@ scene_24() {
     v_echo_hum
     v_summer_afternoon
     v_cold_tub
+    v_fan_turn
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

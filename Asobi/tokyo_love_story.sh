@@ -12008,6 +12008,13 @@ e_cool_after() {
     pause 0.5
 }
 
+# かたつむり（番外編29）
+e_snail() {
+    narrate "紫陽花の葉の上を、かたつむりが、ゆっくり、這っている。"
+    narrate "あとに残る細い光の筋が、誰かの、書きかけの手紙のようだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13820,6 +13827,7 @@ scene_29() {
     e_rain_smell
     e_dripping_eaves
     e_cool_after
+    e_snail
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

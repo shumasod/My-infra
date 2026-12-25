@@ -9062,6 +9062,14 @@ t_first_color() {
     pause 0.5
 }
 
+# 急ぎの焼き増し（番外編22）
+t_rush_order() {
+    narrate "「明日の朝までに、お願いできますか。」"
+    narrate "主人は、時計を見て、袖をまくった。"
+    narrate "その夜、暗室の赤い灯は、いつもより、長く、ともっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10494,6 +10502,7 @@ scene_22() {
     t_dust_sunbeam
     t_new_machine_talk
     t_first_color
+    t_rush_order
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

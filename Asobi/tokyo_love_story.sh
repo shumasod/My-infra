@@ -12485,6 +12485,13 @@ x_salt() {
     pause 0.5
 }
 
+# 干物の列（番外編30）
+x_dried_fish() {
+    narrate "軒先の縄に、干物が、同じ間隔で、並んでいる。"
+    narrate "風が通るたびに、順番に、ひとつずつ、揺れた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14356,6 +14363,7 @@ scene_30() {
     x_dog
     x_cat_share
     x_salt
+    x_dried_fish
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

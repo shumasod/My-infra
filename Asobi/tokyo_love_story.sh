@@ -11743,6 +11743,34 @@ b_sunrise_edge() {
     pause 0.5
 }
 
+# 窓の外の日の出（番外編28）
+art_coach_sunrise() {
+    art_enabled || return 0
+    local lines=(
+        ".--------------------------."
+        "|          _.-._           |"
+        "|        .'     '.         |"
+        "|  ~~~~~(         )~~~~~   |"
+        "|  ======================= |"
+        "'--------------------------'"
+        "  ~ 日の出 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 日の出（番外編28）
+b_sunrise() {
+    art_coach_sunrise
+    narrate "山の稜線から、光の縁が、少しずつ、のぞく。"
+    narrate "車内の人が、ひとり、またひとり、顔をあげて、窓を見た。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13520,6 +13548,7 @@ scene_28() {
     b_first_birds
     b_mist
     b_sunrise_edge
+    b_sunrise
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

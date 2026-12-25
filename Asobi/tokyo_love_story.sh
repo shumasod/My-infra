@@ -5958,6 +5958,35 @@ j_morning_frost() {
     pause 0.5
 }
 
+# 日誌（番外編15）
+art_logbook() {
+    art_enabled || return 0
+    local lines=(
+        "     ______________"
+        "    |  LOG BOOK    |"
+        "    |  ----------  |"
+        "    |  ----------  |"
+        "    |  ______      |"
+        "    |______________|"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SHADOW}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 書けなかった欄（番外編15）
+j_blank_column() {
+    art_logbook
+    narrate "日誌の、「特記事項」の欄を、その日、駅員は、空白のまま、残した。"
+    narrate "書くべきことは、あった。ふたり連れのうちの、ひとりを、見送ったあとの、ホーム。"
+    narrate "事実だけを、書けば、「乗客一名、降車せず」。それでは、足りない気がして、ペンを、置いた。"
+    silence 3
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6995,6 +7024,7 @@ scene_15() {
     j_returning_face
     j_meeting_pillar
     j_morning_frost
+    j_blank_column
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

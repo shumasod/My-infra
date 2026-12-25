@@ -6292,6 +6292,13 @@ k_night_worker() {
     pause 0.5
 }
 
+# 違う箱へ（番外編16）
+k_wrong_tray() {
+    narrate "葉書は、一度だけ、違う箱へ、滑り込みかけた。機械の読み取りが、ほんの少し、かすれていたから。"
+    narrate "宛名の字が、急いで書いた、あの「の」の跳ねで、少し、読みづらくなっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7370,6 +7377,7 @@ scene_16() {
     k_postmark
     k_neighbors
     k_night_worker
+    k_wrong_tray
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

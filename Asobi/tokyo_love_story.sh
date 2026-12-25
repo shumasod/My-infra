@@ -12499,6 +12499,13 @@ x_seaweed() {
     pause 0.5
 }
 
+# 台車の音（番外編30）
+x_cart() {
+    narrate "狭い通路を、台車が、ごとごとと、通っていく。"
+    narrate "みんな、慣れた動きで、半歩ずつ、体をずらす。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14372,6 +14379,7 @@ scene_30() {
     x_salt
     x_dried_fish
     x_seaweed
+    x_cart
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

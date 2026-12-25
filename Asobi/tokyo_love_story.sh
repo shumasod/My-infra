@@ -9837,6 +9837,13 @@ v_wood_pile() {
     pause 0.5
 }
 
+# 釜をたく人（番外編24）
+v_boiler_keeper() {
+    narrate "お客より早く、釜の前で、火の具合をみる人がいる。"
+    narrate "額の汗を、首のタオルで、ぬぐう。炎の色で、湯の機嫌が、わかるのだそうだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11370,6 +11377,7 @@ scene_24() {
     v_massage_chair
     v_autumn_leaf
     v_wood_pile
+    v_boiler_keeper
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

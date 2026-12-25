@@ -7681,6 +7681,13 @@ o_cold_night() {
     pause 0.5
 }
 
+# 曇ったガラス（番外編19）
+o_foggy_glass() {
+    narrate "朝、窓ガラスが、白く曇っていた。指で、小さな円を描くと、外の景色が、のぞいた。"
+    narrate "その円の向こうに、鉢の葉が、ぼんやり、にじんで見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8943,6 +8950,7 @@ scene_19() {
     o_fallen_leaf
     o_low_sun
     o_cold_night
+    o_foggy_glass
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

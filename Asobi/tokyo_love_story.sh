@@ -5627,6 +5627,32 @@ j_announce_script() {
     pause 0.5
 }
 
+# 遺失物の傘（番外編15）
+art_lost_umbrella_rack() {
+    art_enabled || return 0
+    local lines=(
+        "     ?    ?    ?    ?"
+        "     |    |    |    |"
+        "     |    |    |    |"
+        "   [__ lost and found __]"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 遺失物の台帳（番外編15）
+j_lost_umbrella() {
+    art_lost_umbrella_rack
+    narrate "遺失物の棚には、傘が、十本近く、並んでいる。持ち主を、待つ傘たちだ。"
+    narrate "台帳には、日付と、特徴と、拾った場所を、書く。「紺、長傘、柄に白いテープ」。"
+    narrate "取りに来る人は、いつも、少し、恥ずかしそうに、笑った。それが、うれしくて、駅員は、傘を、丁寧に、畳んで、しまっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6625,6 +6651,7 @@ scene_15() {
     j_whistle
     j_gate_rotation
     j_announce_script
+    j_lost_umbrella
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

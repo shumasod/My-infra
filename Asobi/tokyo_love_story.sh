@@ -8892,6 +8892,14 @@ t_paper_sleeve() {
     pause 0.5
 }
 
+# 受け取りの日（番外編22）
+t_pickup_day() {
+    narrate "約束の日、お客は、袋を、両手で受けとった。"
+    narrate "店を出る前に、もう、中身をのぞいている。"
+    narrate "外の光で見たほうが、きれいだと、誰もが、思うらしい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10307,6 +10315,7 @@ scene_22() {
     t_face_appears
     t_clothespin_line
     t_paper_sleeve
+    t_pickup_day
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

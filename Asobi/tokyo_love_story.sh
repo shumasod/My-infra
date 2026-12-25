@@ -12569,6 +12569,13 @@ x_omake() {
     pause 0.5
 }
 
+# かもめの横取り（番外編30）
+x_gull_steal() {
+    narrate "一瞬の隙に、かもめが、台の端から、小魚をさらっていく。"
+    narrate "怒鳴り声のあとに、誰かが、小さく、噴きだした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14452,6 +14459,7 @@ scene_30() {
     x_bell
     x_bargain
     x_omake
+    x_gull_steal
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

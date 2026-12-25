@@ -10099,6 +10099,13 @@ w_light_half() {
     pause 0.5
 }
 
+# 掃除の台車（番外編25）
+w_cleaner_cart() {
+    narrate "掃除の人の台車が、きしきし、と、鳴りながら、進んでくる。"
+    narrate "車輪のあとに、床が、少しだけ、明るくなっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11669,6 +11676,7 @@ scene_25() {
     w_staff_bow
     w_shutter_down
     w_light_half
+    w_cleaner_cart
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

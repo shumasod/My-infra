@@ -8884,6 +8884,14 @@ t_clothespin_line() {
     pause 0.5
 }
 
+# 薄い紙の袋（番外編22）
+t_paper_sleeve() {
+    narrate "乾いた写真は、薄い紙の袋に、一枚ずつ、おさめられる。"
+    narrate "袋の隅には、鉛筆で、お客の名前と、日付。"
+    narrate "字は、いつも、少しだけ、右に、傾いていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10298,6 +10306,7 @@ scene_22() {
     t_developer_tray
     t_face_appears
     t_clothespin_line
+    t_paper_sleeve
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

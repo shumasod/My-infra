@@ -10235,6 +10235,13 @@ w_recorded_voice() {
     pause 0.5
 }
 
+# 券売機の静けさ（番外編25）
+w_ticket_machine() {
+    narrate "ずらりと並んだ券売機が、夜のあいだ、画面を暗くして、眠っている。"
+    narrate "ボタンの光が、ひとつだけ、寝返りのように、ちらりと、まばたいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11821,6 +11828,7 @@ scene_25() {
     w_puddle_light
     w_gutter_song
     w_recorded_voice
+    w_ticket_machine
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -9234,6 +9234,14 @@ u_clock_shop() {
     pause 0.5
 }
 
+# 本屋の立ち読み（番外編23）
+u_bookshop_reader() {
+    narrate "本屋の棚の前で、ひとり、背中を丸めて、立ち読みしている。"
+    narrate "ページをめくる指だけが、ときどき、動く。"
+    narrate "店の人は、見て見ぬふりをして、はたきを、かけつづけている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10693,6 +10701,7 @@ scene_23() {
     u_croquette_smell
     u_shop_television
     u_clock_shop
+    u_bookshop_reader
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

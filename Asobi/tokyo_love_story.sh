@@ -5152,6 +5152,14 @@ i_regular_seat() {
     pause 0.5
 }
 
+# 朝刊の向こう側（番外編14）
+i_morning_paper() {
+    narrate "朝刊を、大きく広げて、顔が見えなくなる客がいる。コーヒーが冷めるまで、新聞は、下ろされない。"
+    narrate "マスターは、その新聞の端が、ときどき、小さく揺れるのを、見ていた。"
+    narrate "人は、紙の向こうで、いろいろなことを、考えている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6091,6 +6099,7 @@ scene_14() {
     i_siphon
     i_chalk_menu
     i_regular_seat
+    i_morning_paper
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

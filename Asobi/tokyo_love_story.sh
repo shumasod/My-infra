@@ -6341,6 +6341,13 @@ k_beside_rails() {
     pause 0.5
 }
 
+# 別の街の区分室（番外編16）
+k_other_town_room() {
+    narrate "昼前に、トラックは、別の街の、小さな建物へ着いた。ここでも、袋が開けられ、また、仕分けが、始まる。"
+    narrate "見知らぬ手が、見知らぬ葉書を、ひとつずつ、並べていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7426,6 +7433,7 @@ scene_16() {
     k_truck
     k_long_road
     k_beside_rails
+    k_other_town_room
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

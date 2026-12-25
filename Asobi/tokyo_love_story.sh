@@ -11574,6 +11574,13 @@ b_service_area() {
     pause 0.5
 }
 
+# 外の空気（番外編28）
+b_stretch() {
+    narrate "ステップを降りると、夜の空気が、ひやりと頬に触れた。"
+    narrate "伸びをすると、肩の骨が、小さく鳴った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13330,6 +13337,7 @@ scene_28() {
     b_shoulder
     b_stranger_sleep
     b_service_area
+    b_stretch
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

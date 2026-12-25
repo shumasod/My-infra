@@ -8033,6 +8033,14 @@ p_autumn_wind() {
     pause 0.5
 }
 
+# どんぐりの音（番外編20）
+p_acorns() {
+    narrate "ぽとん、と、座面に、どんぐりが落ちた。"
+    narrate "ひとつ、ふたつ。転がって、足もとの土に、消えていく。"
+    narrate "拾いに来る子どもの足音が、ひとつ、遅れて、とどいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9340,6 +9348,7 @@ scene_20() {
     p_moths
     p_night_reader
     p_autumn_wind
+    p_acorns
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

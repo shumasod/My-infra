@@ -7359,6 +7359,13 @@ o_paper_bag() {
     pause 0.5
 }
 
+# 玄関で（番外編19）
+o_doorway() {
+    narrate "靴を脱ぎながら、同居人が、袋のなかの鉢を、のぞきこんだ。"
+    narrate "「どこに置こうか」と、ふたりで、部屋じゅうを、見まわした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8581,6 +8588,7 @@ scene_19() {
     o_cover
     o_market
     o_paper_bag
+    o_doorway
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

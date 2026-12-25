@@ -12932,6 +12932,13 @@ z_autumn_wind() {
     pause 0.5
 }
 
+# 渡り鳥（番外編31）
+z_migrating() {
+    narrate "夕暮れの空を、鳥の群れが、長い線になって、渡っていく。"
+    narrate "灯りを点けるのは、その影が、塔の上を、通り過ぎてからにした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14861,6 +14868,7 @@ scene_31() {
     z_night_letter
     z_ink_low
     z_autumn_wind
+    z_migrating
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10589,6 +10589,13 @@ y_skyline() {
     pause 0.5
 }
 
+# タオルの列（番外編26）
+y_towel_row() {
+    narrate "タオルは、端から先に、乾いていく。"
+    narrate "まん中だけが、いつまでも、しっとりしているのは、どのタオルも、同じだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12217,6 +12224,7 @@ scene_26() {
     y_sparrow
     y_other_roof
     y_skyline
+    y_towel_row
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

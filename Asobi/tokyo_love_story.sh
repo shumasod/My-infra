@@ -8762,6 +8762,13 @@ t_flash_bulb() {
     pause 0.5
 }
 
+# 三つ数える声（番外編22）
+t_count_three() {
+    narrate "「はい、いきますよ。ひとつ、ふたつ。」"
+    narrate "三つめは、いつも、声に出さない。みんなの息が、先に、とまるから。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10160,6 +10167,7 @@ scene_22() {
     t_tall_tripod
     t_black_cloth
     t_flash_bulb
+    t_count_three
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

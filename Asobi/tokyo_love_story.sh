@@ -10747,6 +10747,13 @@ y_stuck_leaf() {
     pause 0.5
 }
 
+# ふとん干し（番外編26）
+y_futon() {
+    narrate "手すりに、ふとんが、ずらりと、かけられた。"
+    narrate "軽く叩くと、日なたの粉が、ふわりと舞って、光の中で、きらめく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12397,6 +12404,7 @@ scene_26() {
     y_dragonfly
     y_knit_flat
     y_stuck_leaf
+    y_futon
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

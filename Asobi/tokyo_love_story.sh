@@ -8517,6 +8517,14 @@ q_throat_clear() {
     pause 0.5
 }
 
+# ありがとうの葉書（番外編21）
+q_thank_you_note() {
+    narrate "一行だけの葉書が、読みあげられた。"
+    narrate "「いつも、ありがとう。」それだけ。"
+    narrate "それだけの言葉に、声が、すこし、詰まった気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9884,6 +9892,7 @@ scene_21() {
     q_found_again
     q_tired_voice
     q_throat_clear
+    q_thank_you_note
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

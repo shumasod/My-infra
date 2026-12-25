@@ -11538,6 +11538,13 @@ b_shoulder() {
     pause 0.5
 }
 
+# 眠る他人（番外編28）
+b_stranger_sleep() {
+    narrate "名前も知らない人の寝息が、ほとんど、聞こえるくらい近い。"
+    narrate "同じ夜を、別々の夢で、並んで運ばれていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13292,6 +13299,7 @@ scene_28() {
     b_tyre_hum
     b_first_doze
     b_shoulder
+    b_stranger_sleep
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

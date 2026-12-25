@@ -9649,6 +9649,13 @@ v_faucet_row() {
     pause 0.5
 }
 
+# 桶の音（番外編24）
+v_wooden_bucket() {
+    narrate "洗い場の床に、桶を置くと、かこん、と、乾いたよい音がする。"
+    narrate "広い天井に、その音が、ひとつだけ、ゆっくり、のぼっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11162,6 +11169,7 @@ scene_24() {
     v_old_scale
     v_wall_clock
     v_faucet_row
+    v_wooden_bucket
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

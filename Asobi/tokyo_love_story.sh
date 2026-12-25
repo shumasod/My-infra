@@ -7067,6 +7067,13 @@ n_puddle() {
     pause 0.5
 }
 
+# 雨のにじみ（番外編18）
+n_wet_edge() {
+    narrate "紙の端に、ほんの少しだけ、雨が触れた。活字が、わずかに、にじむ。"
+    narrate "それでも、読む人には、ちゃんと、届くはずだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8247,6 +8254,7 @@ scene_18() {
     n_plastic_bag
     n_rain_cape
     n_puddle
+    n_wet_edge
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

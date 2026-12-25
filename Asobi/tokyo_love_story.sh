@@ -10085,6 +10085,13 @@ w_staff_bow() {
     pause 0.5
 }
 
+# シャッターの音（番外編25）
+w_shutter_down() {
+    narrate "売店のシャッターが、がらがらと、降りてくる。"
+    narrate "最後に、ごとん、と、床に着いた音が、広い構内に、ころがった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11653,6 +11660,7 @@ scene_25() {
     w_late_runner
     w_clock_click
     w_staff_bow
+    w_shutter_down
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

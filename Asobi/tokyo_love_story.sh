@@ -9481,6 +9481,14 @@ u_closing_thanks() {
     pause 0.6
 }
 
+# 店番のおじいさん（番外編23）
+u_old_shopkeeper() {
+    narrate "文房具屋の奥で、おじいさんが、新聞を、広げたまま、うつらうつらしている。"
+    narrate "客が来ると、まぶたが、ゆっくり、持ちあがる。"
+    narrate "「はい、いらっしゃい。」声は、いつも、はっきりしていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10967,6 +10975,7 @@ scene_23() {
     u_spring_flags
     u_new_shop_open
     u_closing_thanks
+    u_old_shopkeeper
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

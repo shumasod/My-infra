@@ -7906,6 +7906,14 @@ p_lunch_workers() {
     pause 0.5
 }
 
+# 長い電話（番外編20）
+p_long_call() {
+    narrate "ベンチの端で、声をひそめて、電話をしている人がいる。"
+    narrate "ときどき、笑う。ときどき、黙る。ときどき、空を見る。"
+    narrate "話の中身は、ベンチには、わからない。わからなくて、いいと思う。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9199,6 +9207,7 @@ scene_20() {
     p_sparrow_bath
     p_young_leaves
     p_lunch_workers
+    p_long_call
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -8385,6 +8385,14 @@ q_grandma_radio() {
     pause 0.5
 }
 
+# うとうとする子（番外編21）
+q_sleepy_child() {
+    narrate "膝にもたれた子が、うとうと、しはじめた。"
+    narrate "番組の声は、いつのまにか、子守唄のかわりになっている。"
+    narrate "寝息が、ラジオの音に、すこし、重なった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9740,6 +9748,7 @@ scene_21() {
     q_between_songs
     q_small_hand
     q_grandma_radio
+    q_sleepy_child
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

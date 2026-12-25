@@ -6908,6 +6908,13 @@ n_alarm() {
     pause 0.5
 }
 
+# 冷たい床（番外編18）
+n_cold_floor() {
+    narrate "四月とはいえ、朝の床は、思いのほか、冷たい。"
+    narrate "足の裏が、一日のはじまりを、先に知る。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8072,6 +8079,7 @@ scene_18() {
 
     n_cover
     n_alarm
+    n_cold_floor
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

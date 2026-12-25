@@ -8720,6 +8720,13 @@ t_round_stool() {
     pause 0.5
 }
 
+# 脚の長い三脚（番外編22）
+t_tall_tripod() {
+    narrate "三脚の脚は、細くて、長い。広げるたびに、ぎしりと、小さく鳴く。"
+    narrate "主人は、その音を、準備ができた合図にしている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10115,6 +10122,7 @@ scene_22() {
     t_door_bell
     t_curtain_backdrop
     t_round_stool
+    t_tall_tripod
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

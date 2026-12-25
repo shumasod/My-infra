@@ -4814,6 +4814,15 @@ h_kerosene_heater() {
     pause 0.5
 }
 
+# 手袋を貸す（番外編13）
+h_lend_gloves() {
+    narrate "帰り道、友だちが、手袋を忘れたと言った。指先が、赤くなって、小刻みに震えている。"
+    narrate "少年は、自分の手袋の、右だけを、外して、差し出した。"
+    kanchi_says "半分こ、しよう。"
+    narrate "二人は、手袋をした手と、素手の手を、互いのポケットの中で、くっつけて、歩いた。ポケットの中は、思ったより、あたたかかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5712,6 +5721,7 @@ scene_13() {
     h_new_shoes
     h_snow_morning
     h_kerosene_heater
+    h_lend_gloves
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

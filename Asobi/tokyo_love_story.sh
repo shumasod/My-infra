@@ -11729,6 +11729,13 @@ b_first_birds() {
     pause 0.5
 }
 
+# 朝もや（番外編28）
+b_mist() {
+    narrate "谷のあいだに、薄い朝もやが、溜まっている。"
+    narrate "バスは、白い海の上を、静かに、渡っていくようだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13504,6 +13511,7 @@ scene_28() {
     b_lone_passenger
     b_blue_dark
     b_first_birds
+    b_mist
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -11132,6 +11132,14 @@ f_spring_window() {
     pause 0.5
 }
 
+# 小銭を数える学生（番外編27）
+f_student_coins() {
+    narrate "学生が、棚の前で、財布の小銭を、そっと、数えている。"
+    narrate "一冊のために、昼ごはんを、ひとつ、あきらめる顔をしている。"
+    narrate "帳場の人は、見えないふりで、値札を、ちらりと、書きなおした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12828,6 +12836,7 @@ scene_27() {
     f_desk_lamp
     f_forgotten_tea
     f_spring_window
+    f_student_coins
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

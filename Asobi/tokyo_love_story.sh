@@ -5042,6 +5042,33 @@ h_river_remembered() {
     pause 0.5
 }
 
+# ビスケットの缶（番外編13）
+art_tin_can() {
+    art_enabled || return 0
+    local lines=(
+        "    ._________."
+        "    |_________|"
+        "    |  ~ ~ ~  |"
+        "    |_________|"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 缶の蓋を閉じる（番外編13）
+h_tin_close() {
+    art_tin_can
+    narrate "缶の中には、いちばん跳ねた小石と、四つに折った答案と、紺色の小さなノートが、入っていた。"
+    narrate "どれも、誰かに見せるためのものではなかった。それでも、確かに、そこに、少年の時間が、仕舞われている。"
+    narrate "蓋を閉じる。小さな金属音が、静かな部屋に、ひとつ、響いた。"
+    narrate "少年は、やがて、青年になる。そして、ある夏の日、新宿の街角で、ひとりの女性に、呼び止められる。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5968,6 +5995,7 @@ scene_13() {
     h_call_home
     h_new_notebook_page
     h_river_remembered
+    h_tin_close
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -4513,6 +4513,14 @@ g_behind_camera() {
     pause 0.5
 }
 
+# はじめて一人で乗る電車（番外編12）
+g_first_solo_train() {
+    narrate "はじめて、ひとりで電車に乗った日。切符を握る手のひらが、汗で、少し、湿った。"
+    narrate "ドアが閉まって、電車が動き出す。窓の外の見慣れた景色が、後ろへ、流れていく。"
+    narrate "知らない駅の名前が、車内アナウンスで、次々と呼ばれた。心細さと、胸の高鳴りが、同じ場所で、混ざっていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5374,6 +5382,7 @@ scene_12() {
     g_yukata_sash
     g_exam_snack
     g_behind_camera
+    g_first_solo_train
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

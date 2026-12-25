@@ -12590,6 +12590,13 @@ x_wind_turn() {
     pause 0.5
 }
 
+# 昼の汽笛（番外編30）
+x_noon_horn() {
+    narrate "昼の汽笛が、港いっぱいに、ひと息で、響きわたった。"
+    narrate "市場の声が、一拍だけ、止まって、また、動きだす。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14476,6 +14483,7 @@ scene_30() {
     x_gull_steal
     x_wet_floor
     x_wind_turn
+    x_noon_horn
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

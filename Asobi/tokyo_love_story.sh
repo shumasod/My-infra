@@ -10384,6 +10384,13 @@ w_orange_vest() {
     pause 0.5
 }
 
+# 鳥のはじまり（番外編25）
+w_first_birds() {
+    narrate "空が、まだ、暗いうちに、屋根のどこかで、鳥が、一声だけ、鳴いた。"
+    narrate "夜の終わりを、いちばん早く知らせるのは、いつも、小さな声だ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11988,6 +11995,7 @@ scene_25() {
     w_track_crew
     w_hammer_taps
     w_orange_vest
+    w_first_birds
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

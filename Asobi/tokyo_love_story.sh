@@ -6930,6 +6930,14 @@ n_depot() {
     pause 0.5
 }
 
+# 刷りたての匂い（番外編18）
+n_ink_smell() {
+    narrate "ここへ入ると、いちばんに、インクの匂いがする。"
+    narrate "刷りたての紙は、まだ、ほんの少し、あたたかい。"
+    narrate "昨日のできごとが、そのまま、束になって積まれている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8097,6 +8105,7 @@ scene_18() {
     n_cold_floor
     n_old_jacket
     n_depot
+    n_ink_smell
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

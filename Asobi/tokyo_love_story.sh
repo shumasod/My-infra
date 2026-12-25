@@ -10313,6 +10313,13 @@ w_white_breath() {
     pause 0.5
 }
 
+# 宿直室のやかん（番外編25）
+w_night_kettle() {
+    narrate "宿直室の小さなやかんが、細く、湯気をあげている。"
+    narrate "ことこと、と、小さな音で、夜の番を、してくれている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11910,6 +11917,7 @@ scene_25() {
     w_moth_lamp
     w_winter_cold
     w_white_breath
+    w_night_kettle
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

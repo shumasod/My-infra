@@ -10575,6 +10575,13 @@ y_sparrow() {
     pause 0.5
 }
 
+# となりの屋上（番外編26）
+y_other_roof() {
+    narrate "となりの建物の屋上にも、同じような紐が、渡されている。"
+    narrate "鉢植えがひとつ、ベンチがひとつ。どちらの屋上も、静かに、空を向いている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12201,6 +12208,7 @@ scene_26() {
     y_pegs
     y_spring_wind
     y_sparrow
+    y_other_roof
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

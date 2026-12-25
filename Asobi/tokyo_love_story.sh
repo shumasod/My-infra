@@ -6813,6 +6813,13 @@ l_broken_rib() {
     pause 0.5
 }
 
+# 小さな修理店（番外編17）
+l_repair_shop() {
+    narrate "商店街の、奥の、小さな修理店。傘や、靴や、かばんが、天井まで、積んである。"
+    narrate "店主は、老眼鏡を、額に上げて、傘の骨を、ゆっくり、指でたどった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7960,6 +7967,7 @@ scene_17() {
     l_kindness
     l_walking_again
     l_broken_rib
+    l_repair_shop
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

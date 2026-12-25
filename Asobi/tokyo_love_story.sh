@@ -7858,6 +7858,14 @@ p_crow() {
     pause 0.5
 }
 
+# にわか雨（番外編20）
+p_rain_start() {
+    narrate "一粒、二粒。にわか雨が、はじまった。"
+    narrate "座面の色が、みるみる、濃くなっていく。"
+    narrate "木の匂いが、ふっと、立ちのぼった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9145,6 +9153,7 @@ scene_20() {
     p_sketch_child
     p_lost_ball
     p_crow
+    p_rain_start
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

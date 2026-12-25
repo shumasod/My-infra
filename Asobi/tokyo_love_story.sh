@@ -10328,6 +10328,14 @@ w_night_note() {
     pause 0.5
 }
 
+# 目覚ましの音（番外編25）
+w_alarm_ring() {
+    narrate "仮眠をとっていた人の、小さな目覚ましが、短く、ひとつ鳴った。"
+    narrate "手のひらが、すばやく、それを止める。"
+    narrate "眠気を残した顔で、帽子を、まっすぐ、かぶりなおす。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11927,6 +11935,7 @@ scene_25() {
     w_white_breath
     w_night_kettle
     w_night_note
+    w_alarm_ring
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

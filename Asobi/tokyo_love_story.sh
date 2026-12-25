@@ -8935,6 +8935,13 @@ t_faded_sample() {
     pause 0.5
 }
 
+# 足をとめる人（番外編22）
+t_passerby_pause() {
+    narrate "窓の前で、立ちどまった人が、しばらく、動かない。"
+    narrate "見ているのは、見本ではなくて、ガラスに映った、自分の顔かもしれない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10353,6 +10360,7 @@ scene_22() {
     t_pickup_day
     t_display_window
     t_faded_sample
+    t_passerby_pause
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

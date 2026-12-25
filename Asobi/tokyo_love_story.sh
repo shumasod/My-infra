@@ -6277,6 +6277,13 @@ k_postmark() {
     pause 0.5
 }
 
+# 隣り合う手紙（番外編16）
+k_neighbors() {
+    narrate "同じ箱の中に、いろいろな手紙が、並んでいた。分厚い封筒。薄い封筒。かわいい絵の葉書。"
+    narrate "誰も、お互いの中身を、知らない。ただ、同じ方向へ、運ばれていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7353,6 +7360,7 @@ scene_16() {
     k_sorting_room
     k_machine
     k_postmark
+    k_neighbors
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

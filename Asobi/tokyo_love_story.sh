@@ -11125,6 +11125,13 @@ f_forgotten_tea() {
     pause 0.5
 }
 
+# 春の窓（番外編27）
+f_spring_window() {
+    narrate "春になると、窓ガラスが、少し、あかるくなる。"
+    narrate "光が、棚の奥まで、とどいて、背表紙の金文字が、ちかっと、光った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12820,6 +12827,7 @@ scene_27() {
     f_grocery_list
     f_desk_lamp
     f_forgotten_tea
+    f_spring_window
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

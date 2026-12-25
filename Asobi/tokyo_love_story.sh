@@ -12632,6 +12632,13 @@ x_fold_tarp() {
     pause 0.5
 }
 
+# 最後のお客（番外編30）
+x_last_customer() {
+    narrate "最後のお客が、小さな袋をひとつ、提げて去っていく。"
+    narrate "その背中を、店の人は、いつもより、少し長く、見送った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14524,6 +14531,7 @@ scene_30() {
     x_ice_melt
     x_wash_down
     x_fold_tarp
+    x_last_customer
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

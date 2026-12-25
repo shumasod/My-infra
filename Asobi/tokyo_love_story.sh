@@ -5749,6 +5749,14 @@ j_last_car_check() {
     pause 0.5
 }
 
+# 夜の見回り（番外編15）
+j_night_round() {
+    narrate "終電のあと、ホームの灯りを、半分だけ、落とす。"
+    narrate "誰もいない駅は、昼とは、別の場所に、見える。静かで、広くて、少し、息をひそめている。"
+    narrate "駅員は、足音を、立てないように、歩く。この時間の駅を、起こしたくなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6760,6 +6768,7 @@ scene_15() {
     j_man_alone
     j_stair_run
     j_last_car_check
+    j_night_round
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -7639,6 +7639,13 @@ o_bigger_pot() {
     pause 0.5
 }
 
+# 植え替え（番外編19）
+o_repot() {
+    narrate "古い鉢を、逆さにして、とん、と軽く叩く。土の塊と一緒に、鉢の中身が、そっと抜けてきた。"
+    narrate "白い根が、鉢の形に、ぐるりと、まわっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8895,6 +8902,7 @@ scene_19() {
     o_cool_morning
     o_roots
     o_bigger_pot
+    o_repot
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

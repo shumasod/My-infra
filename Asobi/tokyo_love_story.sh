@@ -9188,6 +9188,14 @@ u_crate_cat() {
     pause 0.6
 }
 
+# 花屋のバケツ（番外編23）
+u_flower_buckets() {
+    narrate "花屋の店先に、水を張ったバケツが、いくつも、並んでいる。"
+    narrate "夕方になると、売れ残りの花が、少しだけ、安くなる。"
+    narrate "家へ持って帰る一輪が、今日の、小さな、贅沢。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10641,6 +10649,7 @@ scene_23() {
     u_fish_ice
     u_bargain_sticker
     u_crate_cat
+    u_flower_buckets
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

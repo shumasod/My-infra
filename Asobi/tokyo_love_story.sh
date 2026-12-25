@@ -9249,6 +9249,13 @@ u_futon_cotton() {
     pause 0.5
 }
 
+# 米屋の秤（番外編23）
+u_rice_scale() {
+    narrate "米屋の秤の針が、ことん、と、ゆれて、止まる。"
+    narrate "「ちょっと、おまけしとくよ。」と、いつもの声が、した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10710,6 +10717,7 @@ scene_23() {
     u_clock_shop
     u_bookshop_reader
     u_futon_cotton
+    u_rice_scale
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

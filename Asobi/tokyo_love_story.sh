@@ -7946,6 +7946,13 @@ p_cicada() {
     pause 0.5
 }
 
+# 木陰（番外編20）
+p_shade() {
+    narrate "木陰になる側の席は、いつのまにか、いちばん人気になった。"
+    narrate "誰も、決めていない。けれど、座る順番は、なんとなく、できている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9244,6 +9251,7 @@ scene_20() {
     p_paper_cup
     p_summer_heat
     p_cicada
+    p_shade
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

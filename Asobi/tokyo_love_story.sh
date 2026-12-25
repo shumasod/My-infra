@@ -10377,6 +10377,13 @@ w_hammer_taps() {
     pause 0.5
 }
 
+# オレンジのベスト（番外編25）
+w_orange_vest() {
+    narrate "作業の人たちの、オレンジのベストが、暗い線路の上で、浮かびあがる。"
+    narrate "誰かの安全を、守るための色は、どこか、あたたかく見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11980,6 +11987,7 @@ scene_25() {
     w_patrol_lamp
     w_track_crew
     w_hammer_taps
+    w_orange_vest
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

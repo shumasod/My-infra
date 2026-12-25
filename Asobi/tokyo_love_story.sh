@@ -10824,6 +10824,13 @@ y_heavy_coats() {
     pause 0.5
 }
 
+# 結びなおす（番外編26）
+y_retie() {
+    narrate "たるんだ紐を、支柱から、いったん外して、結びなおす。"
+    narrate "指先は、赤くなっても、結び目の形だけは、昔のままだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12482,6 +12489,7 @@ scene_26() {
     y_pegging_breath
     y_gloves
     y_heavy_coats
+    y_retie
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

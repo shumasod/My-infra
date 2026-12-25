@@ -12939,6 +12939,13 @@ z_migrating() {
     pause 0.5
 }
 
+# 最初の霧（番外編31）
+z_first_fog() {
+    narrate "朝、窓を開けたら、世界が、真っ白だった。"
+    narrate "海も、空も、岩も、すべてが、ひとつの息の中にいる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14869,6 +14876,7 @@ scene_31() {
     z_ink_low
     z_autumn_wind
     z_migrating
+    z_first_fog
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

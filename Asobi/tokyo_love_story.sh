@@ -8502,6 +8502,14 @@ q_found_again() {
     pause 0.5
 }
 
+# 疲れた声（番外編21）
+q_tired_voice() {
+    narrate "夜が深まるにつれ、声に、ほのかな疲れが、まじってきた。"
+    narrate "それでも、読みあげる言葉の調子は、ぶれない。"
+    narrate "聞いているほうが、そっと、お茶を、足してあげたくなる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9867,6 +9875,7 @@ scene_21() {
     q_old_radio
     q_drift_station
     q_found_again
+    q_tired_voice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

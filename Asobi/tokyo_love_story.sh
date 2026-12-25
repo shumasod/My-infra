@@ -11154,6 +11154,13 @@ f_rain_on_roof() {
     pause 0.5
 }
 
+# 湿った箱（番外編27）
+f_damp_box() {
+    narrate "雨の日に届いた段ボールは、角が、しんなり、濡れていた。"
+    narrate "ふたを開けると、湿った紙の匂いが、ふわりと、広がる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12853,6 +12860,7 @@ scene_27() {
     f_student_coins
     f_ten_yen_box
     f_rain_on_roof
+    f_damp_box
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

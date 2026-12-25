@@ -5717,6 +5717,14 @@ j_vending_refill() {
     pause 0.5
 }
 
+# いつもの二人連れ（番外編15）
+j_pair_regular() {
+    narrate "いつ頃からか、同じ時間に、同じホームに、並んで立つ、ふたり連れが、いた。"
+    narrate "ひとりは、よく、笑う。もうひとりは、その笑い声に、少し、遅れて、笑う。"
+    narrate "名前も、行き先も、知らない。それでも、駅員は、そのふたりが、改札を、通る音を、毎日、聞き分けていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6724,6 +6732,7 @@ scene_15() {
     j_noon_bench
     j_cleaning_cart
     j_vending_refill
+    j_pair_regular
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

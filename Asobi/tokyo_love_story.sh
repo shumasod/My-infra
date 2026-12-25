@@ -10961,6 +10961,35 @@ f_step_stool() {
     pause 0.5
 }
 
+# 天井までの棚（番外編27）
+art_bookshelf_ladder() {
+    art_enabled || return 0
+    local lines=(
+        "  |[][][][][]|[][][][][][][]|"
+        "  |[][][][][]|[][][][][][][]|"
+        "  |==========|==============|"
+        "  |[][][][][]|[][][][][][][]|"
+        "  |    ||    |              |"
+        "  |    ||    |              |"
+        "  ============================"
+        "      ~ 天井までの棚 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 天井までの棚（番外編27）
+f_tall_shelves() {
+    art_bookshelf_ladder
+    narrate "棚は、天井まで届いていて、はしごが、横の溝を、すべるようについている。"
+    narrate "いちばん上の段には、誰も、ほとんど、手を伸ばさない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12642,6 +12671,7 @@ scene_27() {
     f_dust_light
     f_counter
     f_step_stool
+    f_tall_shelves
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

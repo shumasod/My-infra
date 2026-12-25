@@ -9204,6 +9204,13 @@ u_bicycle_bell() {
     pause 0.5
 }
 
+# 帰りの子どもたち（番外編23）
+u_school_bags() {
+    narrate "ランドセルが、かたかた、揺れながら、アーケードを、通りすぎていく。"
+    narrate "どの店の前でも、ほんの少しだけ、足が、遅くなる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10659,6 +10666,7 @@ scene_23() {
     u_crate_cat
     u_flower_buckets
     u_bicycle_bell
+    u_school_bags
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

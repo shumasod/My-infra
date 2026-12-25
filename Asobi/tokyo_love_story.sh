@@ -7777,6 +7777,14 @@ p_first_sitter() {
     pause 0.5
 }
 
+# 剥げた塗料（番外編20）
+p_paint_flake() {
+    narrate "背もたれの深い緑は、ところどころ、剥げている。"
+    narrate "その下から、もとの木の色が、のぞいていた。"
+    narrate "剥げたところを、誰かの指が、ときどき、なぞっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9056,6 +9064,7 @@ scene_20() {
     p_cover
     p_morning_dew
     p_first_sitter
+    p_paint_flake
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -4159,6 +4159,15 @@ g_kitchen_stool() {
     pause 0.5
 }
 
+# 隣の犬の名前（番外編12）
+g_neighbor_dog() {
+    narrate "隣の家の庭には、茶色い犬がいた。飼い主の呼ぶ名前を、リカは、知らなかった。"
+    narrate "だから、塀のすきまから、自分で考えた名前を、小さな声で呼んだ。"
+    rika_says "こむぎ。こむぎ、おはよう。"
+    narrate "犬は、尻尾を一度だけ振って、また、日なたに寝そべった。本当の名前は、最後まで聞かなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -4982,6 +4991,7 @@ scene_12() {
     g_cover
     g_big_school_bag
     g_kitchen_stool
+    g_neighbor_dog
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

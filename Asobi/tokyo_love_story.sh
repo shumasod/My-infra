@@ -9628,6 +9628,13 @@ v_changing_room() {
     pause 0.5
 }
 
+# 古い体重計（番外編24）
+v_old_scale() {
+    narrate "針の大きな体重計は、乗るたびに、ぐらりと、揺れてから、答えを出す。"
+    narrate "数字を見て、笑う人もいれば、見なかったことにする人もいる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11138,6 +11145,7 @@ scene_24() {
     v_counter_seat
     v_coin_dish
     v_changing_room
+    v_old_scale
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

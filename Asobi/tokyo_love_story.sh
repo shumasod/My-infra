@@ -11331,6 +11331,35 @@ f_closing_sign() {
     pause 0.6
 }
 
+# おりるシャッター（番外編27）
+art_shutter_down() {
+    art_enabled || return 0
+    local lines=(
+        "     ___________________________"
+        "    |===========================|"
+        "    |===========================|"
+        "    |===========================|"
+        "    |___________________________|"
+        "     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+        "        ~ また明日 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# シャッターを下ろす（番外編27）
+f_shutter() {
+    art_shutter_down
+    narrate "シャッターが、がらがらと、おりていく。"
+    narrate "棚の中の本たちは、暗がりのなかで、おたがいの背表紙に、そっと、寄りかかる。"
+    narrate "明日の午後、また、光が、差してくる。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13055,6 +13084,7 @@ scene_27() {
     f_dedication_again
     f_last_customer
     f_closing_sign
+    f_shutter
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

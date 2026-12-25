@@ -11687,6 +11687,13 @@ b_distant_town() {
     pause 0.5
 }
 
+# 小さな鼻歌（番外編28）
+b_hum_song() {
+    narrate "後ろの席から、ほとんど吐息のような、鼻歌が聞こえる。"
+    narrate "どこかで聞いた、知らない曲は、すぐ、眠りにほどけていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13456,6 +13463,7 @@ scene_28() {
     b_wake_midnight
     b_bridge
     b_distant_town
+    b_hum_song
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

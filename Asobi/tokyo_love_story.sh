@@ -6202,6 +6202,13 @@ k_collect_morning() {
     pause 0.5
 }
 
+# 鍵の音（番外編16）
+k_key_turn() {
+    narrate "かちり、と鍵の回る音。扉が開いて、朝の光が、箱の中の言葉たちに、初めて、触れた。"
+    narrate "葉書は、光の中で、小鳥の切手を、少しだけ、きらりとさせた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7270,6 +7277,7 @@ scene_16() {
     k_inside_box
     k_night_street
     k_collect_morning
+    k_key_turn
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -7002,6 +7002,36 @@ n_mail_slot() {
     pause 0.5
 }
 
+# 玄関の灯り（番外編18）
+art_porch_lamp() {
+    art_enabled || return 0
+    local lines=(
+        "          .-."
+        "         ( * )"
+        "          '-'"
+        "       ____|_|____"
+        "      |           |"
+        "      |   [___]   |"
+        "      |           |"
+        "      |___________|"
+        "       ~ 玄関の灯り ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 玄関の灯り（番外編18）
+n_porch_lamp() {
+    art_porch_lamp
+    narrate "ひとつだけ、玄関の灯りが、つけっぱなしの家がある。"
+    narrate "誰かの帰りを待っているのか、それとも、ただ、消し忘れたのか。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8176,6 +8206,7 @@ scene_18() {
     n_basket
     n_first_street
     n_mail_slot
+    n_porch_lamp
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

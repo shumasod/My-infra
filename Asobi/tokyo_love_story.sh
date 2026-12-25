@@ -10150,6 +10150,13 @@ w_lost_label() {
     pause 0.5
 }
 
+# 自販機のうなり（番外編25）
+w_vending_hum() {
+    narrate "夜の構内で、自動販売機だけが、低い音で、ずっと、うなっている。"
+    narrate "その音が、静けさを、いちばん、よく際立たせていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11727,6 +11734,7 @@ scene_25() {
     w_warm_can
     w_forgotten_bag
     w_lost_label
+    w_vending_hum
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10011,6 +10011,13 @@ v_bucket_stack() {
     pause 0.6
 }
 
+# 栓を抜く音（番外編24）
+v_drain_sound() {
+    narrate "湯船の栓を抜くと、ごぼ、と、低い音がした。"
+    narrate "ゆっくり、渦ができて、一日ぶんの湯気が、静かに、吸いこまれていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11562,6 +11569,7 @@ scene_24() {
     v_patched_tile
     v_cat_on_wall
     v_bucket_stack
+    v_drain_sound
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -5548,6 +5548,34 @@ j_first_check() {
     pause 0.5
 }
 
+# ホームの灯り（番外編15）
+art_station_lamp() {
+    art_enabled || return 0
+    local lines=(
+        "      .-."
+        "     ( o )"
+        "      '-'"
+        "       |"
+        "       |"
+        "      _|_"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# ちらつくホームの灯り（番外編15）
+j_lamp_check() {
+    art_station_lamp
+    narrate "夜明け前、ホームの灯りが、ひとつだけ、ちらついていた。"
+    narrate "梯子を立てて、電球を、替える。新しい光が、ぱっと、ホームを、白く照らした。"
+    narrate "日誌には、「電球交換、一」と、書いた。一行で終わる、小さな仕事だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6541,6 +6569,7 @@ scene_15() {
 
     j_cover
     j_first_check
+    j_lamp_check
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

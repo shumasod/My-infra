@@ -9723,6 +9723,13 @@ v_childs_first() {
     pause 0.5
 }
 
+# 浮かぶあひる（番外編24）
+v_floating_duck() {
+    narrate "子の手から離れた、あひるのおもちゃが、湯の上を、ゆっくり、流れていく。"
+    narrate "追いかける子と、見守る祖父の間を、湯気が、ふわりと、通りすぎた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11243,6 +11250,7 @@ scene_24() {
     v_hot_tub
     v_mild_tub
     v_childs_first
+    v_floating_duck
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

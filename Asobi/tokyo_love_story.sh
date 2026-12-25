@@ -11096,6 +11096,13 @@ f_sticker_war() {
     pause 0.5
 }
 
+# 眉と眉の値引き（番外編27）
+f_haggle() {
+    narrate "値引きの交渉は、ほとんど、言葉を使わない。"
+    narrate "客が、眉を、ちょっと上げると、帳場の人が、かすかに、うなずく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12787,6 +12794,7 @@ scene_27() {
     f_pressed_flower
     f_dedication
     f_sticker_war
+    f_haggle
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

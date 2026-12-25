@@ -7799,6 +7799,34 @@ p_cherry_buds() {
     pause 0.5
 }
 
+# 花びらのベンチ（番外編20）
+art_cherry_bench() {
+    art_enabled || return 0
+    local lines=(
+        "      .  *   .   *  ."
+        "    *   .  ' '  .   *"
+        "     ______________"
+        "    |______________|"
+        "     |            |"
+        "     |_|        |_|"
+        "     ~ 花びらのベンチ ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SAKURA}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 花びらの降る日（番外編20）
+p_cherry_petals() {
+    art_cherry_bench
+    narrate "満開の日。花びらが、座面に、ひとつ、ふたつと、降りてくる。"
+    narrate "座る人がいなくても、ベンチは、花の席になった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9081,6 +9109,7 @@ scene_20() {
     p_paint_flake
     p_pigeon
     p_cherry_buds
+    p_cherry_petals
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

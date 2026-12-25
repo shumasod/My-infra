@@ -9844,6 +9844,36 @@ v_boiler_keeper() {
     pause 0.5
 }
 
+# 煙突の煙（番外編24）
+art_bath_chimney() {
+    art_enabled || return 0
+    local lines=(
+        "          ( ( (  "
+        "           ) ) )"
+        "          (  (  "
+        "          | ||"
+        "          | ||"
+        "      ____| ||____"
+        "      |  ゆ     |"
+        "      |_________|"
+        "     ~ 煙突の煙 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SHADOW}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 煙突の煙（番外編24）
+v_chimney_smoke() {
+    art_bath_chimney
+    narrate "煙突から、白い煙が、まっすぐ、夕空へ、立ちのぼっていく。"
+    narrate "路地の人たちは、その煙を見ると、今日が、もう少しで終わると、知る。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11378,6 +11408,7 @@ scene_24() {
     v_autumn_leaf
     v_wood_pile
     v_boiler_keeper
+    v_chimney_smoke
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

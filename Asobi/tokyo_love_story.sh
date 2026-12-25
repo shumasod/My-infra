@@ -7890,6 +7890,14 @@ p_sparrow_bath() {
     pause 0.5
 }
 
+# 若葉の影（番外編20）
+p_young_leaves() {
+    narrate "桜は、いつのまにか、若葉にかわっていた。"
+    narrate "その影が、座面の上を、ゆっくり、すべっていく。"
+    narrate "影の動きで、昼が、近づいてくるのが、わかる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9181,6 +9189,7 @@ scene_20() {
     p_shared_umbrella
     p_wet_seat
     p_sparrow_bath
+    p_young_leaves
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

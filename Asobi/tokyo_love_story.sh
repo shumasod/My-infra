@@ -10596,6 +10596,13 @@ y_towel_row() {
     pause 0.5
 }
 
+# 日なたの匂い（番外編26）
+y_sun_smell() {
+    narrate "取りこんだばかりの布に、顔を近づけると、日なたの匂いがする。"
+    narrate "それは、お日さまの匂いというより、待っていた時間の、匂いに近い。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12225,6 +12232,7 @@ scene_26() {
     y_other_roof
     y_skyline
     y_towel_row
+    y_sun_smell
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

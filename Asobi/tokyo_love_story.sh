@@ -10278,6 +10278,13 @@ w_shop_glow() {
     pause 0.5
 }
 
+# 屋根のすきまの星（番外編25）
+w_star_gap() {
+    narrate "ホームの屋根と屋根のすきまから、細い夜空が、のぞいている。"
+    narrate "星が、ひとつ、ふたつ。数えているうちに、三つめを、見つける。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11870,6 +11877,7 @@ scene_25() {
     w_taxi_line
     w_driver_can
     w_shop_glow
+    w_star_gap
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -11482,6 +11482,13 @@ b_neighbor() {
     pause 0.5
 }
 
+# 小さな画面の光（番外編28）
+b_phone_glow() {
+    narrate "あちこちの座席で、小さな画面が、ぽつりぽつりと光る。"
+    narrate "それも、やがて、ひとつずつ、消えていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13228,6 +13235,7 @@ scene_28() {
     b_pull_out
     b_city_lights
     b_neighbor
+    b_phone_glow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

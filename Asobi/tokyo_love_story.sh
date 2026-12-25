@@ -7172,6 +7172,13 @@ n_persimmon() {
     pause 0.5
 }
 
+# 朝霧（番外編18）
+n_fog() {
+    narrate "霧の朝は、自転車のライトが、白い帯になって、前に伸びる。"
+    narrate "その帯の先で、街が、ゆっくりと、輪郭を取りもどしていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8367,6 +8374,7 @@ scene_18() {
     n_cool_wind
     n_leaf_road
     n_persimmon
+    n_fog
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12399,6 +12399,13 @@ x_fish_eye() {
     pause 0.5
 }
 
+# 新聞紙の包み（番外編30）
+x_wrap_paper() {
+    narrate "魚は、新聞紙で、手際よく、くるまれていく。"
+    narrate "三度折って、端を、ぽんと押さえるだけで、できあがり。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14261,6 +14268,7 @@ scene_30() {
     x_first_customer
     x_patter
     x_fish_eye
+    x_wrap_paper
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

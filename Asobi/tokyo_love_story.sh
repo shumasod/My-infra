@@ -12148,6 +12148,13 @@ e_radio_voice() {
     pause 0.5
 }
 
+# 月の縁側（番外編29）
+e_moon() {
+    narrate "夜になると、縁側の板に、月の光が、薄く、四角く落ちる。"
+    narrate "その四角を、そっと、踏まないように、歩いてみた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13974,6 +13981,7 @@ scene_29() {
     e_brain_freeze
     e_tatami
     e_radio_voice
+    e_moon
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

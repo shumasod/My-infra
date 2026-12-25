@@ -9256,6 +9256,13 @@ u_rice_scale() {
     pause 0.5
 }
 
+# 靴の修理屋（番外編23）
+u_shoe_repair() {
+    narrate "小さな靴の修理屋が、狭い間口で、かかとを、打ちつけている。"
+    narrate "カン、カン、カン。釘の音が、一定の拍で、商店街の底に、響く。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10718,6 +10725,7 @@ scene_23() {
     u_bookshop_reader
     u_futon_cotton
     u_rice_scale
+    u_shoe_repair
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

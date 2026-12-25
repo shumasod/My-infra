@@ -12981,6 +12981,13 @@ z_rust() {
     pause 0.5
 }
 
+# 白い塗り直し（番外編31）
+z_repaint() {
+    narrate "晴れた日に、塔の壁を、白く塗り直した。"
+    narrate "刷毛の跡が、少しだけ、波の形に、似ていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14917,6 +14924,7 @@ scene_31() {
     z_lonely_supper
     z_far_ship
     z_rust
+    z_repaint
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

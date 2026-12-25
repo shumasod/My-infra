@@ -11390,6 +11390,13 @@ b_ticket() {
     pause 0.5
 }
 
+# 荷物室の扉（番外編28）
+b_luggage() {
+    narrate "荷物室の扉が、鈍い音を立てて、閉まった。"
+    narrate "預けた荷物は、これから、床の下で、同じ夜を走る。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13126,6 +13133,7 @@ scene_28() {
     b_terminal
     b_queue
     b_ticket
+    b_luggage
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

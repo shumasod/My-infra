@@ -11111,6 +11111,13 @@ f_grocery_list() {
     pause 0.5
 }
 
+# 緑のかさのランプ（番外編27）
+f_desk_lamp() {
+    narrate "帳場の電気スタンドは、緑色のかさを、かぶっている。"
+    narrate "夕方になると、そこだけ、小さな、静かな池のように、あかるくなる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12804,6 +12811,7 @@ scene_27() {
     f_sticker_war
     f_haggle
     f_grocery_list
+    f_desk_lamp
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

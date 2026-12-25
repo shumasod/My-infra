@@ -12334,6 +12334,13 @@ x_stall_setup() {
     pause 0.5
 }
 
+# 値札の字（番外編30）
+x_chalk_price() {
+    narrate "小さな黒板に、白いチョークで、値段が書かれる。"
+    narrate "三の字だけ、いつも、少しだけ、右に傾いている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14190,6 +14197,7 @@ scene_30() {
     x_unload
     x_tarp
     x_stall_setup
+    x_chalk_price
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

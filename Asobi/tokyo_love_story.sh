@@ -7785,6 +7785,13 @@ p_paint_flake() {
     pause 0.5
 }
 
+# 足もとの鳩（番外編20）
+p_pigeon() {
+    narrate "足もとを、鳩が、行ったり来たりしている。"
+    narrate "今日は、パンくずの落ちない日。それでも、鳩は、しばらく、動かない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9065,6 +9072,7 @@ scene_20() {
     p_morning_dew
     p_first_sitter
     p_paint_flake
+    p_pigeon
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

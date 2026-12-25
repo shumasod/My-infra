@@ -4296,6 +4296,14 @@ g_ice_pop_stick() {
     pause 0.5
 }
 
+# 廊下を走る（番外編12）
+g_corridor_run() {
+    narrate "学校の廊下は、長くて、よく磨かれていた。「走らない」の張り紙が、壁に何枚も貼ってある。"
+    narrate "リカは、早足で歩いた。角を曲がるたびに、少しずつ、足が速くなった。"
+    narrate "最後の角で、とうとう、走った。後ろから、先生の声が追ってきたが、頬が風を切る感じは、悪くなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5133,6 +5141,7 @@ scene_12() {
     g_training_wheels
     g_scraped_knee
     g_ice_pop_stick
+    g_corridor_run
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

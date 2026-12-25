@@ -9802,6 +9802,13 @@ v_milk_bottle() {
     pause 0.6
 }
 
+# 紙のふた（番外編24）
+v_paper_cap() {
+    narrate "びんの紙ぶたは、小さな針で、くっと、持ちあげる。"
+    narrate "ぽん、と開いた音と、すっと立つ冷気が、風呂上がりの合図になる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11330,6 +11337,7 @@ scene_24() {
     v_cold_tub
     v_fan_turn
     v_milk_bottle
+    v_paper_cap
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

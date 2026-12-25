@@ -10071,6 +10071,13 @@ w_late_runner() {
     pause 0.5
 }
 
+# 時計の針の音（番外編25）
+w_clock_click() {
+    narrate "駅の大きな時計が、かち、と、鳴った。"
+    narrate "夜の針は、昼より、ずっと、ゆっくり動いている気がする。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11637,6 +11644,7 @@ scene_25() {
     w_gate_quiet
     w_last_footsteps
     w_late_runner
+    w_clock_click
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

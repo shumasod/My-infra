@@ -12141,6 +12141,13 @@ e_tatami() {
     pause 0.5
 }
 
+# ラジオの声（番外編29）
+e_radio_voice() {
+    narrate "台所の棚のラジオから、遠い町の天気予報が、流れている。"
+    narrate "声は、ほとんど、風鈴の音に、まぎれて聞こえた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13966,6 +13973,7 @@ scene_29() {
     e_shaved_ice
     e_brain_freeze
     e_tatami
+    e_radio_voice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

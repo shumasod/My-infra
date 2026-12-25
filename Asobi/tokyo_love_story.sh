@@ -11931,6 +11931,13 @@ e_watermelon() {
     pause 0.5
 }
 
+# 種飛ばし（番外編29）
+e_seeds() {
+    narrate "縁側に、子どもたちが、並んで座っている。"
+    narrate "口からとばした黒い種が、庭の土に、ぽつぽつと、落ちていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13732,6 +13739,7 @@ scene_29() {
     e_fan
     e_grandmother
     e_watermelon
+    e_seeds
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12197,6 +12197,13 @@ e_cicada_fewer() {
     pause 0.5
 }
 
+# 最初の涼しい風（番外編29）
+e_first_cool() {
+    narrate "ある朝、縁側を渡る風が、ほんの少しだけ、冷たかった。"
+    narrate "夏が、荷物を、ひとつずつ、まとめはじめている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14030,6 +14037,7 @@ scene_29() {
     e_dusk_cooler
     e_end_of_august
     e_cicada_fewer
+    e_first_cool
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

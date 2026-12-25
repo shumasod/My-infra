@@ -8486,6 +8486,14 @@ q_old_radio() {
     pause 0.6
 }
 
+# 周波数がずれる（番外編21）
+q_drift_station() {
+    narrate "ふと気づくと、声が、遠のいている。"
+    narrate "周波数が、ほんの少し、ずれてしまったらしい。"
+    narrate "雑音のなかで、声が、泳いでいる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9849,6 +9857,7 @@ scene_21() {
     q_dog_sigh
     q_rain_drip
     q_old_radio
+    q_drift_station
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

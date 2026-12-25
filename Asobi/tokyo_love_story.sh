@@ -10866,6 +10866,14 @@ y_line_shadow() {
     pause 0.5
 }
 
+# 手を振りあう（番外編26）
+y_wave_neighbor() {
+    narrate "となりの屋上でも、誰かが、洗濯物を干している。"
+    narrate "目が合うと、どちらからともなく、軽く、手を振った。"
+    narrate "名前は、知らない。けれど、季節は、共有している。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12530,6 +12538,7 @@ scene_26() {
     y_new_year_shirt
     y_size_row
     y_line_shadow
+    y_wave_neighbor
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

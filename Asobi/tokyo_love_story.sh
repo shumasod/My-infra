@@ -11425,6 +11425,13 @@ b_blanket() {
     pause 0.5
 }
 
+# 運転手の挨拶（番外編28）
+b_driver_voice() {
+    narrate "マイクごしに、運転手の声が、車内に落ちる。"
+    narrate "「本日は、ご乗車ありがとうございます」。やさしく、ゆっくりした声だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13166,6 +13173,7 @@ scene_28() {
     b_curtain
     b_recline
     b_blanket
+    b_driver_voice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -8869,6 +8869,14 @@ t_developer_tray() {
     pause 0.5
 }
 
+# 浮かびあがる顔（番外編22）
+t_face_appears() {
+    narrate "白かった紙の上に、淡い影が、にじんでくる。"
+    narrate "目。鼻。口。ゆっくり、ひとつずつ、顔が、そろっていく。"
+    narrate "何度見ても、主人は、この瞬間に、小さく息をのむ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10281,6 +10289,7 @@ scene_22() {
     t_retake_offer
     t_darkroom_lamp
     t_developer_tray
+    t_face_appears
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

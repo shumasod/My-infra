@@ -12925,6 +12925,13 @@ z_ink_low() {
     pause 0.5
 }
 
+# 秋の風（番外編31）
+z_autumn_wind() {
+    narrate "秋の風は、海の匂いに、枯れ草の匂いを、混ぜて運ぶ。"
+    narrate "窓を開けると、頁が、ぱらぱらと、勝手にめくれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14853,6 +14860,7 @@ scene_31() {
     z_moth
     z_night_letter
     z_ink_low
+    z_autumn_wind
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

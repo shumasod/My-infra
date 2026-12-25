@@ -4863,6 +4863,14 @@ h_borrowed_book() {
     pause 0.5
 }
 
+# 夜の勉強机（番外編13）
+h_night_study() {
+    narrate "夜の勉強机は、スタンドの光の輪の中だけが、世界の、すべてだった。"
+    narrate "その外は、暗くて、何も見えない。階下から、テレビの音が、かすかに、聞こえてくる。"
+    narrate "ページをめくる音だけが、規則正しく、続いた。眠気と、小さな決意が、同じ机の上に、並んでいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5767,6 +5775,7 @@ scene_13() {
     h_school_trip_bus
     h_class_vote
     h_borrowed_book
+    h_night_study
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -9196,6 +9196,14 @@ u_flower_buckets() {
     pause 0.5
 }
 
+# 自転車の鈴（番外編23）
+u_bicycle_bell() {
+    narrate "背中の方から、自転車の鈴が、ちりんと、鳴った。"
+    narrate "人の波が、すっと、左右に、わかれる。"
+    narrate "みんな、慣れた足どりで、よけて、また、もとの流れに、もどる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10650,6 +10658,7 @@ scene_23() {
     u_bargain_sticker
     u_crate_cat
     u_flower_buckets
+    u_bicycle_bell
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

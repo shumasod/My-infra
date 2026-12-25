@@ -6492,6 +6492,35 @@ l_box() {
     pause 0.5
 }
 
+# 紺色の傘（番外編17）
+art_navy_umbrella() {
+    art_enabled || return 0
+    local lines=(
+        "          _"
+        "       .-~~~-."
+        "     .~~~~~~~~~."
+        "    ~~~~~~~~~~~~~"
+        "          |"
+        "          |"
+        "          |"
+        "          |_"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_NIGHT}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 店の棚（番外編17）
+l_shelf() {
+    art_navy_umbrella
+    narrate "箱は、やがて、街の小さな店の、傘立てに、立てられた。値札が、柄のところに、ぶら下がっている。"
+    narrate "傘は、店の窓から、道行く人たちを、見ていた。空は、まだ、晴れていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7602,6 +7631,7 @@ scene_17() {
     l_ribs
     l_sewn
     l_box
+    l_shelf
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

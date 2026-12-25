@@ -7660,6 +7660,13 @@ o_new_soil() {
     pause 0.5
 }
 
+# 落ちた一枚（番外編19）
+o_fallen_leaf() {
+    narrate "植え替えのあと、古い葉が、一枚、はらりと、落ちた。"
+    narrate "拾いあげて、しおりのように、本のあいだに、はさんだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8919,6 +8926,7 @@ scene_19() {
     o_repot
     o_old_soil
     o_new_soil
+    o_fallen_leaf
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

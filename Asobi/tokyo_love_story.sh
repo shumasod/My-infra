@@ -7272,6 +7272,13 @@ n_new_year() {
     pause 0.5
 }
 
+# 初雪（番外編18）
+n_snow() {
+    narrate "その朝、雪が降った。音が、すべて、雪に吸われていく。"
+    narrate "世界じゅうが、耳をふさがれたように、静かだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8478,6 +8485,7 @@ scene_18() {
     n_icy_slope
     n_year_end
     n_new_year
+    n_snow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -9621,6 +9621,13 @@ v_coin_dish() {
     pause 0.5
 }
 
+# 脱衣所の籐かご（番外編24）
+v_changing_room() {
+    narrate "脱衣所の棚には、籐のかごが、ずらりと、口を上に向けて並んでいる。"
+    narrate "ひとつずつ、持ち主の来る時間を、待っているように見える。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11130,6 +11137,7 @@ scene_24() {
     v_shoe_lockers
     v_counter_seat
     v_coin_dish
+    v_changing_room
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

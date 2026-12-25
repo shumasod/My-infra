@@ -9664,6 +9664,35 @@ v_steam_ceiling() {
     pause 0.5
 }
 
+# 壁の絵（番外編24）
+art_bath_mural() {
+    art_enabled || return 0
+    local lines=(
+        "   ================================"
+        "   |   .      *        .          |"
+        "   |        ^            ^^^      |"
+        "   |      ^^^^^        ^^^^^^^    |"
+        "   |    ^^^^^^^^^    ^^^^^^^^^^^  |"
+        "   |  ~~~~~~~~~~~~~~~~~~~~~~~~~~  |"
+        "   ================================"
+        "           ~ 壁の山の絵 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 壁の絵（番外編24）
+v_mural() {
+    art_bath_mural
+    narrate "浴場の奥の壁には、青い山と、白い雲の絵が、いっぱいに描かれている。"
+    narrate "何度も塗りなおされて、雲の縁は、すこし、やわらかい。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11179,6 +11208,7 @@ scene_24() {
     v_faucet_row
     v_wooden_bucket
     v_steam_ceiling
+    v_mural
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

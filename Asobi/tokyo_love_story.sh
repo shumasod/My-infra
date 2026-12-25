@@ -5086,6 +5086,35 @@ i_grind_beans() {
     pause 0.5
 }
 
+# サイフォン（番外編14）
+art_siphon() {
+    art_enabled || return 0
+    local lines=(
+        "      ___"
+        "     (   )"
+        "      | |"
+        "     _|_|_"
+        "    |~~~~~|"
+        "    |_____|"
+        "      ||"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# サイフォンの湯気（番外編14）
+i_siphon() {
+    art_siphon
+    narrate "ガラスのフラスコの湯が、ゆっくりと、上の球へ昇っていく。泡が、ひとつ、ふたつ、弾けた。"
+    narrate "マスターは、木べらで、静かに、粉をなじませる。三十秒。それ以上でも、それ以下でもない。"
+    narrate "決まった時間を、決まったとおりに待つこと。それが、彼の仕事の、半分だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6022,6 +6051,7 @@ scene_14() {
 
     i_cover
     i_grind_beans
+    i_siphon
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

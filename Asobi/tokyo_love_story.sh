@@ -11945,6 +11945,13 @@ e_barley_tea() {
     pause 0.5
 }
 
+# 氷の音（番外編29）
+e_ice() {
+    narrate "氷が、グラスの中で、からんと、向きを変えた。"
+    narrate "その音ひとつで、暑さが、ほんの少し、後ずさりする。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13748,6 +13755,7 @@ scene_29() {
     e_watermelon
     e_seeds
     e_barley_tea
+    e_ice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

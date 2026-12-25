@@ -13009,6 +13009,13 @@ z_snow_sea() {
     pause 0.5
 }
 
+# 小さなストーブ（番外編31）
+z_small_stove() {
+    narrate "小さなストーブの上で、みかんの皮が、ゆっくり、乾く。"
+    narrate "甘い匂いが、冬の部屋を、少しだけ、広くした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14949,6 +14956,7 @@ scene_31() {
     z_winter_door
     z_ice_rail
     z_snow_sea
+    z_small_stove
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

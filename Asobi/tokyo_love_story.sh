@@ -10882,6 +10882,13 @@ y_second_spring() {
     pause 0.5
 }
 
+# 最後のひとつ（番外編26）
+y_last_peg() {
+    narrate "最後の洗濯ばさみを、はずすと、手のひらに、小さな音がした。"
+    narrate "ばねの弱ったあの一個を、ポケットに入れて、階段へ向かう。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12548,6 +12555,7 @@ scene_26() {
     y_line_shadow
     y_wave_neighbor
     y_second_spring
+    y_last_peg
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

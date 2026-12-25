@@ -6320,6 +6320,13 @@ k_before_dawn() {
     pause 0.5
 }
 
+# トラックの荷台（番外編16）
+k_truck() {
+    narrate "大きなトラックが、建物の前に、横付けされる。箱が、順番に、積まれていった。"
+    narrate "荷台の扉が、閉まる。暗がりの中で、紙と紙が、かすかに、こすれ合った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7402,6 +7409,7 @@ scene_16() {
     k_noticed
     k_back_on_track
     k_before_dawn
+    k_truck
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

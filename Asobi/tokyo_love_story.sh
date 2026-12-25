@@ -7982,6 +7982,34 @@ p_night_walker() {
     pause 0.5
 }
 
+# 公園の街灯（番外編20）
+art_park_lamp() {
+    art_enabled || return 0
+    local lines=(
+        "          .-.   "
+        "         ( o )  "
+        "          '|'   "
+        "           |    "
+        "    _______|_______"
+        "   |_______________|"
+        "      ~ 夜の公園 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 灯りがともる（番外編20）
+p_lamp_on() {
+    art_park_lamp
+    narrate "公園の街灯が、ぽつりと、ともった。"
+    narrate "ベンチの輪郭が、夜の中に、やわらかく、うかびあがる。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9285,6 +9313,7 @@ scene_20() {
     p_paper_fan
     p_evening_cool
     p_night_walker
+    p_lamp_on
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -9656,6 +9656,14 @@ v_wooden_bucket() {
     pause 0.5
 }
 
+# 湯気の天井（番外編24）
+v_steam_ceiling() {
+    narrate "高い天井では、湯気が、集まって、雫になる。"
+    narrate "ときどき、ぽつりと、湯船のまんなかへ、落ちてくる。"
+    narrate "波紋は、誰にも気づかれずに、ゆっくり、ひろがって、消える。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11170,6 +11178,7 @@ scene_24() {
     v_wall_clock
     v_faucet_row
     v_wooden_bucket
+    v_steam_ceiling
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -7491,6 +7491,14 @@ o_snail() {
     pause 0.5
 }
 
+# 垂れた葉（番外編19）
+o_droop() {
+    narrate "一枚の葉が、くたりと、垂れさがった。昨日までは、ぴんと、立っていたのに。"
+    silence 2
+    narrate "見ているだけで、胸の奥が、少し、きゅっとした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8726,6 +8734,7 @@ scene_19() {
     o_damp_air
     o_too_much_water
     o_snail
+    o_droop
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

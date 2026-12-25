@@ -4210,6 +4210,15 @@ g_petal_in_book() {
     pause 0.5
 }
 
+# 蝉の抜け殻（番外編12）
+g_cicada_shell() {
+    narrate "夏休み。リカの机の上には、蝉の抜け殻が、七つ、並んでいた。どれも、背中が、きれいに割れている。"
+    narrate "母は、掃除機を持ったまま、少し困った顔をして、「ひとつだけにしない？」と言った。"
+    rika_says "みんな、ちゃんと出てきたんだよ。置いといてあげて。"
+    narrate "結局、母は、七つのまわりだけを、避けて掃除した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5039,6 +5048,7 @@ scene_12() {
     g_puddle_morning
     g_seed_packet
     g_petal_in_book
+    g_cicada_shell
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

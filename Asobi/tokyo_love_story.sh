@@ -11203,6 +11203,13 @@ f_nap_reader() {
     pause 0.5
 }
 
+# 麦茶（番外編27）
+f_barley_tea() {
+    narrate "帳場の人が、麦茶を、ふたつ、いれてくれた。"
+    narrate "氷が、からん、と、鳴って、午後の、いちばん涼しい音になる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12909,6 +12916,7 @@ scene_27() {
     f_fan
     f_cool_floor
     f_nap_reader
+    f_barley_tea
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

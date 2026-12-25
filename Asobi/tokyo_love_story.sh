@@ -9504,6 +9504,14 @@ u_cat_nap() {
     pause 0.5
 }
 
+# 夕方の放送（番外編23）
+u_town_announce() {
+    narrate "天井のスピーカーから、夕方の放送が、少し、割れた声で、流れる。"
+    narrate "「そろそろ、お帰りの時間です。」"
+    narrate "それを合図に、シャッターを、半分だけ下ろす店が、ちらほら、現れる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10993,6 +11001,7 @@ scene_23() {
     u_old_shopkeeper
     u_grandchild_helper
     u_cat_nap
+    u_town_announce
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -11938,6 +11938,13 @@ e_seeds() {
     pause 0.5
 }
 
+# 麦茶（番外編29）
+e_barley_tea() {
+    narrate "麦茶の入ったガラスの器に、水滴が、びっしりついている。"
+    narrate "手に取ると、指のあとが、そこだけ、透明になる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13740,6 +13747,7 @@ scene_29() {
     e_grandmother
     e_watermelon
     e_seeds
+    e_barley_tea
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

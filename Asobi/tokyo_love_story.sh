@@ -5619,6 +5619,14 @@ j_gate_rotation() {
     pause 0.5
 }
 
+# 放送の原稿（番外編15）
+j_announce_script() {
+    narrate "駅の放送の原稿は、何年も、同じ文面だ。「白線の内側まで、お下がりください」。"
+    narrate "それでも、読むたびに、声の調子は、少しずつ、違った。"
+    narrate "朝は、はっきりと。夕方は、やわらかく。夜は、静かに。誰も、気づかないくらいの違いで。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6616,6 +6624,7 @@ scene_15() {
     j_dew_rails
     j_whistle
     j_gate_rotation
+    j_announce_script
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

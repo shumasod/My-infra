@@ -12639,6 +12639,34 @@ x_last_customer() {
     pause 0.5
 }
 
+# たたまれた庇（番外編30）
+art_folded_awning() {
+    art_enabled || return 0
+    local lines=(
+        ".----------------------."
+        "|    _______________   |"
+        "|   |===============|  |"
+        "|   |_______________|  |"
+        "|    | |         | |   |"
+        "'----------------------'"
+        "  ~ たたまれた庇 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_TEAR}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 庇をたたむ（番外編30）
+x_fold_awning() {
+    art_folded_awning
+    narrate "庇が、ゆっくりと、たたまれていく。"
+    narrate "朝のあいだじゅう、広げられていたものが、細い棒に、もどった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14532,6 +14560,7 @@ scene_30() {
     x_wash_down
     x_fold_tarp
     x_last_customer
+    x_fold_awning
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

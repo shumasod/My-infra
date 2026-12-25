@@ -4782,6 +4782,14 @@ h_composition_prize() {
     pause 0.5
 }
 
+# 音読の順番（番外編13）
+h_read_aloud() {
+    narrate "国語の時間、教科書の音読が、前の席から、順番に、回ってきた。少年は、自分の番を、数えた。あと、三人。"
+    narrate "心臓の音が、教室中に、聞こえるのではないかと、思った。指で、読む行を、ずっと、なぞっていた。"
+    narrate "自分の番になると、声は、少し、かすれた。それでも、最後まで、読めた。読み終わると、静けさの中で、ほっと息をついた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5676,6 +5684,7 @@ scene_13() {
     h_grandfather_watch
     h_lantern_night
     h_composition_prize
+    h_read_aloud
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

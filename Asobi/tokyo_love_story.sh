@@ -10018,6 +10018,13 @@ v_drain_sound() {
     pause 0.5
 }
 
+# 夜のモップがけ（番外編24）
+v_night_mop() {
+    narrate "誰もいなくなった浴場を、長い柄のモップが、端から端まで、ゆっくり進む。"
+    narrate "タイルの上に、一本の、濡れた道が、できては、消えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11570,6 +11577,7 @@ scene_24() {
     v_cat_on_wall
     v_bucket_stack
     v_drain_sound
+    v_night_mop
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

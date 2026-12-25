@@ -12946,6 +12946,13 @@ z_first_fog() {
     pause 0.5
 }
 
+# 霧の夜（番外編31）
+z_fog_night() {
+    narrate "霧の夜は、灯りの筋が、ふだんより、太く見える。"
+    narrate "光が、空気の粒に触れながら、ゆっくり、進んでいく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14877,6 +14884,7 @@ scene_31() {
     z_autumn_wind
     z_migrating
     z_first_fog
+    z_fog_night
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

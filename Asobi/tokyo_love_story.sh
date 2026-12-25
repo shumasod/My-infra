@@ -6820,6 +6820,13 @@ l_repair_shop() {
     pause 0.5
 }
 
+# 道具の音（番外編17）
+l_tools() {
+    narrate "ペンチの先が、細い骨を、そっと挟む。小さな金具が、かちり、と、新しい骨を、つなぐ。"
+    narrate "壊れたものを、直す音は、不思議と、安心する音だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7968,6 +7975,7 @@ scene_17() {
     l_walking_again
     l_broken_rib
     l_repair_shop
+    l_tools
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

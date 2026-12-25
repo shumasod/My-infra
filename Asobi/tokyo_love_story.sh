@@ -12562,6 +12562,13 @@ x_bargain() {
     pause 0.5
 }
 
+# おまけ（番外編30）
+x_omake() {
+    narrate "袋の口から、小さな貝が、ひとつ、こぼれ落ちた。"
+    narrate "おまけだよ、と言われて、受け取った手が、あたたかくなった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14444,6 +14451,7 @@ scene_30() {
     x_loudspeaker
     x_bell
     x_bargain
+    x_omake
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

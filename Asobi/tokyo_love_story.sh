@@ -8972,6 +8972,14 @@ t_fan_swing() {
     pause 0.5
 }
 
+# 祭りの日の行列（番外編22）
+t_festival_lineup() {
+    narrate "祭りの日。揃いの法被の人たちが、店の前に、勢ぞろいした。"
+    narrate "太鼓を、抱えたまま、みんな、まじめな顔で、カメラを、見つめる。"
+    narrate "笛の音だけが、遠くで、まだ、続いていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10395,6 +10403,7 @@ scene_22() {
     t_window_cat
     t_summer_heat
     t_fan_swing
+    t_festival_lineup
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

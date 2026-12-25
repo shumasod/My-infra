@@ -12513,6 +12513,13 @@ x_traveller() {
     pause 0.5
 }
 
+# 味見の一切れ（番外編30）
+x_sample() {
+    narrate "小さく切った身が、爪楊枝に刺して、差し出される。"
+    narrate "口に入れた途端、遠慮が、ふっとほどけた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14388,6 +14395,7 @@ scene_30() {
     x_seaweed
     x_cart
     x_traveller
+    x_sample
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

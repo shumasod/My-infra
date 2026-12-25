@@ -7968,6 +7968,13 @@ p_paper_fan() {
     pause 0.5
 }
 
+# 夕涼み（番外編20）
+p_evening_cool() {
+    narrate "日が傾いて、座面の熱が、ようやく、やわらいだ。"
+    narrate "それを知っているみたいに、人の足音が、すこしずつ、増えていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9269,6 +9276,7 @@ scene_20() {
     p_shade
     p_melting_ice
     p_paper_fan
+    p_evening_cool
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

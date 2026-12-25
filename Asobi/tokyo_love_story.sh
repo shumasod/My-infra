@@ -8443,6 +8443,13 @@ q_two_oclock() {
     pause 0.5
 }
 
+# 犬のため息（番外編21）
+q_dog_sigh() {
+    narrate "足もとで丸まっていた犬が、ふう、と、ため息をついた。"
+    narrate "ラジオの声に、耳が、ぴくりと、動く。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9803,6 +9810,7 @@ scene_21() {
     q_unsent_letter
     q_time_signal
     q_two_oclock
+    q_dog_sigh
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

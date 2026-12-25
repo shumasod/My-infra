@@ -4871,6 +4871,15 @@ h_night_study() {
     pause 0.5
 }
 
+# 屋根の上の星（番外編13）
+h_telescope_stars() {
+    narrate "冬の夜、祖父が、屋根に上がる梯子を、立てかけた。毛布を、二枚、抱えて、少年も、あとに続いた。"
+    narrate "空は、見たことがないほど、澄んでいた。星が、数えきれないほど、散らばっている。"
+    kanchi_says "あれ、なんて星？"
+    narrate "祖父は、星の名前を、ひとつ、ひとつ、教えてくれた。名前を覚えるより、聞こえる声を、覚えていたかった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5776,6 +5785,7 @@ scene_13() {
     h_class_vote
     h_borrowed_book
     h_night_study
+    h_telescope_stars
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

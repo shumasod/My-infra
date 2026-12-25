@@ -7914,6 +7914,15 @@ p_long_call() {
     pause 0.5
 }
 
+# 泣いている人（番外編20）
+p_crying_stranger() {
+    narrate "うつむいたまま、肩をふるわせている人がいた。"
+    narrate "ベンチは、何も、言えない。ただ、背中を、あずけさせておく。"
+    silence 3
+    narrate "しばらくして、その人は、深く息をして、立ちあがった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9208,6 +9217,7 @@ scene_20() {
     p_young_leaves
     p_lunch_workers
     p_long_call
+    p_crying_stranger
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

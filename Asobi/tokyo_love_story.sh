@@ -8555,6 +8555,14 @@ q_snow_news() {
     pause 0.5
 }
 
+# 古い歌の記憶（番外編21）
+q_old_tune_hum() {
+    narrate "古い曲が、流れた。歌詞は、ここには、書かない。"
+    narrate "ただ、その曲を聞いていた、ある夏の日が、ふっと、よみがえる。"
+    narrate "記憶は、いつも、音といっしょに、やってくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9927,6 +9935,7 @@ scene_21() {
     q_birthday_message
     q_season_talk
     q_snow_news
+    q_old_tune_hum
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

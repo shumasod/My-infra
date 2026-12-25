@@ -8017,6 +8017,14 @@ p_moths() {
     pause 0.5
 }
 
+# 夜の読書（番外編20）
+p_night_reader() {
+    narrate "街灯の下で、文庫本を、ひらいている人がいる。"
+    narrate "ページをめくる音だけが、夜に、ぱら、と、のこる。"
+    narrate "読み終えたら、きっと、遅い帰り道になる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9322,6 +9330,7 @@ scene_20() {
     p_night_walker
     p_lamp_on
     p_moths
+    p_night_reader
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

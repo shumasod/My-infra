@@ -9343,6 +9343,14 @@ u_rain_on_roof() {
     pause 0.5
 }
 
+# 雨もりのバケツ（番外編23）
+u_leak_bucket() {
+    narrate "継ぎ目から、ひとすじ、雨もりが、落ちてくる。"
+    narrate "下には、いつもの、青いバケツ。"
+    narrate "ぽちゃん、ぽちゃん、と、拍子が、ちょっとだけ、ずれながら、続いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10814,6 +10822,7 @@ scene_23() {
     u_yukata_child
     u_goldfish_scoop
     u_rain_on_roof
+    u_leak_bucket
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

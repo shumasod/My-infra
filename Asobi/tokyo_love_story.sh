@@ -8900,6 +8900,33 @@ t_pickup_day() {
     pause 0.5
 }
 
+# 飾り窓（番外編22）
+art_display_window() {
+    art_enabled || return 0
+    local lines=(
+        "   .---------------------."
+        "   | [..]   [....]  [..] |"
+        "   | [..]   [....]  [..] |"
+        "   |   [......]   [..]  |"
+        "   '---------------------'"
+        "     ~ 飾り窓の見本たち ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SAKURA}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 飾り窓（番外編22）
+t_display_window() {
+    art_display_window
+    narrate "表の飾り窓には、見本の写真が、斜めに、並べてある。"
+    narrate "通りがかりの人が、ふと、立ちどまって、窓ガラスに、顔を近づける。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10316,6 +10343,7 @@ scene_22() {
     t_clothespin_line
     t_paper_sleeve
     t_pickup_day
+    t_display_window
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

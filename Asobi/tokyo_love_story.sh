@@ -7576,6 +7576,13 @@ o_neighbor_note() {
     pause 0.5
 }
 
+# 帰った夜（番外編19）
+o_return() {
+    narrate "夜、戻ってきて、真っ先に、窓辺へ向かった。鉢は、変わらず、そこにいた。"
+    narrate "土は、しっとりと、湿っていた。隣の人の、小さなメモが、窓枠に、置いてあった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8823,6 +8830,7 @@ scene_19() {
     o_fan
     o_leaving
     o_neighbor_note
+    o_return
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

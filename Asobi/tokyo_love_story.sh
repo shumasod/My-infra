@@ -10206,6 +10206,13 @@ w_platform_wind() {
     pause 0.5
 }
 
+# 屋根の雨音（番外編25）
+w_rain_roof() {
+    narrate "雨の夜。駅の大きな屋根に、雨音が、ひろがっていく。"
+    narrate "遠くから、近くへ、粒の大きさまで、聞きわけられるほどに。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11788,6 +11795,7 @@ scene_25() {
     w_cat_spot
     w_rail_ticking
     w_platform_wind
+    w_rain_roof
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

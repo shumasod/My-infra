@@ -4666,6 +4666,14 @@ h_first_notebook() {
     pause 0.6
 }
 
+# 鉛筆を削る音（番外編13）
+h_pencil_shavings() {
+    narrate "夜、机の上に、新聞紙を広げて、鉛筆を削った。小刀が、木をなぞる音が、静かな部屋に、続く。"
+    narrate "削りかすは、くるんと、薄い渦を巻いて、紙の上に、落ちる。木の香りが、ふわりと立った。"
+    narrate "尖った芯を、指の腹で、そっと確かめる。まだ、何を書くかは、決めていなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5548,6 +5556,7 @@ scene_13() {
     h_river_walk
     h_flat_stone
     h_first_notebook
+    h_pencil_shavings
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -4448,6 +4448,14 @@ g_corridor_whispers() {
     pause 0.5
 }
 
+# 坂道の自転車通学（番外編12）
+g_hill_bicycle() {
+    narrate "学校へ行く道には、長い坂があった。自転車のペダルは、途中から、急に、重くなる。"
+    narrate "降りて押していく子もいる。リカは、立ちこぎで、粘った。呼吸が、胸の中で、ばらばらになる。"
+    narrate "てっぺんに着いたとき、見えた景色は、毎日、同じだった。それでも、毎日、着いたあとだけは、少し、誇らしかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5301,6 +5309,7 @@ scene_12() {
     g_bedtime_sequel
     g_uniform_sleeves
     g_corridor_whispers
+    g_hill_bicycle
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

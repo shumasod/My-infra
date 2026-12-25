@@ -7611,6 +7611,13 @@ o_evening_storm() {
     pause 0.5
 }
 
+# 雨上がりの葉（番外編19）
+o_after_storm() {
+    narrate "雨が上がると、空は、洗われたように、澄んでいた。"
+    narrate "鉢を、窓辺へ戻す。葉の上の水滴が、夕日を、ひとつずつ、抱いていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8863,6 +8870,7 @@ scene_19() {
     o_stretching
     o_night_window
     o_evening_storm
+    o_after_storm
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -4529,6 +4529,14 @@ g_platform_stranger() {
     pause 0.5
 }
 
+# 切りすぎた前髪（番外編12）
+g_short_bangs() {
+    narrate "前髪を、自分で、切りすぎた朝。鏡の前で、十分、動けなかった。"
+    narrate "教室までの廊下が、いつもの倍、長く感じられた。窓ガラスに映った自分は、思ったより、子どもだった。"
+    narrate "ところが、席に着くと、隣の子が、一言、言った。「それ、いいね」。リカは、返事をする代わりに、教科書を、広げた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5392,6 +5400,7 @@ scene_12() {
     g_behind_camera
     g_first_solo_train
     g_platform_stranger
+    g_short_bangs
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

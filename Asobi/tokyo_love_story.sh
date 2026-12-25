@@ -6081,6 +6081,13 @@ k_unsaid() {
     pause 0.5
 }
 
+# 宛名（番外編16）
+k_address() {
+    narrate "宛名を書く手が、少しだけ、ゆっくりになる。名前の一文字ずつ、確かめるように。"
+    narrate "間違えたら、届かない。それ以上に、間違えたくない、気持ちがあった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7138,6 +7145,7 @@ scene_16() {
     k_handwriting
     k_short_words
     k_unsaid
+    k_address
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

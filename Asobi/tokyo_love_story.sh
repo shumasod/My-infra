@@ -8548,6 +8548,13 @@ q_season_talk() {
     pause 0.5
 }
 
+# 雪の便り（番外編21）
+q_snow_news() {
+    narrate "遠い町から、雪の便りが、届いた。"
+    narrate "ここには、まだ、降っていない雪が、声のなかに、降っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9919,6 +9926,7 @@ scene_21() {
     q_lonely_listener
     q_birthday_message
     q_season_talk
+    q_snow_news
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

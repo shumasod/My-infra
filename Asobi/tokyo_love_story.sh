@@ -7632,6 +7632,13 @@ o_roots() {
     pause 0.5
 }
 
+# ひとまわり大きな鉢（番外編19）
+o_bigger_pot() {
+    narrate "ひとまわり、大きな鉢を、買ってきた。素焼きの、温かい色の鉢。"
+    narrate "「引っ越しだね」と、同居人が、笑った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8887,6 +8894,7 @@ scene_19() {
     o_after_storm
     o_cool_morning
     o_roots
+    o_bigger_pot
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

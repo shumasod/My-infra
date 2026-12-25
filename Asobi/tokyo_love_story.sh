@@ -9147,6 +9147,13 @@ u_tofu_bell() {
     pause 0.5
 }
 
+# 魚屋の氷（番外編23）
+u_fish_ice() {
+    narrate "魚屋の台に、砕いた氷が、きらきら、敷きつめられている。"
+    narrate "夕方の光を、いちばん、細かく、返しているのは、この店だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10597,6 +10604,7 @@ scene_23() {
     u_cover
     u_shutters_rise
     u_tofu_bell
+    u_fish_ice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -4481,6 +4481,14 @@ g_friend_quarrel() {
     pause 0.6
 }
 
+# 折りたたんだ仲直り（番外編12）
+g_folded_apology() {
+    narrate "翌朝、リカは、小さな手紙を書いた。三行だけ。「昨日は、ごめん。本のことは、もういい。」"
+    narrate "何度も折りたたんで、手のひらに隠せるほどの大きさにした。靴箱の中の友だちの上履きの上に、そっと置いた。"
+    narrate "返事は、お昼休みに来た。同じように小さく折りたたまれた紙に、「こっちこそ」と、書いてあった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5338,6 +5346,7 @@ scene_12() {
     g_locked_diary
     g_burnt_omelet
     g_friend_quarrel
+    g_folded_apology
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

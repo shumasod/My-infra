@@ -9760,6 +9760,13 @@ v_summer_afternoon() {
     pause 0.5
 }
 
+# 水風呂（番外編24）
+v_cold_tub() {
+    narrate "汗をかいた人が、冷たい浴槽の前で、ひとつ、大きく息をすった。"
+    narrate "そっと、肩までつかる。しばらくして、ぷはっと、笑う。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11285,6 +11292,7 @@ scene_24() {
     v_tub_talk
     v_echo_hum
     v_summer_afternoon
+    v_cold_tub
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

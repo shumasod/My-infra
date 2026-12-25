@@ -7430,6 +7430,13 @@ o_no_name() {
     pause 0.5
 }
 
+# 友人の一言（番外編19）
+o_friend_remark() {
+    narrate "遊びにきた友人が、窓辺の鉢に、目をとめた。"
+    narrate "「いい場所に置いたね」と、それだけ、言った。それだけの言葉が、少し、うれしかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8659,6 +8666,7 @@ scene_19() {
     o_label
     o_morning_sun
     o_no_name
+    o_friend_remark
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

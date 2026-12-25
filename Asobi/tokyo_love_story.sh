@@ -10618,6 +10618,14 @@ y_one_sock() {
     pause 0.5
 }
 
+# ごわごわのシャツ（番外編26）
+y_stiff_shirt() {
+    narrate "乾いた風の日、シャツが、板のように、ごわごわに乾いた。"
+    narrate "手に取ると、立ったまま、袖だけが、ぱきりと鳴る。"
+    narrate "着ているうちに、ゆっくり、やわらかくなるのを、待つしかない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12250,6 +12258,7 @@ scene_26() {
     y_sun_smell
     y_small_socks
     y_one_sock
+    y_stiff_shirt
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

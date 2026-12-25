@@ -4993,6 +4993,14 @@ h_last_room_look() {
     pause 0.6
 }
 
+# 窓際の座席（番外編13）
+h_window_seat() {
+    narrate "電車の座席は、窓際だった。少年は、額を、ガラスに、そっと、あてた。"
+    narrate "見慣れた町並みが、少しずつ、遠ざかる。田んぼが、畑に変わり、畑が、住宅に変わった。"
+    narrate "景色が、知らない色になっていく。それは、不安というより、静かな、予感だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5913,6 +5921,7 @@ scene_13() {
     h_platform_mother
     h_river_goodbye
     h_last_room_look
+    h_window_seat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

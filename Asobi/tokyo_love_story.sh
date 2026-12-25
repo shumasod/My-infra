@@ -10691,6 +10691,13 @@ y_hose() {
     pause 0.5
 }
 
+# 少し大きい服（番外編26）
+y_bigger_clothes() {
+    narrate "先月は、ぶかぶかだった小さなシャツが、今月は、ちょうどいい長さに見える。"
+    narrate "子どもは、洗濯物の中で、いちばん早く、季節を追い越していく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12333,6 +12340,7 @@ scene_26() {
     y_summer_heat
     y_shade_sheet
     y_hose
+    y_bigger_clothes
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

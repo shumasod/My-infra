@@ -4912,6 +4912,14 @@ h_voice_change() {
     pause 0.5
 }
 
+# はじめて降りた駅（番外編13）
+h_first_station() {
+    narrate "高校の見学で、はじめて、隣の町の駅に降りた。改札が、故郷の駅の、三倍は、広かった。"
+    narrate "人の流れに、うまく乗れず、柱の影に、ひとり、立ち止まる。時刻表の文字が、細かくて、読みにくい。"
+    narrate "それでも、駅の外へ出ると、空は、見慣れた色だった。どこへ行っても、空だけは、同じだと、思った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5822,6 +5830,7 @@ scene_13() {
     h_unanswered_letter
     h_barber_chair
     h_voice_change
+    h_first_station
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

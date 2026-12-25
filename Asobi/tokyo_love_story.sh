@@ -11288,6 +11288,13 @@ f_snow_window() {
     pause 0.5
 }
 
+# 年の瀬の片づけ（番外編27）
+f_year_end_tidy() {
+    narrate "年末、棚の本を、一冊ずつ、出して、ほこりを払う。"
+    narrate "埃の奥から、なくしたと思った、しおりが、ひょっこり、出てきた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13006,6 +13013,7 @@ scene_27() {
     f_kettle_steam
     f_scarf_visitor
     f_snow_window
+    f_year_end_tidy
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

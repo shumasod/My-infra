@@ -12232,6 +12232,14 @@ e_autumn_air() {
     pause 0.5
 }
 
+# ひと夏のあと（番外編29）
+e_empty_veranda() {
+    narrate "縁側には、いま、誰もいない。"
+    narrate "座布団の凹みと、すいかの種の跡だけが、板の上に、残っている。"
+    narrate "ひと夏ぶんの時間は、あめ色の板の中に、静かに、しまわれた。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14070,6 +14078,7 @@ scene_29() {
     e_red_dragonfly
     e_diary_last
     e_autumn_air
+    e_empty_veranda
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10740,6 +10740,13 @@ y_knit_flat() {
     pause 0.5
 }
 
+# 貼りついた葉（番外編26）
+y_stuck_leaf() {
+    narrate "どこかの木から、一枚の葉が、風に乗って、シャツの背中に貼りついた。"
+    narrate "気づかずに取りこんで、夜に、部屋の灯りの下で、見つけた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12389,6 +12396,7 @@ scene_26() {
     y_crisp_air
     y_dragonfly
     y_knit_flat
+    y_stuck_leaf
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -7039,6 +7039,13 @@ n_dawn_blue() {
     pause 0.5
 }
 
+# 雨の季節（番外編18）
+n_rain_season() {
+    narrate "やがて、雨の季節が、街に降りてきた。"
+    narrate "夜のうちから降りつづけた雨は、朝になっても、止まなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8215,6 +8222,7 @@ scene_18() {
     n_mail_slot
     n_porch_lamp
     n_dawn_blue
+    n_rain_season
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

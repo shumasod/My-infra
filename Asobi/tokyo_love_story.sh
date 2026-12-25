@@ -12064,6 +12064,34 @@ e_firefly() {
     pause 0.5
 }
 
+# 夏休みの絵日記（番外編29）
+art_picture_diary() {
+    art_enabled || return 0
+    local lines=(
+        ".----------------------."
+        "|  8/14   はれ         |"
+        "|  ~~~~~~~~~~~~~~~~    |"
+        "|       (  o  )/       |"
+        "|   すいか と ふうりん |"
+        "'----------------------'"
+        "  ~ 絵日記 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SAKURA}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 絵日記（番外編29）
+e_diary() {
+    art_picture_diary
+    narrate "縁側で、子どもが、絵日記を、広げている。"
+    narrate "今日の天気の欄に、大きな、太陽が、描き込まれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13881,6 +13909,7 @@ scene_29() {
     e_cicada_evening
     e_sparkler
     e_firefly
+    e_diary
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

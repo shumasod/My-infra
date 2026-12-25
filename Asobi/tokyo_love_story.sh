@@ -5216,6 +5216,14 @@ i_wipe_counter() {
     pause 0.5
 }
 
+# 五分遅れの柱時計（番外編14）
+i_late_clock() {
+    narrate "壁の柱時計は、いつも、五分、遅れている。直しても、またすぐ、遅れる。"
+    narrate "客の何人かは、それを知っていて、帰る時間を、五分、足して、考えるらしい。"
+    narrate "マスターは、時計を、直さないことにした。五分は、店の、おまけのようなものだから。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6163,6 +6171,7 @@ scene_14() {
     i_lunch_rush
     i_quiet_afternoon
     i_wipe_counter
+    i_late_clock
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

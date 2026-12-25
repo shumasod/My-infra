@@ -11074,6 +11074,13 @@ f_dog_ear() {
     pause 0.5
 }
 
+# 栞の押し花（番外編27）
+f_pressed_flower() {
+    narrate "本の途中から、すみれの押し花が、ひらりと、落ちた。"
+    narrate "色は、とうに抜けて、形だけが、紙の上に、うっすらと、残っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12762,6 +12769,7 @@ scene_27() {
     f_regular_browser
     f_pencil_margin
     f_dog_ear
+    f_pressed_flower
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12506,6 +12506,13 @@ x_cart() {
     pause 0.5
 }
 
+# 迷う旅人（番外編30）
+x_traveller() {
+    narrate "大きな鞄の旅人が、どの店を見ようか、迷っている。"
+    narrate "三軒目で、ようやく、笑顔の店先に、足を止めた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14380,6 +14387,7 @@ scene_30() {
     x_dried_fish
     x_seaweed
     x_cart
+    x_traveller
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

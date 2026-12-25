@@ -5926,6 +5926,14 @@ j_platform_post() {
     pause 0.5
 }
 
+# 見送りの手（番外編15）
+j_wave_goodbye() {
+    narrate "ホームの端で、手を振る人が、いる。列車の窓から、手を振り返す人が、いる。"
+    narrate "窓が、遠ざかっていく。手の大きさが、少しずつ、小さくなる。"
+    narrate "列車が、見えなくなっても、手は、しばらく、下りない。駅員は、目をそらして、レールを、確認する、ふりをした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6959,6 +6967,7 @@ scene_15() {
     j_waiting_silence
     j_dropped_envelope
     j_platform_post
+    j_wave_goodbye
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -5034,6 +5034,14 @@ h_new_notebook_page() {
     pause 0.6
 }
 
+# 思い出す川（番外編13）
+h_river_remembered() {
+    narrate "ある日の帰り道、少年は、見知らぬ街の川の、橋の上で、足を止めた。濁った水が、ゆっくり、流れている。"
+    narrate "故郷の川とは、似ても似つかなかった。それでも、流れていく水の音は、同じだった。"
+    narrate "平たい石を、探しそうになって、やめた。かわりに、橋の欄干に、両肘をついて、しばらく、水面を、眺めていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5959,6 +5967,7 @@ scene_13() {
     h_first_night_alone
     h_call_home
     h_new_notebook_page
+    h_river_remembered
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10285,6 +10285,13 @@ w_star_gap() {
     pause 0.5
 }
 
+# 夏の夜の熱気（番外編25）
+w_summer_heat() {
+    narrate "夏の夜は、コンクリートが、日中の熱を、足もとに残している。"
+    narrate "風が止まると、ホームの端まで、ぬるい空気が、ゆっくり、たまる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11878,6 +11885,7 @@ scene_25() {
     w_driver_can
     w_shop_glow
     w_star_gap
+    w_summer_heat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

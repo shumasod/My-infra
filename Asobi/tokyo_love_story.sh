@@ -4,9 +4,10 @@ set -euo pipefail
 #
 # 東京ラブストーリー - カンチ！カンチ！カンチ！
 # 作成日: 2026-03-23
-# バージョン: 1.0
+# バージョン: 2.0
 #
 # 赤名リカが永尾完治（カンチ）を呼び続けるドラマ風シェルスクリプト
+# v2.0: 新カラー・演出ヘルパー関数を追加、描写を全面強化
 #
 
 # 共通ライブラリの読み込み
@@ -14,7 +15,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/../lib/common.sh"
 
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
-readonly VERSION="1.0"
+readonly VERSION="2.0"
 
 # ドラマ専用カラー
 readonly C_RIKA='\033[1;95m'       # リカ（明るいマゼンタ）
@@ -25,6 +26,15 @@ readonly C_HEART='\033[1;31m'      # ハート（赤）
 readonly C_TITLE='\033[1;96m'      # タイトル（シアン）
 readonly C_PINK='\033[38;5;213m'   # ピンク（256色）
 readonly C_SKY='\033[38;5;117m'    # 空色（256色）
+
+# v2.0 追加カラー
+readonly C_SUNSET='\033[38;5;214m'  # 夕焼けオレンジ
+readonly C_NIGHT='\033[38;5;55m'    # 夜空の深紫
+readonly C_GOLD='\033[38;5;226m'    # 金色
+readonly C_SAKURA='\033[38;5;218m'  # 桜色
+readonly C_TEAR='\033[38;5;153m'    # 涙・水色
+readonly C_SHADOW='\033[38;5;240m'  # 影（暗灰）
+readonly C_NEON='\033[38;5;201m'    # ネオン紫
 
 # ===== ヘルパー関数 =====
 
@@ -131,6 +141,71 @@ kanchi_says() {
     echo -ne "${C_KANCHI}カンチ：${C_RESET}"
     typewriter "$1" 0.06 "$C_KANCHI"
     pause 0.3
+}
+
+# ===== v2.0 演出ヘルパー =====
+
+# テキストフラッシュ（ドラマチック強調）
+flash_text() {
+    local text="$1"
+    local color="${2:-$C_HEART}"
+    local times="${3:-3}"
+    for ((i=0; i<times; i++)); do
+        echo -ne "\r  ${color}${text}${C_RESET}  "
+        sleep 0.12
+        echo -ne "\r  ${C_SHADOW}${text}${C_RESET}  "
+        sleep 0.12
+    done
+    echo -e "\r  ${color}${text}${C_RESET}"
+}
+
+# 雨のアニメーション（悲しい場面）
+rain_animation() {
+    local lines="${1:-4}"
+    echo ""
+    for ((i=0; i<lines; i++)); do
+        local rain="  "
+        for ((j=0; j<48; j++)); do
+            if (( RANDOM % 4 == 0 )); then
+                rain+="│"
+            elif (( RANDOM % 8 == 0 )); then
+                rain+="╎"
+            else
+                rain+=" "
+            fi
+        done
+        echo -e "${C_TEAR}${rain}${C_RESET}"
+        sleep 0.09
+    done
+    echo ""
+}
+
+# 夕焼けバー
+sunset_bar() {
+    echo ""
+    echo -ne "  "
+    for block in "████" "▓▓▓▓" "░░░░"; do
+        echo -ne "${C_SUNSET}${block}${C_RESET}"
+        sleep 0.06
+    done
+    echo -ne "${C_GOLD}☀${C_RESET}"
+    for block in "░░░░" "▓▓▓▓" "████"; do
+        echo -ne "${C_SUNSET}${block}${C_RESET}"
+        sleep 0.06
+    done
+    echo ""
+    echo ""
+}
+
+# キラキラエフェクト
+sparkle_effect() {
+    local text="$1"
+    local color="${2:-$C_GOLD}"
+    local sparkles=("✨" "⭐" "★" "☆" "✦")
+    local a="${sparkles[$((RANDOM % 5))]}"
+    local b="${sparkles[$((RANDOM % 5))]}"
+    echo -e "  ${a} ${color}${text}${C_RESET} ${b}"
+    sleep 0.05
 }
 
 # ===== アスキーアート関数 =====

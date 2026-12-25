@@ -6129,6 +6129,13 @@ k_warm_hands() {
     pause 0.5
 }
 
+# 投函へ（番外編16）
+k_walk_out() {
+    narrate "靴を履いて、外へ出る。ポストまで、歩いて三分。いつもの道なのに、今日は、長い。"
+    narrate "夕方の風が、胸ポケットの葉書を、そっと押した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7190,6 +7197,7 @@ scene_16() {
     k_stamp_choose
     k_stamp_press
     k_warm_hands
+    k_walk_out
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -11652,6 +11652,13 @@ b_tunnel_orange() {
     pause 0.5
 }
 
+# トンネルの反響（番外編28）
+b_tunnel_hum() {
+    narrate "トンネルの中では、エンジンの音が、壁に跳ね返って、厚くなる。"
+    narrate "出口の白い点が、少しずつ、近づいてくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13416,6 +13423,7 @@ scene_28() {
     b_finger_draw
     b_dream
     b_tunnel_orange
+    b_tunnel_hum
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

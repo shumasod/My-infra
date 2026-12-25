@@ -5280,6 +5280,14 @@ i_apron_pocket() {
     pause 0.5
 }
 
+# 氷の音（番外編14）
+i_ice_sound() {
+    narrate "夏の午後、グラスの氷が、からん、と鳴った。"
+    narrate "それだけで、店の中の空気が、少し、涼しくなる気がした。"
+    narrate "マスターは、氷を、手で、砕く。砕けるときの、小さな音が、好きだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6235,6 +6243,7 @@ scene_14() {
     i_first_pair
     i_umbrella_stand
     i_apron_pocket
+    i_ice_sound
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

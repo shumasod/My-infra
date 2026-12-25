@@ -12001,6 +12001,13 @@ e_dripping_eaves() {
     pause 0.5
 }
 
+# 雨あがりの涼しさ（番外編29）
+e_cool_after() {
+    narrate "雨があがって、縁側に、ひんやりした風が、通りぬけた。"
+    narrate "濡れた庭木の葉が、いちまいずつ、光っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13812,6 +13819,7 @@ scene_29() {
     e_evening_shower
     e_rain_smell
     e_dripping_eaves
+    e_cool_after
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

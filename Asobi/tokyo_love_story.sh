@@ -9489,6 +9489,14 @@ u_old_shopkeeper() {
     pause 0.5
 }
 
+# 孫のお手伝い（番外編23）
+u_grandchild_helper() {
+    narrate "学校帰りの孫が、店先の台に、背のびして、鉛筆を、並べている。"
+    narrate "並べ方は、正直、少し、変だった。"
+    narrate "おじいさんは、なおさずに、そのままにしておく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10976,6 +10984,7 @@ scene_23() {
     u_new_shop_open
     u_closing_thanks
     u_old_shopkeeper
+    u_grandchild_helper
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

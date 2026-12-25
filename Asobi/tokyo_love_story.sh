@@ -12534,6 +12534,13 @@ x_awning_shadow() {
     pause 0.5
 }
 
+# 長靴（番外編30）
+x_boots() {
+    narrate "並んだ長靴が、どれも、同じように、濡れて光っている。"
+    narrate "それでも、持ち主の足音は、ちゃんと、ひとつずつ、違う。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14412,6 +14419,7 @@ scene_30() {
     x_sample
     x_sun_up
     x_awning_shadow
+    x_boots
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10831,6 +10831,13 @@ y_retie() {
     pause 0.5
 }
 
+# 雪のかけら（番外編26）
+y_snow_dust() {
+    narrate "午後から、雪が、ちらつきはじめた。"
+    narrate "洗濯物の上に、小さな雪のかけらが、とまって、すぐ、消えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12490,6 +12497,7 @@ scene_26() {
     y_gloves
     y_heavy_coats
     y_retie
+    y_snow_dust
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -5709,6 +5709,14 @@ j_cleaning_cart() {
     pause 0.5
 }
 
+# 自販機の補充（番外編15）
+j_vending_refill() {
+    narrate "自販機の、補充の人が、来た。冷たい缶と、温かい缶を、入れ替える。"
+    narrate "季節が変わると、缶の並びが、変わる。夏は、冷たいものが、前に。冬は、温かいものが、前に。"
+    narrate "ほんの少しの、並びの違いで、季節が、駅に、来たことを、知る。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6715,6 +6723,7 @@ scene_15() {
     j_chime
     j_noon_bench
     j_cleaning_cart
+    j_vending_refill
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

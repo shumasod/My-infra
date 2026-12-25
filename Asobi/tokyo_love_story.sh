@@ -8832,6 +8832,13 @@ t_old_couple() {
     pause 0.5
 }
 
+# 五人家族の並び方（番外編22）
+t_family_of_five() {
+    narrate "五人家族は、並び方で、すこし、もめている。"
+    narrate "背の順。年の順。結局、いちばん小さな子が、真ん中に、おさまった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10239,6 +10246,7 @@ scene_22() {
     t_wedding_group
     t_trembling_bouquet
     t_old_couple
+    t_family_of_five
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

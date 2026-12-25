@@ -9938,6 +9938,13 @@ v_quiet_night() {
     pause 0.5
 }
 
+# 忘れもの棚（番外編24）
+v_left_behind() {
+    narrate "脱衣所の隅に、忘れもの棚がある。"
+    narrate "片方だけの手袋。小さなくし。誰かの、やさしい、メモつきの石けん。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11482,6 +11489,7 @@ scene_24() {
     v_old_dryer
     v_regular_spot
     v_quiet_night
+    v_left_behind
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

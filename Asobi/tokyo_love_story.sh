@@ -8579,6 +8579,13 @@ q_new_battery() {
     pause 0.5
 }
 
+# 空が白みはじめる（番外編21）
+q_dawn_near() {
+    narrate "窓の外が、うっすらと、明るみはじめた。"
+    narrate "ラジオの声の調子も、いつのまにか、朝のほうへ、寄っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9954,6 +9961,7 @@ scene_21() {
     q_old_tune_hum
     q_battery_fade
     q_new_battery
+    q_dawn_near
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

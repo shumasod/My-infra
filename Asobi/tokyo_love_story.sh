@@ -9435,6 +9435,14 @@ u_new_year_decor() {
     pause 0.5
 }
 
+# 餅つきの湯気（番外編23）
+u_mochi_steam() {
+    narrate "店の前の空き地で、餅つきが、はじまった。"
+    narrate "杵が、ぺたん、ぺたんと、落ちるたびに、白い湯気が、ふわっと、上がる。"
+    narrate "寒さの中の、そこだけ、春みたいに、あたたかい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10915,6 +10923,7 @@ scene_23() {
     u_roasted_potato
     u_north_wind
     u_new_year_decor
+    u_mochi_steam
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -8087,6 +8087,13 @@ p_game_board() {
     pause 0.5
 }
 
+# 夕方の鐘（番外編20）
+p_dusk_bell() {
+    narrate "遠くで、夕方の鐘が、鳴った。"
+    narrate "それを合図に、公園から、人が、ひとり、またひとりと、引いていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9401,6 +9408,7 @@ scene_20() {
     p_carved_letters
     p_old_couple
     p_game_board
+    p_dusk_bell
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12548,6 +12548,13 @@ x_loudspeaker() {
     pause 0.5
 }
 
+# 競りの鐘（番外編30）
+x_bell() {
+    narrate "遠くで、競りの鐘が、一度だけ、鳴った。"
+    narrate "それを聞くと、市場全体が、少しだけ、背筋を伸ばす。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14428,6 +14435,7 @@ scene_30() {
     x_awning_shadow
     x_boots
     x_loudspeaker
+    x_bell
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

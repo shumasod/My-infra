@@ -7541,6 +7541,13 @@ o_strong_sun() {
     pause 0.5
 }
 
+# レースの薄布（番外編19）
+o_curtain() {
+    narrate "窓に、薄いレースのカーテンを、かけてみた。光は、やわらいで、白く、ふんわり部屋に広がった。"
+    narrate "鉢は、ほっとしたように、見えた。そう、思うことにした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8783,6 +8790,7 @@ scene_19() {
     o_first_clear_day
     o_recovers
     o_strong_sun
+    o_curtain
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

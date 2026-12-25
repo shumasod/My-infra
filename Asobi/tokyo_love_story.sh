@@ -12176,6 +12176,13 @@ e_postcard() {
     pause 0.5
 }
 
+# 夕涼み（番外編29）
+e_dusk_cooler() {
+    narrate "日が落ちると、縁側に、近所の人たちが、ぽつぽつと集まってくる。"
+    narrate "とりとめのない話が、夜風に、ほどけていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14006,6 +14013,7 @@ scene_29() {
     e_stars
     e_welcome_fire
     e_postcard
+    e_dusk_cooler
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

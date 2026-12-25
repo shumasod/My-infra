@@ -7137,6 +7137,13 @@ n_park_shortcut() {
     pause 0.5
 }
 
+# 最初の蝉（番外編18）
+n_first_cicada() {
+    narrate "どこかの木で、最初の蝉が、鳴きはじめた。"
+    narrate "今日は、少し、間に合わなかった。それでも、ペダルは、止めない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8327,6 +8334,7 @@ scene_18() {
     n_sprinkler
     n_bakery
     n_park_shortcut
+    n_first_cicada
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

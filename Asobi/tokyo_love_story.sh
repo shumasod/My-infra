@@ -12697,6 +12697,36 @@ z_stairs() {
     pause 0.5
 }
 
+# 灯室のレンズ（番外編31）
+art_lighthouse_lamp() {
+    art_enabled || return 0
+    local lines=(
+        ".-----------------."
+        "|       .-.       |"
+        "|      ( * )      |"
+        "|     .-'-'-.     |"
+        "|     |  O  |     |"
+        "|     |_____|     |"
+        "|       | |       |"
+        "'-----------------'"
+        "  ~ 灯室のレンズ ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 灯室（番外編31）
+z_lamp_room() {
+    art_lighthouse_lamp
+    narrate "いちばん上の灯室には、大きなレンズが、ひとつだけある。"
+    narrate "夕方、そこに、最初の光が灯るのを、最初に見るのが、役目だ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14602,6 +14632,7 @@ scene_31() {
 
     z_cover
     z_stairs
+    z_lamp_room
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

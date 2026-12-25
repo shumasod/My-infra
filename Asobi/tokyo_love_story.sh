@@ -5418,6 +5418,14 @@ i_steam_profile() {
     pause 0.5
 }
 
+# 忘れ物の手袋（番外編14）
+i_lost_glove() {
+    narrate "片方だけの手袋が、テーブルの下に、落ちていた。小さな、赤い手袋。"
+    narrate "拾って、カウンターの端に、置いておく。誰かが、取りに来るかもしれない。"
+    narrate "三日経っても、現れなかった。四日目に、マスターは、手袋を、棚の、いちばん見えるところへ、移した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6388,6 +6396,7 @@ scene_14() {
     i_cold_morning
     i_coat_hooks
     i_steam_profile
+    i_lost_glove
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

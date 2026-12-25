@@ -7625,6 +7625,13 @@ o_cool_morning() {
     pause 0.5
 }
 
+# 鉢の底の根（番外編19）
+o_roots() {
+    narrate "鉢の底の穴から、白い根が、少しだけ、のぞいていた。"
+    narrate "鉢の中は、もう、せまいのかもしれない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8879,6 +8886,7 @@ scene_19() {
     o_evening_storm
     o_after_storm
     o_cool_morning
+    o_roots
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

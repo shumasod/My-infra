@@ -9730,6 +9730,13 @@ v_floating_duck() {
     pause 0.5
 }
 
+# 頭の上のタオル（番外編24）
+v_towel_on_head() {
+    narrate "たたんだタオルを、頭にのせた人が、湯船の縁で、ひと休みしている。"
+    narrate "タオルは、落ちない。長い年月が、その置き方を、教えている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11251,6 +11258,7 @@ scene_24() {
     v_mild_tub
     v_childs_first
     v_floating_duck
+    v_towel_on_head
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

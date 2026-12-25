@@ -11771,6 +11771,13 @@ b_sunrise() {
     pause 0.6
 }
 
+# 目覚める車内（番外編28）
+b_wake_cabin() {
+    narrate "車内のあちこちで、毛布の動く音がする。"
+    narrate "あくびと、伸びと、小さな咳が、いっせいに、朝をむかえる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13549,6 +13556,7 @@ scene_28() {
     b_mist
     b_sunrise_edge
     b_sunrise
+    b_wake_cabin
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

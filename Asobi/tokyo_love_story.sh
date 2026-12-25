@@ -9428,6 +9428,13 @@ u_north_wind() {
     pause 0.5
 }
 
+# 正月飾り（番外編23）
+u_new_year_decor() {
+    narrate "年の瀬、どの店の戸口にも、小さな松と、紅白の飾りが、かかる。"
+    narrate "同じものを、みんな、少しずつ、違うかたちで、飾っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10907,6 +10914,7 @@ scene_23() {
     u_blown_leaves
     u_roasted_potato
     u_north_wind
+    u_new_year_decor
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

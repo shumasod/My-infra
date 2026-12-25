@@ -10143,6 +10143,13 @@ w_forgotten_bag() {
     pause 0.5
 }
 
+# 忘れもの札（番外編25）
+w_lost_label() {
+    narrate "袋の持ち手に、日付と場所を書いた、小さな札が、結ばれる。"
+    narrate "字は、丁寧で、少し、角ばっている。持ち主が、安心するように。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11719,6 +11726,7 @@ scene_25() {
     w_bench_sleeper
     w_warm_can
     w_forgotten_bag
+    w_lost_label
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -6036,6 +6036,14 @@ k_paper_feel() {
     pause 0.5
 }
 
+# ペンを選ぶ（番外編16）
+k_pen_choice() {
+    narrate "黒にするか、青にするか。書く人は、しばらく、ペン立ての前で、迷った。"
+    narrate "結局、少しだけ、滲みにくい、細い青を選んだ。"
+    narrate "黒は、強すぎる気がして。それが、理由のすべてだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7087,6 +7095,7 @@ scene_16() {
     k_cover
     k_stationery_shelf
     k_paper_feel
+    k_pen_choice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

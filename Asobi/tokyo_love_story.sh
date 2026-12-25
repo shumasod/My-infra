@@ -12450,6 +12450,13 @@ x_soup_cup() {
     pause 0.5
 }
 
+# 帽子の老人（番外編30）
+x_old_cap() {
+    narrate "古い帽子をかぶった老人が、岸壁の端に、腰をおろす。"
+    narrate "何も買わずに、ただ、船の出入りを、見ている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14316,6 +14323,7 @@ scene_30() {
     x_change
     x_steam_stall
     x_soup_cup
+    x_old_cap
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10078,6 +10078,13 @@ w_clock_click() {
     pause 0.5
 }
 
+# 見送りのお辞儀（番外編25）
+w_staff_bow() {
+    narrate "駅員は、去っていった電車の方角へ、小さく、頭を下げた。"
+    narrate "誰も見ていない。それでも、毎晩、同じ角度で、同じ長さで。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11645,6 +11652,7 @@ scene_25() {
     w_last_footsteps
     w_late_runner
     w_clock_click
+    w_staff_bow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

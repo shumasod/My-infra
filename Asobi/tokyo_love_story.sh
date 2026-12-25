@@ -6397,6 +6397,33 @@ k_rain_cover() {
     pause 0.5
 }
 
+# 郵便受け（番外編16）
+art_letterbox() {
+    art_enabled || return 0
+    local lines=(
+        "       ________"
+        "      |  ____  |"
+        "      | |____| |"
+        "      |________|"
+        "         ||"
+        "         ||"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SHADOW}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 郵便受け（番外編16）
+k_letterbox() {
+    art_letterbox
+    narrate "目的の家の前に、古い郵便受けが、ある。少し錆びていて、蓋の蝶番が、きしむ。"
+    narrate "ここまで、長い旅だった。最後の数センチだけが、残った。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7490,6 +7517,7 @@ scene_16() {
     k_stairs
     k_dog
     k_rain_cover
+    k_letterbox
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

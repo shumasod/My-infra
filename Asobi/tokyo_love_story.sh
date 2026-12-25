@@ -9823,6 +9823,13 @@ v_massage_chair() {
     pause 0.5
 }
 
+# 窓の落ち葉（番外編24）
+v_autumn_leaf() {
+    narrate "秋になると、高い窓のガラスに、落ち葉が、一枚、はりつく。"
+    narrate "湯気の向こうに、赤い影だけが、にじんで見える。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11354,6 +11361,7 @@ scene_24() {
     v_paper_cap
     v_long_bench
     v_massage_chair
+    v_autumn_leaf
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

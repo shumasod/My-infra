@@ -11397,6 +11397,13 @@ b_luggage() {
     pause 0.5
 }
 
+# 座席の番号（番外編28）
+b_seat_number() {
+    narrate "座席の番号は、背もたれの上に、小さく書いてある。"
+    narrate "指でなぞって確かめると、ようやく、自分の場所ができた気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13134,6 +13141,7 @@ scene_28() {
     b_queue
     b_ticket
     b_luggage
+    b_seat_number
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

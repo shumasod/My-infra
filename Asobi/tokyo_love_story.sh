@@ -4472,6 +4472,15 @@ g_burnt_omelet() {
     pause 0.5
 }
 
+# 友だちとの喧嘩（番外編12）
+g_friend_quarrel() {
+    narrate "きっかけは、ほんの小さなことだった。貸した本の、折り目のこと。"
+    rika_says "もういい。勝手にして。"
+    narrate "言った瞬間から、後悔していた。それでも、帰り道は、別々の方向へ、離れていった。"
+    narrate "背中が見えなくなってからも、リカは、しばらく、同じ場所に立っていた。手の中の鞄だけが、やけに重かった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5328,6 +5337,7 @@ scene_12() {
     g_hill_bicycle
     g_locked_diary
     g_burnt_omelet
+    g_friend_quarrel
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

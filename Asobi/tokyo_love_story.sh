@@ -12804,6 +12804,13 @@ z_first_storm() {
     pause 0.5
 }
 
+# 嵐の夜の灯り（番外編31）
+z_storm_night() {
+    narrate "その夜は、一睡もせずに、灯りを守った。"
+    narrate "光の筋の向こうで、波が、白い腕のように、立ちあがっては、崩れた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14718,6 +14725,7 @@ scene_31() {
     z_logbook
     z_rain_window
     z_first_storm
+    z_storm_night
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

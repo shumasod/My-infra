@@ -7850,6 +7850,14 @@ p_lost_ball() {
     pause 0.5
 }
 
+# からすの見張り（番外編20）
+p_crow() {
+    narrate "背もたれの上に、からすが、止まった。"
+    narrate "首を、ゆっくり、かしげて、公園じゅうを見わたす。"
+    narrate "ベンチは、ひとときだけ、物見台になる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9136,6 +9144,7 @@ scene_20() {
     p_picnic_sheet
     p_sketch_child
     p_lost_ball
+    p_crow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

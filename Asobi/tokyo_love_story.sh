@@ -7081,6 +7081,13 @@ n_under_eaves() {
     pause 0.5
 }
 
+# 台所の灯り（番外編18）
+n_kitchen_light() {
+    narrate "雨の向こうで、どこかの台所に、灯りがともった。"
+    narrate "自分より、少しだけ遅く、起きた人がいる。それだけで、なぜか、心強い。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8263,6 +8270,7 @@ scene_18() {
     n_puddle
     n_wet_edge
     n_under_eaves
+    n_kitchen_light
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10655,6 +10655,13 @@ y_wet_footprints() {
     pause 0.5
 }
 
+# 紐の水玉（番外編26）
+y_line_drops() {
+    narrate "雨がやむと、紐に、水玉が、数珠のように並んだ。"
+    narrate "ひとつ、またひとつ、重さに負けて、落ちていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12292,6 +12299,7 @@ scene_26() {
     y_dark_cloud
     y_rain_rush
     y_wet_footprints
+    y_line_drops
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

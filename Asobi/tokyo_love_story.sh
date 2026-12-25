@@ -8684,6 +8684,35 @@ t_door_bell() {
     pause 0.5
 }
 
+# 背景幕と腰かけ（番外編22）
+art_photo_curtain() {
+    art_enabled || return 0
+    local lines=(
+        "   ========================"
+        "   |  ||  ||  ||  ||  ||  |"
+        "   |  ||  ||  ||  ||  ||  |"
+        "   |  ||  ||  ||  ||  ||  |"
+        "   |  ||  ||  ||  ||  ||  |"
+        "   |__||__||__||__||__||__|"
+        "            (  o  )"
+        "        ~ 背景幕と腰かけ ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 背景幕（番外編22）
+t_curtain_backdrop() {
+    art_photo_curtain
+    narrate "撮影室には、淡い色の幕が、天井から床まで、垂れている。"
+    narrate "その前に立つと、誰もが、少しだけ、背すじを伸ばす。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10077,6 +10106,7 @@ scene_22() {
     t_cover
     t_shop_sign
     t_door_bell
+    t_curtain_backdrop
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

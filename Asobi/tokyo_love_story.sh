@@ -8393,6 +8393,14 @@ q_sleepy_child() {
     pause 0.5
 }
 
+# 眠れない夜（番外編21）
+q_sleepless() {
+    narrate "どうしても、眠れない夜が、ある。"
+    narrate "布団を抜けだして、台所の灯りを、小さく、つけた。"
+    narrate "ラジオのスイッチを入れると、誰かが、もう、起きていてくれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9749,6 +9757,7 @@ scene_21() {
     q_small_hand
     q_grandma_radio
     q_sleepy_child
+    q_sleepless
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

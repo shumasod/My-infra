@@ -7179,6 +7179,35 @@ n_fog() {
     pause 0.5
 }
 
+# 二階の窓（番外編18）
+art_waving_window() {
+    art_enabled || return 0
+    local lines=(
+        "      _______________"
+        "     |  ___________  |"
+        "     | |           | |"
+        "     | |   ( ^ ) / | |"
+        "     | |    /|    | |"
+        "     | |___________| |"
+        "     |_______________|"
+        "         ~ 二階の窓 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 手を振る窓（番外編18）
+n_wave() {
+    art_waving_window
+    narrate "二階の窓の、カーテンの隙間から、毎朝、誰かが、手を振る。"
+    narrate "顔は、よく見えない。ただ、手のひらだけが、小さく、揺れている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8375,6 +8404,7 @@ scene_18() {
     n_leaf_road
     n_persimmon
     n_fog
+    n_wave
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

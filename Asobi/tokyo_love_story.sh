@@ -6209,6 +6209,13 @@ k_key_turn() {
     pause 0.5
 }
 
+# 袋のなか（番外編16）
+k_into_bag() {
+    narrate "手が、ひとまとめに、手紙を掬い上げる。葉書は、封筒と、封筒のあいだに、すべり込んだ。"
+    narrate "厚い紙の匂いと、少しの、インクの匂い。袋の中は、言葉の匂いがした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7278,6 +7285,7 @@ scene_16() {
     k_night_street
     k_collect_morning
     k_key_turn
+    k_into_bag
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

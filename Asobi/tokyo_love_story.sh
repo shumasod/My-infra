@@ -9327,6 +9327,14 @@ u_yukata_child() {
     pause 0.5
 }
 
+# 金魚すくい（番外編23）
+u_goldfish_scoop() {
+    narrate "水を張った青い盆で、金魚が、くるりと、向きを変える。"
+    narrate "紙の網は、すくう前に、もう、ほとんど、やぶれていた。"
+    narrate "それでも、子どもは、あきらめずに、水面を、のぞいている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10796,6 +10804,7 @@ scene_23() {
     u_festival_eve
     u_drum_practice
     u_yukata_child
+    u_goldfish_scoop
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

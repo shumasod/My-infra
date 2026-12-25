@@ -10754,6 +10754,13 @@ y_futon() {
     pause 0.5
 }
 
+# 小さな長靴（番外編26）
+y_small_boots() {
+    narrate "雨の日のあとの小さな長靴が、支柱の先に、逆さにかけてある。"
+    narrate "長靴の中で、乾いていくのを、待つのは、雨の名残だけだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12405,6 +12412,7 @@ scene_26() {
     y_knit_flat
     y_stuck_leaf
     y_futon
+    y_small_boots
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

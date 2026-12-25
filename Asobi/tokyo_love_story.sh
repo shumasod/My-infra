@@ -12776,6 +12776,13 @@ z_kettle() {
     pause 0.5
 }
 
+# かもめの巣（番外編31）
+z_gull_nest() {
+    narrate "手すりの陰に、かもめが、巣をつくりはじめた。"
+    narrate "追い払わずに、そっと、洗濯物を、一枚ぶん、避けて干す。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14686,6 +14693,7 @@ scene_31() {
     z_spring_sea
     z_supply_boat
     z_kettle
+    z_gull_nest
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

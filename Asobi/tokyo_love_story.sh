@@ -7244,6 +7244,13 @@ n_other_glove() {
     pause 0.5
 }
 
+# 白い息（番外編18）
+n_white_breath() {
+    narrate "息が、白くなる。吐いた息の中を、そのまま、自転車で通りぬける。"
+    narrate "自分の吐いたものに、追いつくのが、おかしかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8446,6 +8453,7 @@ scene_18() {
     n_light_returns
     n_frost
     n_other_glove
+    n_white_breath
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12029,6 +12029,13 @@ e_cicada_evening() {
     pause 0.5
 }
 
+# 線香花火（番外編29）
+e_sparkler() {
+    narrate "子どもたちが、縁側の端に、しゃがみこんで、線香花火を持つ。"
+    narrate "小さな火の玉が、ふくらんで、ぱちぱちと、はじけて、落ちた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13844,6 +13851,7 @@ scene_29() {
     e_snail
     e_neighbor_voice
     e_cicada_evening
+    e_sparkler
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

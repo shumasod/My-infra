@@ -7451,6 +7451,13 @@ o_rain_window() {
     pause 0.5
 }
 
+# 湿った空気（番外編19）
+o_damp_air() {
+    narrate "部屋の空気が、湿って、重い。洗濯物も、なかなか乾かない。"
+    narrate "それでも、葉は、水を含んで、いつもより、つやつやして見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8683,6 +8690,7 @@ scene_19() {
     o_friend_remark
     o_first_shoot
     o_rain_window
+    o_damp_air
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

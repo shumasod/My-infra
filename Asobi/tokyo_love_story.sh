@@ -5232,6 +5232,14 @@ i_toast_smell() {
     pause 0.5
 }
 
+# ノートを広げる学生（番外編14）
+i_student_notes() {
+    narrate "一杯のコーヒーで、二時間、ノートを広げている学生が、いる。"
+    narrate "マスターは、水を、そっと、足す。追加の注文は、求めない。"
+    narrate "彼が、窓の外を見て、小さく伸びをするとき、マスターは、自分の若いころを、少しだけ、思い出した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6181,6 +6189,7 @@ scene_14() {
     i_wipe_counter
     i_late_clock
     i_toast_smell
+    i_student_notes
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

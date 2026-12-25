@@ -5909,6 +5909,15 @@ j_waiting_silence() {
     pause 0.5
 }
 
+# 落とされた封筒（番外編15）
+j_dropped_envelope() {
+    narrate "ホームの、ベンチの下に、白い封筒が、落ちていた。宛名は、書いてある。切手も、貼ってある。"
+    narrate "投函する前だったのだろうか。それとも、投函するのを、迷っていたのだろうか。"
+    narrate "封筒は、遺失物の引き出しに、しまった。宛名の字が、とても、ていねいだった。"
+    narrate "三日後、持ち主が、取りに来た。「出せなかったんです」と、恥ずかしそうに、言った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6940,6 +6949,7 @@ scene_15() {
     j_fall_leaf
     j_typhoon_stop
     j_waiting_silence
+    j_dropped_envelope
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

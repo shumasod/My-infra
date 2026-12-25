@@ -8324,6 +8324,13 @@ q_weather_report() {
     pause 0.5
 }
 
+# 道路のお知らせ（番外編21）
+q_road_notice() {
+    narrate "夜の道路の情報が、淡々と、読みあげられる。"
+    narrate "知らない交差点の名前が、頭のなかに、ぽつぽつと、地図を描く。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9671,6 +9678,7 @@ scene_21() {
     q_request_read
     q_hum_along
     q_weather_report
+    q_road_notice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

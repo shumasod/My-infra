@@ -8793,6 +8793,14 @@ t_parent_hand() {
     pause 0.5
 }
 
+# 入学の朝（番外編22）
+t_school_entry() {
+    narrate "春の朝、新しい制服の子たちが、順番に、店の前に並ぶ。"
+    narrate "袖口は、まだ、ちょっと、余っている。"
+    narrate "大きめに仕立てた服は、これからの時間の、ぶんだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10195,6 +10203,7 @@ scene_22() {
     t_serious_child
     t_bird_whistle
     t_parent_hand
+    t_school_entry
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

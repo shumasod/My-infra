@@ -11302,6 +11302,13 @@ f_inventory() {
     pause 0.5
 }
 
+# 初売り（番外編27）
+f_new_year_open() {
+    narrate "年のはじめ、戸を開けると、ベルが、いつもより、少し、はずんで鳴った。"
+    narrate "最初の客は、お正月の晴れ着の、小さな女の子。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13022,6 +13029,7 @@ scene_27() {
     f_snow_window
     f_year_end_tidy
     f_inventory
+    f_new_year_open
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

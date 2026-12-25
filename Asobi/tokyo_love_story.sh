@@ -7223,6 +7223,13 @@ n_dark_window() {
     pause 0.5
 }
 
+# 窓が灯る（番外編18）
+n_light_returns() {
+    narrate "何日かして、また、その窓に、灯りがついた。"
+    narrate "カーテンが揺れて、小さな手が、見えた。ベルが、いつもより、少し長く鳴った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8422,6 +8429,7 @@ scene_18() {
     n_wave
     n_bell
     n_dark_window
+    n_light_returns
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

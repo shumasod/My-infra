@@ -7251,6 +7251,13 @@ n_white_breath() {
     pause 0.5
 }
 
+# 凍った坂（番外編18）
+n_icy_slope() {
+    narrate "坂の途中が、凍っている。ここだけは、自転車を降りて、押して歩く。"
+    narrate "急がない。この紙は、少しぐらい遅れても、ちゃんと、読まれる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8454,6 +8461,7 @@ scene_18() {
     n_frost
     n_other_glove
     n_white_breath
+    n_icy_slope
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

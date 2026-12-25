@@ -9945,6 +9945,14 @@ v_left_behind() {
     pause 0.5
 }
 
+# 初湯（番外編24）
+v_new_year_bath() {
+    narrate "元日の朝。いつもより、早く、のれんが出る。"
+    narrate "いつもより、みんな、背すじが、少しだけ、のびている。"
+    narrate "初湯の湯面は、いつもより、きれいに光って見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11490,6 +11498,7 @@ scene_24() {
     v_regular_spot
     v_quiet_night
     v_left_behind
+    v_new_year_bath
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

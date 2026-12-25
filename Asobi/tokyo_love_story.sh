@@ -11496,6 +11496,13 @@ b_cough() {
     pause 0.5
 }
 
+# 料金所（番外編28）
+b_toll_gate() {
+    narrate "料金所のアーチの下を、バスが、ゆっくりくぐる。"
+    narrate "白い光が、車内を、いっぺんだけ、端から端まで、洗った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13244,6 +13251,7 @@ scene_28() {
     b_neighbor
     b_phone_glow
     b_cough
+    b_toll_gate
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

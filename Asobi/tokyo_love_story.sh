@@ -12183,6 +12183,13 @@ e_dusk_cooler() {
     pause 0.5
 }
 
+# 八月のおわり（番外編29）
+e_end_of_august() {
+    narrate "カレンダーの八月が、残り、あとわずかになった。"
+    narrate "宿題の山と、夏の終わりの寂しさが、同じ速さで、近づいてくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14014,6 +14021,7 @@ scene_29() {
     e_welcome_fire
     e_postcard
     e_dusk_cooler
+    e_end_of_august
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

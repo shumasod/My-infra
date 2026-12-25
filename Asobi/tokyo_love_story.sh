@@ -11859,6 +11859,13 @@ e_wooden_floor() {
     pause 0.5
 }
 
+# 蝉の声（番外編29）
+e_cicada() {
+    narrate "庭の木で、蝉が、いっせいに鳴きはじめた。"
+    narrate "声が厚くなるほど、かえって、あたりが、静かに感じられる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13653,6 +13660,7 @@ scene_29() {
     e_cushion
     e_wind_chime
     e_wooden_floor
+    e_cicada
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12911,6 +12911,13 @@ z_moth() {
     pause 0.5
 }
 
+# 夜の手紙（番外編31）
+z_night_letter() {
+    narrate "夜勤の合間に、ペンを取って、続きを書く。"
+    narrate "届くかどうかは、どうでもよくて、ただ、書きたい夜がある。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14837,6 +14844,7 @@ scene_31() {
     z_crayon
     z_stars
     z_moth
+    z_night_letter
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

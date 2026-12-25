@@ -11439,6 +11439,13 @@ b_door_close() {
     pause 0.5
 }
 
+# 動き出す車体（番外編28）
+b_pull_out() {
+    narrate "車体が、ゆるく、前へ滑りはじめる。"
+    narrate "窓の外の景色が、ほんの少しだけ、後ろへ引かれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13182,6 +13189,7 @@ scene_28() {
     b_blanket
     b_driver_voice
     b_door_close
+    b_pull_out
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

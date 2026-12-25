@@ -10220,6 +10220,13 @@ w_puddle_light() {
     pause 0.5
 }
 
+# 雨どいの歌（番外編25）
+w_gutter_song() {
+    narrate "雨どいを伝う水が、細い管の中で、音を、ならべていく。"
+    narrate "高くなったり、低くなったり。誰も聴いていない、ささやかな、歌。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11804,6 +11811,7 @@ scene_25() {
     w_platform_wind
     w_rain_roof
     w_puddle_light
+    w_gutter_song
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -8563,6 +8563,14 @@ q_old_tune_hum() {
     pause 0.5
 }
 
+# 電池が弱る（番外編21）
+q_battery_fade() {
+    narrate "ラジオの声が、すこしずつ、かすれてきた。"
+    narrate "電池が、そろそろ、弱ってきたらしい。"
+    narrate "声が、息を、のんだように、細くなっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9936,6 +9944,7 @@ scene_21() {
     q_season_talk
     q_snow_news
     q_old_tune_hum
+    q_battery_fade
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

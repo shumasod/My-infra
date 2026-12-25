@@ -8777,6 +8777,14 @@ t_serious_child() {
     pause 0.5
 }
 
+# 小鳥の笛（番外編22）
+t_bird_whistle() {
+    narrate "主人は、引き出しから、小さな笛を、とりだした。"
+    narrate "ぴよ、と一声。男の子の目が、ほんの少し、丸くなる。"
+    narrate "その瞬間が、いちばんいい顔だと、主人は、知っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10177,6 +10185,7 @@ scene_22() {
     t_flash_bulb
     t_count_three
     t_serious_child
+    t_bird_whistle
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

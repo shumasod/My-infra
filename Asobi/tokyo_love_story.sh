@@ -6915,6 +6915,14 @@ n_cold_floor() {
     pause 0.5
 }
 
+# 古い上着（番外編18）
+n_old_jacket() {
+    narrate "壁にかけてある上着は、袖口が、すっかり擦れていた。"
+    narrate "ポケットの底には、去年の冬の手袋が、片方だけ、残っている。"
+    narrate "もう片方は、どこへ行ったのだろう。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8080,6 +8088,7 @@ scene_18() {
     n_cover
     n_alarm
     n_cold_floor
+    n_old_jacket
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

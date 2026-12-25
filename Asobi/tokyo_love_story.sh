@@ -8602,6 +8602,13 @@ q_last_hour() {
     pause 0.5
 }
 
+# 別れの言葉（番外編21）
+q_goodbye_words() {
+    narrate "また明日、と、声が、言った。"
+    narrate "約束というほど、強い言葉ではない。けれど、確かに、明日へ、つながっている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9980,6 +9987,7 @@ scene_21() {
     q_dawn_near
     q_first_birds
     q_last_hour
+    q_goodbye_words
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

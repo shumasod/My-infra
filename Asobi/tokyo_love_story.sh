@@ -8586,6 +8586,14 @@ q_dawn_near() {
     pause 0.5
 }
 
+# 鳥の声（番外編21）
+q_first_birds() {
+    narrate "窓の外で、鳥が、鳴きはじめた。"
+    narrate "ラジオの声と、鳥の声が、ひとつの部屋で、重なった。"
+    narrate "夜と朝が、同じ台所に、同時に、いる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9962,6 +9970,7 @@ scene_21() {
     q_battery_fade
     q_new_battery
     q_dawn_near
+    q_first_birds
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

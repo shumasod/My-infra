@@ -6563,6 +6563,13 @@ l_paper_bag() {
     pause 0.5
 }
 
+# 最初の一歩（番外編17）
+l_first_step() {
+    narrate "店の外は、細い雨だった。傘が開かれて、ぽつ、ぽつ、と布を叩く音が、始まる。"
+    narrate "傘にとって、それが、生まれて初めての、雨の音だった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7680,6 +7687,7 @@ scene_17() {
     l_chosen
     l_test_open
     l_paper_bag
+    l_first_step
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

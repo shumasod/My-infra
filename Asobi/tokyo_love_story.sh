@@ -7053,6 +7053,13 @@ n_plastic_bag() {
     pause 0.5
 }
 
+# 雨合羽（番外編18）
+n_rain_cape() {
+    narrate "雨合羽の中では、自分の息の音が、やけに大きい。"
+    narrate "フードを叩く雨粒が、遠い太鼓のように、聞こえる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8231,6 +8238,7 @@ scene_18() {
     n_dawn_blue
     n_rain_season
     n_plastic_bag
+    n_rain_cape
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

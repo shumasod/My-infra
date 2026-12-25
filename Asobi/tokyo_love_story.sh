@@ -6806,6 +6806,13 @@ l_walking_again() {
     pause 0.6
 }
 
+# 折れていた骨（番外編17）
+l_broken_rib() {
+    narrate "歩きだして、すぐに、気がついた。骨が、一本、曲がっている。あの、風の日の、傷だった。"
+    narrate "見知らぬ人は、傘の内側を、見上げて、小さく、つぶやいた。「直そう」。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7952,6 +7959,7 @@ scene_17() {
     l_not_owner
     l_kindness
     l_walking_again
+    l_broken_rib
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

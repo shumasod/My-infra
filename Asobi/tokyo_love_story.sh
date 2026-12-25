@@ -4562,6 +4562,14 @@ g_dog_goodbye() {
     pause 0.6
 }
 
+# はじめての荷造り（番外編12）
+g_first_packing() {
+    narrate "段ボールの箱が、部屋の真ん中に、ひとつ、置かれた。「持っていくもの」を、入れなさいと、母は言った。"
+    narrate "リカは、どんぐりの瓶を、手に取った。それから、辞書。それから、あの、日焼けの境目をなぞった夏の写真。"
+    narrate "箱は、すぐ、いっぱいになった。入りきらなかったものは、どれも、箱の外に、静かに、残っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5429,6 +5437,7 @@ scene_12() {
     g_through_sliding_door
     g_graduation_song
     g_dog_goodbye
+    g_first_packing
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

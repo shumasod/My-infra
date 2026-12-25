@@ -7674,6 +7674,13 @@ o_low_sun() {
     pause 0.5
 }
 
+# 冷える夜（番外編19）
+o_cold_night() {
+    narrate "夜が冷えこむようになった。窓ガラスのそばは、いちばん、寒い。"
+    narrate "寝る前に、鉢を、そっと、部屋の内側へ、引き寄せた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8935,6 +8942,7 @@ scene_19() {
     o_new_soil
     o_fallen_leaf
     o_low_sun
+    o_cold_night
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

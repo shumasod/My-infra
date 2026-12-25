@@ -9931,6 +9931,13 @@ v_regular_spot() {
     pause 0.5
 }
 
+# 話し声のない夜（番外編24）
+v_quiet_night() {
+    narrate "遅い時間の浴場には、誰も、話さない夜がある。"
+    narrate "水のしたたる音だけが、ゆっくり、時間を数えている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11474,6 +11481,7 @@ scene_24() {
     v_soap_box
     v_old_dryer
     v_regular_spot
+    v_quiet_night
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

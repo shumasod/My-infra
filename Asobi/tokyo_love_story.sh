@@ -9550,6 +9550,32 @@ u_last_customer() {
     pause 0.5
 }
 
+# 最後に灯る店（番外編23）
+art_last_shop() {
+    art_enabled || return 0
+    local lines=(
+        "   ######  .-----------.  ######"
+        "   ######  |  *  *  *  |  ######"
+        "   ######  |  あかり   |  ######"
+        "   ######  '-----------'  ######"
+        "     ~ 最後に灯る店 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 最後に灯る店（番外編23）
+u_last_shop_lit() {
+    art_last_shop
+    narrate "ほとんどの店が、シャッターを、下ろしたあとも、一軒だけ、灯りがついている。"
+    narrate "奥で、店の人が、静かに、明日の仕込みを、している。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11045,6 +11071,7 @@ scene_23() {
     u_glass_reflection
     u_sky_gap
     u_last_customer
+    u_last_shop_lit
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

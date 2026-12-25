@@ -6687,6 +6687,14 @@ l_dozing() {
     pause 0.5
 }
 
+# 降りたあと（番外編17）
+l_forgotten() {
+    narrate "駅に着いて、持ち主は、慌てて、立ち上がった。鞄を、胸に抱えて、扉の向こうへ、降りていく。"
+    narrate "網棚の傘は、そこに、残された。「あっ」と気づいたのは、扉が閉まったあとだった。"
+    silence 3
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7819,6 +7827,7 @@ scene_17() {
     l_fold_again
     l_train
     l_dozing
+    l_forgotten
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

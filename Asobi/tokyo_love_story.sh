@@ -12860,6 +12860,36 @@ z_child_visit() {
     pause 0.5
 }
 
+# 窓辺の紙の舟（番外編31）
+art_paper_boat() {
+    art_enabled || return 0
+    local lines=(
+        ".---------------------."
+        "|         /|          |"
+        "|        / |          |"
+        "|       /  |          |"
+        "|    __/___|___       |"
+        "|   (_________)       |"
+        "|  ~~~~~~~~~~~~~~~~~  |"
+        "'---------------------'"
+        "  ~ 窓辺の紙の舟 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SAKURA}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 紙の舟（番外編31）
+z_paper_boat() {
+    art_paper_boat
+    narrate "帰りぎわ、子どもが、小さな紙の舟を、置いていった。"
+    narrate "灯室の窓辺で、レンズの光を、静かに、浮かべている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14782,6 +14812,7 @@ scene_31() {
     z_hot_rail
     z_swimmers
     z_child_visit
+    z_paper_boat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

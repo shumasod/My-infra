@@ -9909,6 +9909,13 @@ v_red_cheeks() {
     pause 0.5
 }
 
+# 石けん箱の音（番外編24）
+v_soap_box() {
+    narrate "桶の中の石けん箱が、からからと、鳴る。"
+    narrate "その音で、誰かが、帰り支度を、はじめたのが、わかる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11449,6 +11456,7 @@ scene_24() {
     v_citrus_scent
     v_snow_window
     v_red_cheeks
+    v_soap_box
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

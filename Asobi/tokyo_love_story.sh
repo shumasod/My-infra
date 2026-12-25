@@ -9085,6 +9085,14 @@ t_owner_back() {
     pause 0.5
 }
 
+# お茶の時間（番外編22）
+t_after_tea() {
+    narrate "撮影が終わったあとの、小さな、お茶の時間。"
+    narrate "湯のみの湯気が、幕の前を、ゆるく、横切っていく。"
+    narrate "お客は、その間も、まだ、少し、よそいきの顔をしていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10520,6 +10528,7 @@ scene_22() {
     t_rush_order
     t_apprentice_hands
     t_owner_back
+    t_after_tea
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

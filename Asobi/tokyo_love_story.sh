@@ -11081,6 +11081,14 @@ f_pressed_flower() {
     pause 0.5
 }
 
+# 見返しの献辞（番外編27）
+f_dedication() {
+    narrate "表紙をめくると、見返しに、丁寧な字で、一行だけ、書かれていた。"
+    narrate "「誕生日に。ゆっくり読んでね。」"
+    narrate "贈った人も、贈られた人も、この本が、今ここにいることは、知らない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12770,6 +12778,7 @@ scene_27() {
     f_pencil_margin
     f_dog_ear
     f_pressed_flower
+    f_dedication
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

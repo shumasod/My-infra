@@ -10446,6 +10446,34 @@ w_first_rider() {
     pause 0.5
 }
 
+# 朝のホーム（番外編25）
+art_morning_platform() {
+    art_enabled || return 0
+    local lines=(
+        "        .  *  .    ~~~~"
+        "      ===============~~~~"
+        "      |  |  |  |  |  ~~~~"
+        "      ===============~~~~"
+        "      ----------------------"
+        "        ~ 朝のホーム ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 灯りが戻る（番外編25）
+w_morning_return() {
+    art_morning_platform
+    narrate "朝の光が、ホームに、ななめに、差しこんでくる。"
+    narrate "夜のあいだ、ずっと、見守っていた改札が、ようやく、目を閉じる。"
+    narrate "今日も、いくつもの足音が、この扉を、通りすぎていくだろう。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12056,6 +12084,7 @@ scene_25() {
     w_gate_power
     w_first_beep
     w_first_rider
+    w_morning_return
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -9895,6 +9895,13 @@ v_citrus_scent() {
     pause 0.5
 }
 
+# 窓の外の雪（番外編24）
+v_snow_window() {
+    narrate "雪の日。湯船から見あげた、高い窓の向こうを、白い粒が、ゆっくり、落ちていく。"
+    narrate "外は、きっと、とても静か。ここも、同じくらい、静かだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11433,6 +11440,7 @@ scene_24() {
     v_cold_tile
     v_citrus_bath
     v_citrus_scent
+    v_snow_window
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

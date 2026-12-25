@@ -6088,6 +6088,33 @@ k_address() {
     pause 0.5
 }
 
+# 切手（番外編16）
+art_stamp() {
+    art_enabled || return 0
+    local lines=(
+        "   o-o-o-o-o-o-o-o"
+        "   o             o"
+        "   o    ( o>     o"
+        "   o      //     o"
+        "   o             o"
+        "   o-o-o-o-o-o-o-o"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_PINK}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 切手を選ぶ（番外編16）
+k_stamp_choose() {
+    art_stamp
+    narrate "窓口で、切手を選ぶ。花の絵と、鳥の絵。少しだけ考えて、小さな鳥の絵にした。"
+    narrate "理由は、うまく言えない。ただ、遠くまで飛べそうな気がした。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7146,6 +7173,7 @@ scene_16() {
     k_short_words
     k_unsaid
     k_address
+    k_stamp_choose
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

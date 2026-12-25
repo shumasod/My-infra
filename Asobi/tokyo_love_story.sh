@@ -6073,6 +6073,14 @@ k_short_words() {
     pause 0.5
 }
 
+# 書かなかったこと（番外編16）
+k_unsaid() {
+    narrate "書こうとして、書かなかった言葉が、ある。ペン先まで来て、引き返した言葉が。"
+    narrate "それは、葉書の外に、残された。紙には載らない、もうひとつの手紙として。"
+    silence 2
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7129,6 +7137,7 @@ scene_16() {
     k_crossed_out
     k_handwriting
     k_short_words
+    k_unsaid
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

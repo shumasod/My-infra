@@ -10810,6 +10810,13 @@ y_pegging_breath() {
     pause 0.5
 }
 
+# 毛糸の手袋（番外編26）
+y_gloves() {
+    narrate "毛糸の手袋が、ひと組、紐に、ぶらさげられている。"
+    narrate "指の先が、ほんの少し、ふくらんで、まだ、誰かの手の形をしている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12466,6 +12473,7 @@ scene_26() {
     y_first_frost
     y_frozen_sheet
     y_pegging_breath
+    y_gloves
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

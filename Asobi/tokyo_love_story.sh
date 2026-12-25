@@ -11432,6 +11432,13 @@ b_driver_voice() {
     pause 0.5
 }
 
+# 閉まる扉（番外編28）
+b_door_close() {
+    narrate "空気の抜ける音がして、扉が、閉まる。"
+    narrate "外の夜と、車内の夜が、ここで、分かれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13174,6 +13181,7 @@ scene_28() {
     b_recline
     b_blanket
     b_driver_voice
+    b_door_close
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

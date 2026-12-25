@@ -9745,6 +9745,14 @@ v_tub_talk() {
     pause 0.5
 }
 
+# 鼻歌のこだま（番外編24）
+v_echo_hum() {
+    narrate "誰かの鼻歌が、広い浴場の壁に、当たって、返ってくる。"
+    narrate "少しだけ、上手になって。"
+    narrate "歌っている本人は、気づかないふりを、している。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11268,6 +11276,7 @@ scene_24() {
     v_floating_duck
     v_towel_on_head
     v_tub_talk
+    v_echo_hum
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

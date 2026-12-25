@@ -13107,6 +13107,13 @@ z_wave_hand() {
     pause 0.5
 }
 
+# 棚のもの（番外編31）
+z_shelf() {
+    narrate "灯室の隅の棚に、いつのまにか、小さなものが、集まっていた。"
+    narrate "忘れられたものも、贈られたものも、同じ高さで、並んでいる。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15058,6 +15065,7 @@ scene_31() {
     z_lamp_check
     z_ship_pass
     z_wave_hand
+    z_shelf
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

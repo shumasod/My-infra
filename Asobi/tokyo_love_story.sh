@@ -7527,6 +7527,13 @@ o_first_clear_day() {
     pause 0.5
 }
 
+# 立ち直る葉（番外編19）
+o_recovers() {
+    narrate "垂れていた葉が、いつのまにか、ゆっくり、持ち上がっていた。"
+    narrate "何も、特別なことは、していない。ただ、待った。それだけだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8767,6 +8774,7 @@ scene_19() {
     o_turn_pot
     o_humming
     o_first_clear_day
+    o_recovers
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

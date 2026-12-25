@@ -12741,6 +12741,34 @@ z_spring_sea() {
     pause 0.5
 }
 
+# 月に一度の補給船（番外編31）
+art_supply_boat() {
+    art_enabled || return 0
+    local lines=(
+        ".----------------------."
+        "|          |>          |"
+        "|     _____|______     |"
+        "|    (___o__o__o__)    |"
+        "|  ~~~~~~~~~~~~~~~~~~  |"
+        "'----------------------'"
+        "  ~ 月に一度の補給船 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 補給船（番外編31）
+z_supply_boat() {
+    art_supply_boat
+    narrate "月に一度、補給船が、白い波を引いて、やってくる。"
+    narrate "荷を受け取る手より先に、挨拶が、ひとつ、上陸する。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14649,6 +14677,7 @@ scene_31() {
     z_lamp_room
     z_lens_polish
     z_spring_sea
+    z_supply_boat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

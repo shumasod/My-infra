@@ -8263,6 +8263,14 @@ q_static() {
     pause 0.5
 }
 
+# 最初の声（番外編21）
+q_first_voice() {
+    narrate "ふいに、落ちついた声が、聞こえてきた。"
+    narrate "夜のあいさつ。それだけで、台所の空気が、すこし、やわらいだ。"
+    narrate "声の主の顔は、知らない。知らないから、安心して、聞ける。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9602,6 +9610,7 @@ scene_21() {
     q_switch_click
     q_dial
     q_static
+    q_first_voice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

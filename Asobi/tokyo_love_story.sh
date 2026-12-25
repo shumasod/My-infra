@@ -11595,6 +11595,13 @@ b_return_bus() {
     pause 0.5
 }
 
+# 人数の確認（番外編28）
+b_count_heads() {
+    narrate "運転手が、座席を、ひとつずつ、目で数えていく。"
+    narrate "全員そろうと、ほんの少しだけ、肩の力が抜けたように見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13354,6 +13361,7 @@ scene_28() {
     b_stretch
     b_vending
     b_return_bus
+    b_count_heads
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

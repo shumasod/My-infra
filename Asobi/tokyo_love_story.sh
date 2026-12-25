@@ -10249,6 +10249,14 @@ w_coin_return() {
     pause 0.5
 }
 
+# 掲示板の紙（番外編25）
+w_notice_board() {
+    narrate "掲示板の貼り紙は、夜の風に、少しだけ、角をめくられている。"
+    narrate "お祭りの日程と、迷子のお知らせと、落とし物の特徴。"
+    narrate "いろいろな人の、いろいろな用事が、同じ板に、仲よく並んでいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11837,6 +11845,7 @@ scene_25() {
     w_recorded_voice
     w_ticket_machine
     w_coin_return
+    w_notice_board
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

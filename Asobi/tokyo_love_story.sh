@@ -8713,6 +8713,13 @@ t_curtain_backdrop() {
     pause 0.6
 }
 
+# 丸い腰かけ（番外編22）
+t_round_stool() {
+    narrate "幕の前に、丸い腰かけが、ひとつ置かれている。"
+    narrate "座面の革は、すり減って、うっすら、人のかたちに、へこんでいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10107,6 +10114,7 @@ scene_22() {
     t_shop_sign
     t_door_bell
     t_curtain_backdrop
+    t_round_stool
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

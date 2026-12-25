@@ -5410,6 +5410,14 @@ i_coat_hooks() {
     pause 0.5
 }
 
+# 湯気の向こうの横顔（番外編14）
+i_steam_profile() {
+    narrate "カップの湯気の向こうに、客の横顔が、ぼんやり、見える。"
+    narrate "笑っているのか、泣いているのか、湯気が、ちょうど、隠してくれる。"
+    narrate "マスターは、そういう席を、わざと、ひとつ、窓際に、残してある。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6379,6 +6387,7 @@ scene_14() {
     i_ledger
     i_cold_morning
     i_coat_hooks
+    i_steam_profile
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

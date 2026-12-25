@@ -11987,6 +11987,13 @@ e_evening_shower() {
     pause 0.5
 }
 
+# 雨の匂い（番外編29）
+e_rain_smell() {
+    narrate "夕立のあとの庭は、土と草の匂いで、いっぱいになる。"
+    narrate "深く息を吸うと、夏が、一度だけ、洗いなおされた気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13796,6 +13803,7 @@ scene_29() {
     e_gecko
     e_thunder_far
     e_evening_shower
+    e_rain_smell
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

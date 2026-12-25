@@ -7923,6 +7923,14 @@ p_crying_stranger() {
     pause 0.5
 }
 
+# 置かれた紙コップ（番外編20）
+p_paper_cup() {
+    narrate "座面の端に、紙コップが、置かれていた。"
+    narrate "お茶は、まだ、半分、あたたかい。"
+    narrate "飲みかけを置いて立ったのは、気づかいか、それとも、うっかりか。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9218,6 +9226,7 @@ scene_20() {
     p_lunch_workers
     p_long_call
     p_crying_stranger
+    p_paper_cup
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

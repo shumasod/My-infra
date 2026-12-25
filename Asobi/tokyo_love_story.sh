@@ -5176,6 +5176,14 @@ i_sugar_jar() {
     pause 0.5
 }
 
+# 窓ガラスの雨粒（番外編14）
+i_window_drops() {
+    narrate "雨の日の窓ガラスは、外の街を、少しだけ、ぼかす。"
+    narrate "雫が、ひとつ、ゆっくり、下へ伝って、別の雫と、くっついた。"
+    narrate "客の少ない雨の午後は、マスターにとって、いちばん静かで、好きな時間だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6118,6 +6126,7 @@ scene_14() {
     i_morning_paper
     i_cup_choice
     i_sugar_jar
+    i_window_drops
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -5200,6 +5200,14 @@ i_lunch_rush() {
     pause 0.5
 }
 
+# 午後の静けさ（番外編14）
+i_quiet_afternoon() {
+    narrate "昼を過ぎると、嘘のように、店は、静かになる。"
+    narrate "カップの触れ合う、小さな音。壁の時計の、秒針の音。それだけが、店の中で、動いている。"
+    narrate "マスターは、カウンターの内側で、豆の袋を、ひとつ、開けた。開けただけで、また、閉じた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6145,6 +6153,7 @@ scene_14() {
     i_window_drops
     i_notice_board
     i_lunch_rush
+    i_quiet_afternoon
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

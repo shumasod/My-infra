@@ -9923,6 +9923,14 @@ v_old_dryer() {
     pause 0.5
 }
 
+# 常連の定位置（番外編24）
+v_regular_spot() {
+    narrate "いつも、同じ蛇口の前に、座る人がいる。"
+    narrate "ほかが空いていても、そこへ、まっすぐ、歩いていく。"
+    narrate "決まった場所があることを、あたたかさと、呼ぶのかもしれない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11465,6 +11473,7 @@ scene_24() {
     v_red_cheeks
     v_soap_box
     v_old_dryer
+    v_regular_spot
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

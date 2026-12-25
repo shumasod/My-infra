@@ -9351,6 +9351,15 @@ u_leak_bucket() {
     pause 0.5
 }
 
+# 停電（番外編23）
+u_power_cut() {
+    narrate "その夜、ふいに、商店街じゅうの灯りが、すっと、消えた。"
+    narrate "冷蔵庫の音も、テレビの音も、いっしょに、とまる。"
+    silence 2
+    narrate "暗闇の中で、はじめて、みんなの、息づかいが、聞こえた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10823,6 +10832,7 @@ scene_23() {
     u_goldfish_scoop
     u_rain_on_roof
     u_leak_bucket
+    u_power_cut
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

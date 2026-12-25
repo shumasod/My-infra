@@ -4228,6 +4228,14 @@ g_seed_spitting() {
     pause 0.5
 }
 
+# ビニールプール（番外編12）
+g_paddling_pool() {
+    narrate "庭に、ビニールのプールが出た。膝までしかない水の中で、リカは、足をゆっくり動かした。"
+    narrate "水面に、雲が、ひとつ、映っている。足を動かすと、雲は、ばらばらに揺れて、また、ひとつに戻った。"
+    narrate "泳げなくても、よかった。ここでは、空のほうが、近くまで降りてきてくれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5059,6 +5067,7 @@ scene_12() {
     g_petal_in_book
     g_cicada_shell
     g_seed_spitting
+    g_paddling_pool
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

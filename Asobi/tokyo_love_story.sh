@@ -11175,6 +11175,13 @@ f_fanned_books() {
     pause 0.5
 }
 
+# 傘立て（番外編27）
+f_umbrella_stand() {
+    narrate "入口の傘立てには、水の滴る傘が、何本か、立っている。"
+    narrate "どれが、誰の傘か、帳場の人は、きっと、全部、知っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12877,6 +12884,7 @@ scene_27() {
     f_damp_box
     f_wiping_covers
     f_fanned_books
+    f_umbrella_stand
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

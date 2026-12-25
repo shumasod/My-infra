@@ -12113,6 +12113,13 @@ e_ant_line() {
     pause 0.5
 }
 
+# 麦わら帽子（番外編29）
+e_straw_hat() {
+    narrate "縁側の柱に、麦わら帽子が、ひとつ、引っかけてある。"
+    narrate "つばの縁が、少しほつれているのは、よく、かぶられた証拠だ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13934,6 +13941,7 @@ scene_29() {
     e_crayon
     e_homework
     e_ant_line
+    e_straw_hat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

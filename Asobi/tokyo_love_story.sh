@@ -12995,6 +12995,13 @@ z_winter_door() {
     pause 0.5
 }
 
+# 凍る手すり（番外編31）
+z_ice_rail() {
+    narrate "手すりに、霜が降りて、白い筋ができる。"
+    narrate "手袋の指先で、そこだけ、ひとすじ、文字を書いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14933,6 +14940,7 @@ scene_31() {
     z_rust
     z_repaint
     z_winter_door
+    z_ice_rail
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

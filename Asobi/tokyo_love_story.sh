@@ -12292,6 +12292,13 @@ x_lamp_off() {
     pause 0.5
 }
 
+# 最初のかもめ（番外編30）
+x_gull_first() {
+    narrate "最初のかもめが、屋根の端に、ふわりと降りた。"
+    narrate "それを合図のように、あちこちで、羽音が、重なりはじめる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14142,6 +14149,7 @@ scene_30() {
     x_ice
     x_crates
     x_lamp_off
+    x_gull_first
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12218,6 +12218,13 @@ e_red_dragonfly() {
     pause 0.5
 }
 
+# 最後の絵日記（番外編29）
+e_diary_last() {
+    narrate "夏休み最後の絵日記には、縁側の絵が、描かれていた。"
+    narrate "風鈴も、すいかも、祖母も、少し大きめに、描いてある。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14054,6 +14061,7 @@ scene_29() {
     e_first_cool
     e_chime_store
     e_red_dragonfly
+    e_diary_last
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

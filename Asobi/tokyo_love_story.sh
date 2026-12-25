@@ -9070,6 +9070,14 @@ t_rush_order() {
     pause 0.5
 }
 
+# 見習いの手つき（番外編22）
+t_apprentice_hands() {
+    narrate "見習いの若者が、はじめて、ひとりで、三脚を立てた。"
+    narrate "脚の開きが、少し、そろっていない。主人は、黙って、見ている。"
+    narrate "直すのは、一枚撮ったあとで、いい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10503,6 +10511,7 @@ scene_22() {
     t_new_machine_talk
     t_first_color
     t_rush_order
+    t_apprentice_hands
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

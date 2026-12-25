@@ -6195,6 +6195,13 @@ k_night_street() {
     pause 0.5
 }
 
+# 集配の朝（番外編16）
+k_collect_morning() {
+    narrate "朝いちばんに、小さな車が、角に停まる。降りてきた人は、帽子を直してから、鍵を取り出した。"
+    narrate "この時間の街は、まだ、新聞配達と、鳩しか、起きていない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7262,6 +7269,7 @@ scene_16() {
     k_let_go
     k_inside_box
     k_night_street
+    k_collect_morning
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

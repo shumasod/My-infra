@@ -11411,6 +11411,13 @@ b_curtain() {
     pause 0.5
 }
 
+# 背もたれを倒す（番外編28）
+b_recline() {
+    narrate "背もたれを倒す前に、後ろの席を、そっと振り返る。"
+    narrate "小さく会釈をして、ゆっくり、五センチだけ、倒した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13150,6 +13157,7 @@ scene_28() {
     b_luggage
     b_seat_number
     b_curtain
+    b_recline
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

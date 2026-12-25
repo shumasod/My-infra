@@ -10157,6 +10157,34 @@ w_vending_hum() {
     pause 0.5
 }
 
+# 夜の駅の猫（番外編25）
+art_station_cat() {
+    art_enabled || return 0
+    local lines=(
+        "          /|    |/"
+        "         / |____| /"
+        "        (  o    o  )"
+        "         (   ==   )"
+        "       ___|      |___"
+        "      /___|_.--._|___/"
+        "       ~ 夜の駅の猫 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 狐に似た猫（番外編25）
+w_station_cat() {
+    art_station_cat
+    narrate "ホームの端から、細い顔の猫が、音もなく、入ってくる。"
+    narrate "狐に似た三角の耳を、ぴんと立てて、ゆっくり、構内を見まわす。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11735,6 +11763,7 @@ scene_25() {
     w_forgotten_bag
     w_lost_label
     w_vending_hum
+    w_station_cat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

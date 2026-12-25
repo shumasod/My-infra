@@ -10025,6 +10025,14 @@ v_night_mop() {
     pause 0.5
 }
 
+# また夕方に（番外編24）
+v_tomorrow_smoke() {
+    narrate "灯りを落とした建物の上で、煙突は、明日の夕方を、静かに待っている。"
+    narrate "朝になれば、薪が積まれ、釜に火が入り、のれんが、また風にゆれる。"
+    narrate "路地の奥で、湯気は、今日も、ちゃんと、あたたかかった。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11578,6 +11586,7 @@ scene_24() {
     v_bucket_stack
     v_drain_sound
     v_night_mop
+    v_tomorrow_smoke
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

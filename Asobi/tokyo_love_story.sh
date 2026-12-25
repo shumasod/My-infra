@@ -4537,6 +4537,14 @@ g_short_bangs() {
     pause 0.5
 }
 
+# 襖の向こうの声（番外編12）
+g_through_sliding_door() {
+    narrate "夜中に、目が覚めた。襖の向こうから、父と母の、低い話し声が、聞こえてくる。"
+    narrate "内容は、聞き取れない。ただ、声の高さだけが、ゆるやかに、上がったり、下がったりしている。"
+    narrate "リカは、布団の中で、息をひそめた。大人たちにも、夜に話さなければならないことが、あるのだと、そのとき、はじめて、知った。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5401,6 +5409,7 @@ scene_12() {
     g_first_solo_train
     g_platform_stranger
     g_short_bangs
+    g_through_sliding_door
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

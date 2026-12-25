@@ -9497,6 +9497,13 @@ u_grandchild_helper() {
     pause 0.5
 }
 
+# 猫の昼寝（番外編23）
+u_cat_nap() {
+    narrate "昼さがり、木箱の猫は、前足をそろえて、目を、細くしている。"
+    narrate "買いものの人が、いくら、行き来しても、尻尾の先だけが、ぴくりと動く。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10985,6 +10992,7 @@ scene_23() {
     u_closing_thanks
     u_old_shopkeeper
     u_grandchild_helper
+    u_cat_nap
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

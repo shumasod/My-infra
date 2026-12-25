@@ -7102,6 +7102,13 @@ n_short_night() {
     pause 0.5
 }
 
+# 朝露（番外編18）
+n_dew() {
+    narrate "ハンドルを握ると、冷たい露が、手のひらに、移った。"
+    narrate "夏でも、朝の金属は、冷たい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8287,6 +8294,7 @@ scene_18() {
     n_kitchen_light
     n_candy
     n_short_night
+    n_dew
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

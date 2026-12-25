@@ -7215,6 +7215,14 @@ n_bell() {
     pause 0.5
 }
 
+# 暗い窓（番外編18）
+n_dark_window() {
+    narrate "ある朝、その窓は、暗いままだった。"
+    narrate "ベルを鳴らそうとした指が、行き場をなくして、ハンドルに戻った。"
+    silence 2
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8413,6 +8421,7 @@ scene_18() {
     n_fog
     n_wave
     n_bell
+    n_dark_window
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

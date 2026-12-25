@@ -9902,6 +9902,13 @@ v_snow_window() {
     pause 0.5
 }
 
+# 赤い頬の帰り道（番外編24）
+v_red_cheeks() {
+    narrate "湯上がりの頬を、赤くした人たちが、のれんをくぐる。"
+    narrate "夜の空気に、ふっと、白い息がまじった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11441,6 +11448,7 @@ scene_24() {
     v_citrus_bath
     v_citrus_scent
     v_snow_window
+    v_red_cheeks
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

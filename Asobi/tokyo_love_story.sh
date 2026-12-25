@@ -11317,6 +11317,13 @@ f_dedication_again() {
     pause 0.5
 }
 
+# 最後の客（番外編27）
+f_last_customer() {
+    narrate "夕方、閉店のころ、最後の客が、戸を開けた。"
+    narrate "ほとんど、何も言わずに、一冊だけ、選んで、静かに、帰っていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13039,6 +13046,7 @@ scene_27() {
     f_inventory
     f_new_year_open
     f_dedication_again
+    f_last_customer
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

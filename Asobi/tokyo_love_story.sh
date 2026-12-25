@@ -10431,6 +10431,13 @@ w_gate_power() {
     pause 0.6
 }
 
+# 最初の電子音（番外編25）
+w_first_beep() {
+    narrate "ぴ、と、朝いちばんの電子音が、誰もいない改札に、小さく響いた。"
+    narrate "機械が、自分で、自分の声を、たしかめている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12039,6 +12046,7 @@ scene_25() {
     w_pale_sky
     w_first_check
     w_gate_power
+    w_first_beep
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

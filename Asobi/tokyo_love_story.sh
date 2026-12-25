@@ -4521,6 +4521,14 @@ g_first_solo_train() {
     pause 0.6
 }
 
+# ホームで見かけた誰か（番外編12）
+g_platform_stranger() {
+    narrate "乗り換えの駅。向かいのホームに、見知らぬ誰かが、立っていた。ふと、手を上げたように見えた。"
+    narrate "自分に向けたものか、別の誰かに向けたものか。リカは、どうしていいかわからず、小さく、手を上げ返した。"
+    narrate "電車が、二人のあいだを、通り過ぎた。向かいのホームは、もう、空っぽだった。名前も、知らないままだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5383,6 +5391,7 @@ scene_12() {
     g_exam_snack
     g_behind_camera
     g_first_solo_train
+    g_platform_stranger
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

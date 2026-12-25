@@ -8309,6 +8309,13 @@ q_request_read() {
     pause 0.5
 }
 
+# ひとりの口ずさみ（番外編21）
+q_hum_along() {
+    narrate "曲に合わせて、小さく、鼻歌が、もれた。"
+    narrate "音程は、すこし、あやしい。けれど、気持ちは、ちゃんと、のっている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9654,6 +9661,7 @@ scene_21() {
     q_program_opening
     q_postcard_read
     q_request_read
+    q_hum_along
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

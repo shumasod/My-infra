@@ -7716,6 +7716,35 @@ o_bud() {
     pause 0.5
 }
 
+# はじめての花（番外編19）
+art_first_flower() {
+    art_enabled || return 0
+    local lines=(
+        "          . * ."
+        "         * (@) *"
+        "          ' | '"
+        "            |"
+        "          __|__"
+        "         |_____|"
+        "       ~ ひらく朝 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_PINK}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# ひらく朝（番外編19）
+o_first_flower() {
+    art_first_flower
+    narrate "ある朝、蕾が、ほどけた。"
+    silence 2
+    narrate "音もなく、小さな花が、ひらいた。窓辺に、ほんの少し、春が、立ちあがった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8983,6 +9012,7 @@ scene_19() {
     o_dust
     o_still_green
     o_bud
+    o_first_flower
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

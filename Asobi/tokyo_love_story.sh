@@ -12211,6 +12211,13 @@ e_chime_store() {
     pause 0.5
 }
 
+# 赤とんぼ（番外編29）
+e_red_dragonfly() {
+    narrate "庭の上を、赤とんぼが、群れになって、飛んでいる。"
+    narrate "縁側の柱の先に、一匹だけ、じっと、とまった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14046,6 +14053,7 @@ scene_29() {
     e_cicada_fewer
     e_first_cool
     e_chime_store
+    e_red_dragonfly
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

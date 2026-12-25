@@ -9032,6 +9032,14 @@ t_negative_drawer() {
     pause 0.6
 }
 
+# 光にかざす（番外編22）
+t_hold_to_light() {
+    narrate "主人は、ときどき、原板を、窓の光に、かざしてみる。"
+    narrate "白と黒が、逆になった顔が、こちらを、見かえしてくる。"
+    narrate "そのなかに、もう、会えない人もいる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10460,6 +10468,7 @@ scene_22() {
     t_caption_ink
     t_ledger_names
     t_negative_drawer
+    t_hold_to_light
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

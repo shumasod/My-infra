@@ -6778,6 +6778,13 @@ l_cleaning() {
     pause 0.5
 }
 
+# ひとりの客（番外編17）
+l_stranger() {
+    narrate "そのとき、駅員室の扉が、からりと開いた。通りがかりの、見知らぬ人が、立っていた。"
+    narrate "「その傘、まだ、ありますか」。声は、少し、息が上がっていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7920,6 +7927,7 @@ scene_17() {
     l_counting_days
     l_window_rain
     l_cleaning
+    l_stranger
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

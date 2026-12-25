@@ -10370,6 +10370,13 @@ w_track_crew() {
     pause 0.5
 }
 
+# 槌の音（番外編25）
+w_hammer_taps() {
+    narrate "小さな槌が、線路の金具を、こん、こん、と、ひとつずつ、たしかめていく。"
+    narrate "音が、澄んでいれば、大丈夫。にごっていれば、もう一度。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11972,6 +11979,7 @@ scene_25() {
     w_alarm_ring
     w_patrol_lamp
     w_track_crew
+    w_hammer_taps
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

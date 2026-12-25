@@ -8064,6 +8064,14 @@ p_red_leaves() {
     pause 0.5
 }
 
+# 刻まれた文字（番外編20）
+p_carved_letters() {
+    narrate "背もたれの裏に、小さな文字が、刻まれている。"
+    narrate "ふたつの頭文字。かすれて、もう、ほとんど読めない。"
+    narrate "刻んだ人たちが、いまも、仲良しかどうかは、ベンチは、知らない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9375,6 +9383,7 @@ scene_20() {
     p_dropped_glove
     p_glove_returns
     p_red_leaves
+    p_carved_letters
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

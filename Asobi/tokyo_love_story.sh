@@ -9976,6 +9976,13 @@ v_patched_tile() {
     pause 0.5
 }
 
+# 塀の上の猫（番外編24）
+v_cat_on_wall() {
+    narrate "建物の外の塀の上に、猫が、一匹、丸くなっている。"
+    narrate "ちょうど、浴場の壁の、あたたかいところに、背中をつけて。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11525,6 +11532,7 @@ scene_24() {
     v_new_year_deco
     v_plumber_visit
     v_patched_tile
+    v_cat_on_wall
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

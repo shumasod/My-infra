@@ -13086,6 +13086,13 @@ z_spring_again() {
     pause 0.5
 }
 
+# 灯の点検（番外編31）
+z_lamp_check() {
+    narrate "今夜も、灯りの点検から、一日の終わりが始まる。"
+    narrate "電球を、ひとつ、指で、確かめるように、なでた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15034,6 +15041,7 @@ scene_31() {
     z_reread
     z_reply
     z_spring_again
+    z_lamp_check
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

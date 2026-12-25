@@ -8980,6 +8980,14 @@ t_festival_lineup() {
     pause 0.5
 }
 
+# 旅立ちの記念（番外編22）
+t_leaving_town() {
+    narrate "春、ひとり、遠くの町へ、出ていく若者が、やってきた。"
+    narrate "「向こうに、持っていきたいんです。」"
+    narrate "声は、すこし、早口だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10404,6 +10412,7 @@ scene_22() {
     t_summer_heat
     t_fan_swing
     t_festival_lineup
+    t_leaving_town
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

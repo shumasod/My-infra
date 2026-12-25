@@ -10320,6 +10320,14 @@ w_night_kettle() {
     pause 0.5
 }
 
+# 走り書きの申し送り（番外編25）
+w_night_note() {
+    narrate "机の上のメモに、ひとこと、走り書きが、残される。"
+    narrate "「忘れもの一件、ベンチ。猫、異常なし。」"
+    narrate "朝の人へ、夜の人から、静かな、手紙のように。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11918,6 +11926,7 @@ scene_25() {
     w_winter_cold
     w_white_breath
     w_night_kettle
+    w_night_note
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

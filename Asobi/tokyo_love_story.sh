@@ -9312,6 +9312,13 @@ u_festival_eve() {
     pause 0.5
 }
 
+# 太鼓の稽古（番外編23）
+u_drum_practice() {
+    narrate "集会所の奥から、太鼓の稽古の音が、どん、どんと、聞こえてくる。"
+    narrate "最初は、ばらばら。でも、いつのまにか、拍が、そろってくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10779,6 +10786,7 @@ scene_23() {
     u_faded_banner
     u_lantern_hanging
     u_festival_eve
+    u_drum_practice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

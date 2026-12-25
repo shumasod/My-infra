@@ -9412,6 +9412,14 @@ u_blown_leaves() {
     pause 0.5
 }
 
+# 焼き芋の車（番外編23）
+u_roasted_potato() {
+    narrate "石焼き芋の車が、のろのろと、通りを、流していく。"
+    narrate "節をつけた呼び声が、屋根に、ほんのり、反響する。"
+    narrate "買った人の手の中で、紙袋が、じんわり、温かい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10889,6 +10897,7 @@ scene_23() {
     u_dark_voices
     u_light_returns
     u_blown_leaves
+    u_roasted_potato
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

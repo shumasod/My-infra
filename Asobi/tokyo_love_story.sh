@@ -7230,6 +7230,13 @@ n_light_returns() {
     pause 0.5
 }
 
+# 霜の朝（番外編18）
+n_frost() {
+    narrate "霜が降りた朝は、自転車のサドルまで、白く、凍っていた。"
+    narrate "手のひらで、ひとなでして、白いものを、払い落とす。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8430,6 +8437,7 @@ scene_18() {
     n_bell
     n_dark_window
     n_light_returns
+    n_frost
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

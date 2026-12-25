@@ -11545,6 +11545,35 @@ b_stranger_sleep() {
     pause 0.5
 }
 
+# 夜のサービスエリア（番外編28）
+art_service_area() {
+    art_enabled || return 0
+    local lines=(
+        ".----------------------------."
+        "|    o        o        o     |"
+        "|    |        |        |     |"
+        "|    |  ______|________|___  |"
+        "| ___|_|  []  []  []  []  |_ |"
+        "| __________________________ |"
+        "'----------------------------'"
+        "  ~ サービスエリアの灯 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# サービスエリアの灯（番外編28）
+b_service_area() {
+    art_service_area
+    narrate "バスが、サービスエリアの駐車場に、静かに滑りこむ。"
+    narrate "白い灯りの下で、湯気のように、人影がゆらいでいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13300,6 +13329,7 @@ scene_28() {
     b_first_doze
     b_shoulder
     b_stranger_sleep
+    b_service_area
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

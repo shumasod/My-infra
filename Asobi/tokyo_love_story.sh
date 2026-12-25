@@ -10264,6 +10264,13 @@ w_taxi_line() {
     pause 0.5
 }
 
+# 運転手の缶コーヒー（番外編25）
+w_driver_can() {
+    narrate "運転席の人が、窓をほんの少しだけ開けて、缶コーヒーを、傾ける。"
+    narrate "今夜の、ひとり目のお客さんを、待ちながら。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11854,6 +11861,7 @@ scene_25() {
     w_coin_return
     w_notice_board
     w_taxi_line
+    w_driver_can
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

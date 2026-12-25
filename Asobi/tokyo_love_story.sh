@@ -5,7 +5,7 @@ shopt -s extglob
 #
 # 東京ラブストーリー - カンチ！カンチ！カンチ！
 # 作成日: 2026-03-23
-# バージョン: 3.3
+# バージョン: 3.4
 #
 # 赤名リカが永尾完治（カンチ）を呼び続けるドラマ風シェルスクリプト
 # v2.0: 新カラー・演出ヘルパー関数を追加、描写を全面強化
@@ -22,6 +22,7 @@ shopt -s extglob
 # v3.1: 番外編22「古い写真館」・番外編23「商店街の夕暮れ」を追加
 # v3.2: 番外編24「銭湯の湯気」・番外編25「終電後の改札」を追加
 # v3.3: 番外編26「屋上の洗濯物」・番外編27「古本屋の午後」を追加
+# v3.4: 番外編28「夜行バスの窓」・番外編29「縁側の夏」を追加
 #
 
 # 共通ライブラリの読み込み
@@ -29,7 +30,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/../lib/common.sh"
 
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
-readonly VERSION="3.3"
+readonly VERSION="3.4"
 
 # 高速モード（--fast）: 待機時間を省略する
 declare g_fast=false
@@ -11360,6 +11361,14 @@ f_shutter() {
     pause 0.8
 }
 
+# 窓側の席（番外編28）
+b_cover() {
+    narrate "夜行バスの、窓側の席に、ひとり、腰をおろす。"
+    narrate "窓はひとつ。その向こうを、夜がまるごと、通り過ぎていく。"
+    narrate "これは、ひと晩ぶんの、窓の話。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12003,7 +12012,7 @@ play_random_beat() {
     local fn
     local -a beats=()
     while IFS= read -r fn; do
-        if [[ "$fn" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
+        if [[ "$fn" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
             beats+=("$fn")
         fi
     done < <(compgen -A function)
@@ -13087,6 +13096,14 @@ scene_27() {
     f_shutter
 }
 
+# ===== 番外編28: 夜行バスの窓 =====
+
+scene_28() {
+    chapter_title "【番外編】 夜行バスの窓 — ひとつの窓の向こうを、夜が通り過ぎて朝になるまで"
+
+    b_cover
+}
+
 # ===== ボーナスモード: カンチ連呼 =====
 
 kanchi_loop() {
@@ -13251,7 +13268,7 @@ declare g_step=false
 # 場面（beat_* / m_* / s_*）の直前で、キー入力を待つ。q で終了。常に 0 を返す
 step_hook() {
     local key=""
-    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
+    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
         printf '\033[2m  ── 何かキーで次の場面へ（q で終了） ──\033[0m\n' >&2
         if ! read -rsn1 key </dev/tty; then
             key="q"
@@ -13421,6 +13438,7 @@ show_usage() {
   $PROG_NAME --scene 25         # 番外編「終電後の改札」だけ再生
   $PROG_NAME --scene 26         # 番外編「屋上の洗濯物」だけ再生
   $PROG_NAME --scene 27         # 番外編「古本屋の午後」だけ再生
+  $PROG_NAME --scene 28         # 番外編「夜行バスの窓」だけ再生
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --cast               # 登場人物の紹介
   $PROG_NAME --credits            # エンドクレジットだけを再生
@@ -13553,7 +13571,7 @@ count_scene_beats() {
     local fn="$1" line count=0
     while IFS= read -r line; do
         # declare -f の出力では、各行が「    関数名;」の形になる（関数の最後の行だけ「;」がつかない）
-        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f)_[a-z0-9_]+\;?$ && "$line" != *beat_divider* ]]; then
+        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b)_[a-z0-9_]+\;?$ && "$line" != *beat_divider* ]]; then
             count=$((count + 1))
         fi
     done < <(declare -f "$fn")
@@ -13664,7 +13682,7 @@ declare -i g_repeat=1
 declare g_opt_source="コマンドライン"
 
 # シーン一覧（順番どおりに再生される）
-declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9 scene_10 scene_11 scene_12 scene_13 scene_14 scene_15 scene_16 scene_17 scene_18 scene_19 scene_20 scene_21 scene_22 scene_23 scene_24 scene_25 scene_26 scene_27)
+declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9 scene_10 scene_11 scene_12 scene_13 scene_14 scene_15 scene_16 scene_17 scene_18 scene_19 scene_20 scene_21 scene_22 scene_23 scene_24 scene_25 scene_26 scene_27 scene_28)
 # 通常の再生に含めるシーン数（これより後ろは --extras のときだけ再生する番外編）
 declare -ri CORE_SCENE_COUNT=6
 declare g_extras=false
@@ -13696,6 +13714,7 @@ declare -a SCENE_TITLES=(
     "番外編 終電後の改札 — 最後の電車のあと、夜の番をする扉"
     "番外編 屋上の洗濯物 — 二本の支柱のあいだで、ひと巡りの季節を干してきた紐"
     "番外編 古本屋の午後 — 光とほこりと背表紙のあいだを流れる、ひと巡りの季節"
+    "番外編 夜行バスの窓 — ひとつの窓の向こうを、夜が通り過ぎて朝になるまで"
 )
 
 # --from / --to の値が 1〜シーン数の整数か確認する
@@ -13736,6 +13755,7 @@ declare -a SCENE_SYNOPSES=(
     "最終電車が去ったあとの駅で、尾灯、静まる改札、掃除のほうき、忘れもの、夜の猫、雨音、見回りの光、そして始発の朝までの、いくつもの夜。"
     "古い集合住宅の屋上に渡された一本の紐。春の風、雀、片方だけの靴下、取りこみの雨、夏の熱、秋のとんぼ、初霜、たるむ紐、小さな服が大きくなる列、そして空になった物干し竿まで、ひと巡りの季節。"
     "路地の角の小さな古本屋。戸のベル、光のなかのほこり、余白の鉛筆、見返しの献辞、値札シールの重なり、雨の日の湿った箱、夏の扇風機、冬のストーブ、そして閉店のシャッターまで、ひと巡りの午後。"
+    "夜行バスの窓側の席から見るひと晩。乗車の列、倒す背もたれ、肩にもたれる見知らぬ人、サービスエリアの灯、くもる窓、タイヤの子守歌、トンネルのオレンジ、藍色の空、そして日の出と到着まで。"
 )
 
 synopsis_scenes() {

@@ -7604,6 +7604,13 @@ o_night_window() {
     pause 0.5
 }
 
+# 夕立（番外編19）
+o_evening_storm() {
+    narrate "突然の夕立で、窓の外が、一瞬で、暗くなった。"
+    narrate "あわてて窓を閉めて、鉢を、部屋の奥へ移す。風が、カーテンを、ふくらませた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8855,6 +8862,7 @@ scene_19() {
     o_visitor_remark
     o_stretching
     o_night_window
+    o_evening_storm
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

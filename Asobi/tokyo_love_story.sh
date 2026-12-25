@@ -6631,6 +6631,13 @@ l_morning_sky() {
     pause 0.5
 }
 
+# 持たれる日（番外編17）
+l_carried() {
+    narrate "曇りの朝は、傘は、鞄の隣に、並んで歩いた。降らなければ、一度も、開かれない。"
+    narrate "それでも、持たれているだけで、傘は、少し誇らしかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7755,6 +7762,7 @@ scene_17() {
     l_hall_neighbors
     l_dry
     l_morning_sky
+    l_carried
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

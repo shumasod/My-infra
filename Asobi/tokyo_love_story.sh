@@ -5661,6 +5661,14 @@ j_timetable_swap() {
     pause 0.5
 }
 
+# 足音を聞き分ける（番外編15）
+j_footstep_ear() {
+    narrate "朝の通勤の時間、階段を、降りてくる足音には、それぞれの、速さがある。"
+    narrate "定期入れを、取り出す音。靴底の、こつん、という響き。ひとつ、ひとつが、違う。"
+    narrate "駅員は、顔を見なくても、毎日、同じ時間の、同じ足音の人を、おぼえていた。名前は、知らないままで。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6661,6 +6669,7 @@ scene_15() {
     j_announce_script
     j_lost_umbrella
     j_timetable_swap
+    j_footstep_ear
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

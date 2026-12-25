@@ -8727,6 +8727,14 @@ t_tall_tripod() {
     pause 0.5
 }
 
+# 黒い布（番外編22）
+t_black_cloth() {
+    narrate "カメラの後ろに、黒い布が、ふわりと、かけられる。"
+    narrate "布の中で、主人は、逆さまの景色を、じっとのぞきこむ。"
+    narrate "世界が、いったん、ひっくり返ってから、ちょうどよく、収まる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10123,6 +10131,7 @@ scene_22() {
     t_curtain_backdrop
     t_round_stool
     t_tall_tripod
+    t_black_cloth
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

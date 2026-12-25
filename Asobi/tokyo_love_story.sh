@@ -9443,6 +9443,13 @@ u_mochi_steam() {
     pause 0.5
 }
 
+# 雪の朝の商店街（番外編23）
+u_snow_morning() {
+    narrate "雪の降った朝の、アーケードの外側は、まっしろに、静まりかえっていた。"
+    narrate "屋根の下だけが、ふだんどおりの、色をしている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10924,6 +10931,7 @@ scene_23() {
     u_north_wind
     u_new_year_decor
     u_mochi_steam
+    u_snow_morning
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

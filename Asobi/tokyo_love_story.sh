@@ -4597,6 +4597,15 @@ g_lunch_box_handed() {
     pause 0.6
 }
 
+# アルバムの最後のページ（番外編12）
+g_album_last_page() {
+    narrate "アルバムの最後のページは、写真が、一枚も、貼られていなかった。糊の跡さえ、ない。"
+    narrate "空白は、これから、貼られるはずの時間のために、取ってあるように見えた。"
+    narrate "リカは、アルバムを、ゆっくり、閉じた。表紙の布の手触りが、掌に、残った。"
+    narrate "そうして、少女は、東京へと向かう、電車に、乗った。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5466,6 +5475,7 @@ scene_12() {
     g_dog_goodbye
     g_first_packing
     g_lunch_box_handed
+    g_album_last_page
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

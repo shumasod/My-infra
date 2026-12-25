@@ -12457,6 +12457,13 @@ x_old_cap() {
     pause 0.5
 }
 
+# 袋を持つ子（番外編30）
+x_child_bag() {
+    narrate "小さな子が、自分の背丈ほどの袋を、両手で提げている。"
+    narrate "中身は、きっと、今夜の、いちばん大きな話題だ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14324,6 +14331,7 @@ scene_30() {
     x_steam_stall
     x_soup_cup
     x_old_cap
+    x_child_bag
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -6953,6 +6953,33 @@ n_count() {
     pause 0.5
 }
 
+# 配達の自転車（番外編18）
+art_delivery_bike() {
+    art_enabled || return 0
+    local lines=(
+        "          ____________"
+        "         |  ========  |"
+        "     ____|____________|__"
+        "    ( () )-----------( () )"
+        "     '--'             '--'"
+        "        ~ 配達の自転車 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 自転車の点検（番外編18）
+n_bike_check() {
+    art_delivery_bike
+    narrate "ライト、ベル、ブレーキ。毎朝、同じ順番で、確かめる。"
+    narrate "小さな儀式のようなものだった。これが済んで、やっと、朝になる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8123,6 +8150,7 @@ scene_18() {
     n_ink_smell
     n_inserts
     n_count
+    n_bike_check
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

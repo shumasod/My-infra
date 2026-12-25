@@ -7258,6 +7258,13 @@ n_icy_slope() {
     pause 0.5
 }
 
+# 年の暮れの束（番外編18）
+n_year_end() {
+    narrate "年の暮れの新聞は、広告が増えて、束が、ひとまわり、重い。"
+    narrate "前かごが、きしむ。それでも、前へ、進んでいく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8462,6 +8469,7 @@ scene_18() {
     n_other_glove
     n_white_breath
     n_icy_slope
+    n_year_end
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

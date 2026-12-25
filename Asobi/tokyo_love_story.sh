@@ -5336,6 +5336,32 @@ i_extra_cookie() {
     pause 0.5
 }
 
+# 閉店の札（番外編14）
+art_closed_plate() {
+    art_enabled || return 0
+    local lines=(
+        "       ||"
+        "    ___||___"
+        "   | CLOSED |"
+        "   |________|"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SHADOW}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 閉店の札（番外編14）
+i_closed_plate() {
+    art_closed_plate
+    narrate "夕方六時。入口の札を、「営業中」から、「準備中」へ、裏返す。"
+    narrate "カタン、と小さな音。外の世界と、店の中の世界が、そこで、ひとつ、区切られる。"
+    narrate "ドアの向こうの足音は、まだ、続いていた。マスターは、しばらく、札の裏表を、見比べていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6298,6 +6324,7 @@ scene_14() {
     i_laugh_table
     i_never_ask
     i_extra_cookie
+    i_closed_plate
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

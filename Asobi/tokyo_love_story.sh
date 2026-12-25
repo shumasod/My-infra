@@ -9635,6 +9635,13 @@ v_old_scale() {
     pause 0.5
 }
 
+# 四分遅れの大時計（番外編24）
+v_wall_clock() {
+    narrate "壁の大きな時計は、いつも、四分だけ、遅れている。"
+    narrate "誰も、直そうとしない。その四分に、みんな、少し、助けられている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11146,6 +11153,7 @@ scene_24() {
     v_coin_dish
     v_changing_room
     v_old_scale
+    v_wall_clock
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

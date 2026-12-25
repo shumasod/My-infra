@@ -9335,6 +9335,14 @@ u_goldfish_scoop() {
     pause 0.5
 }
 
+# 屋根にあたる雨（番外編23）
+u_rain_on_roof() {
+    narrate "ある日の夕方、雨が、アーケードの屋根を、たたきはじめた。"
+    narrate "ぱらぱらが、ざあざあに、かわる。"
+    narrate "道の人たちは、屋根の下で、少しだけ、声を、大きくして、話す。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10805,6 +10813,7 @@ scene_23() {
     u_drum_practice
     u_yukata_child
     u_goldfish_scoop
+    u_rain_on_roof
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

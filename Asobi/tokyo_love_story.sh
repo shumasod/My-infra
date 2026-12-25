@@ -6270,6 +6270,13 @@ k_machine() {
     pause 0.5
 }
 
+# 消印（番外編16）
+k_postmark() {
+    narrate "ぱん、と小さな音。切手の上に、丸い印が、押された。日付と、場所だけが、そこに残る。"
+    narrate "これで、この葉書は、正式な、旅人になった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7345,6 +7352,7 @@ scene_16() {
     k_big_building
     k_sorting_room
     k_machine
+    k_postmark
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

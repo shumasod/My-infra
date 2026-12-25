@@ -4977,6 +4977,14 @@ h_platform_mother() {
     pause 0.6
 }
 
+# 車窓の川（番外編13）
+h_river_goodbye() {
+    narrate "電車は、ほどなく、鉄橋に差しかかった。窓の外に、見慣れた川が、ひろがる。"
+    narrate "いつも、岸から見ていた川を、はじめて、上から見た。思ったよりも、細くて、長い。"
+    narrate "水は、いつもと、同じ速さで、流れている。川は、少年が出ていくことを、まるで、気にしていないようだった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5895,6 +5903,7 @@ scene_13() {
     h_fathers_bill
     h_first_ticket
     h_platform_mother
+    h_river_goodbye
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

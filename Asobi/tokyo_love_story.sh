@@ -6355,6 +6355,13 @@ k_morning_bag() {
     pause 0.5
 }
 
+# 配達の人（番外編16）
+k_carrier() {
+    narrate "鞄を斜めにかけた人が、ヘルメットの紐を、きゅっと締める。空は、薄い雲で、白かった。"
+    narrate "この街の道を、目をつぶっても、歩けるくらい、知っている人だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7442,6 +7449,7 @@ scene_16() {
     k_beside_rails
     k_other_town_room
     k_morning_bag
+    k_carrier
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

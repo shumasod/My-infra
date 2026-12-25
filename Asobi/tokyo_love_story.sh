@@ -12106,6 +12106,13 @@ e_homework() {
     pause 0.5
 }
 
+# 蟻の行列（番外編29）
+e_ant_line() {
+    narrate "縁の下から、蟻の行列が、庭の向こうへ、続いている。"
+    narrate "落ちた種ひとつを、みんなで、運んでいるところだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13926,6 +13933,7 @@ scene_29() {
     e_diary
     e_crayon
     e_homework
+    e_ant_line
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

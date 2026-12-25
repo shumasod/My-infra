@@ -8278,6 +8278,13 @@ q_kettle() {
     pause 0.5
 }
 
+# 湯気のたつカップ（番外編21）
+q_cup_steam() {
+    narrate "湯気の立つカップが、ラジオの前に、置かれた。"
+    narrate "白い湯気が、ゆっくり、箱のまえを、横ぎっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9619,6 +9626,7 @@ scene_21() {
     q_static
     q_first_voice
     q_kettle
+    q_cup_steam
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

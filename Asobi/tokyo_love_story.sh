@@ -5773,6 +5773,14 @@ j_rain_platform() {
     pause 0.5
 }
 
+# 濡れた床の注意札（番外編15）
+j_wet_floor() {
+    narrate "階段に、「足元注意」の札を、置いた。雨で、濡れた床は、思ったより、滑る。"
+    narrate "傘を、閉じる人。傘を、持ち直す人。その全員に、「お気をつけて」と、声をかけた。"
+    narrate "誰も、転ばない日は、それだけで、日誌の、いい日になる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6787,6 +6795,7 @@ scene_15() {
     j_night_round
     j_stray_cat
     j_rain_platform
+    j_wet_floor
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

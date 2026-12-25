@@ -13072,6 +13072,13 @@ z_reread() {
     pause 0.5
 }
 
+# 届いた返事（番外編31）
+z_reply() {
+    narrate "補給船が、細い封筒を、ひとつ、置いていった。"
+    narrate "封を切る前に、お茶を、一杯、いれなおした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15018,6 +15025,7 @@ scene_31() {
     z_count_nights
     z_desk
     z_reread
+    z_reply
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

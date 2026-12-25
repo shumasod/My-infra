@@ -12169,6 +12169,13 @@ e_welcome_fire() {
     pause 0.5
 }
 
+# 遠い人への葉書（番外編29）
+e_postcard() {
+    narrate "縁側の机で、遠くに住む人へ、葉書を一枚書く。"
+    narrate "近況の最後に、「こちらは、風鈴が、よく鳴っています」と、添えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13998,6 +14005,7 @@ scene_29() {
     e_moon
     e_stars
     e_welcome_fire
+    e_postcard
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

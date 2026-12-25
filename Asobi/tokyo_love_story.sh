@@ -6059,6 +6059,13 @@ k_crossed_out() {
     pause 0.5
 }
 
+# 筆跡のくせ（番外編16）
+k_handwriting() {
+    narrate "「の」の最後を、少し跳ねさせる。急ぐと、右に傾く。何年も、変わらない、くせ。"
+    narrate "この字を見れば、読む人は、すぐに誰からか、わかってしまうだろう。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7113,6 +7120,7 @@ scene_16() {
     k_pen_choice
     k_first_line
     k_crossed_out
+    k_handwriting
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

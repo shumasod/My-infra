@@ -9693,6 +9693,13 @@ v_mural() {
     pause 0.6
 }
 
+# かけ湯（番外編24）
+v_first_splash() {
+    narrate "湯船に入る前に、かけ湯を、ひとつ。"
+    narrate "あたたかさは、足先から、ゆっくり、上へのぼっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11209,6 +11216,7 @@ scene_24() {
     v_wooden_bucket
     v_steam_ceiling
     v_mural
+    v_first_splash
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -6695,6 +6695,13 @@ l_forgotten() {
     pause 0.5
 }
 
+# 閉まった扉（番外編17）
+l_door_closed() {
+    narrate "ホームから、持ち主が、振り返った。けれど、電車は、もう、動き出していた。"
+    narrate "窓の中の傘が、遠ざかる。持ち主の手が、一瞬、空を、つかんだ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7828,6 +7835,7 @@ scene_17() {
     l_train
     l_dozing
     l_forgotten
+    l_door_closed
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

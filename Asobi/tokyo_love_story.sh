@@ -7555,6 +7555,13 @@ o_evening_water() {
     pause 0.5
 }
 
+# 扇風機の風（番外編19）
+o_fan() {
+    narrate "扇風機の首が、ゆっくり、左右に揺れる。風が、窓辺まで届くたび、葉が、そろって、うなずいた。"
+    narrate "同意しているようにも、眠そうなようにも、見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8799,6 +8806,7 @@ scene_19() {
     o_strong_sun
     o_curtain
     o_evening_water
+    o_fan
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

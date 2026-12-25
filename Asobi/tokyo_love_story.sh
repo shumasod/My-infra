@@ -7144,6 +7144,13 @@ n_first_cicada() {
     pause 0.5
 }
 
+# 帰り道（番外編18）
+n_summer_return() {
+    narrate "配り終えた帰り道、自販機で、冷たい麦茶を買う。"
+    narrate "缶を額に当てると、一日ぶんの眠気が、すっと、遠のいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8335,6 +8342,7 @@ scene_18() {
     n_bakery
     n_park_shortcut
     n_first_cicada
+    n_summer_return
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

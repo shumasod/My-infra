@@ -12839,6 +12839,13 @@ z_summer_sea() {
     pause 0.5
 }
 
+# 熱い手すり（番外編31）
+z_hot_rail() {
+    narrate "昼間の手すりは、触れないほど、熱くなる。"
+    narrate "夕方には、同じ鉄が、風を吸って、ひんやり、落ち着く。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14758,6 +14765,7 @@ scene_31() {
     z_morning_after
     z_driftwood
     z_summer_sea
+    z_hot_rail
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

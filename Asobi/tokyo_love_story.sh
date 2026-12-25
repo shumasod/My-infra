@@ -10803,6 +10803,13 @@ y_frozen_sheet() {
     pause 0.5
 }
 
+# 白い息（番外編26）
+y_pegging_breath() {
+    narrate "洗濯ばさみを、口にくわえて、一枚ずつ、留めていく。"
+    narrate "吐く息が、白くて、手のひらの湯気と、ひとつになる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12458,6 +12465,7 @@ scene_26() {
     y_early_dusk
     y_first_frost
     y_frozen_sheet
+    y_pegging_breath
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -8409,6 +8409,32 @@ q_unsent_letter() {
     pause 0.5
 }
 
+# 放送中のランプ（番外編21）
+art_onair_lamp() {
+    art_enabled || return 0
+    local lines=(
+        "    .--------------."
+        "    |  ON  AIR     |"
+        "    |    (  *  )   |"
+        "    '--------------'"
+        "      ~ 放送中 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_HEART}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 時報（番外編21）
+q_time_signal() {
+    art_onair_lamp
+    narrate "ぽん、ぽん、ぽん。時報が、鳴った。"
+    narrate "夜は、ちゃんと、時間といっしょに、進んでいる。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9767,6 +9793,7 @@ scene_21() {
     q_sleepy_child
     q_sleepless
     q_unsent_letter
+    q_time_signal
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

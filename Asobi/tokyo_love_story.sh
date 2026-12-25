@@ -10705,6 +10705,13 @@ y_summer_dress() {
     pause 0.5
 }
 
+# 夜の洗濯物（番外編26）
+y_night_laundry() {
+    narrate "うっかり、取りこむのを忘れた洗濯物が、夜のあいだ、屋上に残された。"
+    narrate "月の光をあびた白いシャツが、ぼんやり、人の形に見える。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12349,6 +12356,7 @@ scene_26() {
     y_hose
     y_bigger_clothes
     y_summer_dress
+    y_night_laundry
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

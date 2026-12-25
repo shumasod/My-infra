@@ -10106,6 +10106,13 @@ w_cleaner_cart() {
     pause 0.5
 }
 
+# ほうきの拍子（番外編25）
+w_broom_rhythm() {
+    narrate "ほうきの穂先が、さっ、さっ、と、一定の拍子で、床をはく。"
+    narrate "その音に合わせて、夜は、少しだけ、整っていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11677,6 +11684,7 @@ scene_25() {
     w_shutter_down
     w_light_half
     w_cleaner_cart
+    w_broom_rhythm
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

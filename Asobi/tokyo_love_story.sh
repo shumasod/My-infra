@@ -435,7 +435,10 @@ EOF
 
     typewriter "          1991年、東京。あの夏の物語が、今蘇る。" 0.05 "$C_NARR"
     echo ""
-    pause 1.5
+    pause 0.8
+    typewriter "          愛することの眩しさ。傷つくことの美しさ。" 0.05 "$C_SAKURA"
+    echo ""
+    pause 1.0
     echo -e "          ${C_RIKA}赤名リカ${C_RESET}  と  ${C_KANCHI}永尾完治（カンチ）${C_RESET}"
     echo ""
     pause 1.0
@@ -450,27 +453,44 @@ scene_1() {
     echo -e "${C_SCENE}  【第1話】 出会い — 東京の街で${C_RESET}"
     scene_break
 
-    narrate "東京・新宿。人混みの中で、リカは運命の人に出会う。"
-
+    narrate "1991年8月。東京・新宿。夕暮れの熱気が、まだ街に漂っていた。"
     pause 0.5
+    narrate "赤名リカは、愛媛から転勤してきたばかりだった。"
+    pause 0.8
+
     kanchi_says "あの…すみません、この辺に喫茶店はありますか？"
     pause 0.5
     rika_says "えっ？ あ、あるよ！あそこの角を曲がって！"
-    pause 0.8
-    narrate "リカはカンチを見た瞬間、何かを感じた。"
     pause 0.5
+    kanchi_says "ありがとうございます。えっと…愛媛から来たんですか？"
+    pause 0.5
+    rika_says "なんでわかるの！？"
+    pause 0.5
+    kanchi_says "なんとなく…雰囲気が、東京っぽくないっていうか。"
+    pause 0.8
+
+    narrate "リカはカンチを見た瞬間、胸の奥で何かが弾けた。"
+    narrate "それは理屈じゃない。ただの、直感だった。"
+    pause 0.5
+
     rika_says "ねえ、お名前は？"
     pause 0.5
     kanchi_says "永尾…永尾完治といいます。"
     pause 0.5
     rika_says "カンチ！ カンチって呼んでいい？"
+    pause 0.5
+    kanchi_says "え…まあ、いいですけど。"
     pause 0.8
+
+    narrate "リカはまっすぐにカンチを見つめ、笑った。"
+    narrate "その笑顔が、眩しすぎた。"
 
     echo ""
     rika_kanchi 1 "soft"
     pause 0.5
     art_meeting
-    narrate "その日から、リカの「カンチ！」は始まった。"
+    sparkle_effect "その日から、リカの「カンチ！」は始まった。" "$C_PINK"
+    pause 0.5
 }
 
 # ===== シーン2: 追いかけるリカ =====
@@ -480,26 +500,51 @@ scene_2() {
     echo -e "${C_SCENE}  【第2話】 追いかけて — 渋谷の交差点${C_RESET}"
     scene_break
 
+    narrate "二人は仕事仲間になった。リカはカンチを、毎日追いかけた。"
+    pause 0.5
+    narrate "カンチには、故郷に好きな人がいた。でもリカは、止まれなかった。"
+    pause 0.8
+
     narrate "渋谷のスクランブル交差点。人の波の中でリカはカンチを見つけた。"
     art_shibuya
-    pause 0.5
+    pause 0.3
 
     rika_kanchi 2 "normal"
     pause 0.5
     kanchi_says "え？リカ？なんでここに？"
     pause 0.5
-    rika_says "探してたんだよ！ずっと！"
+    rika_says "探してたんだよ！ずっと！なんで電話出ないの！"
+    pause 0.5
+    kanchi_says "ちょっと…さくらに会ってた。"
+    pause 1.0
+    narrate "一瞬、リカの笑顔が凍りついた。"
     pause 0.8
 
-    narrate "リカは人混みをかき分けて走った。"
+    rika_says "…そっか。"
     pause 0.5
+    rika_says "でも今夜、海行こうよ。海！"
+    pause 0.5
+    kanchi_says "急すぎだろ…。"
+    pause 0.5
+    rika_says "いいじゃん！ 夜の海！ カンチと！"
+    pause 0.8
+
+    narrate "二人は深夜、湘南の海辺へ向かった。"
+    art_seaside
+    pause 0.3
+
+    narrate "波の音の中で、リカは走った。"
     rika_kanchi 3 "normal"
     pause 0.5
-    kanchi_says "待って、リカ！危ない！"
+    kanchi_says "待って、リカ！靴が濡れる！"
+    pause 0.5
+    rika_says "いいじゃん！ 濡れたって！"
     pause 0.8
-    narrate "でもリカは止まらない。カンチに届けたい気持ちで、胸がいっぱいだった。"
+    narrate "カンチに届けたい気持ちで、胸がいっぱいだった。"
     pause 0.5
     rika_kanchi 1 "loud"
+    pause 0.5
+    narrate "リカの笑い声が、夜の波に混じって消えた。"
 }
 
 # ===== シーン3: 電話越しに =====

@@ -4904,6 +4904,14 @@ h_barber_chair() {
     pause 0.5
 }
 
+# 声変わり（番外編13）
+h_voice_change() {
+    narrate "ある朝、「おはよう」と言った自分の声が、いつもと、少し、違っていた。低くて、かすれていた。"
+    narrate "母が、台所で、一瞬、手を止めた。それから、何も言わずに、味噌汁を、よそってくれた。"
+    narrate "喉の奥に、知らない誰かが、棲みはじめたようだった。少年は、その声に慣れるまで、しばらく、あまり、喋らなかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5813,6 +5821,7 @@ scene_13() {
     h_friend_moves
     h_unanswered_letter
     h_barber_chair
+    h_voice_change
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -11231,6 +11231,13 @@ f_hand_cart() {
     pause 0.5
 }
 
+# 本にはさまる落ち葉（番外編27）
+f_leaf_in_book() {
+    narrate "台の上の本に、一枚の落ち葉が、ふわりと、とまった。"
+    narrate "ページのあいだに、挟んでみると、まるで、はじめから、そこにいたかのようだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12941,6 +12948,7 @@ scene_27() {
     f_child_reader
     f_street_sale
     f_hand_cart
+    f_leaf_in_book
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -6923,6 +6923,13 @@ n_old_jacket() {
     pause 0.5
 }
 
+# 配達所の灯り（番外編18）
+n_depot() {
+    narrate "路地の奥に、ぽつんと、ひとつだけ灯りがついている。配達所の灯り。"
+    narrate "シャッターの隙間から、紙を束ねる、乾いた音が、もれていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8089,6 +8096,7 @@ scene_18() {
     n_alarm
     n_cold_floor
     n_old_jacket
+    n_depot
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

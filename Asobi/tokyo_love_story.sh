@@ -11736,6 +11736,13 @@ b_mist() {
     pause 0.5
 }
 
+# 地平の縁（番外編28）
+b_sunrise_edge() {
+    narrate "東の空の端が、うっすらと、桃色になってきた。"
+    narrate "窓の曇りを、手のひらでぬぐって、その色を、近くで見た。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13512,6 +13519,7 @@ scene_28() {
     b_blue_dark
     b_first_birds
     b_mist
+    b_sunrise_edge
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

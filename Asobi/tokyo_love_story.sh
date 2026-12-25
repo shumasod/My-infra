@@ -11778,6 +11778,13 @@ b_wake_cabin() {
     pause 0.5
 }
 
+# 毛布をたたむ（番外編28）
+b_folding_blanket() {
+    narrate "借りた毛布を、来たときと同じように、きちんと畳む。"
+    narrate "ひと晩だけの温もりを、折り目の中に、そっと閉じこめた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13557,6 +13564,7 @@ scene_28() {
     b_sunrise_edge
     b_sunrise
     b_wake_cabin
+    b_folding_blanket
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

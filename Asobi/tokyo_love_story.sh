@@ -10242,6 +10242,13 @@ w_ticket_machine() {
     pause 0.5
 }
 
+# 返却口の硬貨（番外編25）
+w_coin_return() {
+    narrate "返却口に、取り忘れられた硬貨が、ひとつ、残っている。"
+    narrate "薄暗い灯りの中で、小さく、静かに、光っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11829,6 +11836,7 @@ scene_25() {
     w_gutter_song
     w_recorded_voice
     w_ticket_machine
+    w_coin_return
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

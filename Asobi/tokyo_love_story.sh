@@ -6702,6 +6702,13 @@ l_door_closed() {
     pause 0.6
 }
 
+# 終点（番外編17）
+l_terminal() {
+    narrate "電車は、そのまま、終点まで走った。最後の駅で、乗客は、全員、降りた。"
+    narrate "車内に、人の気配が、なくなる。網棚の上の傘だけが、静かに、残っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7836,6 +7843,7 @@ scene_17() {
     l_dozing
     l_forgotten
     l_door_closed
+    l_terminal
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

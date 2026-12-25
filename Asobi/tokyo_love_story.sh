@@ -4456,6 +4456,14 @@ g_hill_bicycle() {
     pause 0.5
 }
 
+# 鍵つきの日記（番外編12）
+g_locked_diary() {
+    narrate "誕生日に、鍵つきの日記帳をもらった。小さな金色の鍵が、紐に通して、ついている。"
+    narrate "最初に書いたのは、「今日は、特に何もなかった」の一行だけ。それでも、鍵をかけると、不思議と、安心した。"
+    narrate "鍵は、どこに隠そう。引き出しの奥。靴下の中。結局、一番わかりやすい、筆箱に戻した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5310,6 +5318,7 @@ scene_12() {
     g_uniform_sleeves
     g_corridor_whispers
     g_hill_bicycle
+    g_locked_diary
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

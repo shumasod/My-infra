@@ -10185,6 +10185,13 @@ w_station_cat() {
     pause 0.6
 }
 
+# 猫の定位置（番外編25）
+w_cat_spot() {
+    narrate "猫は、案内灯の下の、いつもの場所で、ぐるりと、丸くなる。"
+    narrate "そこが、いちばん、風が当たらないのを、知っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11764,6 +11771,7 @@ scene_25() {
     w_lost_label
     w_vending_hum
     w_station_cat
+    w_cat_spot
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

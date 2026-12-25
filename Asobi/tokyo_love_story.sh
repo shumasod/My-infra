@@ -7458,6 +7458,13 @@ o_damp_air() {
     pause 0.5
 }
 
+# 水のやりすぎ（番外編19）
+o_too_much_water() {
+    narrate "心配のあまり、毎日、水をやっていたら、土が、いつまでも、乾かなかった。"
+    narrate "与えすぎることも、ときには、見守ることの、反対側にある。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8691,6 +8698,7 @@ scene_19() {
     o_first_shoot
     o_rain_window
     o_damp_air
+    o_too_much_water
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -5,7 +5,7 @@ shopt -s extglob
 #
 # 東京ラブストーリー - カンチ！カンチ！カンチ！
 # 作成日: 2026-03-23
-# バージョン: 3.1
+# バージョン: 3.2
 #
 # 赤名リカが永尾完治（カンチ）を呼び続けるドラマ風シェルスクリプト
 # v2.0: 新カラー・演出ヘルパー関数を追加、描写を全面強化
@@ -20,6 +20,7 @@ shopt -s extglob
 # v2.9: 番外編18「新聞配達の朝」・番外編19「窓辺の植木鉢」を追加
 # v3.0: 番外編20「公園のベンチ」・番外編21「ラジオの夜」を追加
 # v3.1: 番外編22「古い写真館」・番外編23「商店街の夕暮れ」を追加
+# v3.2: 番外編24「銭湯の湯気」・番外編25「終電後の改札」を追加
 #
 
 # 共通ライブラリの読み込み
@@ -27,7 +28,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/../lib/common.sh"
 
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
-readonly VERSION="3.1"
+readonly VERSION="3.2"
 
 # 高速モード（--fast）: 待機時間を省略する
 declare g_fast=false
@@ -9584,6 +9585,14 @@ u_arcade_night() {
     pause 0.8
 }
 
+# 路地の煙突（番外編24）
+v_cover() {
+    narrate "夕方の路地の奥に、背の高い煙突が、一本、空へ向かって立っている。"
+    narrate "その根もとの、小さな建物が、町内の銭湯だ。"
+    narrate "これは、その湯気がくぐってきた、ひと巡りの季節の話。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10227,7 +10236,7 @@ play_random_beat() {
     local fn
     local -a beats=()
     while IFS= read -r fn; do
-        if [[ "$fn" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
+        if [[ "$fn" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
             beats+=("$fn")
         fi
     done < <(compgen -A function)
@@ -11083,6 +11092,14 @@ scene_23() {
     u_arcade_night
 }
 
+# ===== 番外編24: 銭湯の湯気 =====
+
+scene_24() {
+    chapter_title "【番外編】 銭湯の湯気 — 路地の奥で、ひと巡りの季節をあたためてきた湯"
+
+    v_cover
+}
+
 # ===== ボーナスモード: カンチ連呼 =====
 
 kanchi_loop() {
@@ -11247,7 +11264,7 @@ declare g_step=false
 # 場面（beat_* / m_* / s_*）の直前で、キー入力を待つ。q で終了。常に 0 を返す
 step_hook() {
     local key=""
-    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
+    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
         printf '\033[2m  ── 何かキーで次の場面へ（q で終了） ──\033[0m\n' >&2
         if ! read -rsn1 key </dev/tty; then
             key="q"
@@ -11413,6 +11430,7 @@ show_usage() {
   $PROG_NAME --scene 21         # 番外編「ラジオの夜」だけ再生
   $PROG_NAME --scene 22         # 番外編「古い写真館」だけ再生
   $PROG_NAME --scene 23         # 番外編「商店街の夕暮れ」だけ再生
+  $PROG_NAME --scene 24         # 番外編「銭湯の湯気」だけ再生
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --cast               # 登場人物の紹介
   $PROG_NAME --credits            # エンドクレジットだけを再生
@@ -11545,7 +11563,7 @@ count_scene_beats() {
     local fn="$1" line count=0
     while IFS= read -r line; do
         # declare -f の出力では、各行が「    関数名;」の形になる（関数の最後の行だけ「;」がつかない）
-        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u)_[a-z0-9_]+\;?$ && "$line" != *beat_divider* ]]; then
+        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v)_[a-z0-9_]+\;?$ && "$line" != *beat_divider* ]]; then
             count=$((count + 1))
         fi
     done < <(declare -f "$fn")
@@ -11656,7 +11674,7 @@ declare -i g_repeat=1
 declare g_opt_source="コマンドライン"
 
 # シーン一覧（順番どおりに再生される）
-declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9 scene_10 scene_11 scene_12 scene_13 scene_14 scene_15 scene_16 scene_17 scene_18 scene_19 scene_20 scene_21 scene_22 scene_23)
+declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9 scene_10 scene_11 scene_12 scene_13 scene_14 scene_15 scene_16 scene_17 scene_18 scene_19 scene_20 scene_21 scene_22 scene_23 scene_24)
 # 通常の再生に含めるシーン数（これより後ろは --extras のときだけ再生する番外編）
 declare -ri CORE_SCENE_COUNT=6
 declare g_extras=false
@@ -11684,6 +11702,7 @@ declare -a SCENE_TITLES=(
     "番外編 ラジオの夜 — 台所の小さな箱から聞こえてくる声"
     "番外編 古い写真館 — 路地の奥で、いくつもの顔を受けとめてきた部屋"
     "番外編 商店街の夕暮れ — 屋根の下の、ひと晩と、ひと巡りの季節"
+    "番外編 銭湯の湯気 — 路地の奥で、ひと巡りの季節をあたためてきた湯"
 )
 
 # --from / --to の値が 1〜シーン数の整数か確認する
@@ -11720,6 +11739,7 @@ declare -a SCENE_SYNOPSES=(
     "台所の棚の小さなラジオ。雑音のなかから現れる穏やかな声、読まれる葉書、ずれていく周波数、そして朝の光が差すまでの、ひと晩。"
     "路地の奥の小さな写真館。背景幕の前の丸い腰かけ、フラッシュの光、暗室の赤い灯、引き出しの原板、そして閉店の朝までの、長い年月。"
     "夕方のアーケードに、一軒ずつ灯りがともるまで。豆腐売りの鈴、木箱の猫、祭りの提灯、停電の蝋燭、雪の朝、そして最後に灯る店。"
+    "夕方の路地に煙突の煙がのぼり、のれんがゆれる。下駄箱、番台、桶の音、壁の山の絵、冷えた牛乳びん、冬至のゆず、そして閉店後の桶の塔まで、ひと巡りの季節。"
 )
 
 synopsis_scenes() {

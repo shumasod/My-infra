@@ -9450,6 +9450,14 @@ u_snow_morning() {
     pause 0.5
 }
 
+# 雪かき（番外編23）
+u_snow_shoveling() {
+    narrate "店の人たちが、順番に、店先の雪を、かいていく。"
+    narrate "となりの店の前まで、つい、一緒に、かいてしまう。"
+    narrate "誰も、そのことには、触れない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10932,6 +10940,7 @@ scene_23() {
     u_new_year_decor
     u_mochi_steam
     u_snow_morning
+    u_snow_shoveling
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

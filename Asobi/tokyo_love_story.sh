@@ -12960,6 +12960,13 @@ z_fog_horn() {
     pause 0.5
 }
 
+# ひとりの夜食（番外編31）
+z_lonely_supper() {
+    narrate "夜食は、冷めたおにぎりと、熱いお茶。"
+    narrate "窓の外の闇を、器の湯気が、ほんのり、曇らせた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14893,6 +14900,7 @@ scene_31() {
     z_first_fog
     z_fog_night
     z_fog_horn
+    z_lonely_supper
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

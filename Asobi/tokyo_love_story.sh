@@ -9700,6 +9700,14 @@ v_first_splash() {
     pause 0.5
 }
 
+# 熱い湯（番外編24）
+v_hot_tub() {
+    narrate "奥の湯船は、いちばん、熱い。"
+    narrate "先に入っていた人が、目だけで、「どうぞ」と、うなずいた。"
+    narrate "そろそろと、肩まで沈むと、思わず、長い息が出る。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11217,6 +11225,7 @@ scene_24() {
     v_steam_ceiling
     v_mural
     v_first_splash
+    v_hot_tub
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

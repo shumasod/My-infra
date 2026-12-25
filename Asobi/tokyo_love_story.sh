@@ -8995,6 +8995,13 @@ t_caption_ink() {
     pause 0.5
 }
 
+# 台帳の名前（番外編22）
+t_ledger_names() {
+    narrate "分厚い台帳に、毎日、お客の名前が、増えていく。"
+    narrate "ページをめくる音は、季節ごとに、すこしずつ、違って聞こえた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10421,6 +10428,7 @@ scene_22() {
     t_festival_lineup
     t_leaving_town
     t_caption_ink
+    t_ledger_names
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

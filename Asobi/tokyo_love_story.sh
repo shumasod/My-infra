@@ -5893,6 +5893,14 @@ j_fall_leaf() {
     pause 0.5
 }
 
+# 台風の運転見合わせ（番外編15）
+j_typhoon_stop() {
+    narrate "台風の日。運転見合わせの、貼り紙を、改札に、貼る。"
+    narrate "風の音が、屋根を、叩く。待合室に、人が、増えていく。"
+    narrate "「いつ、動きますか」と、何度も、訊かれた。「わかりません」と、答えるたびに、胸の奥が、少し、痛んだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6922,6 +6930,7 @@ scene_15() {
     j_cicada_voice
     j_fireworks_night
     j_fall_leaf
+    j_typhoon_stop
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

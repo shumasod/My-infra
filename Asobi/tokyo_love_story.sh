@@ -8816,6 +8816,14 @@ t_wedding_group() {
     pause 0.5
 }
 
+# ふるえる花束（番外編22）
+t_trembling_bouquet() {
+    narrate "花嫁の手の中で、小さな花束が、かすかに、ふるえている。"
+    narrate "ふるえは、写真には、写らない。だから、主人は、そっと、声をかけた。"
+    narrate "「大丈夫。ゆっくりで、いいですよ。」"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10221,6 +10229,7 @@ scene_22() {
     t_school_entry
     t_stiff_collar
     t_wedding_group
+    t_trembling_bouquet
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

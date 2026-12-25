@@ -10497,6 +10497,35 @@ y_basket() {
     pause 0.5
 }
 
+# 屋上の物干し（番外編26）
+art_roof_line() {
+    art_enabled || return 0
+    local lines=(
+        "     ^                        ^"
+        "     |                        |"
+        "     o------------------------o"
+        "     |   _   __   ___   _     |"
+        "     |  | | |  | |   | | |    |"
+        "     |  |_| |__| |___| |_|    |"
+        "    ============================"
+        "         ~ 屋上の物干し ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 二本の支柱（番外編26）
+y_two_poles() {
+    art_roof_line
+    narrate "二本の支柱は、赤く錆びて、てっぺんだけが、手ずれで、光っている。"
+    narrate "紐の結び目は、誰かが、ずっと前に覚えた、決まった形のままだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12118,6 +12147,7 @@ scene_26() {
     y_cover
     y_iron_door
     y_basket
+    y_two_poles
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

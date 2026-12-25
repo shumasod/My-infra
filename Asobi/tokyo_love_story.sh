@@ -13037,6 +13037,34 @@ z_count_nights() {
     pause 0.5
 }
 
+# 灯台守の机（番外編31）
+art_keeper_desk() {
+    art_enabled || return 0
+    local lines=(
+        ".---------------------------."
+        "|    ____________________   |"
+        "|   |  [___]   ~~~~~     |  |"
+        "|   |____________________|  |"
+        "|    ||                ||   |"
+        "'---------------------------'"
+        "  ~ 灯台守の机 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_NIGHT}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 机の上（番外編31）
+z_desk() {
+    art_keeper_desk
+    narrate "机の上には、便せんと、ペンと、古い栞だけがある。"
+    narrate "ほかの物は、いつのまにか、引き出しの奥へ、しまわれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14981,6 +15009,7 @@ scene_31() {
     z_winter_parcel
     z_year_end
     z_count_nights
+    z_desk
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -8525,6 +8525,14 @@ q_thank_you_note() {
     pause 0.5
 }
 
+# 手紙の主（番外編21）
+q_lonely_listener() {
+    narrate "ある手紙には、誰にも言えなかった気持ちが、書かれていた。"
+    narrate "読みあげられる声は、責めることも、慰めすぎることもしない。"
+    narrate "ただ、ゆっくり、受けとめて、次の曲へ、つないだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9893,6 +9901,7 @@ scene_21() {
     q_tired_voice
     q_throat_clear
     q_thank_you_note
+    q_lonely_listener
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

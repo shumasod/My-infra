@@ -12371,6 +12371,13 @@ x_scale() {
     pause 0.5
 }
 
+# ホースの水（番外編30）
+x_hose() {
+    narrate "ホースから、勢いよく、水が流れ出す。"
+    narrate "濡れた路面が、朝の空を、そのまま映して、揺れた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14229,6 +14236,7 @@ scene_30() {
     x_stall_setup
     x_chalk_price
     x_scale
+    x_hose
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

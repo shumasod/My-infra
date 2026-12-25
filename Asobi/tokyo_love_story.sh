@@ -4440,6 +4440,14 @@ g_uniform_sleeves() {
     pause 0.5
 }
 
+# 廊下の噂話（番外編12）
+g_corridor_whispers() {
+    narrate "放課後の廊下の隅で、誰かが、誰かの噂を、声をひそめて話していた。"
+    narrate "リカの名前が、出たわけではない。それでも、足が、止まった。"
+    narrate "聞こえなかったふりをして、歩き出す。背筋だけが、ぴんと、伸びた。自分の足音が、いつもより、大きかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5292,6 +5300,7 @@ scene_12() {
     g_fever_night
     g_bedtime_sequel
     g_uniform_sleeves
+    g_corridor_whispers
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

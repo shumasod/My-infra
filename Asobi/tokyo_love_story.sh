@@ -9542,6 +9542,14 @@ u_sky_gap() {
     pause 0.5
 }
 
+# 最後の客（番外編23）
+u_last_customer() {
+    narrate "閉店まぎわの惣菜屋に、息を切らした人が、駆けこんできた。"
+    narrate "「まだ、ありますか。」「ちょうど、ひとつだけ、残ってるよ。」"
+    narrate "包みを受けとる両手が、ほっと、ゆるんだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11036,6 +11044,7 @@ scene_23() {
     u_lights_in_turn
     u_glass_reflection
     u_sky_gap
+    u_last_customer
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

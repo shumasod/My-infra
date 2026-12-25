@@ -10561,6 +10561,13 @@ y_pegs() {
     pause 0.5
 }
 
+# 春のはじまりの風（番外編26）
+y_spring_wind() {
+    narrate "春のはじめの風は、まだ、少し冷たくて、やわらかい。"
+    narrate "シャツの袖が、ゆっくり、息をするみたいに、ふくらんではしぼむ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12185,6 +12192,7 @@ scene_26() {
     y_two_poles
     y_first_sheet
     y_pegs
+    y_spring_wind
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

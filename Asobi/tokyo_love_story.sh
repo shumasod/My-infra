@@ -11260,6 +11260,13 @@ f_coin_change() {
     pause 0.5
 }
 
+# 石油ストーブ（番外編27）
+f_kerosene_stove() {
+    narrate "冬が来て、店の隅に、石油ストーブが、置かれた。"
+    narrate "赤い火が、ゆらゆら、ともって、そこだけ、空気が、ふくらんでいる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12974,6 +12981,7 @@ scene_27() {
     f_long_search
     f_brown_paper
     f_coin_change
+    f_kerosene_stove
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

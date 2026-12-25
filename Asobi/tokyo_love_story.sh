@@ -11253,6 +11253,13 @@ f_brown_paper() {
     pause 0.5
 }
 
+# お釣りの硬貨（番外編27）
+f_coin_change() {
+    narrate "お釣りの硬貨が、帳場の木の皿に、ひとつずつ、置かれた。"
+    narrate "あたたかい手のひらから、あたたかい手のひらへ、小さな重みが、わたされる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12966,6 +12973,7 @@ scene_27() {
     f_leaf_in_book
     f_long_search
     f_brown_paper
+    f_coin_change
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10795,6 +10795,14 @@ y_first_frost() {
     pause 0.5
 }
 
+# 凍ったシーツ（番外編26）
+y_frozen_sheet() {
+    narrate "干したシーツが、いつのまにか、凍って、板のようになった。"
+    narrate "指で、軽く弾くと、こん、と、乾いた音がする。"
+    narrate "凍っても、洗濯物は、ちゃんと、乾いていくのだと、あとで知った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12449,6 +12457,7 @@ scene_26() {
     y_small_boots
     y_early_dusk
     y_first_frost
+    y_frozen_sheet
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

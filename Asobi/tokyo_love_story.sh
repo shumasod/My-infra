@@ -11224,6 +11224,13 @@ f_street_sale() {
     pause 0.5
 }
 
+# 手押し車（番外編27）
+f_hand_cart() {
+    narrate "箱を運ぶ手押し車の車輪は、少し、片寄っていて、走るたび、きゅ、と鳴る。"
+    narrate "その音を聞くと、季節が、変わったと、わかる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12933,6 +12940,7 @@ scene_27() {
     f_barley_tea
     f_child_reader
     f_street_sale
+    f_hand_cart
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

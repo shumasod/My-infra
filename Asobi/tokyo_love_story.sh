@@ -9140,6 +9140,13 @@ u_shutters_rise() {
     pause 0.5
 }
 
+# 豆腐売りの鈴（番外編23）
+u_tofu_bell() {
+    narrate "遠くから、豆腐売りの鈴の音が、ちりん、ちりんと、近づいてくる。"
+    narrate "その音を聞くと、台所の窓が、あちこちで、ひとつずつ、開く。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10589,6 +10596,7 @@ scene_23() {
 
     u_cover
     u_shutters_rise
+    u_tofu_bell
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

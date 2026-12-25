@@ -8988,6 +8988,13 @@ t_leaving_town() {
     pause 0.5
 }
 
+# 台紙の細い文字（番外編22）
+t_caption_ink() {
+    narrate "台紙の下の隅に、細い文字で、店の名前が、入っている。"
+    narrate "ペンの先を、軽く、離すように、書いた、まるい字。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10413,6 +10420,7 @@ scene_22() {
     t_fan_swing
     t_festival_lineup
     t_leaving_town
+    t_caption_ink
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

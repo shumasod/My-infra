@@ -7792,6 +7792,13 @@ p_pigeon() {
     pause 0.5
 }
 
+# ふくらむつぼみ（番外編20）
+p_cherry_buds() {
+    narrate "頭の上の枝先が、ほんのり、赤みをおびている。"
+    narrate "つぼみは、まだ、閉じたまま。けれど、閉じたまま、ふくらんでいく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9073,6 +9080,7 @@ scene_20() {
     p_first_sitter
     p_paint_flake
     p_pigeon
+    p_cherry_buds
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -11489,6 +11489,13 @@ b_phone_glow() {
     pause 0.5
 }
 
+# ひそやかな咳（番外編28）
+b_cough() {
+    narrate "どこかで、小さな咳が、ひとつ。"
+    narrate "すぐに、車内は、さっきより少しだけ深い、静けさに戻る。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13236,6 +13243,7 @@ scene_28() {
     b_city_lights
     b_neighbor
     b_phone_glow
+    b_cough
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

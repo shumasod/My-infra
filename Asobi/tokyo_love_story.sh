@@ -6763,6 +6763,14 @@ l_counting_days() {
     pause 0.5
 }
 
+# 窓の雨（番外編17）
+l_window_rain() {
+    narrate "ある日、駅員室の窓に、雨が、当たり始めた。傘は、その音を、棚の隅で、聞いていた。"
+    narrate "傘なのに、雨の中に、立てない。それが、いちばん、さびしい日だった。"
+    silence 2
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7903,6 +7911,7 @@ scene_17() {
     l_lost_shelf
     l_shelf_neighbors
     l_counting_days
+    l_window_rain
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

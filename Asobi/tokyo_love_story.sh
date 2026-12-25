@@ -9737,6 +9737,14 @@ v_towel_on_head() {
     pause 0.5
 }
 
+# 湯船の世間話（番外編24）
+v_tub_talk() {
+    narrate "湯船のあちこちで、世間話が、はじまる。"
+    narrate "天気の話。八百屋の話。孫の話。"
+    narrate "ぜんぶ、湯気の中で、ゆるやかに、まじりあって、まるくなる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11259,6 +11267,7 @@ scene_24() {
     v_childs_first
     v_floating_duck
     v_towel_on_head
+    v_tub_talk
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

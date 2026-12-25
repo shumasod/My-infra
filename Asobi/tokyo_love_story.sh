@@ -7151,6 +7151,13 @@ n_summer_return() {
     pause 0.5
 }
 
+# 風のなかの秋（番外編18）
+n_cool_wind() {
+    narrate "ある朝、風のなかに、秋が混じっていた。"
+    narrate "同じ道なのに、空気の重さが、ちがう。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8343,6 +8350,7 @@ scene_18() {
     n_park_shortcut
     n_first_cicada
     n_summer_return
+    n_cool_wind
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

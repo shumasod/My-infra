@@ -4553,6 +4553,15 @@ g_graduation_song() {
     pause 0.5
 }
 
+# 隣の犬との別れ（番外編12）
+g_dog_goodbye() {
+    narrate "引っ越しの前の日。リカは、塀のすきまから、こむぎ、と呼んだ。茶色い犬が、のっそり、近づいてきた。"
+    narrate "鼻先に、指を、そっと差し出す。湿った鼻が、軽く、触れた。"
+    rika_says "ありがとう。じゃあ、またね。"
+    narrate "犬は、わかったような顔で、尻尾を一度だけ振った。本当の名前は、最後まで、知らなかった。それでも、ちゃんと、友だちだった。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5419,6 +5428,7 @@ scene_12() {
     g_short_bangs
     g_through_sliding_door
     g_graduation_song
+    g_dog_goodbye
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

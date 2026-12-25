@@ -8178,6 +8178,13 @@ p_repaint() {
     pause 0.5
 }
 
+# 新しい板（番外編20）
+p_new_plank() {
+    narrate "傷んでいた座面の一枚が、新しい板に、取りかえられた。"
+    narrate "ひとつだけ、色の明るい板。まるで、継ぎはぎの笑顔のようだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9501,6 +9508,7 @@ scene_20() {
     p_new_year
     p_thaw
     p_repaint
+    p_new_plank
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -6994,6 +6994,14 @@ n_first_street() {
     pause 0.5
 }
 
+# 郵便受けの口（番外編18）
+n_mail_slot() {
+    narrate "郵便受けの口に、紙を、差し込む。かすかに、金属が鳴った。"
+    narrate "音を立てないように、端を折って、そっと入れる。"
+    narrate "まだ眠っている人の、夢を、壊さないように。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8167,6 +8175,7 @@ scene_18() {
     n_bike_check
     n_basket
     n_first_street
+    n_mail_slot
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -5499,6 +5499,14 @@ i_young_self() {
     pause 0.5
 }
 
+# 春の風がドアを押す（番外編14）
+i_spring_door() {
+    narrate "春の風が、ドアを、少しだけ、押し開けた。ベルが、ちりん、と鳴る。"
+    narrate "誰も、入ってこない。ただ、風が、花びらを、ひとひら、床に、落として、去っていった。"
+    narrate "マスターは、その花びらを、掃かずに、一日、そのままに、しておいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6479,6 +6487,7 @@ scene_14() {
     i_last_order
     i_milk_pitcher
     i_young_self
+    i_spring_door
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

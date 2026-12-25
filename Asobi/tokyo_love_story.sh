@@ -10648,6 +10648,13 @@ y_rain_rush() {
     pause 0.5
 }
 
+# ぬれた足あと（番外編26）
+y_wet_footprints() {
+    narrate "屋上のコンクリートに、濡れた足あとが、いくつも、点々と残っている。"
+    narrate "階段のほうへ向かうそれは、急いで帰った誰かの、小さな地図のようだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12284,6 +12291,7 @@ scene_26() {
     y_kite_string
     y_dark_cloud
     y_rain_rush
+    y_wet_footprints
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

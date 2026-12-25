@@ -4407,6 +4407,14 @@ g_kotatsu_feet() {
     pause 0.5
 }
 
+# はじめての年賀状（番外編12）
+g_first_new_year_card() {
+    narrate "年の瀬。リカは、はじめて、自分だけで、年賀状を書いた。宛先は、雨の日の約束をした、あの友だち。"
+    narrate "宛名の「様」の字が、どうしても、右に傾く。三枚目で、やっと、まっすぐになった。"
+    narrate "ポストの前で、手が止まった。投函口に落とした音は、予想よりも、軽かった。軽いのに、胸は、重かった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5255,6 +5263,7 @@ scene_12() {
     g_white_breath
     g_snowman_scarf
     g_kotatsu_feet
+    g_first_new_year_card
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

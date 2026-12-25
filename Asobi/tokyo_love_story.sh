@@ -11274,6 +11274,13 @@ f_kettle_steam() {
     pause 0.5
 }
 
+# マフラーの客（番外編27）
+f_scarf_visitor() {
+    narrate "マフラーを、鼻まで巻いた客が、棚の前で、ゆっくり、ほどいていく。"
+    narrate "巻きをほどくたびに、顔が、少しずつ、ほぐれていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12990,6 +12997,7 @@ scene_27() {
     f_coin_change
     f_kerosene_stove
     f_kettle_steam
+    f_scarf_visitor
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

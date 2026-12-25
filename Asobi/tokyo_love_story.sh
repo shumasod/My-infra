@@ -12727,6 +12727,13 @@ z_lamp_room() {
     pause 0.5
 }
 
+# レンズの磨き（番外編31）
+z_lens_polish() {
+    narrate "やわらかい布で、レンズを、円を描くように、磨く。"
+    narrate "ひとつのくもりも、遠い船には、星の欠けに見えるかもしれないから。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14633,6 +14640,7 @@ scene_31() {
     z_cover
     z_stairs
     z_lamp_room
+    z_lens_polish
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

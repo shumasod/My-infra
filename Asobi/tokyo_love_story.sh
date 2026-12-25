@@ -10761,6 +10761,13 @@ y_small_boots() {
     pause 0.5
 }
 
+# 早くなった夕暮れ（番外編26）
+y_early_dusk() {
+    narrate "日が短くなって、夕方の影が、早く、のびてくる。"
+    narrate "取りこむ時間が、毎日、少しずつ、前にずれていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12413,6 +12420,7 @@ scene_26() {
     y_stuck_leaf
     y_futon
     y_small_boots
+    y_early_dusk
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

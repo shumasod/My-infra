@@ -7520,6 +7520,13 @@ o_humming() {
     pause 0.5
 }
 
+# 晴れ間（番外編19）
+o_first_clear_day() {
+    narrate "長い雨のあいだに、ひょっこり、晴れ間がのぞいた。"
+    narrate "窓を開けると、湿った風と一緒に、光が、どっと流れこんできた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8759,6 +8766,7 @@ scene_19() {
     o_finger_test
     o_turn_pot
     o_humming
+    o_first_clear_day
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

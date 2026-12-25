@@ -11715,6 +11715,13 @@ b_lone_passenger() {
     pause 0.5
 }
 
+# 藍色の空（番外編28）
+b_blue_dark() {
+    narrate "空が、黒から、藍色へ、ゆっくり薄まりはじめた。"
+    narrate "どこが境目か、見ようとすると、もうわからない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13488,6 +13495,7 @@ scene_28() {
     b_cold_air
     b_second_stop
     b_lone_passenger
+    b_blue_dark
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

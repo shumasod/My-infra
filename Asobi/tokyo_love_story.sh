@@ -11815,6 +11815,13 @@ e_sliding_door() {
     pause 0.5
 }
 
+# 古い座布団（番外編29）
+e_cushion() {
+    narrate "縁側の隅に、色のあせた座布団が、二枚、重ねてある。"
+    narrate "真ん中だけ、少しへこんでいるのは、誰かの定位置だからだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13606,6 +13613,7 @@ scene_29() {
 
     e_cover
     e_sliding_door
+    e_cushion
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

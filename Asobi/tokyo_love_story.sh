@@ -4330,6 +4330,15 @@ g_kitchen_steam() {
     pause 0.5
 }
 
+# 祖母の手（番外編12）
+g_grandma_hands() {
+    narrate "祖母の家の台所には、大きな漬け物の樽があった。祖母は、毎朝、その重石を、少しだけ動かした。"
+    narrate "皺だらけの手が、冷たい水の中で、野菜を、ていねいに撫でるように返していく。"
+    rika_says "手、冷たくない？"
+    narrate "祖母は、「冷たいから、ちょうどいいんだよ」と答えた。意味は、わからなかったが、なぜか、安心した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5171,6 +5180,7 @@ scene_12() {
     g_acorn_pocket
     g_recital_row
     g_kitchen_steam
+    g_grandma_hands
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

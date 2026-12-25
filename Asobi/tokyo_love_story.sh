@@ -4489,6 +4489,14 @@ g_folded_apology() {
     pause 0.5
 }
 
+# 浴衣の帯（番外編12）
+g_yukata_sash() {
+    narrate "夏祭りの日。母が、浴衣の帯を、リカの背中で、きゅっと結んでくれた。"
+    narrate "苦しい、と言うと、「少しだけ、我慢」と笑われる。鏡の中の自分は、すこし、知らない人に見えた。"
+    narrate "下駄の音を、からん、ころんと響かせて、玄関を出た。提灯の灯りが、道の先まで、ならんでいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5347,6 +5355,7 @@ scene_12() {
     g_burnt_omelet
     g_friend_quarrel
     g_folded_apology
+    g_yukata_sash
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

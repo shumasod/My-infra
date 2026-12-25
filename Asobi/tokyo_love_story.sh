@@ -10889,6 +10889,34 @@ y_last_peg() {
     pause 0.6
 }
 
+# からっぽの物干し（番外編26）
+art_empty_line() {
+    art_enabled || return 0
+    local lines=(
+        "      |                        |"
+        "      o~~~~~~~~~~~~~~~~~~~~~~~~o"
+        "      |    ~           ~       |"
+        "      |                        |"
+        "    ============================"
+        "        ~ からっぽの物干し ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 空の物干し竿（番外編26）
+y_empty_line() {
+    art_empty_line
+    narrate "取りこまれて、空になった紐を、夕風が、そっと、鳴らしている。"
+    narrate "明日も、きっと、この紐に、誰かの一日が、掛けられる。"
+    narrate "屋上の洗濯物は、そうやって、季節を、ひと巡りしていく。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12556,6 +12584,7 @@ scene_26() {
     y_wave_neighbor
     y_second_spring
     y_last_peg
+    y_empty_line
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

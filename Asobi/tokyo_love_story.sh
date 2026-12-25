@@ -5467,6 +5467,14 @@ i_fallen_leaves() {
     pause 0.5
 }
 
+# 釣り銭の小銭（番外編14）
+i_coins() {
+    narrate "釣り銭を、渡すとき、客の手のひらに、小銭を、そっと、置く。"
+    narrate "冷たい硬貨と、あたたかい手。それが、ふれあう、一瞬が、好きだった。"
+    narrate "十円玉が、足りなくなる日が、ときどき、ある。そんな日は、なぜか、客が、多い。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6443,6 +6451,7 @@ scene_14() {
     i_empty_seat
     i_postcard_wall
     i_fallen_leaves
+    i_coins
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

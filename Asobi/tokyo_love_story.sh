@@ -11792,6 +11792,14 @@ b_arrival_announce() {
     pause 0.5
 }
 
+# 降りる朝（番外編28）
+b_alight() {
+    narrate "バスが、止まり、扉が、ゆっくり開く。"
+    narrate "ステップを降りると、窓の中で見ていた朝が、足もとまで、やって来た。"
+    narrate "ひと晩ぶんの窓を、背に、新しい一日へ、歩きだす。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13573,6 +13581,7 @@ scene_28() {
     b_wake_cabin
     b_folding_blanket
     b_arrival_announce
+    b_alight
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

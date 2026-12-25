@@ -9960,6 +9960,14 @@ v_new_year_deco() {
     pause 0.5
 }
 
+# 配管の修理（番外編24）
+v_plumber_visit() {
+    narrate "修理の人が、壁に耳を寄せて、管の音を、聞いている。"
+    narrate "長い工具で、こん、と、ひとつ叩いて、うなずいた。"
+    narrate "古い建物は、話しかけると、少し、ましになる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11507,6 +11515,7 @@ scene_24() {
     v_left_behind
     v_new_year_bath
     v_new_year_deco
+    v_plumber_visit
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -9708,6 +9708,13 @@ v_hot_tub() {
     pause 0.5
 }
 
+# ぬるい湯（番外編24）
+v_mild_tub() {
+    narrate "手前の湯船は、ぬるめ。"
+    narrate "熱いのが苦手な人たちが、ひっそりと、並んで、目を細めている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11226,6 +11233,7 @@ scene_24() {
     v_mural
     v_first_splash
     v_hot_tub
+    v_mild_tub
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

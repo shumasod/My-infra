@@ -9388,6 +9388,14 @@ u_candle_lit() {
     pause 0.6
 }
 
+# 暗闇の声かけ（番外編23）
+u_dark_voices() {
+    narrate "「そっち、大丈夫かい。」「うちは、平気。」"
+    narrate "暗い通りの、あちこちから、声が、行き交う。"
+    narrate "顔が、見えない分だけ、声は、やさしく、聞こえた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10862,6 +10870,7 @@ scene_23() {
     u_leak_bucket
     u_power_cut
     u_candle_lit
+    u_dark_voices
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

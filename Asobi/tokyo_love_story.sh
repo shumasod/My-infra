@@ -4738,6 +4738,34 @@ h_kitchen_phone() {
     pause 0.5
 }
 
+# 祖父の腕時計（番外編13）
+art_watch_face() {
+    art_enabled || return 0
+    local lines=(
+        "     .-----."
+        "    /  12   |"
+        "   | 9  +  3|"
+        "    |   6  /"
+        "     '-----'"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 祖父の腕時計（番外編13）
+h_grandfather_watch() {
+    art_watch_face
+    narrate "祖父は、古い腕時計を、はめていた。ガラスに、細かな傷が、いくつも走っている。"
+    narrate "耳に当てると、かちかち、と、小さな音がした。少年は、目を閉じて、その音に、聞き入った。"
+    kanchi_says "ずっと、動いてるんだね。"
+    narrate "祖父は、「止まらないように、毎朝、ねじを巻いているんだよ」と答えた。止まらないのは、時計の力だけではないのだと、あとで、知った。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5629,6 +5657,7 @@ scene_13() {
     h_returned_test
     h_father_back
     h_kitchen_phone
+    h_grandfather_watch
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

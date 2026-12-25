@@ -9614,6 +9614,13 @@ v_counter_seat() {
     pause 0.5
 }
 
+# 小銭の皿（番外編24）
+v_coin_dish() {
+    narrate "木の小皿に、硬貨が、からん、と、やわらかく鳴った。"
+    narrate "数えなくても、合っていると、お互いに、わかっている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11122,6 +11129,7 @@ scene_24() {
     v_noren
     v_shoe_lockers
     v_counter_seat
+    v_coin_dish
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10845,6 +10845,13 @@ y_cold_empty_day() {
     pause 0.5
 }
 
+# 新年の白いシャツ（番外編26）
+y_new_year_shirt() {
+    narrate "新しい年の最初の洗濯は、白いシャツから始まった。"
+    narrate "ぴんと張った袖が、冬の空に、まっすぐ、伸びている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12506,6 +12513,7 @@ scene_26() {
     y_retie
     y_snow_dust
     y_cold_empty_day
+    y_new_year_shirt
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

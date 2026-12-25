@@ -10859,6 +10859,13 @@ y_size_row() {
     pause 0.5
 }
 
+# 紐の影のしま（番外編26）
+y_line_shadow() {
+    narrate "低い冬の日が、紐の影を、コンクリートに、長く、のばした。"
+    narrate "影のしまの上を、一歩ずつ、またいで歩く。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12522,6 +12529,7 @@ scene_26() {
     y_cold_empty_day
     y_new_year_shirt
     y_size_row
+    y_line_shadow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

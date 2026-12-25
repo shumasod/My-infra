@@ -8855,6 +8855,13 @@ t_retake_offer() {
     pause 0.5
 }
 
+# 暗室の赤い灯（番外編22）
+t_darkroom_lamp() {
+    narrate "店の奥の小部屋に、赤い灯が、ひとつ、ともっている。"
+    narrate "ここだけは、時計の針の音さえ、少し、遠くに聞こえた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10265,6 +10272,7 @@ scene_22() {
     t_family_of_five
     t_blinked_shot
     t_retake_offer
+    t_darkroom_lamp
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

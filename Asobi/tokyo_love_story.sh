@@ -12541,6 +12541,13 @@ x_boots() {
     pause 0.5
 }
 
+# 港の拡声器（番外編30）
+x_loudspeaker() {
+    narrate "港の拡声器から、今日の潮の時刻が、ゆっくりと流れる。"
+    narrate "聞き流していても、体のほうが、先に、うなずいていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14420,6 +14427,7 @@ scene_30() {
     x_sun_up
     x_awning_shadow
     x_boots
+    x_loudspeaker
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

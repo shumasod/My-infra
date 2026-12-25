@@ -5942,6 +5942,14 @@ j_returning_face() {
     pause 0.5
 }
 
+# 待ち合わせの柱（番外編15）
+j_meeting_pillar() {
+    narrate "改札の前の、太い柱の前は、待ち合わせの、場所だ。"
+    narrate "同じ人が、同じ柱に、寄りかかって、同じ方向を、見ている。やがて、誰かが、駆けてくる。"
+    narrate "その瞬間の、顔を、駅員は、よく、見る。誰かを待つ顔は、待たれる人に、見せる顔とは、少し、違うのだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6977,6 +6985,7 @@ scene_15() {
     j_platform_post
     j_wave_goodbye
     j_returning_face
+    j_meeting_pillar
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

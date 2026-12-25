@@ -5987,6 +5987,14 @@ j_blank_column() {
     pause 0.6
 }
 
+# 青に変わる信号（番外編15）
+j_signal_green() {
+    narrate "ホームの端の、信号が、赤から、青に、変わる。"
+    narrate "その、ほんの一瞬、駅全体が、息を、吸い込むような気が、した。"
+    narrate "列車が、ゆっくり、動き始める。駅員は、敬礼する。誰に見られなくても、毎回、同じように。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7025,6 +7033,7 @@ scene_15() {
     j_meeting_pillar
     j_morning_frost
     j_blank_column
+    j_signal_green
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

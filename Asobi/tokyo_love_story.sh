@@ -8079,6 +8079,14 @@ p_old_couple() {
     pause 0.5
 }
 
+# ひろげた将棋盤（番外編20）
+p_game_board() {
+    narrate "ベンチの中央に、小さな盤が、置かれた。"
+    narrate "二人は、ほとんど、口をきかない。駒を打つ音だけが、乾いて響く。"
+    narrate "勝ったほうも、負けたほうも、帰りは、同じ道を、歩いていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9392,6 +9400,7 @@ scene_20() {
     p_red_leaves
     p_carved_letters
     p_old_couple
+    p_game_board
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

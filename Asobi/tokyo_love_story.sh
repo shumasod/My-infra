@@ -8510,6 +8510,13 @@ q_tired_voice() {
     pause 0.5
 }
 
+# 小さな咳払い（番外編21）
+q_throat_clear() {
+    narrate "ラジオから、小さな、咳払いが、聞こえた。"
+    narrate "生放送でしか、聞こえない音。急に、声が、ぐっと近くなる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9876,6 +9883,7 @@ scene_21() {
     q_drift_station
     q_found_again
     q_tired_voice
+    q_throat_clear
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

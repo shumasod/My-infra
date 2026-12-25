@@ -6306,6 +6306,13 @@ k_noticed() {
     pause 0.6
 }
 
+# 正しい箱（番外編16）
+k_back_on_track() {
+    narrate "葉書は、他の言葉たちと、同じ向きで、並び直した。何事も、なかったように。"
+    narrate "誰も、お礼を言わない。誰も、気づかない。けれど、その一瞬が、旅の運命を、決めた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7386,6 +7393,7 @@ scene_16() {
     k_night_worker
     k_wrong_tray
     k_noticed
+    k_back_on_track
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

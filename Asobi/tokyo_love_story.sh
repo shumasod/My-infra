@@ -8094,6 +8094,14 @@ p_dusk_bell() {
     pause 0.5
 }
 
+# 初霜（番外編20）
+p_first_frost() {
+    narrate "朝。座面に、薄く、霜が降りていた。"
+    narrate "白い模様は、板目の形を、そのまま、写している。"
+    narrate "最初に座る人が、手袋で、そっと、はらってくれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9409,6 +9417,7 @@ scene_20() {
     p_old_couple
     p_game_board
     p_dusk_bell
+    p_first_frost
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

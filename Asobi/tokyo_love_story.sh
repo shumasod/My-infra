@@ -7237,6 +7237,13 @@ n_frost() {
     pause 0.5
 }
 
+# もう片方（番外編18）
+n_other_glove() {
+    narrate "台所の引き出しの奥から、手袋の、もう片方が、出てきた。"
+    narrate "春から、ずっと、片方だけだった。やっと、ふたつ、そろった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8438,6 +8445,7 @@ scene_18() {
     n_dark_window
     n_light_returns
     n_frost
+    n_other_glove
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -8801,6 +8801,13 @@ t_school_entry() {
     pause 0.5
 }
 
+# 詰襟の襟（番外編22）
+t_stiff_collar() {
+    narrate "詰襟のホックが、きっちり、のどもとまで、留まっている。"
+    narrate "苦しそうな顔で、でも、胸だけは、まっすぐ、張っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10204,6 +10211,7 @@ scene_22() {
     t_bird_whistle
     t_parent_hand
     t_school_entry
+    t_stiff_collar
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

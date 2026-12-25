@@ -12492,6 +12492,13 @@ x_dried_fish() {
     pause 0.5
 }
 
+# 海藻の籠（番外編30）
+x_seaweed() {
+    narrate "竹の籠の中で、海藻が、しっとりと、濡れている。"
+    narrate "手に取ると、海の匂いが、指の間から、こぼれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14364,6 +14371,7 @@ scene_30() {
     x_cat_share
     x_salt
     x_dried_fish
+    x_seaweed
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

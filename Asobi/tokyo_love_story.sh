@@ -10852,6 +10852,13 @@ y_new_year_shirt() {
     pause 0.5
 }
 
+# 大きさの列（番外編26）
+y_size_row() {
+    narrate "紐の上に、小さな服から、大きな服まで、順番に、並んだ。"
+    narrate "一年のうちに、これだけ、背が伸びたのだと、紐が、教えてくれる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12514,6 +12521,7 @@ scene_26() {
     y_snow_dust
     y_cold_empty_day
     y_new_year_shirt
+    y_size_row
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

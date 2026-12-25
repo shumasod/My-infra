@@ -6756,6 +6756,13 @@ l_shelf_neighbors() {
     pause 0.5
 }
 
+# 数える日（番外編17）
+l_counting_days() {
+    narrate "三日。一週間。十日。駅員は、荷札の日付を見て、指折り、日数を、数える。"
+    narrate "傘は、扉が開くたびに、少しだけ、身を乗り出した。けれど、来るのは、ほかの人ばかりだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7895,6 +7902,7 @@ scene_17() {
     l_tag
     l_lost_shelf
     l_shelf_neighbors
+    l_counting_days
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

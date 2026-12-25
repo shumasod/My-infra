@@ -7931,6 +7931,14 @@ p_paper_cup() {
     pause 0.5
 }
 
+# 夏の熱（番外編20）
+p_summer_heat() {
+    narrate "夏の座面は、日に焼けて、触れないほど熱くなる。"
+    narrate "座ろうとした人が、手をひっこめて、笑った。"
+    narrate "ベンチも、少し、笑った気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9227,6 +9235,7 @@ scene_20() {
     p_long_call
     p_crying_stranger
     p_paper_cup
+    p_summer_heat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

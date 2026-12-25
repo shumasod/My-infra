@@ -7842,6 +7842,14 @@ p_sketch_child() {
     pause 0.5
 }
 
+# 転がってきたボール（番外編20）
+p_lost_ball() {
+    narrate "遠くから、ゴムのボールが、ころころ、転がってきた。"
+    narrate "ベンチの脚に、こつんと、当たって、止まる。"
+    narrate "取りに来る足音が、少し、遅れて、近づいてくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9127,6 +9135,7 @@ scene_20() {
     p_cherry_petals
     p_picnic_sheet
     p_sketch_child
+    p_lost_ball
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

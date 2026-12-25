@@ -6299,6 +6299,13 @@ k_wrong_tray() {
     pause 0.5
 }
 
+# 気づく手（番外編16）
+k_noticed() {
+    narrate "ひとりの手が、すっと伸びて、その葉書を、取り上げた。目で、宛名を、ゆっくり確かめる。"
+    narrate "「ここじゃない」と、小さくつぶやいて、正しい箱へ、そっと置き直した。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7378,6 +7385,7 @@ scene_16() {
     k_neighbors
     k_night_worker
     k_wrong_tray
+    k_noticed
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

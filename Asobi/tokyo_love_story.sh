@@ -11324,6 +11324,13 @@ f_last_customer() {
     pause 0.5
 }
 
+# 閉店の札（番外編27）
+f_closing_sign() {
+    narrate "戸の内側の札が、「営業中」から、「また明日」に、裏返される。"
+    narrate "札の裏の字は、何十年も、同じ筆跡のままだ。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13047,6 +13054,7 @@ scene_27() {
     f_new_year_open
     f_dedication_again
     f_last_customer
+    f_closing_sign
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -8049,6 +8049,14 @@ p_dropped_glove() {
     pause 0.5
 }
 
+# 手袋を探す人（番外編20）
+p_glove_returns() {
+    narrate "夕方、急ぎ足で戻ってきた人がいた。"
+    narrate "手袋を見つけると、ほっとして、胸に抱きしめた。"
+    narrate "ありがとう、と、ベンチに向かって、小さく言った気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9358,6 +9366,7 @@ scene_20() {
     p_autumn_wind
     p_acorns
     p_dropped_glove
+    p_glove_returns
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

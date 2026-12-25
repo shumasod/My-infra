@@ -8111,6 +8111,34 @@ p_first_snow() {
     pause 0.5
 }
 
+# 雪のベンチ（番外編20）
+art_snow_bench() {
+    art_enabled || return 0
+    local lines=(
+        "     *   .   *   .   *"
+        "    .   *   .   *   ."
+        "     _.~~~~~~~~~~~~._"
+        "    |_______________|"
+        "     |             |"
+        "     |_|         |_|"
+        "     ~ 雪をのせて ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_TEAR}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 雪をのせたベンチ（番外編20）
+p_snow_seat() {
+    art_snow_bench
+    narrate "座面に、雪が、ふんわり、積もった。"
+    narrate "誰も座らないベンチは、冬のあいだ、白い帽子を、かぶっている。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9428,6 +9456,7 @@ scene_20() {
     p_dusk_bell
     p_first_frost
     p_first_snow
+    p_snow_seat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

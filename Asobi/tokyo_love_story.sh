@@ -12576,6 +12576,13 @@ x_gull_steal() {
     pause 0.5
 }
 
+# 濡れた床（番外編30）
+x_wet_floor() {
+    narrate "通路の床は、いつも、うっすらと濡れている。"
+    narrate "歩く人の靴底が、小さな、拍子を刻んでいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14460,6 +14467,7 @@ scene_30() {
     x_bargain
     x_omake
     x_gull_steal
+    x_wet_floor
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

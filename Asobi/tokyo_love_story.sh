@@ -4372,6 +4372,33 @@ g_white_breath() {
     pause 0.5
 }
 
+# 小さな雪だるま（番外編12）
+art_snowman() {
+    art_enabled || return 0
+    local lines=(
+        "     .--."
+        "    ( .. )"
+        "   (  ||  )"
+        "   (______)"
+        "     ~~~~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_WHITE}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 雪だるまのマフラー（番外編12）
+g_snowman_scarf() {
+    art_snowman
+    narrate "雪が降った朝、リカは、庭に、小さな雪だるまを作った。目は、どんぐり。口は、小石を、ななめに並べた。"
+    narrate "手が、冷たくなってくる。寒そうな雪だるまを見ていたら、自分のマフラーを、そっと、首に巻いてあげたくなった。"
+    narrate "家に戻ると、母に、「マフラーは？」と訊かれた。リカは、少し考えて、「用事を頼んだの」と答えた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5218,6 +5245,7 @@ scene_12() {
     g_shared_umbrella
     g_borrowed_pencil
     g_white_breath
+    g_snowman_scarf
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

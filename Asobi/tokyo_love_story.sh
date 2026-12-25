@@ -8458,6 +8458,34 @@ q_rain_drip() {
     pause 0.5
 }
 
+# 台所のラジオ（番外編21）
+art_kitchen_radio() {
+    art_enabled || return 0
+    local lines=(
+        "      /|"
+        "     / |"
+        "   .-----------------."
+        "   |  ( o )   ::::: |"
+        "   |         ::::: |"
+        "   '-----------------'"
+        "      ~ 台所のラジオ ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 古い箱の佇まい（番外編21）
+q_old_radio() {
+    art_kitchen_radio
+    narrate "ラジオは、長い年月で、角が、すっかり、まるくなっている。"
+    narrate "何人の夜を、聞いてきたのだろう。箱は、何も、答えない。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9820,6 +9848,7 @@ scene_21() {
     q_two_oclock
     q_dog_sigh
     q_rain_drip
+    q_old_radio
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

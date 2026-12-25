@@ -11631,6 +11631,13 @@ b_fog_glass() {
     pause 0.5
 }
 
+# 窓に描く指（番外編28）
+b_finger_draw() {
+    narrate "指で、窓の曇りを、ひと筆だけ、なぞってみる。"
+    narrate "線の向こうだけ、夜の景色が、ぽっかりと、くっきり見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13392,6 +13399,7 @@ scene_28() {
     b_return_bus
     b_count_heads
     b_fog_glass
+    b_finger_draw
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

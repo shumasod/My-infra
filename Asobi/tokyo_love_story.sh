@@ -8617,6 +8617,14 @@ q_final_song() {
     pause 0.5
 }
 
+# 放送の終わり（番外編21）
+q_off_air() {
+    narrate "声が、やんだ。ざあ、という、波のような音だけが、のこる。"
+    narrate "放送は、終わった。夜も、そろそろ、終わる。"
+    silence 2
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9997,6 +10005,7 @@ scene_21() {
     q_last_hour
     q_goodbye_words
     q_final_song
+    q_off_air
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

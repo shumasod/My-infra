@@ -11168,6 +11168,13 @@ f_wiping_covers() {
     pause 0.5
 }
 
+# 扇のひらき（番外編27）
+f_fanned_books() {
+    narrate "濡れてしまった本は、ページを、扇のように、ひらいて、窓ぎわに並べられた。"
+    narrate "風が、通るたびに、紙が、ぱらぱらと、小さく、笑う。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12869,6 +12876,7 @@ scene_27() {
     f_rain_on_roof
     f_damp_box
     f_wiping_covers
+    f_fanned_books
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

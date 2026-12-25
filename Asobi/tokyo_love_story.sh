@@ -7328,6 +7328,14 @@ n_same_street() {
     pause 0.5
 }
 
+# また朝が来る（番外編18）
+n_morning_comes() {
+    narrate "紙は、誰かの玄関に、落ちる。そうして、街の一日が、また、はじまる。"
+    narrate "明日も、暗いうちに、目覚ましが鳴るだろう。"
+    narrate "夜と朝のあいだの、細い隙間を、また、走りぬけるために。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8539,6 +8547,7 @@ scene_18() {
     n_door_can
     n_warm_hands
     n_same_street
+    n_morning_comes
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

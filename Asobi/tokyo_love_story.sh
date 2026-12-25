@@ -9830,6 +9830,13 @@ v_autumn_leaf() {
     pause 0.5
 }
 
+# 薪の山（番外編24）
+v_wood_pile() {
+    narrate "建物の裏には、乾いた木材が、きれいに、積み上げられている。"
+    narrate "切り口の輪が、ぜんぶ、同じ方向を、向いていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11362,6 +11369,7 @@ scene_24() {
     v_long_bench
     v_massage_chair
     v_autumn_leaf
+    v_wood_pile
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

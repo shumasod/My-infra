@@ -7158,6 +7158,13 @@ n_cool_wind() {
     pause 0.5
 }
 
+# 落ち葉の道（番外編18）
+n_leaf_road() {
+    narrate "タイヤの下で、乾いた葉が、小さく、砕ける。"
+    narrate "その音を、聞くためだけに、わざと、葉の多いほうを、選んだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8351,6 +8358,7 @@ scene_18() {
     n_first_cicada
     n_summer_return
     n_cool_wind
+    n_leaf_road
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

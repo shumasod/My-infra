@@ -6249,6 +6249,13 @@ k_morning_road() {
     pause 0.5
 }
 
+# 大きな建物（番外編16）
+k_big_building() {
+    narrate "街の外れに、窓の少ない、大きな建物がある。昼でも、夜でも、中の灯りは、消えない。"
+    narrate "全国の言葉が、一度、ここに集まる。そして、また、散っていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7321,6 +7328,7 @@ scene_16() {
     k_into_bag
     k_mail_van
     k_morning_road
+    k_big_building
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

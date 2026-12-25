@@ -7416,6 +7416,13 @@ o_label() {
     pause 0.5
 }
 
+# 朝の光（番外編19）
+o_morning_sun() {
+    narrate "翌朝、窓から入った光が、葉の一枚一枚を、透かしていた。"
+    narrate "緑は、光に当たると、思っていたより、ずっと、明るい色をしていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8643,6 +8650,7 @@ scene_19() {
     o_sill
     o_first_water
     o_label
+    o_morning_sun
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

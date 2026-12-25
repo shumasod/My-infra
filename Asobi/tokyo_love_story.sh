@@ -6749,6 +6749,13 @@ l_lost_shelf() {
     pause 0.6
 }
 
+# 棚の隣人たち（番外編17）
+l_shelf_neighbors() {
+    narrate "棚には、片方だけの手袋や、薄い手帳や、名前の入った、水筒が、並んでいた。"
+    narrate "みんな、静かだった。静かに、誰かが、戸口を、叩く音を、待っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7887,6 +7894,7 @@ scene_17() {
     l_attendant_hand
     l_tag
     l_lost_shelf
+    l_shelf_neighbors
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

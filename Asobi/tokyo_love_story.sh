@@ -7366,6 +7366,35 @@ o_doorway() {
     pause 0.5
 }
 
+# 素焼きの鉢（番外編19）
+art_clay_pot() {
+    art_enabled || return 0
+    local lines=(
+        "           ( )"
+        "          ( ' )"
+        "           |||"
+        "      _____|||_____"
+        "     |_____________|"
+        "      |           |"
+        "      |___________|"
+        "       ~ 小さな鉢 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SAKURA}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 黒い土（番外編19）
+o_soil() {
+    art_clay_pot
+    narrate "鉢のなかは、しっとりと、黒い土で、満たされていた。"
+    narrate "指で、そっと触れる。冷たくて、やわらかくて、少しだけ、生きている匂いがした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8589,6 +8618,7 @@ scene_19() {
     o_market
     o_paper_bag
     o_doorway
+    o_soil
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

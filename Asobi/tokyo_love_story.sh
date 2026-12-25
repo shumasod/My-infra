@@ -10603,6 +10603,13 @@ y_sun_smell() {
     pause 0.5
 }
 
+# 小さな靴下（番外編26）
+y_small_socks() {
+    narrate "紐の端に、とても小さな靴下が、二つ、並んでいる。"
+    narrate "大人の指なら、ひとつの先にしか、入らないくらい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12233,6 +12240,7 @@ scene_26() {
     y_skyline
     y_towel_row
     y_sun_smell
+    y_small_socks
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

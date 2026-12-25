@@ -9816,6 +9816,13 @@ v_long_bench() {
     pause 0.5
 }
 
+# 古い揺れる椅子（番外編24）
+v_massage_chair() {
+    narrate "硬貨を入れる、古いマッサージ椅子が、ぶるぶる、震えはじめる。"
+    narrate "少し頼りないくらいの揺れが、ちょうどよく、眠気を連れてくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11346,6 +11353,7 @@ scene_24() {
     v_milk_bottle
     v_paper_cap
     v_long_bench
+    v_massage_chair
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12471,6 +12471,13 @@ x_dog() {
     pause 0.5
 }
 
+# 猫の分け前（番外編30）
+x_cat_share() {
+    narrate "台の下で、猫が、そっと、顔を上げる。"
+    narrate "小さな魚の頭が、ひとつ、黙って、そこへ置かれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14340,6 +14347,7 @@ scene_30() {
     x_old_cap
     x_child_bag
     x_dog
+    x_cat_share
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -11659,6 +11659,13 @@ b_tunnel_hum() {
     pause 0.5
 }
 
+# ゆれるカーテン（番外編28）
+b_loose_curtain() {
+    narrate "カーテンの裾が、揺れに合わせて、小さく、左右にゆれる。"
+    narrate "その隙間から、ときどき、遠い灯りが、一粒だけ、顔を出す。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13424,6 +13431,7 @@ scene_28() {
     b_dream
     b_tunnel_orange
     b_tunnel_hum
+    b_loose_curtain
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

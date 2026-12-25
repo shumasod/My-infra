@@ -4674,6 +4674,14 @@ h_pencil_shavings() {
     pause 0.5
 }
 
+# 消しゴムの交換（番外編13）
+h_eraser_swap() {
+    narrate "休み時間。隣の席の友だちが、消しゴムを、半分に、ちぎって差し出した。"
+    narrate "少年も、自分の消しゴムを、半分に、折って、返した。角の形が、違う二つが、それぞれの筆箱に収まる。"
+    narrate "なんの意味もない交換だった。それでも、筆箱を開けるたびに、少しだけ、安心した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5557,6 +5565,7 @@ scene_13() {
     h_flat_stone
     h_first_notebook
     h_pencil_shavings
+    h_eraser_swap
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

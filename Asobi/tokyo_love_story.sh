@@ -7123,6 +7123,13 @@ n_sprinkler() {
     pause 0.5
 }
 
+# パンの匂い（番外編18）
+n_bakery() {
+    narrate "角のパン屋の煙突から、焼ける匂いが、流れてくる。"
+    narrate "この匂いを嗅ぐと、残りの道のりが、あとわずかだと、わかる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8311,6 +8318,7 @@ scene_18() {
     n_dew
     n_towel
     n_sprinkler
+    n_bakery
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

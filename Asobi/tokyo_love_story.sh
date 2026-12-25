@@ -13100,6 +13100,13 @@ z_ship_pass() {
     pause 0.5
 }
 
+# 手を振る（番外編31）
+z_wave_hand() {
+    narrate "船のデッキで、小さな人影が、手を振った気がした。"
+    narrate "こちらも、窓を開けて、大きく、手を振り返す。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15050,6 +15057,7 @@ scene_31() {
     z_spring_again
     z_lamp_check
     z_ship_pass
+    z_wave_hand
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

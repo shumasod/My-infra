@@ -7667,6 +7667,13 @@ o_fallen_leaf() {
     pause 0.5
 }
 
+# 低い日差し（番外編19）
+o_low_sun() {
+    narrate "秋の太陽は、低い。部屋の奥まで、光が、ながく、伸びてくる。"
+    narrate "窓辺の鉢の影が、床の上に、大きく、のびていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8927,6 +8934,7 @@ scene_19() {
     o_old_soil
     o_new_soil
     o_fallen_leaf
+    o_low_sun
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

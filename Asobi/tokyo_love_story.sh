@@ -10582,6 +10582,13 @@ y_other_roof() {
     pause 0.5
 }
 
+# 屋根のむこう（番外編26）
+y_skyline() {
+    narrate "紐ごしに、屋根が、波のように、遠くまで続いて見える。"
+    narrate "いちばん奥に、細い塔の先だけが、かすんで、立っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12209,6 +12216,7 @@ scene_26() {
     y_spring_wind
     y_sparrow
     y_other_roof
+    y_skyline
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

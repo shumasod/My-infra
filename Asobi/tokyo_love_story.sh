@@ -8950,6 +8950,13 @@ t_rainy_quiet() {
     pause 0.5
 }
 
+# 窓辺の猫（番外編22）
+t_window_cat() {
+    narrate "いつのまにか、飾り窓の隅に、猫が、丸くなっている。"
+    narrate "見本の写真より、ずっと、堂々と、そこに座っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10370,6 +10377,7 @@ scene_22() {
     t_faded_sample
     t_passerby_pause
     t_rainy_quiet
+    t_window_cat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

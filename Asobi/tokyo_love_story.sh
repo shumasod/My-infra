@@ -5459,6 +5459,14 @@ i_postcard_wall() {
     pause 0.5
 }
 
+# 店先の落ち葉（番外編14）
+i_fallen_leaves() {
+    narrate "店の前に、落ち葉が、積もる。掃いても、掃いても、風が、また、運んでくる。"
+    narrate "箒を、ゆっくり、動かす。乾いた音が、朝の通りに、小さく、響いた。"
+    narrate "掃き終えたあとの、少しだけ、きれいになった地面を、マスターは、しばらく、眺めた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6434,6 +6442,7 @@ scene_14() {
     i_alone_girl
     i_empty_seat
     i_postcard_wall
+    i_fallen_leaves
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

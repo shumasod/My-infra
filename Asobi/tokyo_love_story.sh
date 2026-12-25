@@ -6256,6 +6256,13 @@ k_big_building() {
     pause 0.5
 }
 
+# 区分室の夜（番外編16）
+k_sorting_room() {
+    narrate "広い部屋に、白い灯りが、ずらりと並んでいる。袋が、ひとつずつ、開けられていく。"
+    narrate "ここには、昼も夜もない。あるのは、紙の擦れる音と、規則正しい機械の唸りだけ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7329,6 +7336,7 @@ scene_16() {
     k_mail_van
     k_morning_road
     k_big_building
+    k_sorting_room
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

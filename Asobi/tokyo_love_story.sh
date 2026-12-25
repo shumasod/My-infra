@@ -12162,6 +12162,13 @@ e_stars() {
     pause 0.5
 }
 
+# 迎え火（番外編29）
+e_welcome_fire() {
+    narrate "お盆の夕方、玄関先で、小さな迎え火が、焚かれた。"
+    narrate "ゆらぐ炎のそばで、祖母が、静かに、手を合わせている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13990,6 +13997,7 @@ scene_29() {
     e_radio_voice
     e_moon
     e_stars
+    e_welcome_fire
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

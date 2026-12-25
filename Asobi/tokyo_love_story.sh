@@ -10554,6 +10554,13 @@ y_first_sheet() {
     pause 0.5
 }
 
+# 洗濯ばさみ（番外編26）
+y_pegs() {
+    narrate "洗濯ばさみは、赤や黄や青が、まぜこぜに、並んでいる。"
+    narrate "ひとつだけ、ばねの弱ったものがあるが、誰も、捨てようとしない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12177,6 +12184,7 @@ scene_26() {
     y_basket
     y_two_poles
     y_first_sheet
+    y_pegs
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

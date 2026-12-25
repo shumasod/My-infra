@@ -10306,6 +10306,13 @@ w_winter_cold() {
     pause 0.5
 }
 
+# 白い息（番外編25）
+w_white_breath() {
+    narrate "巡回の足もとで、吐く息が、灯りに照らされて、白く、ほどけていく。"
+    narrate "ほどけた白は、そのまま、夜の黒のなかへ、すっと、ひろがった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11902,6 +11909,7 @@ scene_25() {
     w_summer_heat
     w_moth_lamp
     w_winter_cold
+    w_white_breath
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

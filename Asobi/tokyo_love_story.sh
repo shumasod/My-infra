@@ -6799,6 +6799,13 @@ l_kindness() {
     pause 0.6
 }
 
+# また外へ（番外編17）
+l_walking_again() {
+    narrate "駅の外は、細かい雨だった。見知らぬ人は、紺色の傘を、ぱん、と開く。久しぶりの、雨の音。"
+    narrate "傘は、思わず、骨をすべて、ぴんと、張った。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7944,6 +7951,7 @@ scene_17() {
     l_stranger
     l_not_owner
     l_kindness
+    l_walking_again
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

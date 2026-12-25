@@ -9465,6 +9465,14 @@ u_spring_flags() {
     pause 0.5
 }
 
+# 新しい店の開店（番外編23）
+u_new_shop_open() {
+    narrate "シャッターの降りたままだった一軒に、新しい看板が、かかった。"
+    narrate "花輪が、ふたつ。まだ、ペンキの匂いが、かすかに、残っている。"
+    narrate "近所の人が、順番に、顔を、のぞかせにいく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10949,6 +10957,7 @@ scene_23() {
     u_snow_morning
     u_snow_shoveling
     u_spring_flags
+    u_new_shop_open
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -6980,6 +6980,13 @@ n_bike_check() {
     pause 0.5
 }
 
+# 前かごの重さ（番外編18）
+n_basket() {
+    narrate "前かごに、束を積むと、ハンドルが、ずしりと重くなった。"
+    narrate "最初の坂で、その日の重さが、わかる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8151,6 +8158,7 @@ scene_18() {
     n_inserts
     n_count
     n_bike_check
+    n_basket
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

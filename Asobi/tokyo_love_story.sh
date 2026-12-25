@@ -12127,6 +12127,13 @@ e_shaved_ice() {
     pause 0.5
 }
 
+# 頭にくる冷たさ（番外編29）
+e_brain_freeze() {
+    narrate "ひと口で、勢いよく食べて、こめかみが、きいんと痛む。"
+    narrate "みんな、同じ顔で、目を閉じて、笑っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13950,6 +13957,7 @@ scene_29() {
     e_ant_line
     e_straw_hat
     e_shaved_ice
+    e_brain_freeze
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

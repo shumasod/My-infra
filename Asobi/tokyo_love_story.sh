@@ -7939,6 +7939,13 @@ p_summer_heat() {
     pause 0.5
 }
 
+# 蝉の声（番外編20）
+p_cicada() {
+    narrate "頭の上の幹で、蝉が、鳴きはじめた。"
+    narrate "鳴き声は、音というより、空気そのものの、ふるえになる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9236,6 +9243,7 @@ scene_20() {
     p_crying_stranger
     p_paper_cup
     p_summer_heat
+    p_cicada
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

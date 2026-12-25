@@ -8331,6 +8331,13 @@ q_road_notice() {
     pause 0.5
 }
 
+# 夜勤の人へ（番外編21）
+q_night_shift() {
+    narrate "いま、働いている人へ、と、声が、言った。"
+    narrate "短い、ねぎらいの言葉。それだけなのに、胸が、すこし、あたたかくなる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9679,6 +9686,7 @@ scene_21() {
     q_hum_along
     q_weather_report
     q_road_notice
+    q_night_shift
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

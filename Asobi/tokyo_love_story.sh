@@ -5483,6 +5483,14 @@ i_last_order() {
     pause 0.5
 }
 
+# へこんだ注ぎ口（番外編14）
+i_milk_pitcher() {
+    narrate "銀色の小さなミルクピッチャーは、注ぎ口が、少し、へこんでいる。"
+    narrate "そこから注ぐと、ミルクは、ほんの少し、斜めに、落ちる。"
+    narrate "直そうと思えば、直せる。けれど、へこんだ口から、注ぐ音が、店の、音のひとつに、なっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6461,6 +6469,7 @@ scene_14() {
     i_fallen_leaves
     i_coins
     i_last_order
+    i_milk_pitcher
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

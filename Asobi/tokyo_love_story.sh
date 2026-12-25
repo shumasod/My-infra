@@ -8293,6 +8293,14 @@ q_program_opening() {
     pause 0.5
 }
 
+# 読まれる葉書（番外編21）
+q_postcard_read() {
+    narrate "遠くの誰かが書いた葉書が、読みあげられる。"
+    narrate "句読点のひとつひとつまで、ていねいに、声になっていく。"
+    narrate "見ず知らずの言葉が、台所の夜に、そっと、置かれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9636,6 +9644,7 @@ scene_21() {
     q_kettle
     q_cup_steam
     q_program_opening
+    q_postcard_read
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

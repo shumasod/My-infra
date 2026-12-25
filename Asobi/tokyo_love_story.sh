@@ -11246,6 +11246,13 @@ f_long_search() {
     pause 0.5
 }
 
+# 茶色い紙の包み（番外編27）
+f_brown_paper() {
+    narrate "買われた本は、茶色い紙に、きちんと、包まれる。"
+    narrate "紐を、ひと巻きして、ちょうちょ結びにするのが、この店の、決まりだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12958,6 +12965,7 @@ scene_27() {
     f_hand_cart
     f_leaf_in_book
     f_long_search
+    f_brown_paper
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

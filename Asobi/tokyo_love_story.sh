@@ -12604,6 +12604,13 @@ x_thin_crowd() {
     pause 0.5
 }
 
+# 売れ残り（番外編30）
+x_leftover() {
+    narrate "売れ残った魚が、氷の上で、静かに、待っている。"
+    narrate "夕方の、まかないの匂いを、みんな、もう思い浮かべていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14492,6 +14499,7 @@ scene_30() {
     x_wind_turn
     x_noon_horn
     x_thin_crowd
+    x_leftover
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

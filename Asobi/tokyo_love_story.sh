@@ -11281,6 +11281,13 @@ f_scarf_visitor() {
     pause 0.5
 }
 
+# 窓の雪（番外編27）
+f_snow_window() {
+    narrate "窓の外で、雪が、斜めに、降っている。"
+    narrate "棚の本たちは、外の寒さを、背中で、感じながら、じっと、している。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12998,6 +13005,7 @@ scene_27() {
     f_kerosene_stove
     f_kettle_steam
     f_scarf_visitor
+    f_snow_window
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -11873,6 +11873,13 @@ e_morning_glory() {
     pause 0.5
 }
 
+# 打ち水（番外編29）
+e_sprinkler() {
+    narrate "ひしゃくで、庭の土に、水をまく。"
+    narrate "黒くなった地面から、すっと、涼しい匂いが、立ちのぼった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13669,6 +13676,7 @@ scene_29() {
     e_wooden_floor
     e_cicada
     e_morning_glory
+    e_sprinkler
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

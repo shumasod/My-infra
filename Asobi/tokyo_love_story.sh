@@ -4364,6 +4364,14 @@ g_borrowed_pencil() {
     pause 0.5
 }
 
+# 白い息（番外編12）
+g_white_breath() {
+    narrate "冬の朝。吐いた息が、白く、目の前に浮かんだ。リカは、立ち止まって、その行方を目で追った。"
+    narrate "白いものは、すぐ、ほどけて、空気に混じる。もう一度吐いても、同じだった。"
+    narrate "吐くたびに、何かを、少しずつ、空へ返している気がした。口に出さなかった言葉も、あの白に、混じっているのかもしれない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5209,6 +5217,7 @@ scene_12() {
     g_rain_promise
     g_shared_umbrella
     g_borrowed_pencil
+    g_white_breath
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

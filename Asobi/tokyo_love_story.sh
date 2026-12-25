@@ -9101,6 +9101,14 @@ t_closing_notice() {
     pause 0.6
 }
 
+# 取りにこなかった写真（番外編22）
+t_uncollected_prints() {
+    narrate "棚の隅に、取りにこなかった写真の袋が、いくつか、残っていた。"
+    narrate "主人は、一つずつ、日付を、たしかめて、埃を、拭く。"
+    narrate "いつか、誰かが、思いだして、来てくれる日のために。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10538,6 +10546,7 @@ scene_22() {
     t_owner_back
     t_after_tea
     t_closing_notice
+    t_uncollected_prints
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -5918,6 +5918,14 @@ j_dropped_envelope() {
     pause 0.5
 }
 
+# ホームの赤いポスト（番外編15）
+j_platform_post() {
+    narrate "ホームの端に、赤い、小さなポストが、ある。使う人は、少ない。"
+    narrate "それでも、毎日、集荷の人が、来る。中身は、たいてい、数通。"
+    narrate "宛先に、届くまでの道を、駅員は、少し、想像した。駅は、手紙の、始発駅でもあるのだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6950,6 +6958,7 @@ scene_15() {
     j_typhoon_stop
     j_waiting_silence
     j_dropped_envelope
+    j_platform_post
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

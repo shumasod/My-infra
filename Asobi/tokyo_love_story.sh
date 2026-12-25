@@ -7618,6 +7618,13 @@ o_after_storm() {
     pause 0.5
 }
 
+# 秋の朝（番外編19）
+o_cool_morning() {
+    narrate "朝の空気に、ひんやりとした、透明さが、混じりはじめた。"
+    narrate "窓を開けると、季節が、すっと、入れ替わっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8871,6 +8878,7 @@ scene_19() {
     o_night_window
     o_evening_storm
     o_after_storm
+    o_cool_morning
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

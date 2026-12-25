@@ -12022,6 +12022,13 @@ e_neighbor_voice() {
     pause 0.5
 }
 
+# ひぐらし（番外編29）
+e_cicada_evening() {
+    narrate "夕方になると、蝉の声が、ひぐらしに、入れ替わる。"
+    narrate "高く、細く、鳴いたあと、ふっと、途切れる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13836,6 +13843,7 @@ scene_29() {
     e_cool_after
     e_snail
     e_neighbor_voice
+    e_cicada_evening
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

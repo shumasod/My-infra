@@ -10120,6 +10120,14 @@ w_cleaner_radio() {
     pause 0.5
 }
 
+# ベンチの眠り人（番外編25）
+w_bench_sleeper() {
+    narrate "ベンチで、眠りこんでいる人がいる。"
+    narrate "駅員は、肩のあたりに、そっと手をおいて、小さな声で言った。"
+    narrate "「終電は、もう、行ってしまいましたよ。」"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11693,6 +11701,7 @@ scene_25() {
     w_cleaner_cart
     w_broom_rhythm
     w_cleaner_radio
+    w_bench_sleeper
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

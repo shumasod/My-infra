@@ -9404,6 +9404,14 @@ u_light_returns() {
     pause 0.5
 }
 
+# 吹きこんだ落ち葉（番外編23）
+u_blown_leaves() {
+    narrate "秋の風に、乗って、落ち葉が、アーケードの中まで、入りこんできた。"
+    narrate "かさ、こそ、と、足もとで、小さな音を立てる。"
+    narrate "掃く人は、今日は、すこし、のんびり、箒を、使っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10880,6 +10888,7 @@ scene_23() {
     u_candle_lit
     u_dark_voices
     u_light_returns
+    u_blown_leaves
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

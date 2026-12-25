@@ -12406,6 +12406,13 @@ x_wrap_paper() {
     pause 0.5
 }
 
+# お釣りの小銭（番外編30）
+x_change() {
+    narrate "お釣りの小銭が、掌から掌へ、渡される。"
+    narrate "指先が、ほんの一瞬だけ、冷たい水のにおいを、運んだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14269,6 +14276,7 @@ scene_30() {
     x_patter
     x_fish_eye
     x_wrap_paper
+    x_change
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -10227,6 +10227,14 @@ w_gutter_song() {
     pause 0.5
 }
 
+# 録音のアナウンス（番外編25）
+w_recorded_voice() {
+    narrate "誰もいないホームに、録音の声だけが、決められた言葉を、そっと、言う。"
+    narrate "「お足もとに、ご注意ください。」"
+    narrate "聞く人のいない夜にも、その声は、ちゃんと、やさしかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11812,6 +11820,7 @@ scene_25() {
     w_rain_roof
     w_puddle_light
     w_gutter_song
+    w_recorded_voice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12790,6 +12790,13 @@ z_logbook() {
     pause 0.5
 }
 
+# 雨の窓（番外編31）
+z_rain_window() {
+    narrate "雨の日は、窓の外が、白一色になる。"
+    narrate "灯りだけが、見えない船に向かって、まっすぐ、伸びている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14702,6 +14709,7 @@ scene_31() {
     z_kettle
     z_gull_nest
     z_logbook
+    z_rain_window
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

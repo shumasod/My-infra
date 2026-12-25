@@ -4185,6 +4185,14 @@ g_name_tag_upside() {
     pause 0.5
 }
 
+# 水たまりを避けない朝（番外編12）
+g_puddle_morning() {
+    narrate "雨上がりの朝。通学路の真ん中に、大きな水たまりができていた。みんな、端をよけて歩いていく。"
+    narrate "リカは、長靴で、まっすぐ、まんなかへ入っていった。ぱしゃん、と、空が、割れた。"
+    narrate "靴下は、濡れなかった。濡れないとわかっていたから、入ったのだ。それでも、胸が、少し、どきどきした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5011,6 +5019,7 @@ scene_12() {
     g_neighbor_dog
     g_green_sun
     g_name_tag_upside
+    g_puddle_morning
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

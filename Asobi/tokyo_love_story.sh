@@ -10113,6 +10113,13 @@ w_broom_rhythm() {
     pause 0.5
 }
 
+# 掃除の人の小さなラジオ（番外編25）
+w_cleaner_radio() {
+    narrate "台車の上の小さなラジオから、ほとんど聞こえないほどの音量で、静かな声が流れている。"
+    narrate "掃除の人は、その声に、ときどき、うなずきながら、ほうきを動かす。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11685,6 +11692,7 @@ scene_25() {
     w_light_half
     w_cleaner_cart
     w_broom_rhythm
+    w_cleaner_radio
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

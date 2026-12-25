@@ -8025,6 +8025,14 @@ p_night_reader() {
     pause 0.5
 }
 
+# 秋のはじまりの風（番外編20）
+p_autumn_wind() {
+    narrate "ある朝、風が、すこし、乾いていた。"
+    narrate "夏の湿り気が、どこかへ、抜けていった。"
+    narrate "ベンチの板も、それを、感じとったように、きしんだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9331,6 +9339,7 @@ scene_20() {
     p_lamp_on
     p_moths
     p_night_reader
+    p_autumn_wind
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

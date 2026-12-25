@@ -7321,6 +7321,13 @@ n_warm_hands() {
     pause 0.5
 }
 
+# 同じ通り（番外編18）
+n_same_street() {
+    narrate "一年が経った。はじめて走ったときと、同じ通りを、走る。"
+    narrate "空の色も、あの四月の朝と、同じ藍色だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8531,6 +8538,7 @@ scene_18() {
     n_tracks
     n_door_can
     n_warm_hands
+    n_same_street
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

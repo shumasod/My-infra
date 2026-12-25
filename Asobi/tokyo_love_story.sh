@@ -8316,6 +8316,14 @@ q_hum_along() {
     pause 0.5
 }
 
+# 明日の天気（番外編21）
+q_weather_report() {
+    narrate "声が、あしたの天気を、告げている。"
+    narrate "明け方は、冷える。昼には、うすく晴れる。"
+    narrate "聞き終えてから、洗濯物の予定を、そっと、組み直した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9662,6 +9670,7 @@ scene_21() {
     q_postcard_read
     q_request_read
     q_hum_along
+    q_weather_report
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

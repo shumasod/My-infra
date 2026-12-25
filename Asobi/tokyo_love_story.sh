@@ -5115,6 +5115,35 @@ i_siphon() {
     pause 0.5
 }
 
+# 黒板のメニュー（番外編14）
+art_chalk_menu() {
+    art_enabled || return 0
+    local lines=(
+        "     ____________"
+        "    |            |"
+        "    |  Menu      |"
+        "    |  ~~~~~~    |"
+        "    |  ~~~~      |"
+        "    |____________|"
+        "      ||      ||"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_WHITE}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 黒板のメニュー（番外編14）
+i_chalk_menu() {
+    art_chalk_menu
+    narrate "入口の脇に、小さな黒板を出す。白いチョークで、今日のコーヒーを、一行だけ、書いた。"
+    narrate "文字は、少し、右上がり。毎朝、同じ手で書いているのに、同じ文字には、ならなかった。"
+    narrate "雨の日は、黒板を、店の中へ入れる。濡れて消えてしまうのが、少し、惜しいから。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6052,6 +6081,7 @@ scene_14() {
     i_cover
     i_grind_beans
     i_siphon
+    i_chalk_menu
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

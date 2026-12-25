@@ -8057,6 +8057,13 @@ p_glove_returns() {
     pause 0.5
 }
 
+# 紅葉（番外編20）
+p_red_leaves() {
+    narrate "頭の上の葉が、赤く、色づいた。"
+    narrate "座面の上に、葉の影が、まだらの模様を、描いている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9367,6 +9374,7 @@ scene_20() {
     p_acorns
     p_dropped_glove
     p_glove_returns
+    p_red_leaves
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

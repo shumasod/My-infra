@@ -12734,6 +12734,13 @@ z_lens_polish() {
     pause 0.5
 }
 
+# 春の海（番外編31）
+z_spring_sea() {
+    narrate "春の海は、色が、冬より、やさしい。"
+    narrate "波の縁が、薄い緑にほどけて、岩に、そっと、触れている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14641,6 +14648,7 @@ scene_31() {
     z_stairs
     z_lamp_room
     z_lens_polish
+    z_spring_sea
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

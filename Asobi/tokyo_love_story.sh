@@ -9279,6 +9279,32 @@ u_faded_banner() {
     pause 0.5
 }
 
+# 提灯の列（番外編23）
+art_lantern_row() {
+    art_enabled || return 0
+    local lines=(
+        "   -o-----o-----o-----o-----o-"
+        "    ( )   ( )   ( )   ( )   ( )"
+        "    |#|   |#|   |#|   |#|   |#|"
+        "    (_)   (_)   (_)   (_)   (_)"
+        "      ~ 提灯のならぶ屋根 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_PINK}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 提灯を吊るす（番外編23）
+u_lantern_hanging() {
+    art_lantern_row
+    narrate "祭りの前の日、梯子にのぼった人が、提灯を、ひとつずつ、吊るしていく。"
+    narrate "下で支える人の手も、同じ高さまで、そっと、上がっていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10744,6 +10770,7 @@ scene_23() {
     u_shoe_repair
     u_barber_pole
     u_faded_banner
+    u_lantern_hanging
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

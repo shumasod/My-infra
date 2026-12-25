@@ -6431,6 +6431,14 @@ k_slip_in() {
     pause 0.5
 }
 
+# 遠くの扉（番外編16）
+k_door_far() {
+    narrate "それから少しして、家のどこかで、扉の開く音が、した。足音が、廊下を、近づいてくる。"
+    narrate "郵便受けの前で、足音が、止まった。"
+    silence 2
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7526,6 +7534,7 @@ scene_16() {
     k_rain_cover
     k_letterbox
     k_slip_in
+    k_door_far
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

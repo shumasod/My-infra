@@ -9319,6 +9319,14 @@ u_drum_practice() {
     pause 0.5
 }
 
+# 浴衣の子（番外編23）
+u_yukata_child() {
+    narrate "浴衣を着せてもらった子が、袖を、ひらひらさせて、歩いている。"
+    narrate "帯の結び目が、少し、斜めだった。"
+    narrate "でも、本人は、世界でいちばん、きれいだと、思っている顔だ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10787,6 +10795,7 @@ scene_23() {
     u_lantern_hanging
     u_festival_eve
     u_drum_practice
+    u_yukata_child
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

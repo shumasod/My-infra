@@ -5869,6 +5869,14 @@ j_station_fan() {
     pause 0.5
 }
 
+# 駅前の蝉の声（番外編15）
+j_cicada_voice() {
+    narrate "駅前の、街路樹から、蝉の声が、降ってくる。"
+    narrate "電車の音も、人の声も、その中に、飲み込まれていく。"
+    narrate "夕方、蝉の声が、ふっと、途切れる瞬間が、ある。そのあとの、静けさを、駅員は、好きだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6895,6 +6903,7 @@ scene_15() {
     j_heat_haze
     j_water_sprinkle
     j_station_fan
+    j_cicada_voice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

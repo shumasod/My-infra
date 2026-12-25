@@ -9874,6 +9874,13 @@ v_chimney_smoke() {
     pause 0.6
 }
 
+# 冷えた朝のタイル（番外編24）
+v_cold_tile() {
+    narrate "開店前の洗い場は、ひんやりと、静かだ。"
+    narrate "タイルの目地に、昨夜の湯気の名残が、うっすら、光っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11409,6 +11416,7 @@ scene_24() {
     v_wood_pile
     v_boiler_keeper
     v_chimney_smoke
+    v_cold_tile
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

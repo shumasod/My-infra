@@ -6188,6 +6188,13 @@ k_inside_box() {
     pause 0.5
 }
 
+# 夜の街角（番外編16）
+k_night_street() {
+    narrate "夜になって、ポストの前を、いくつもの人が、通りすぎていく。立ち止まる人は、いない。"
+    narrate "箱の中の言葉たちだけが、ひっそり、目を覚ましていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7254,6 +7261,7 @@ scene_16() {
     k_half_slot
     k_let_go
     k_inside_box
+    k_night_street
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -4896,6 +4896,14 @@ h_unanswered_letter() {
     pause 0.5
 }
 
+# 床屋の椅子（番外編13）
+h_barber_chair() {
+    narrate "床屋の椅子は、高くて、座るたびに、足が宙に浮いた。大きな白い布が、首の下で、きゅっと、結ばれる。"
+    narrate "鏡の中の自分は、いつもより、すこし、大人に見えた。理容師が、「少し、短くしようか」と訊く。"
+    narrate "頷くと、はさみの音が、耳の横で、ちょきん、ちょきん、と鳴った。髪が、落ちるたびに、肩が、軽くなっていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5804,6 +5812,7 @@ scene_13() {
     h_telescope_stars
     h_friend_moves
     h_unanswered_letter
+    h_barber_chair
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

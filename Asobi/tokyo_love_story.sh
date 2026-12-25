@@ -9642,6 +9642,13 @@ v_wall_clock() {
     pause 0.5
 }
 
+# ならんだ蛇口（番外編24）
+v_faucet_row() {
+    narrate "洗い場の壁には、蛇口が、ずらりと並んでいる。"
+    narrate "どの蛇口の前にも、小さな椅子が、ひとつずつ、伏せて置いてある。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11154,6 +11161,7 @@ scene_24() {
     v_changing_room
     v_old_scale
     v_wall_clock
+    v_faucet_row
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

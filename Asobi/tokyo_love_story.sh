@@ -11924,6 +11924,13 @@ e_grandmother() {
     pause 0.5
 }
 
+# すいか（番外編29）
+e_watermelon() {
+    narrate "井戸水で冷やした、すいかが、まな板の上に、置かれた。"
+    narrate "包丁が入ると、ぱきり、と、甘い音がして、赤が、あらわれる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13724,6 +13731,7 @@ scene_29() {
     e_mosquito_coil
     e_fan
     e_grandmother
+    e_watermelon
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12832,6 +12832,13 @@ z_driftwood() {
     pause 0.5
 }
 
+# 夏の海（番外編31）
+z_summer_sea() {
+    narrate "夏の海は、空よりも、深い青をしている。"
+    narrate "水平線が、ひと筆で引いたように、まっすぐだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14750,6 +14757,7 @@ scene_31() {
     z_ship_horn
     z_morning_after
     z_driftwood
+    z_summer_sea
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

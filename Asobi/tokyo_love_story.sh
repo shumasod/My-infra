@@ -12583,6 +12583,13 @@ x_wet_floor() {
     pause 0.5
 }
 
+# 風向き（番外編30）
+x_wind_turn() {
+    narrate "風向きが、ふいに、変わった。"
+    narrate "旗も、のれんも、いっせいに、向きを変える。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14468,6 +14475,7 @@ scene_30() {
     x_omake
     x_gull_steal
     x_wet_floor
+    x_wind_turn
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

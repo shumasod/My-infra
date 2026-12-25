@@ -10271,6 +10271,13 @@ w_driver_can() {
     pause 0.5
 }
 
+# 向かいの店の灯り（番外編25）
+w_shop_glow() {
+    narrate "駅の向かいの小さな店の看板だけが、夜の深いところまで、灯っている。"
+    narrate "駅の灯りと、店の灯りが、道をはさんで、うなずきあっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11862,6 +11869,7 @@ scene_25() {
     w_notice_board
     w_taxi_line
     w_driver_can
+    w_shop_glow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

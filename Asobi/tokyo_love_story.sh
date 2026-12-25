@@ -11140,6 +11140,13 @@ f_student_coins() {
     pause 0.5
 }
 
+# 十円の箱（番外編27）
+f_ten_yen_box() {
+    narrate "いちばん安い箱は、十円の本ばかり。"
+    narrate "それでも、誰かにとっては、ずっと探していた、一冊が、そこにあるかもしれない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12837,6 +12844,7 @@ scene_27() {
     f_forgotten_tea
     f_spring_window
     f_student_coins
+    f_ten_yen_box
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

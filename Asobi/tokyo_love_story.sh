@@ -9219,6 +9219,13 @@ u_croquette_smell() {
     pause 0.5
 }
 
+# 電器屋のテレビ（番外編23）
+u_shop_television() {
+    narrate "電器屋の店先で、テレビが、ひとつだけ、つけっぱなしになっている。"
+    narrate "音は、小さい。それでも、足をとめて、見ている人が、何人かいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10676,6 +10683,7 @@ scene_23() {
     u_bicycle_bell
     u_school_bags
     u_croquette_smell
+    u_shop_television
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

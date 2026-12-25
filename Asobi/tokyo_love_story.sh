@@ -10640,6 +10640,14 @@ y_dark_cloud() {
     pause 0.5
 }
 
+# 取りこみの大騒ぎ（番外編26）
+y_rain_rush() {
+    narrate "ぽつ、と、一粒目が、落ちた。"
+    narrate "それから、階段を駆け上がる足音、洗濯ばさみのはじける音、腕いっぱいの布。"
+    narrate "あっという間に、紐は、空っぽになった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12275,6 +12283,7 @@ scene_26() {
     y_stiff_shirt
     y_kite_string
     y_dark_cloud
+    y_rain_rush
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

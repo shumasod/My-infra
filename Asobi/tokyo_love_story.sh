@@ -8222,6 +8222,13 @@ q_antenna() {
     pause 0.5
 }
 
+# スイッチの音（番外編21）
+q_switch_click() {
+    narrate "かちり、と、スイッチが、小さく鳴った。"
+    narrate "あたたまるまでの、ほんの数秒。その数秒が、夜のはじまりの合図。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9558,6 +9565,7 @@ scene_21() {
     q_cover
     q_shelf
     q_antenna
+    q_switch_click
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

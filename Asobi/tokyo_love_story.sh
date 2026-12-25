@@ -13002,6 +13002,13 @@ z_ice_rail() {
     pause 0.5
 }
 
+# 雪の海（番外編31）
+z_snow_sea() {
+    narrate "雪が、灰色の海へ、音もなく、降りつづける。"
+    narrate "波に触れた雪は、一瞬も、形を残さない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14941,6 +14948,7 @@ scene_31() {
     z_repaint
     z_winter_door
     z_ice_rail
+    z_snow_sea
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

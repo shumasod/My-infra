@@ -6136,6 +6136,36 @@ k_walk_out() {
     pause 0.5
 }
 
+# ポスト（番外編16）
+art_post_box() {
+    art_enabled || return 0
+    local lines=(
+        "       ______"
+        "      |      |"
+        "    __|______|__"
+        "   |  ________  |"
+        "   | |________| |"
+        "   |    POST    |"
+        "   |____________|"
+        "       |    |"
+        "      _|____|_"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_HEART}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# ポストの前（番外編16）
+k_post_box() {
+    art_post_box
+    narrate "赤い箱が、角のところに、黙って立っている。何通もの言葉を、のみ込んできた箱。"
+    narrate "その前で、葉書を取り出して、もう一度だけ、宛名を見た。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7198,6 +7228,7 @@ scene_16() {
     k_stamp_press
     k_warm_hands
     k_walk_out
+    k_post_box
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

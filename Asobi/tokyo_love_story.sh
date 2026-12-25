@@ -11666,6 +11666,13 @@ b_loose_curtain() {
     pause 0.5
 }
 
+# 夜中に目が覚める（番外編28）
+b_wake_midnight() {
+    narrate "夜中に、ふと、目が覚めた。"
+    narrate "自分がどこにいるのか、一瞬だけ、わからなくなる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13432,6 +13439,7 @@ scene_28() {
     b_tunnel_orange
     b_tunnel_hum
     b_loose_curtain
+    b_wake_midnight
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

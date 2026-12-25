@@ -9809,6 +9809,13 @@ v_paper_cap() {
     pause 0.5
 }
 
+# 脱衣所の長椅子（番外編24）
+v_long_bench() {
+    narrate "脱衣所の長椅子には、湯上がりの人たちが、並んで、腰をおろしている。"
+    narrate "誰も話さない。でも、気まずさは、どこにもない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11338,6 +11345,7 @@ scene_24() {
     v_fan_turn
     v_milk_bottle
     v_paper_cap
+    v_long_bench
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

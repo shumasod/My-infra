@@ -8847,6 +8847,14 @@ t_blinked_shot() {
     pause 0.5
 }
 
+# 撮りなおしの申し出（番外編22）
+t_retake_offer() {
+    narrate "「もう一枚、撮りなおしましょうか。」"
+    narrate "おじいさんは、少し照れて、首をふった。"
+    narrate "「いや、これがいい。わしらしい。」"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10256,6 +10264,7 @@ scene_22() {
     t_old_couple
     t_family_of_five
     t_blinked_shot
+    t_retake_offer
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -11510,6 +11510,13 @@ b_expressway() {
     pause 0.5
 }
 
+# 消える車内灯（番外編28）
+b_lights_out() {
+    narrate "車内灯が、ふっと、落とされた。"
+    narrate "足もとの、非常口の緑の灯りだけが、ずっと、起きている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13260,6 +13267,7 @@ scene_28() {
     b_cough
     b_toll_gate
     b_expressway
+    b_lights_out
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

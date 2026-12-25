@@ -12811,6 +12811,13 @@ z_storm_night() {
     pause 0.5
 }
 
+# 汽笛への答え（番外編31）
+z_ship_horn() {
+    narrate "闇の向こうから、低い汽笛が、ひとつ、聞こえた。"
+    narrate "答えのかわりに、灯りを、二度だけ、瞬かせる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14726,6 +14733,7 @@ scene_31() {
     z_rain_window
     z_first_storm
     z_storm_night
+    z_ship_horn
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

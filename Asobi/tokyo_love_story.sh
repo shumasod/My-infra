@@ -8072,6 +8072,13 @@ p_carved_letters() {
     pause 0.5
 }
 
+# 老夫婦の席（番外編20）
+p_old_couple() {
+    narrate "午後三時。決まった時間に、老夫婦が、並んで座る。"
+    narrate "二人は、ほとんど、話さない。話さなくても、座る位置は、毎日、同じ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9384,6 +9391,7 @@ scene_20() {
     p_glove_returns
     p_red_leaves
     p_carved_letters
+    p_old_couple
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12897,6 +12897,13 @@ z_crayon() {
     pause 0.5
 }
 
+# 満天の星（番外編31）
+z_stars() {
+    narrate "雲のない夜は、星が、海まで、降りてくる。"
+    narrate "レンズの光と星の光が、水面で、ひとつに、重なった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14821,6 +14828,7 @@ scene_31() {
     z_child_visit
     z_paper_boat
     z_crayon
+    z_stars
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

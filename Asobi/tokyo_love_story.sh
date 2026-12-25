@@ -10391,6 +10391,13 @@ w_first_birds() {
     pause 0.5
 }
 
+# 薄くなる空（番外編25）
+w_pale_sky() {
+    narrate "屋根のすきまの空が、黒から、藍へ。藍から、うすい水色へ。"
+    narrate "星は、ひとつずつ、しずかに、役目を終えて、見えなくなっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11996,6 +12003,7 @@ scene_25() {
     w_hammer_taps
     w_orange_vest
     w_first_birds
+    w_pale_sky
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

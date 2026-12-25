@@ -7534,6 +7534,13 @@ o_recovers() {
     pause 0.5
 }
 
+# 強すぎる日差し（番外編19）
+o_strong_sun() {
+    narrate "夏の日差しは、窓辺の鉢には、少し、強すぎた。"
+    narrate "午後になると、葉の縁が、ほんのり、茶色く、縮れはじめる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8775,6 +8782,7 @@ scene_19() {
     o_humming
     o_first_clear_day
     o_recovers
+    o_strong_sun
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

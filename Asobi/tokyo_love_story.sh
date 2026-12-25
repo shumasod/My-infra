@@ -8338,6 +8338,14 @@ q_night_shift() {
     pause 0.5
 }
 
+# 窓の外の灯り（番外編21）
+q_window_view() {
+    narrate "ラジオの声を聞きながら、窓の外を、ぼんやり、見る。"
+    narrate "遠くの灯りが、ぽつぽつと、いくつか、起きている。"
+    narrate "みんな、それぞれの夜を、ひとりずつ、過ごしている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9687,6 +9695,7 @@ scene_21() {
     q_weather_report
     q_road_notice
     q_night_shift
+    q_window_view
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

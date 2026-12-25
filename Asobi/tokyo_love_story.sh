@@ -11722,6 +11722,13 @@ b_blue_dark() {
     pause 0.5
 }
 
+# 最初の鳥（番外編28）
+b_first_birds() {
+    narrate "窓の外を、小さな影が、横切った。"
+    narrate "夜明けを知らせるように、鳥が、一羽、先に飛んでいく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13496,6 +13503,7 @@ scene_28() {
     b_second_stop
     b_lone_passenger
     b_blue_dark
+    b_first_birds
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

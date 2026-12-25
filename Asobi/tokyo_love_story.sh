@@ -8540,6 +8540,14 @@ q_birthday_message() {
     pause 0.5
 }
 
+# 季節の話（番外編21）
+q_season_talk() {
+    narrate "声が、季節の話を、はじめた。"
+    narrate "朝晩の空気、咲いている花、店先にならぶ果物。"
+    narrate "窓の外の季節が、ラジオの中の季節と、重なった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9910,6 +9918,7 @@ scene_21() {
     q_thank_you_note
     q_lonely_listener
     q_birthday_message
+    q_season_talk
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

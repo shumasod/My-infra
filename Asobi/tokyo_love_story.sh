@@ -9512,6 +9512,14 @@ u_town_announce() {
     pause 0.5
 }
 
+# 五時の鐘（番外編23）
+u_five_chime() {
+    narrate "どこか、遠くで、五時の鐘が、鳴った。"
+    narrate "アーケードの中の人たちは、一瞬だけ、みんな、同じ方向を、見あげる。"
+    narrate "それから、また、何ごともなかったように、歩きだした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11002,6 +11010,7 @@ scene_23() {
     u_grandchild_helper
     u_cat_nap
     u_town_announce
+    u_five_chime
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

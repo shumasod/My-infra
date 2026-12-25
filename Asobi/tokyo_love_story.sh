@@ -9576,6 +9576,14 @@ u_last_shop_lit() {
     pause 0.6
 }
 
+# 夜のアーケード（番外編23）
+u_arcade_night() {
+    narrate "夜の商店街は、昼間の声を、全部、屋根の内側に、しまいこんでいる。"
+    narrate "明日の朝、また、同じ場所から、少しずつ、出てくる。"
+    narrate "シャッターの音が、ひとつ、遠くで、がらんと、鳴った。"
+    pause 0.8
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11072,6 +11080,7 @@ scene_23() {
     u_sky_gap
     u_last_customer
     u_last_shop_lit
+    u_arcade_night
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

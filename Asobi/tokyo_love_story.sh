@@ -11917,6 +11917,13 @@ e_fan() {
     pause 0.5
 }
 
+# 祖母の膝（番外編29）
+e_grandmother() {
+    narrate "祖母は、縁側に、小さく座って、豆のさやを剥いている。"
+    narrate "膝の上の笊に、緑色の粒が、ころころと、たまっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13716,6 +13723,7 @@ scene_29() {
     e_sprinkler
     e_mosquito_coil
     e_fan
+    e_grandmother
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

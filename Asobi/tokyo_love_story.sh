@@ -7583,6 +7583,13 @@ o_return() {
     pause 0.5
 }
 
+# 来客の一言（番外編19）
+o_visitor_remark() {
+    narrate "夕方、訪ねてきた人が、窓辺を見て、「ずいぶん、大きくなったね」と、言った。"
+    narrate "毎日見ていると、気づかない。外から来た人の目だけが、時間の長さを、教えてくれる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8831,6 +8838,7 @@ scene_19() {
     o_leaving
     o_neighbor_note
     o_return
+    o_visitor_remark
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

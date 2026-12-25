@@ -12918,6 +12918,13 @@ z_night_letter() {
     pause 0.5
 }
 
+# インクの減り（番外編31）
+z_ink_low() {
+    narrate "万年筆の、インクが、残りわずかになった。"
+    narrate "次の補給船まで、一行ずつ、大事に、使うことにする。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14845,6 +14852,7 @@ scene_31() {
     z_stars
     z_moth
     z_night_letter
+    z_ink_low
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

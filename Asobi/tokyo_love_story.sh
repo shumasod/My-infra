@@ -10136,6 +10136,13 @@ w_warm_can() {
     pause 0.5
 }
 
+# 忘れもの（番外編25）
+w_forgotten_bag() {
+    narrate "ホームのベンチに、誰かの手さげ袋が、ぽつんと、置かれたままになっている。"
+    narrate "中身は、見ない。持ち主の帰りを、静かに、待つ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11711,6 +11718,7 @@ scene_25() {
     w_cleaner_radio
     w_bench_sleeper
     w_warm_can
+    w_forgotten_bag
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

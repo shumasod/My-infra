@@ -11210,6 +11210,13 @@ f_barley_tea() {
     pause 0.5
 }
 
+# 立ち読みの子（番外編27）
+f_child_reader() {
+    narrate "小さな子が、絵本の棚の前に、立ったまま、読んでいる。"
+    narrate "帳場の人は、気づいていないふりをして、そっと、ひとつ、椅子を、置いてやった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12917,6 +12924,7 @@ scene_27() {
     f_cool_floor
     f_nap_reader
     f_barley_tea
+    f_child_reader
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

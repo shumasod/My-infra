@@ -7866,6 +7866,15 @@ p_rain_start() {
     pause 0.5
 }
 
+# ひとつの傘（番外編20）
+p_shared_umbrella() {
+    narrate "駆けこんできた二人が、ひとつの傘を、わけあって座った。"
+    narrate "肩が、すこし、濡れている。どちらも、そのことを、言わない。"
+    silence 2
+    narrate "雨が弱まるまで、傘は、ひらいたままだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9154,6 +9163,7 @@ scene_20() {
     p_lost_ball
     p_crow
     p_rain_start
+    p_shared_umbrella
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

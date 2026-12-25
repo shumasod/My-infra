@@ -5934,6 +5934,14 @@ j_wave_goodbye() {
     pause 0.5
 }
 
+# 帰ってきた人の顔（番外編15）
+j_returning_face() {
+    narrate "出ていく人の、顔は、いろいろだ。けれど、帰ってきた人の顔は、不思議と、同じように、見える。"
+    narrate "ほっとした、少し、疲れた、でも、どこか、やわらかい顔。"
+    narrate "改札を、通り抜けるとき、小さく、息を吐く。「ただいま」と、誰にともなく、言うように。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6968,6 +6976,7 @@ scene_15() {
     j_dropped_envelope
     j_platform_post
     j_wave_goodbye
+    j_returning_face
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

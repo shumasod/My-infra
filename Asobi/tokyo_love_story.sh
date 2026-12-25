@@ -8808,6 +8808,14 @@ t_stiff_collar() {
     pause 0.5
 }
 
+# 婚礼の集合写真（番外編22）
+t_wedding_group() {
+    narrate "婚礼の日。親族が、幕の前に、ぎゅうぎゅうに、並ぶ。"
+    narrate "後ろの列の人が、背のびをして、前の人の肩から、顔をのぞかせた。"
+    narrate "全員が入るまで、主人は、何度も、一歩さがる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10212,6 +10220,7 @@ scene_22() {
     t_parent_hand
     t_school_entry
     t_stiff_collar
+    t_wedding_group
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

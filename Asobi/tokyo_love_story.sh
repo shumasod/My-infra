@@ -11067,6 +11067,13 @@ f_pencil_margin() {
     pause 0.5
 }
 
+# 折られた角（番外編27）
+f_dog_ear() {
+    narrate "ページの角が、小さく、三角に折られている。"
+    narrate "戻ってくる人のための、小さな目印は、今は、誰にも、読み返されない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12754,6 +12761,7 @@ scene_27() {
     f_outdoor_crate
     f_regular_browser
     f_pencil_margin
+    f_dog_ear
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

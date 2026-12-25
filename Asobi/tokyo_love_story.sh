@@ -9528,6 +9528,13 @@ u_lights_in_turn() {
     pause 0.6
 }
 
+# ガラスに映る（番外編23）
+u_glass_reflection() {
+    narrate "店のガラスに、通りの灯りと、人の影が、重なって、映っている。"
+    narrate "どれが、中で、どれが、外か、少しの間、わからなくなる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11020,6 +11027,7 @@ scene_23() {
     u_town_announce
     u_five_chime
     u_lights_in_turn
+    u_glass_reflection
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

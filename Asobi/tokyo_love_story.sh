@@ -7130,6 +7130,13 @@ n_bakery() {
     pause 0.5
 }
 
+# 公園の近道（番外編18）
+n_park_shortcut() {
+    narrate "公園を横切る、細い近道がある。フェンスに、朝顔が、巻きついていた。"
+    narrate "花は、まだ、眠そうに、すぼんでいる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -8319,6 +8326,7 @@ scene_18() {
     n_towel
     n_sprinkler
     n_bakery
+    n_park_shortcut
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

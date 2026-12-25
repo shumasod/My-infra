@@ -10398,6 +10398,13 @@ w_pale_sky() {
     pause 0.5
 }
 
+# 始発の点検（番外編25）
+w_first_check() {
+    narrate "駅員が、ホームの端から端まで、ゆっくり、歩く。"
+    narrate "白線。案内灯。足もとの滑りどめ。ひとつずつ、指さして、たしかめる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12004,6 +12011,7 @@ scene_25() {
     w_orange_vest
     w_first_birds
     w_pale_sky
+    w_first_check
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

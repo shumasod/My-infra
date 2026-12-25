@@ -10726,6 +10726,13 @@ y_crisp_air() {
     pause 0.5
 }
 
+# 赤とんぼ（番外編26）
+y_dragonfly() {
+    narrate "赤とんぼが、紐の上に、すっととまった。"
+    narrate "羽をたたまずに、じっとしているのは、風の向きを、覚えているのかもしれない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12373,6 +12380,7 @@ scene_26() {
     y_night_laundry
     y_autumn_sky
     y_crisp_air
+    y_dragonfly
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -5885,6 +5885,14 @@ j_fireworks_night() {
     pause 0.5
 }
 
+# 挟んだ一枚の葉（番外編15）
+j_fall_leaf() {
+    narrate "秋、線路の上に、落ち葉が、積もる。滑りやすいので、徐行になる。"
+    narrate "駅員は、箒で、ホームの端を、掃く。赤い葉と、黄色い葉が、混じって、足元に、集まる。"
+    narrate "ひと葉、拾って、日誌の間に、挟んだ。栞のように。誰にも、見せない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -6913,6 +6921,7 @@ scene_15() {
     j_station_fan
     j_cicada_voice
     j_fireworks_night
+    j_fall_leaf
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

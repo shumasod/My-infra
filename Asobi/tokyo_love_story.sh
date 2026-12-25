@@ -10405,6 +10405,32 @@ w_first_check() {
     pause 0.5
 }
 
+# 改札の灯り（番外編25）
+art_gate_lights() {
+    art_enabled || return 0
+    local lines=(
+        "   +-----+  +-----+  +-----+"
+        "   | [o] |  | [o] |  | [o] |"
+        "   |  .  |  |  .  |  |  .  |"
+        "   |_____|  |_____|  |_____|"
+        "      ~ 目をさます改札 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_TEAR}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 改札の電源（番外編25）
+w_gate_power() {
+    art_gate_lights
+    narrate "朝いちばんに、改札機の電源が、入る。"
+    narrate "画面が、ぱっと、青く目をさまして、ランプが、順番に、緑に変わっていく。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12012,6 +12038,7 @@ scene_25() {
     w_first_birds
     w_pale_sky
     w_first_check
+    w_gate_power
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

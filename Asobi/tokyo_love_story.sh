@@ -10698,6 +10698,13 @@ y_bigger_clothes() {
     pause 0.5
 }
 
+# 夏のワンピース（番外編26）
+y_summer_dress() {
+    narrate "ワンピースが、風に、くるりと回った。"
+    narrate "誰も着ていないのに、まるで、踊りの途中のように見える。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12341,6 +12348,7 @@ scene_26() {
     y_shade_sheet
     y_hose
     y_bigger_clothes
+    y_summer_dress
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

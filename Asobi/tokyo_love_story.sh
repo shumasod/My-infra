@@ -9420,6 +9420,14 @@ u_roasted_potato() {
     pause 0.5
 }
 
+# 北風のアーケード（番外編23）
+u_north_wind() {
+    narrate "冬の北風が、アーケードの端から、まっすぐ、吹きこんでくる。"
+    narrate "みんな、襟を、立てて、首を、すくめて、歩く。"
+    narrate "それでも、足は、いつもの店の前で、自然に、とまる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10898,6 +10906,7 @@ scene_23() {
     u_light_returns
     u_blown_leaves
     u_roasted_potato
+    u_north_wind
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

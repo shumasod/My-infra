@@ -8361,6 +8361,14 @@ q_shared_laugh() {
     pause 0.5
 }
 
+# 曲と曲のあいだ（番外編21）
+q_between_songs() {
+    narrate "一曲が終わって、次の曲が、はじまるまでのあいだ。"
+    narrate "わずかな無音。その中に、部屋の音が、すべり込んでくる。"
+    silence 2
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9713,6 +9721,7 @@ scene_21() {
     q_window_view
     q_listener_call
     q_shared_laugh
+    q_between_songs
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

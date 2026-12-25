@@ -13023,6 +13023,13 @@ z_winter_parcel() {
     pause 0.5
 }
 
+# 年の暮れ（番外編31）
+z_year_end() {
+    narrate "年の暮れの夜も、灯りは、いつも通り、点く。"
+    narrate "遠くの港から、除夜の鐘が、風の端に、かすかに混ざった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14965,6 +14972,7 @@ scene_31() {
     z_snow_sea
     z_small_stove
     z_winter_parcel
+    z_year_end
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

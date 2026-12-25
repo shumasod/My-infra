@@ -7875,6 +7875,14 @@ p_shared_umbrella() {
     pause 0.5
 }
 
+# 濡れた座面（番外編20）
+p_wet_seat() {
+    narrate "雨のあとの座面は、まだ、しっとりしている。"
+    narrate "ハンカチを一枚、そっと、敷いてから、腰をおろす人がいた。"
+    narrate "ベンチは、その気づかいを、ちゃんと、覚えている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9164,6 +9172,7 @@ scene_20() {
     p_crow
     p_rain_start
     p_shared_umbrella
+    p_wet_seat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

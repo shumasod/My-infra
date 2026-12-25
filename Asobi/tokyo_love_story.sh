@@ -4639,6 +4639,33 @@ h_flat_stone() {
     pause 0.5
 }
 
+# 小さなノート（番外編13）
+art_small_notebook() {
+    art_enabled || return 0
+    local lines=(
+        "   ___________"
+        "  |  _______  |"
+        "  | |       | |"
+        "  | |_______| |"
+        "  |___________|"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_BLUE}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 小さなノート（番外編13）
+h_first_notebook() {
+    art_small_notebook
+    narrate "お年玉の残りで、文具店に入った。棚の端に、手のひらほどの、小さなノートが、並んでいた。"
+    narrate "表紙は、何の絵もない、紺色。値段を確かめて、レジに、そっと、置いた。"
+    narrate "家に帰って、最初のページを開く。まだ、何も、書かない。白いままの紙が、いちばん、きれいに見えた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -5520,6 +5547,7 @@ scene_13() {
     h_quiet_desk
     h_river_walk
     h_flat_stone
+    h_first_notebook
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

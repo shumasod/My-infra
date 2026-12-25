@@ -8346,6 +8346,14 @@ q_window_view() {
     pause 0.5
 }
 
+# 電話の向こうの声（番外編21）
+q_listener_call() {
+    narrate "電話のつながった声が、ラジオに乗った。"
+    narrate "すこし、緊張している。言葉が、ときどき、つかえる。"
+    narrate "それを、番組の声が、ゆっくり、待ってくれていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9696,6 +9704,7 @@ scene_21() {
     q_road_notice
     q_night_shift
     q_window_view
+    q_listener_call
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -12120,6 +12120,13 @@ e_straw_hat() {
     pause 0.5
 }
 
+# かき氷（番外編29）
+e_shaved_ice() {
+    narrate "氷をかく音が、台所から、ざりざりと、聞こえてくる。"
+    narrate "器いっぱいの白い山に、赤い蜜が、ゆっくり、流れていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13942,6 +13949,7 @@ scene_29() {
     e_homework
     e_ant_line
     e_straw_hat
+    e_shaved_ice
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

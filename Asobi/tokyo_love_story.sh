@@ -11039,6 +11039,34 @@ f_regular_browser() {
     pause 0.5
 }
 
+# 余白の書き込み（番外編27）
+art_margin_note() {
+    art_enabled || return 0
+    local lines=(
+        "   ______________________________"
+        "  | .........................   |"
+        "  | .........................   |"
+        "  | .......~~~~~~~~~~~~~....    |"
+        "  | .........................   |"
+        "  |       <- ここ、すき         |"
+        "  |_____________________________|"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 余白の鉛筆（番外編27）
+f_pencil_margin() {
+    art_margin_note
+    narrate "ひらいたページの余白に、鉛筆の小さな字が、残っている。"
+    narrate "ここだけ、線が、二重に引かれて、誰かが、何度も、読み返したのが、わかる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -12725,6 +12753,7 @@ scene_27() {
     f_cat_shelf
     f_outdoor_crate
     f_regular_browser
+    f_pencil_margin
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

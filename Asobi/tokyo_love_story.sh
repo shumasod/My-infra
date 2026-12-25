@@ -8139,6 +8139,13 @@ p_snow_seat() {
     pause 0.6
 }
 
+# 雪の足あと（番外編20）
+p_footprints() {
+    narrate "ベンチの前に、足あとが、ふたすじ、続いている。"
+    narrate "大きいのと、小さいの。ならんで、ゆっくり、遠ざかっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9457,6 +9464,7 @@ scene_20() {
     p_first_frost
     p_first_snow
     p_snow_seat
+    p_footprints
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

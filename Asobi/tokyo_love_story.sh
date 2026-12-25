@@ -6052,6 +6052,13 @@ k_first_line() {
     pause 0.6
 }
 
+# 消した跡（番外編16）
+k_crossed_out() {
+    narrate "一度書いた文字を、線で消した。消したあとが、薄く、残った。"
+    narrate "新しい葉書を買い直そうかと思って、やめた。消した跡も、気持ちのうちだと思ったから。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -7105,6 +7112,7 @@ scene_16() {
     k_paper_feel
     k_pen_choice
     k_first_line
+    k_crossed_out
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

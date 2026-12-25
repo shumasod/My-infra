@@ -8146,6 +8146,14 @@ p_footprints() {
     pause 0.5
 }
 
+# 雪あそびの声（番外編20）
+p_snowball_voices() {
+    narrate "遠くから、子どもたちの笑い声が、聞こえてくる。"
+    narrate "雪玉の当たる、ぽふ、という音。そのあとの、もっと大きな笑い声。"
+    narrate "冬の公園は、静かなようで、案外、にぎやかだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9465,6 +9473,7 @@ scene_20() {
     p_first_snow
     p_snow_seat
     p_footprints
+    p_snowball_voices
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

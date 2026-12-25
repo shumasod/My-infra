@@ -12190,6 +12190,13 @@ e_end_of_august() {
     pause 0.5
 }
 
+# 減っていく蝉（番外編29）
+e_cicada_fewer() {
+    narrate "朝の蝉の声が、数日前より、たしかに、薄くなっている。"
+    narrate "庭の隅で、動かなくなった蝉が、静かに、地面に、還っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14022,6 +14029,7 @@ scene_29() {
     e_postcard
     e_dusk_cooler
     e_end_of_august
+    e_cicada_fewer
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

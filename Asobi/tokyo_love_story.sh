@@ -8625,6 +8625,14 @@ q_off_air() {
     pause 0.5
 }
 
+# スイッチを切る（番外編21）
+q_switch_off() {
+    narrate "かちり、と、スイッチを、切った。"
+    narrate "夜の音が、台所から、すうっと、引いていく。"
+    narrate "ラジオは、またいつもの、棚の置きものに、戻った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10006,6 +10014,7 @@ scene_21() {
     q_goodbye_words
     q_final_song
     q_off_air
+    q_switch_off
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

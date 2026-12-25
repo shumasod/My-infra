@@ -8401,6 +8401,14 @@ q_sleepless() {
     pause 0.5
 }
 
+# 書きかけの手紙（番外編21）
+q_unsent_letter() {
+    narrate "ラジオを流したまま、便せんに、向かっている。"
+    narrate "書き出しの一行が、どうしても、決まらない。"
+    narrate "声が、ふっと、背中を、押してくれたような気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -9758,6 +9766,7 @@ scene_21() {
     q_grandma_radio
     q_sleepy_child
     q_sleepless
+    q_unsent_letter
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

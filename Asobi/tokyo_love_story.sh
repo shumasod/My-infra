@@ -8927,6 +8927,14 @@ t_display_window() {
     pause 0.6
 }
 
+# 日に焼けた見本（番外編22）
+t_faded_sample() {
+    narrate "窓の見本は、年々、少しずつ、色が、抜けていく。"
+    narrate "青は、いちばん早く、消えた。いまは、淡い茶色の、人たち。"
+    narrate "それでも、みんな、笑っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -10344,6 +10352,7 @@ scene_22() {
     t_paper_sleeve
     t_pickup_day
     t_display_window
+    t_faded_sample
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

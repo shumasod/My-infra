@@ -10336,6 +10336,33 @@ w_alarm_ring() {
     pause 0.5
 }
 
+# 見回りの光（番外編25）
+art_inspection_lamp() {
+    art_enabled || return 0
+    local lines=(
+        "      ====+          .   ."
+        "      |   |>>>>>>>> .  o  ."
+        "      ====+          .   ."
+        "       ||"
+        "       ||"
+        "      ~ 見回りの光 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 見回りの懐中電灯（番外編25）
+w_patrol_lamp() {
+    art_inspection_lamp
+    narrate "見回りの懐中電灯が、構内を、ゆっくり、照らしていく。"
+    narrate "光の輪が、柱から、柱へ。順番に、夜をたしかめるように。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -11936,6 +11963,7 @@ scene_25() {
     w_night_kettle
     w_night_note
     w_alarm_ring
+    w_patrol_lamp
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

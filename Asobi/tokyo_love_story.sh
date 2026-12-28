@@ -13720,6 +13720,13 @@ mv_bookmark() {
     pause 0.5
 }
 
+# 古い手帳（番外編33）
+mv_diary() {
+    narrate "引き出しの奥から、擦り切れた、手帳が、出てきた。"
+    narrate "開く前に、表紙を、そっと、手のひらで、撫でた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15755,6 +15762,7 @@ scene_33() {
     mv_sofa
     mv_shelf
     mv_bookmark
+    mv_diary
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

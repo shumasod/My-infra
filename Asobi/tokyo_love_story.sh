@@ -13762,6 +13762,13 @@ mv_inspect() {
     pause 0.5
 }
 
+# お昼のおにぎり（番外編33）
+mv_lunch() {
+    narrate "昼は、玄関の段に、腰かけて、おにぎりを、食べた。"
+    narrate "海苔の音が、からっぽの部屋に、ぱりっと、響いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15803,6 +15810,7 @@ scene_33() {
     mv_neighbor
     mv_landlord
     mv_inspect
+    mv_lunch
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

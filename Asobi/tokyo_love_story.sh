@@ -13186,6 +13186,13 @@ sn_alarm() {
     pause 0.5
 }
 
+# 毛布のぬくもり（番外編32）
+sn_blanket() {
+    narrate "毛布の中は、まだ、昨夜の温度を、覚えている。"
+    narrate "足先だけ出して、外の冷たさを、そっと確かめた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15151,6 +15158,7 @@ scene_32() {
     sn_window
     sn_sill
     sn_alarm
+    sn_blanket
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

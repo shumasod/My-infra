@@ -13459,6 +13459,35 @@ sn_shadow() {
     pause 0.5
 }
 
+# 軒先のつらら（番外編32）
+art_eave_icicle() {
+    art_enabled || return 0
+    local lines=(
+        ".---------------."
+        "| ============= |"
+        "|  |  |  |  |   |"
+        "|  |  |  |  |   |"
+        "|  v  |  v  v   |"
+        "|     v         |"
+        "'---------------'"
+        "  ~ 軒先のつらら ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 軒先のつらら（番外編32）
+sn_icicle() {
+    art_eave_icicle
+    narrate "軒先から、透きとおった氷柱が、何本も、下がっている。"
+    narrate "先端に、ひとつぶ、光が、とどまっては、落ちていく。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15460,6 +15489,7 @@ scene_32() {
     sn_sun
     sn_glitter
     sn_shadow
+    sn_icicle
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

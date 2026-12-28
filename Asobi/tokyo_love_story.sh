@@ -13207,6 +13207,13 @@ sn_kettle() {
     pause 0.5
 }
 
+# 湯気（番外編32）
+sn_steam() {
+    narrate "注ぎ口から、白い湯気が、真っ直ぐに、立ちのぼる。"
+    narrate "窓の外の白と、部屋の中の白が、ガラス越しに、向かい合った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15175,6 +15182,7 @@ scene_32() {
     sn_blanket
     sn_floor
     sn_kettle
+    sn_steam
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

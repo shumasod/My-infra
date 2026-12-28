@@ -13368,6 +13368,13 @@ sn_umbrella() {
     pause 0.5
 }
 
+# ホームの白（番外編32）
+sn_platform() {
+    narrate "屋根のないホームの端に、雪が、薄く、降り積もる。"
+    narrate "白線が、白に、溶けて、境目が、わからなくなっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15356,6 +15363,7 @@ scene_32() {
     sn_station
     sn_announce
     sn_umbrella
+    sn_platform
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

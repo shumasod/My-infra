@@ -13917,6 +13917,13 @@ mv_look_back() {
     pause 0.5
 }
 
+# 電車の窓（番外編33）
+mv_train() {
+    narrate "電車の窓に、流れていく街並みが、少しずつ、遠くなる。"
+    narrate "大きな荷物を、膝に抱えて、そっと、息を吐いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15977,6 +15984,7 @@ scene_33() {
     mv_truck_go
     mv_walk
     mv_look_back
+    mv_train
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

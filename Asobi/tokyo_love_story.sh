@@ -13242,6 +13242,13 @@ sn_footprint() {
     pause 0.5
 }
 
+# 雪をかぶった自転車（番外編32）
+sn_bike() {
+    narrate "停めてあった自転車の、サドルに、丸い雪が、のっている。"
+    narrate "ベルを、指で、はじくと、澄んだ音だけが、遠くへ、飛んだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15215,6 +15222,7 @@ scene_32() {
     sn_curtain
     sn_street
     sn_footprint
+    sn_bike
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

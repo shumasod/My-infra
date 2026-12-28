@@ -13769,6 +13769,13 @@ mv_lunch() {
     pause 0.5
 }
 
+# 水筒のお茶（番外編33）
+mv_tea() {
+    narrate "水筒のお茶が、紙コップの中で、ゆらゆら、揺れる。"
+    narrate "飲み干すころには、箱のほとんどが、外に、出ていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15811,6 +15818,7 @@ scene_33() {
     mv_landlord
     mv_inspect
     mv_lunch
+    mv_tea
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -13523,6 +13523,13 @@ sn_warmer() {
     pause 0.5
 }
 
+# 鍵の冷たさ（番外編32）
+sn_keyring() {
+    narrate "玄関の鍵は、金属の冷たさを、指先に、まっすぐ伝える。"
+    narrate "鍵穴に差す前に、息で、そっとあたためた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15530,6 +15537,7 @@ scene_32() {
     sn_tea
     sn_cat
     sn_warmer
+    sn_keyring
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

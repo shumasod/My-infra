@@ -13818,6 +13818,35 @@ mv_key_spare() {
     pause 0.5
 }
 
+# がらんどうの部屋（番外編33）
+art_bare_room() {
+    art_enabled || return 0
+    local lines=(
+        ".---------------------."
+        "|  _________________  |"
+        "| |                 | |"
+        "| |      .   .      | |"
+        "| |                 | |"
+        "| |_________________| |"
+        "'---------------------'"
+        "  ~ がらんどうの部屋 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# がらんどうの響き（番外編33）
+mv_empty_room() {
+    art_bare_room
+    narrate "声を出すと、からっぽの部屋が、少しだけ、返事をする。"
+    narrate "壁も、床も、天井も、今日は、ちゃんと、聞いていてくれた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15867,6 +15896,7 @@ scene_33() {
     mv_matchbox
     mv_postcard
     mv_key_spare
+    mv_empty_room
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -13692,6 +13692,13 @@ mv_movers() {
     pause 0.5
 }
 
+# 運び出される箱（番外編33）
+mv_carry() {
+    narrate "箱が、ひとつ、またひとつと、階段を、下りていく。"
+    narrate "足音のリズムだけで、中身の重さが、わかる気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15723,6 +15730,7 @@ scene_33() {
     mv_marble
     mv_truck
     mv_movers
+    mv_carry
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

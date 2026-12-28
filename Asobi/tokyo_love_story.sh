@@ -13142,6 +13142,36 @@ sn_silence() {
     pause 0.5
 }
 
+# 雪の朝の窓（番外編32）
+art_morning_window() {
+    art_enabled || return 0
+    local lines=(
+        ".-------------."
+        "|  _________  |"
+        "| |  *   .  | |"
+        "| | .  *   *| |"
+        "| |*   .  . | |"
+        "| |_________| |"
+        "| |_________| |"
+        "'-------------'"
+        "  ~ 雪の朝の窓 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 曇った窓（番外編32）
+sn_window() {
+    art_morning_window
+    narrate "窓ガラスが、内側から、白く曇っている。"
+    narrate "指でなぞると、細い線の向こうに、まぶしい白がのぞいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15104,6 +15134,7 @@ scene_32() {
 
     sn_cover
     sn_silence
+    sn_window
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

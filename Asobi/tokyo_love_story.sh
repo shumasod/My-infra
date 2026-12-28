@@ -13896,6 +13896,13 @@ mv_mailbox() {
     pause 0.5
 }
 
+# 走りだすトラック（番外編33）
+mv_truck_go() {
+    narrate "荷台の扉が、下ろされて、トラックが、ゆっくり、動きだす。"
+    narrate "角を曲がるまで、後ろ姿を、最後まで、見送った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15953,6 +15960,7 @@ scene_33() {
     mv_door
     mv_key_return
     mv_mailbox
+    mv_truck_go
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

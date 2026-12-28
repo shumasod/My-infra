@@ -13354,6 +13354,13 @@ sn_station() {
     pause 0.5
 }
 
+# 構内放送（番外編32）
+sn_announce() {
+    narrate "駅の構内放送が、遅れの、お詫びを、繰り返している。"
+    narrate "改札の前に、ため息と、傘の雫が、たまっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15340,6 +15347,7 @@ scene_32() {
     sn_crow
     sn_sparrow
     sn_station
+    sn_announce
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

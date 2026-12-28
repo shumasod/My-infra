@@ -13804,6 +13804,13 @@ mv_matchbox() {
     pause 0.5
 }
 
+# 一行だけの葉書（番外編33）
+mv_postcard() {
+    narrate "壁に、画鋲で、留めていた葉書を、はずした。"
+    narrate "たった一行の、文字は、日に焼けても、読み取れる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15851,6 +15858,7 @@ scene_33() {
     mv_plant
     mv_umbrella
     mv_matchbox
+    mv_postcard
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

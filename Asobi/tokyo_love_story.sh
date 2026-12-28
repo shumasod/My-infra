@@ -13741,6 +13741,13 @@ mv_mail() {
     pause 0.5
 }
 
+# お隣への挨拶（番外編33）
+mv_neighbor() {
+    narrate "お隣に、小さな菓子折りを、持って、挨拶に行った。"
+    narrate "お元気でと言われて、はじめて、別れだと、実感した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15779,6 +15786,7 @@ scene_33() {
     mv_diary
     mv_tape_cassette
     mv_mail
+    mv_neighbor
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

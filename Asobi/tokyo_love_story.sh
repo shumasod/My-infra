@@ -13931,6 +13931,13 @@ mv_new_town() {
     pause 0.5
 }
 
+# 新しい玄関（番外編33）
+mv_new_door() {
+    narrate "新しい部屋の鍵を、ゆっくり、回す。"
+    narrate "戸が開いた瞬間、知らない、木の匂いが、迎えてくれた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15993,6 +16000,7 @@ scene_33() {
     mv_look_back
     mv_train
     mv_new_town
+    mv_new_door
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -13375,6 +13375,13 @@ sn_platform() {
     pause 0.5
 }
 
+# 白い息（番外編32）
+sn_breath() {
+    narrate "待つ人たちの口元から、白い息が、ほどけては、消える。"
+    narrate "誰かがつぶやいた、寒い、が、列に、静かに、伝わった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15364,6 +15371,7 @@ scene_32() {
     sn_announce
     sn_umbrella
     sn_platform
+    sn_breath
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

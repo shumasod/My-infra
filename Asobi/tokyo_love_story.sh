@@ -13256,6 +13256,13 @@ sn_vending() {
     pause 0.5
 }
 
+# マフラー（番外編32）
+sn_scarf() {
+    narrate "玄関で、マフラーを、二重に、巻いた。"
+    narrate "鼻先まで埋めると、自分の息の温度が、顔に、戻ってくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15231,6 +15238,7 @@ scene_32() {
     sn_footprint
     sn_bike
     sn_vending
+    sn_scarf
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

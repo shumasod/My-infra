@@ -13193,6 +13193,13 @@ sn_blanket() {
     pause 0.5
 }
 
+# 床の冷たさ（番外編32）
+sn_floor() {
+    narrate "素足で踏んだ床が、驚くほど、冷たい。"
+    narrate "思わず、爪先立ちで、スリッパを、探した。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15159,6 +15166,7 @@ scene_32() {
     sn_sill
     sn_alarm
     sn_blanket
+    sn_floor
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

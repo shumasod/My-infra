@@ -13854,6 +13854,13 @@ mv_window_last() {
     pause 0.5
 }
 
+# 電気を消す（番外編33）
+mv_light() {
+    narrate "スイッチを、ぱちん、と、落とす。"
+    narrate "暗くなっても、窓の光で、部屋の形は、ちゃんと、見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15905,6 +15912,7 @@ scene_33() {
     mv_key_spare
     mv_empty_room
     mv_window_last
+    mv_light
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

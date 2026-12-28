@@ -13903,6 +13903,13 @@ mv_truck_go() {
     pause 0.5
 }
 
+# 歩く道（番外編33）
+mv_walk() {
+    narrate "荷物を、少しだけ、手に持って、駅まで、歩く。"
+    narrate "いつもの商店街が、今日は、知らない顔を、していた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15961,6 +15968,7 @@ scene_33() {
     mv_key_return
     mv_mailbox
     mv_truck_go
+    mv_walk
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

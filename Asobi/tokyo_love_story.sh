@@ -13228,6 +13228,13 @@ sn_curtain() {
     pause 0.6
 }
 
+# 白い街（番外編32）
+sn_street() {
+    narrate "屋根も、電線も、ポストも、同じ白に、そろえられている。"
+    narrate "いつもの道が、知らない道の顔で、そこに、あった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15199,6 +15206,7 @@ scene_32() {
     sn_steam
     sn_radio
     sn_curtain
+    sn_street
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -13284,6 +13284,13 @@ sn_stairs() {
     pause 0.5
 }
 
+# 雪かき（番外編32）
+sn_shovel() {
+    narrate "どこかで、雪かきの、規則正しい音が、している。"
+    narrate "ざくっ、ざくっ、と、朝が、少しずつ、削られていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15263,6 +15270,7 @@ scene_32() {
     sn_glove
     sn_door
     sn_stairs
+    sn_shovel
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

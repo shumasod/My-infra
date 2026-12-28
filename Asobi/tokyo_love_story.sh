@@ -13340,6 +13340,13 @@ sn_crow() {
     pause 0.5
 }
 
+# 雀の足跡（番外編32）
+sn_sparrow() {
+    narrate "ベランダの手すりに、雀の足跡が、点々と、続いている。"
+    narrate "小さな足跡は、パンくずの、あったあたりで、止まっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15324,6 +15331,7 @@ scene_32() {
     sn_snowman
     sn_branch
     sn_crow
+    sn_sparrow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

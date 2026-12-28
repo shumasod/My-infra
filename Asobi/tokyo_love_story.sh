@@ -13389,6 +13389,13 @@ sn_train() {
     pause 0.5
 }
 
+# 車窓の白（番外編32）
+sn_window_train() {
+    narrate "走りだした電車の窓を、白い景色が、流れていく。"
+    narrate "畑も、屋根も、川も、同じ静けさで、眠っているようだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15380,6 +15387,7 @@ scene_32() {
     sn_platform
     sn_breath
     sn_train
+    sn_window_train
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

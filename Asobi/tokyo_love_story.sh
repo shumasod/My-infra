@@ -13797,6 +13797,13 @@ mv_umbrella() {
     pause 0.5
 }
 
+# マッチ箱（番外編33）
+mv_matchbox() {
+    narrate "靴箱の上に、小さなマッチ箱が、ぽつんと、置いてある。"
+    narrate "ひと箱ぶんの火は、まだ、そのまま、残っているらしい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15843,6 +15850,7 @@ scene_33() {
     mv_stair
     mv_plant
     mv_umbrella
+    mv_matchbox
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

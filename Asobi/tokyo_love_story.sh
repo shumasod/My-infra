@@ -13755,6 +13755,13 @@ mv_landlord() {
     pause 0.5
 }
 
+# 部屋の確認（番外編33）
+mv_inspect() {
+    narrate "二人で、部屋を、順番に、見て回る。"
+    narrate "傷の場所を、指で、さしながら、静かに、うなずいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15795,6 +15802,7 @@ scene_33() {
     mv_mail
     mv_neighbor
     mv_landlord
+    mv_inspect
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

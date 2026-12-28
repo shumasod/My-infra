@@ -13706,6 +13706,13 @@ mv_sofa() {
     pause 0.5
 }
 
+# 空になった棚（番外編33）
+mv_shelf() {
+    narrate "本棚から、最後の一冊が、抜かれた。"
+    narrate "背板に、ほんの、うすい、日焼けの線が、残っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15739,6 +15746,7 @@ scene_33() {
     mv_movers
     mv_carry
     mv_sofa
+    mv_shelf
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

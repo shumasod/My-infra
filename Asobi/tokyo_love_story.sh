@@ -13127,6 +13127,14 @@ z_last_page() {
     pause 1.0
 }
 
+# 目覚める前の静けさ（番外編32）
+sn_cover() {
+    narrate "目を覚ます前から、朝が、いつもと違うことに、気づいていた。"
+    narrate "音が、ない。車の音も、人の声も、薄い布の向こうに、押しやられている。"
+    narrate "これは、ある雪の朝の、ひと朝ぶんの、話。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -13770,7 +13778,7 @@ play_random_beat() {
     local fn
     local -a beats=()
     while IFS= read -r fn; do
-        if [[ "$fn" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b|e|x|z)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
+        if [[ "$fn" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b|e|x|z|sn)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
             beats+=("$fn")
         fi
     done < <(compgen -A function)
@@ -15082,6 +15090,14 @@ scene_31() {
     z_last_page
 }
 
+# ===== 番外編32: 雪の朝 =====
+
+scene_32() {
+    chapter_title "【番外編】 雪の朝 — 音が消えた街に、湯気と足跡だけが残るころ"
+
+    sn_cover
+}
+
 # ===== ボーナスモード: カンチ連呼 =====
 
 kanchi_loop() {
@@ -15246,7 +15262,7 @@ declare g_step=false
 # 場面（beat_* / m_* / s_*）の直前で、キー入力を待つ。q で終了。常に 0 を返す
 step_hook() {
     local key=""
-    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b|e|x|z)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
+    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b|e|x|z|sn)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
         printf '\033[2m  ── 何かキーで次の場面へ（q で終了） ──\033[0m\n' >&2
         if ! read -rsn1 key </dev/tty; then
             key="q"
@@ -15507,6 +15523,7 @@ show_usage() {
   $PROG_NAME --scene 29         # 番外編「縁側の夏」だけ再生
   $PROG_NAME --scene 30         # 番外編「港の朝市」だけ再生
   $PROG_NAME --scene 31         # 番外編「灯台守の手紙」だけ再生
+  $PROG_NAME --scene 32         # 番外編「雪の朝」だけ再生
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --cast               # 登場人物の紹介
   $PROG_NAME --credits            # エンドクレジットだけを再生
@@ -15640,7 +15657,7 @@ count_scene_beats() {
     local fn="$1" line count=0
     while IFS= read -r line; do
         # declare -f の出力では、各行が「    関数名;」の形になる（関数の最後の行だけ「;」がつかない）
-        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b|e|x|z)_[a-z0-9_]+\;?$ && "$line" != *beat_divider* ]]; then
+        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b|e|x|z|sn)_[a-z0-9_]+\;?$ && "$line" != *beat_divider* ]]; then
             count=$((count + 1))
         fi
     done < <(declare -f "$fn")
@@ -15751,7 +15768,7 @@ declare -i g_repeat=1
 declare g_opt_source="コマンドライン"
 
 # シーン一覧（順番どおりに再生される）
-declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9 scene_10 scene_11 scene_12 scene_13 scene_14 scene_15 scene_16 scene_17 scene_18 scene_19 scene_20 scene_21 scene_22 scene_23 scene_24 scene_25 scene_26 scene_27 scene_28 scene_29 scene_30 scene_31)
+declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9 scene_10 scene_11 scene_12 scene_13 scene_14 scene_15 scene_16 scene_17 scene_18 scene_19 scene_20 scene_21 scene_22 scene_23 scene_24 scene_25 scene_26 scene_27 scene_28 scene_29 scene_30 scene_31 scene_32)
 # 通常の再生に含めるシーン数（これより後ろは --extras のときだけ再生する番外編）
 declare -ri CORE_SCENE_COUNT=6
 declare g_extras=false
@@ -15787,6 +15804,7 @@ declare -a SCENE_TITLES=(
     "番外編 縁側の夏 — 風鈴と西瓜と夕立のあいだを、ひと夏が過ぎていく板の上"
     "番外編 港の朝市 — 氷と網とかもめのあいだで、朝が売り切れるまで"
     "番外編 灯台守の手紙 — 宛名のない便せんに、ひと巡りの季節を書きとめる"
+    "番外編 雪の朝 — 音が消えた街に、湯気と足跡だけが残るころ"
 )
 
 # --from / --to の値が 1〜シーン数の整数か確認する
@@ -15831,6 +15849,7 @@ declare -a SCENE_SYNOPSES=(
     "古い家の縁側で過ごすひと夏。風鈴、西瓜の種、蚊取り線香、祖母のうちわ、夕立、ほたる、子どもの絵日記、そして最初の涼しい風が吹いて風鈴をしまうまで。"
     "夜明けの港で開く朝市のひと朝。氷の音、木箱の列、最初のかもめ、水揚げ、秤、呼び声、湯気の屋台、袋を提げた子ども、昼の汽笛、洗い流される床、庇をたたむまで。"
     "海辺の小さな灯台で、灯台守が一年のあいだに綴る手紙。レンズの磨き、補給船、嵐の夜の灯り、霧笛の返事、子どもの置いていった紙の舟、冬の小包、そして棚のものたちを書き写す最後の頁まで。"
+    "雪が積もった朝のひと日。曇った窓、やかんの湯気、最初の足跡、雪かき、遅れる電車、パン屋の匂い、つらら、しずくの音、解けはじめる白まで。"
 )
 
 synopsis_scenes() {

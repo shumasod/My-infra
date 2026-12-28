@@ -13910,6 +13910,13 @@ mv_walk() {
     pause 0.5
 }
 
+# 振り返る（番外編33）
+mv_look_back() {
+    narrate "坂の途中で、一度だけ、立ち止まって、振り返った。"
+    narrate "あの窓は、昼の光を、反射して、もう、誰の窓でも、なかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15969,6 +15976,7 @@ scene_33() {
     mv_mailbox
     mv_truck_go
     mv_walk
+    mv_look_back
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

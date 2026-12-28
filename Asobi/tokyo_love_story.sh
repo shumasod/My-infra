@@ -13382,6 +13382,13 @@ sn_breath() {
     pause 0.5
 }
 
+# 遅れてきた電車（番外編32）
+sn_train() {
+    narrate "ようやく、ホームの向こうから、ヘッドライトが、見えた。"
+    narrate "雪を巻き上げて入る車体は、思いのほか、やさしく、止まった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15372,6 +15379,7 @@ scene_32() {
     sn_umbrella
     sn_platform
     sn_breath
+    sn_train
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

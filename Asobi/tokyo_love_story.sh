@@ -13452,6 +13452,13 @@ sn_glitter() {
     pause 0.5
 }
 
+# 青い影（番外編32）
+sn_shadow() {
+    narrate "電柱の影が、雪の上に、青く、長く、伸びる。"
+    narrate "白いはずの地面にも、ちゃんと、色が、あるのだと知る。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15452,6 +15459,7 @@ scene_32() {
     sn_matchbox
     sn_sun
     sn_glitter
+    sn_shadow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

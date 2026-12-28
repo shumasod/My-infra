@@ -13396,6 +13396,13 @@ sn_window_train() {
     pause 0.5
 }
 
+# パン屋の湯気（番外編32）
+sn_bakery() {
+    narrate "角のパン屋だけは、いつも通りに、開いていた。"
+    narrate "戸を引くと、焼きたての匂いが、冷たい頬に、触れた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15388,6 +15395,7 @@ scene_32() {
     sn_breath
     sn_train
     sn_window_train
+    sn_bakery
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -13333,6 +13333,13 @@ sn_branch() {
     pause 0.5
 }
 
+# カラス（番外編32）
+sn_crow() {
+    narrate "電柱の上で、カラスが、一羽、首をすくめている。"
+    narrate "黒いものが、白い世界に、ひとつだけ、よく、目立った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15316,6 +15323,7 @@ scene_32() {
     sn_neighbor
     sn_snowman
     sn_branch
+    sn_crow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

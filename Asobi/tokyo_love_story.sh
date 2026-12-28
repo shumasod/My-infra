@@ -13586,6 +13586,13 @@ mv_tape() {
     pause 0.5
 }
 
+# 新聞紙の包み（番外編33）
+mv_newspaper() {
+    narrate "湯のみも、小皿も、古い新聞紙に、ひとつずつ、くるまれる。"
+    narrate "見出しの日付が、いつの間にか、遠い昔の、日付だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15605,6 +15612,7 @@ scene_33() {
     mv_cover
     mv_boxes
     mv_tape
+    mv_newspaper
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

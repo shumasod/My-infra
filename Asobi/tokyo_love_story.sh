@@ -13424,6 +13424,13 @@ sn_school() {
     pause 0.5
 }
 
+# 長靴の音（番外編32）
+sn_boots() {
+    narrate "長靴が、ざくざく、新しい雪を、踏みしめる。"
+    narrate "足跡のかたちは、あっという間に、並んで、模様になる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15420,6 +15427,7 @@ scene_32() {
     sn_bread
     sn_bus
     sn_school
+    sn_boots
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

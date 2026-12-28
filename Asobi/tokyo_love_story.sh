@@ -13861,6 +13861,13 @@ mv_light() {
     pause 0.5
 }
 
+# ガスの元栓（番外編33）
+mv_gas() {
+    narrate "ガスの元栓を、閉めて、ブレーカーを、ゆっくり、落とす。"
+    narrate "ひとつずつ、暮らしの音が、静かに、止まっていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15913,6 +15920,7 @@ scene_33() {
     mv_empty_room
     mv_window_last
     mv_light
+    mv_gas
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

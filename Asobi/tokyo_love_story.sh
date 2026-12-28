@@ -13882,6 +13882,13 @@ mv_door() {
     pause 0.6
 }
 
+# 鍵を返す（番外編33）
+mv_key_return() {
+    narrate "大家さんの手のひらに、鍵を、ひとつ、返す。"
+    narrate "金属の音が、重ならずに、ことり、と、落ちた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15937,6 +15944,7 @@ scene_33() {
     mv_gas
     mv_shoes
     mv_door
+    mv_key_return
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

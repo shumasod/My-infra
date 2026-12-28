@@ -13889,6 +13889,13 @@ mv_key_return() {
     pause 0.5
 }
 
+# 名札を外す（番外編33）
+mv_mailbox() {
+    narrate "郵便受けの名札を、そっと、抜き取った。"
+    narrate "そこに、何も書かれていない、白い窓だけが、残った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15945,6 +15952,7 @@ scene_33() {
     mv_shoes
     mv_door
     mv_key_return
+    mv_mailbox
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

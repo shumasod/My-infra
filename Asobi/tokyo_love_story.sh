@@ -13277,6 +13277,13 @@ sn_door() {
     pause 0.5
 }
 
+# 階段の雪（番外編32）
+sn_stairs() {
+    narrate "外階段に、雪が、うっすら、積もっている。"
+    narrate "手すりの冷たさを、確かめながら、一段ずつ、下りた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15255,6 +15262,7 @@ scene_32() {
     sn_scarf
     sn_glove
     sn_door
+    sn_stairs
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

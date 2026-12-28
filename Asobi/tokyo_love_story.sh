@@ -13656,6 +13656,35 @@ mv_marble() {
     pause 0.5
 }
 
+# 到着したトラック（番外編33）
+art_moving_truck() {
+    art_enabled || return 0
+    local lines=(
+        ".---------------------."
+        "|  ________________   |"
+        "| |  ___________  |_  |"
+        "| | |           | | | |"
+        "| |_|___________|_|_| |"
+        "|    (O)       (O)    |"
+        "'---------------------'"
+        "  ~ 引っ越しのトラック ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# トラックの到着（番外編33）
+mv_truck() {
+    art_moving_truck
+    narrate "窓の下に、引っ越しのトラックが、重たい音で、停まった。"
+    narrate "エンジンの震えが、床から、足の裏へ、伝わってくる。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15685,6 +15714,7 @@ scene_33() {
     mv_dust
     mv_broom
     mv_marble
+    mv_truck
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

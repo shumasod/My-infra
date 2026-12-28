@@ -13438,6 +13438,13 @@ sn_matchbox() {
     pause 0.5
 }
 
+# 雲の切れ間（番外編32）
+sn_sun() {
+    narrate "雲が、少しだけ、ほどけて、日が差した。"
+    narrate "白い街が、一斉に、まぶしさを、取り戻す。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15436,6 +15443,7 @@ scene_32() {
     sn_school
     sn_boots
     sn_matchbox
+    sn_sun
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

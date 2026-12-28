@@ -13924,6 +13924,13 @@ mv_train() {
     pause 0.5
 }
 
+# 新しい町（番外編33）
+mv_new_town() {
+    narrate "降り立った駅の、空気の匂いが、いつもと、少し違う。"
+    narrate "看板の字も、人の歩き方も、全部が、新しい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15985,6 +15992,7 @@ scene_33() {
     mv_walk
     mv_look_back
     mv_train
+    mv_new_town
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

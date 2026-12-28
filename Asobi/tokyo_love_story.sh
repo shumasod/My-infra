@@ -13713,6 +13713,13 @@ mv_shelf() {
     pause 0.5
 }
 
+# 本に挟まった栞（番外編33）
+mv_bookmark() {
+    narrate "段ボールに詰める手前で、本のあいだから、栞が、落ちた。"
+    narrate "押し花の、色は、すっかり、褪せていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15747,6 +15754,7 @@ scene_33() {
     mv_carry
     mv_sofa
     mv_shelf
+    mv_bookmark
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

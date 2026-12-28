@@ -13403,6 +13403,13 @@ sn_bakery() {
     pause 0.5
 }
 
+# 焼きたてのパン（番外編32）
+sn_bread() {
+    narrate "渡された紙袋が、驚くほど、あたたかい。"
+    narrate "両手で抱えて歩くと、懐に、小さな、日だまりが、できた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15396,6 +15403,7 @@ scene_32() {
     sn_train
     sn_window_train
     sn_bakery
+    sn_bread
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

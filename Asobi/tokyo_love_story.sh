@@ -13593,6 +13593,13 @@ mv_newspaper() {
     pause 0.5
 }
 
+# いつものマグカップ（番外編33）
+mv_cup() {
+    narrate "いちばん最後に、洗ったマグカップを、そっと、包んだ。"
+    narrate "縁の欠けたところに、指が、自然に、行ってしまう。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15613,6 +15620,7 @@ scene_33() {
     mv_boxes
     mv_tape
     mv_newspaper
+    mv_cup
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

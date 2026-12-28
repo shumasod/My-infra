@@ -5,7 +5,7 @@ shopt -s extglob
 #
 # 東京ラブストーリー - カンチ！カンチ！カンチ！
 # 作成日: 2026-03-23
-# バージョン: 3.5
+# バージョン: 3.6
 #
 # 赤名リカが永尾完治（カンチ）を呼び続けるドラマ風シェルスクリプト
 # v2.0: 新カラー・演出ヘルパー関数を追加、描写を全面強化
@@ -24,6 +24,7 @@ shopt -s extglob
 # v3.3: 番外編26「屋上の洗濯物」・番外編27「古本屋の午後」を追加
 # v3.4: 番外編28「夜行バスの窓」・番外編29「縁側の夏」を追加
 # v3.5: 番外編30「港の朝市」・番外編31「灯台守の手紙」を追加
+# v3.6: --menu を番号入力に対応、番外編32「雪の朝」・番外編33「引っ越しの日」を追加
 #
 
 # 共通ライブラリの読み込み
@@ -31,7 +32,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/../lib/common.sh"
 
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
-readonly VERSION="3.5"
+readonly VERSION="3.6"
 
 # 高速モード（--fast）: 待機時間を省略する
 declare g_fast=false
@@ -15269,26 +15270,96 @@ enable_step() {
 
 # ===== シーン選択メニュー（--menu） =====
 
-# 番号キーでシーンを選んで再生する（端末でのみ動作。q で終了）
-# メニューのキー文字: 1〜9 番は数字、10 番目以降は英小文字（a=10, b=11, ...。q は終了に使うので飛ばす）
+# シーンを選んで再生する（端末でのみ動作。q で終了）
+# 選び方は2通り: 番号を入力する（2桁以上は続けて打つか、Enter で確定）、または 1 文字のキーを押す
+# 1 文字のキー: 1〜9 番は数字、10 番目以降は英小文字（a=10, b=11, ...。q は終了に使うので飛ばす）
+# キーの足りない後ろのシーンは、番号入力だけで選べる
 declare -r MENU_KEYS="123456789abcdefghijklmnoprstuvwxyz"
+
+# 文字列の表示幅（半角=1、全角=2）を返す
+menu_text_width() {
+    local s="$1" i ch code width=0
+    for ((i = 0; i < ${#s}; i++)); do
+        ch="${s:i:1}"
+        printf -v code '%d' "'$ch"
+        if (( code < 128 )); then
+            width=$((width + 1))
+        else
+            width=$((width + 2))
+        fi
+    done
+    echo "$width"
+}
+
+# メニューの 1 項目（番号・キー・短い題名）を、指定の表示幅にそろえて返す
+menu_cell() {
+    local idx="$1" cell_width="$2" key short pad w cell
+    key="-"
+    if (( idx < ${#MENU_KEYS} )); then
+        key="${MENU_KEYS:idx:1}"
+    fi
+    short="${SCENE_TITLES[$idx]%% — *}"
+    if (( cell_width > 0 )); then
+        # 長い題名は、列の幅に収まるまで切って「…」を付ける
+        while (( $(menu_text_width "$short") > cell_width - 8 )); do
+            short="${short%…}"
+            short="${short%?}"
+            short+="…"
+        done
+    fi
+    printf -v cell '%2d %s %s' "$((idx + 1))" "$key" "$short"
+    w=$(menu_text_width "$cell")
+    if (( w < cell_width )); then
+        printf -v pad '%*s' "$((cell_width - w))" ""
+        cell+="$pad"
+    fi
+    printf '%s' "$cell"
+}
+
+# メニューを表示する（シーンが多いときは、幅が足りれば 2 列にする）
+show_menu_list() {
+    local total="${#SCENES[@]}" cols="${COLUMNS:-}" rows idx right
+    if [[ -z "$cols" ]]; then
+        cols=$(tput cols 2>/dev/null || echo 80)
+    fi
+    echo ""
+    echo -e "${C_TITLE}  ▼ 観たいシーンを選んでください ▼${C_RESET}"
+    echo -e "${C_DIM}  番号を入力（Enter で確定）か、表のキーを 1 回押す。q で終了${C_RESET}"
+    if (( total > 12 && cols >= 90 )); then
+        rows=$(((total + 1) / 2))
+        for ((idx = 0; idx < rows; idx++)); do
+            right=$((idx + rows))
+            if (( right < total )); then
+                printf '  %s  %s\n' "$(menu_cell "$idx" 40)" "$(menu_cell "$right" 40)"
+            else
+                printf '  %s\n' "$(menu_cell "$idx" 40)"
+            fi
+        done
+    else
+        for ((idx = 0; idx < total; idx++)); do
+            printf '  %s\n' "$(menu_cell "$idx" 0)"
+        done
+    fi
+    echo "   q  終了"
+}
+
+# 選んだシーンを再生して、メニューに戻る前にキー待ちをする
+menu_play_scene() {
+    local idx="$1" key
+    "${SCENES[$idx]}"
+    echo ""
+    echo -e "${C_DIM}  （何かキーを押すとメニューに戻ります）${C_RESET}"
+    read -rsn1 key || return 1
+}
 
 run_menu() {
     if [[ ! -t 0 || ! -t 1 ]]; then
         echo "エラー: --menu は端末（対話環境）でのみ使用できます" >&2
         exit 1
     fi
-    local idx key pos selectable="${#SCENES[@]}"
-    if (( selectable > ${#MENU_KEYS} )); then
-        selectable=${#MENU_KEYS}
-    fi
+    local key more num pos idx total="${#SCENES[@]}"
     while true; do
-        echo ""
-        echo -e "${C_TITLE}  ▼ 観たいシーンのキーを押してください ▼${C_RESET}"
-        for ((idx = 0; idx < selectable; idx++)); do
-            printf '  %s  %s\n' "${MENU_KEYS:idx:1}" "${SCENE_TITLES[$idx]}"
-        done
-        echo "  q  終了"
+        show_menu_list
         if ! read -rsn1 key; then
             break
         fi
@@ -15296,15 +15367,32 @@ run_menu() {
             q|Q)
                 break
                 ;;
-            [1-9a-pr-z])
+            [0-9])
+                num="$key"
+                printf '%s' "$key"
+                # 2 桁以上は続けて打つ（1 秒待つか、Enter で確定）
+                while (( ${#num} < 4 )); do
+                    if ! read -rsn1 -t 1 more; then
+                        break
+                    fi
+                    [[ "$more" =~ ^[0-9]$ ]] || break
+                    num+="$more"
+                    printf '%s' "$more"
+                done
+                echo ""
+                num=$((10#$num))
+                if (( num >= 1 && num <= total )); then
+                    menu_play_scene "$((num - 1))" || break
+                else
+                    echo -e "${C_DIM}  1〜${total} の番号で選んでください${C_RESET}"
+                fi
+                ;;
+            [a-pr-z])
                 # キーの位置がそのままシーンの位置になる
                 pos="${MENU_KEYS%%"$key"*}"
                 idx=${#pos}
-                if (( idx < selectable )); then
-                    "${SCENES[$idx]}"
-                    echo ""
-                    echo -e "${C_DIM}  （何かキーを押すとメニューに戻ります）${C_RESET}"
-                    read -rsn1 key || break
+                if (( idx < total )); then
+                    menu_play_scene "$idx" || break
                 fi
                 ;;
             *)
@@ -15355,7 +15443,7 @@ show_usage() {
   --verify-art         すべての art_* 関数の表示幅が 60 桁以内か検査（超えたものがあれば終了コード 1）
   --man                マニュアルページ風の説明を表示（man 形式の短い解説）
   --completion <シェル>  シェル補完スクリプトを標準出力へ出す（対応: bash。例: source <($PROG_NAME --completion bash)）
-  --menu               キーでシーンを選んで再生（端末のみ。1-9 は数字、10 番目以降は a, b, ... のキー。q で終了）
+  --menu               シーンを選んで再生（端末のみ。番号を入力して選ぶか、1 文字のキーを押す。q で終了）
   --step               場面ごとにキー入力を待って進める（端末のみ。q で終了）
   --theme <名前>       配色テーマ (classic|night|sepia。既定は classic)
   --transcript <ファイル>  セリフとナレーションをテキストの台本として書き出す
@@ -15526,6 +15614,7 @@ ${PROG_NAME}(6)                    ゲームと娯楽                    ${PROG_
     --no-color, --no-art, --reduced-motion, --plain
                        色・アート・動く演出を控えます。
     --check            全シーンの自己診断（NG があれば終了コード 1）。
+    --menu             一覧からシーンを選んで再生します（番号入力、または 1 文字のキー）。
     --completion bash  bash 補完スクリプトを出力します。
 
 環境変数

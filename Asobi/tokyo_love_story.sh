@@ -13847,6 +13847,13 @@ mv_empty_room() {
     pause 0.6
 }
 
+# 最後の窓（番外編33）
+mv_window_last() {
+    narrate "窓を、全部、閉めて、錠を、ひとつずつ、確かめる。"
+    narrate "外の風の音が、ふっと、遠ざかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15897,6 +15904,7 @@ scene_33() {
     mv_postcard
     mv_key_spare
     mv_empty_room
+    mv_window_last
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -13550,6 +13550,35 @@ mv_cover() {
     pause 0.6
 }
 
+# 積まれた段ボール（番外編33）
+art_box_stack() {
+    art_enabled || return 0
+    local lines=(
+        ".-------------."
+        "|   _______   |"
+        "|  |  ___  |  |"
+        "|  | |___| |  |"
+        "|  |_______|  |"
+        "|  |_______|  |"
+        "'-------------'"
+        "  ~ 段ボールの山 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 積まれた段ボール（番外編33）
+mv_boxes() {
+    art_box_stack
+    narrate "部屋の隅に、段ボール箱が、背の順に、積み上がっている。"
+    narrate "どの箱にも、油性ペンで、中身の名前が、几帳面に、書いてある。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15567,6 +15596,7 @@ scene_33() {
     chapter_title "【番外編】 引っ越しの日 — からっぽの部屋に、六つのものを連れていく"
 
     mv_cover
+    mv_boxes
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

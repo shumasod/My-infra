@@ -13748,6 +13748,13 @@ mv_neighbor() {
     pause 0.5
 }
 
+# 大家さん（番外編33）
+mv_landlord() {
+    narrate "大家さんが、廊下の端から、ゆっくり、近づいてくる。"
+    narrate "長い間、ありがとうと、頭を下げる、背中が、小さく見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15787,6 +15794,7 @@ scene_33() {
     mv_tape_cassette
     mv_mail
     mv_neighbor
+    mv_landlord
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

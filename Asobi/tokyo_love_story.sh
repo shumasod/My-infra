@@ -13361,6 +13361,13 @@ sn_announce() {
     pause 0.5
 }
 
+# 紺の傘（番外編32）
+sn_umbrella() {
+    narrate "傘立ての中に、見覚えのある、紺の傘が、一本ある。"
+    narrate "今朝は、雪が積もるのを、ただ、受け止めている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15348,6 +15355,7 @@ scene_32() {
     sn_sparrow
     sn_station
     sn_announce
+    sn_umbrella
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -13868,6 +13868,13 @@ mv_gas() {
     pause 0.5
 }
 
+# 最後の靴（番外編33）
+mv_shoes() {
+    narrate "玄関で、靴を、履いたあと、振り返って、一礼した。"
+    narrate "誰に、というわけでもなく、ただ、そうしたかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15921,6 +15928,7 @@ scene_33() {
     mv_window_last
     mv_light
     mv_gas
+    mv_shoes
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

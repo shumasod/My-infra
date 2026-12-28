@@ -13445,6 +13445,13 @@ sn_sun() {
     pause 0.6
 }
 
+# きらめく雪面（番外編32）
+sn_glitter() {
+    narrate "雪の表面が、細かい光を、いっぱいに、散らしている。"
+    narrate "目を細めても、白は、白のまま、あたたかそうに、見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15444,6 +15451,7 @@ scene_32() {
     sn_boots
     sn_matchbox
     sn_sun
+    sn_glitter
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

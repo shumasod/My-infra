@@ -13221,6 +13221,13 @@ sn_radio() {
     pause 0.5
 }
 
+# カーテンを開ける（番外編32）
+sn_curtain() {
+    narrate "カーテンを、一気に、開けた。"
+    narrate "目の前の景色が、すっかり、別の街に、なっていた。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15191,6 +15198,7 @@ scene_32() {
     sn_kettle
     sn_steam
     sn_radio
+    sn_curtain
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -13172,6 +13172,13 @@ sn_window() {
     pause 0.5
 }
 
+# 窓枠の雪（番外編32）
+sn_sill() {
+    narrate "窓の外の枠に、ふかふかの雪が、細長く積もっている。"
+    narrate "誰も触れていない白は、まだ、何の跡も、持っていない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15135,6 +15142,7 @@ scene_32() {
     sn_cover
     sn_silence
     sn_window
+    sn_sill
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

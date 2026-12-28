@@ -13685,6 +13685,13 @@ mv_truck() {
     pause 0.6
 }
 
+# 作業の人たち（番外編33）
+mv_movers() {
+    narrate "作業服の人たちが、手際よく、廊下に、並んだ。"
+    narrate "よろしくお願いします、の声が、がらんとした部屋で、弾んだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15715,6 +15722,7 @@ scene_33() {
     mv_broom
     mv_marble
     mv_truck
+    mv_movers
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

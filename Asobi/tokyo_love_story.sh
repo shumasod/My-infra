@@ -13431,6 +13431,13 @@ sn_boots() {
     pause 0.5
 }
 
+# マッチ箱（番外編32）
+sn_matchbox() {
+    narrate "ポケットの底で、小さなマッチ箱が、かたり、と鳴る。"
+    narrate "指先で、触れるだけで、ほんのり、温かい気がした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15428,6 +15435,7 @@ scene_32() {
     sn_bus
     sn_school
     sn_boots
+    sn_matchbox
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

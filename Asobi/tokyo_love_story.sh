@@ -13298,6 +13298,34 @@ sn_neighbor() {
     pause 0.5
 }
 
+# ポストの上の雪だるま（番外編32）
+art_snow_figure() {
+    art_enabled || return 0
+    local lines=(
+        ".--------------."
+        "|     .--.     |"
+        "|    ( oo )    |"
+        "|   (  --  )   |"
+        "|    '-..-'    |"
+        "'--------------'"
+        "  ~ ちいさな雪だるま ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 小さな雪だるま（番外編32）
+sn_snowman() {
+    art_snow_figure
+    narrate "ポストの上に、手のひらほどの、雪だるまが、いた。"
+    narrate "目は、小石、口は、小枝。誰かの、朝いちばんの、いたずらだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15279,6 +15307,7 @@ scene_32() {
     sn_stairs
     sn_shovel
     sn_neighbor
+    sn_snowman
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

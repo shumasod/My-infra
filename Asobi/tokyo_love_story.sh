@@ -13488,6 +13488,13 @@ sn_icicle() {
     pause 0.6
 }
 
+# しずくの音（番外編32）
+sn_drip() {
+    narrate "つららの先から、しずくが、ぽつ、ぽつ、と落ちる。"
+    narrate "雪の下で、春の予感のような、小さな音が、鳴った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15490,6 +15497,7 @@ scene_32() {
     sn_glitter
     sn_shadow
     sn_icicle
+    sn_drip
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

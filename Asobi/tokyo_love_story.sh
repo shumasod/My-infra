@@ -13734,6 +13734,13 @@ mv_tape_cassette() {
     pause 0.5
 }
 
+# 転居届（番外編33）
+mv_mail() {
+    narrate "郵便局の、転居届に、新しい住所を、ひとつずつ、書いた。"
+    narrate "知らない町名の字が、自分の字に、まだ、なじまない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15771,6 +15778,7 @@ scene_33() {
     mv_bookmark
     mv_diary
     mv_tape_cassette
+    mv_mail
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

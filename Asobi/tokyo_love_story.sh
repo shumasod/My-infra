@@ -13347,6 +13347,13 @@ sn_sparrow() {
     pause 0.5
 }
 
+# 駅へ向かう道（番外編32）
+sn_station() {
+    narrate "駅へ向かう人の列が、白い道に、一本の、黒い線を、描く。"
+    narrate "誰もが、同じ歩幅で、慎重に、足元だけを、見つめている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15332,6 +15339,7 @@ scene_32() {
     sn_branch
     sn_crow
     sn_sparrow
+    sn_station
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

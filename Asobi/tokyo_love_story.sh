@@ -13235,6 +13235,13 @@ sn_street() {
     pause 0.5
 }
 
+# 最初の足跡（番外編32）
+sn_footprint() {
+    narrate "路地に、最初の足跡が、ひとつ、ついていた。"
+    narrate "少し大きめの歩幅は、急ぎ足の、朝の人のものだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15207,6 +15214,7 @@ scene_32() {
     sn_radio
     sn_curtain
     sn_street
+    sn_footprint
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

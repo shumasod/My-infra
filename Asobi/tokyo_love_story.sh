@@ -13326,6 +13326,13 @@ sn_snowman() {
     pause 0.5
 }
 
+# 枝から落ちる雪（番外編32）
+sn_branch() {
+    narrate "街路樹の枝から、ふわっ、と、雪の塊が、落ちた。"
+    narrate "粉になった白が、陽の光に、きらきら、舞い上がる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15308,6 +15315,7 @@ scene_32() {
     sn_shovel
     sn_neighbor
     sn_snowman
+    sn_branch
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

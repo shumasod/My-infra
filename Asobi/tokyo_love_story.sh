@@ -13214,6 +13214,13 @@ sn_steam() {
     pause 0.5
 }
 
+# 天気予報（番外編32）
+sn_radio() {
+    narrate "ラジオが、今朝の、雪の予報を、淡々と読み上げる。"
+    narrate "電車の遅れの知らせが、いくつも、続いていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15183,6 +15190,7 @@ scene_32() {
     sn_floor
     sn_kettle
     sn_steam
+    sn_radio
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

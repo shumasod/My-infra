@@ -13811,6 +13811,13 @@ mv_postcard() {
     pause 0.5
 }
 
+# 合鍵（番外編33）
+mv_key_spare() {
+    narrate "引き出しの、いちばん奥から、合鍵が、もう一本、出てきた。"
+    narrate "使わなかった鍵は、使った鍵より、少しだけ、重かった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15859,6 +15866,7 @@ scene_33() {
     mv_umbrella
     mv_matchbox
     mv_postcard
+    mv_key_spare
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

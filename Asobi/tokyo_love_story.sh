@@ -13495,6 +13495,13 @@ sn_drip() {
     pause 0.5
 }
 
+# 一行だけの葉書（番外編32）
+sn_postcard() {
+    narrate "郵便受けの底に、雪を避けるように、葉書が、一枚あった。"
+    narrate "たった一行の、見慣れた文字が、白い朝に、よく、似合った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15498,6 +15505,7 @@ scene_32() {
     sn_shadow
     sn_icicle
     sn_drip
+    sn_postcard
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

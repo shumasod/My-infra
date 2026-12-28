@@ -13249,6 +13249,13 @@ sn_bike() {
     pause 0.5
 }
 
+# 自販機の灯り（番外編32）
+sn_vending() {
+    narrate "角の自販機だけが、ぼんやり、白い光を、放っている。"
+    narrate "光の中を、細かい雪が、ゆっくり、横切っていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15223,6 +15230,7 @@ scene_32() {
     sn_street
     sn_footprint
     sn_bike
+    sn_vending
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

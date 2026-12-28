@@ -13790,6 +13790,13 @@ mv_plant() {
     pause 0.5
 }
 
+# 紺の傘（番外編33）
+mv_umbrella() {
+    narrate "玄関の傘立てに、紺の傘が、一本、残っていた。"
+    narrate "持ち主を待つように、傘は、静かに、立っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15835,6 +15842,7 @@ scene_33() {
     mv_tea
     mv_stair
     mv_plant
+    mv_umbrella
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

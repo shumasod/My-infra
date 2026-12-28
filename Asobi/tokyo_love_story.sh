@@ -13410,6 +13410,13 @@ sn_bread() {
     pause 0.5
 }
 
+# 雪道のバス（番外編32）
+sn_bus() {
+    narrate "チェーンを巻いたバスが、ごとごと、通りを、行く。"
+    narrate "窓の内側で、誰かが、曇りを、手袋で、拭いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15404,6 +15411,7 @@ scene_32() {
     sn_window_train
     sn_bakery
     sn_bread
+    sn_bus
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

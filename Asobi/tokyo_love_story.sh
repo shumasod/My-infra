@@ -13291,6 +13291,13 @@ sn_shovel() {
     pause 0.5
 }
 
+# ご近所の挨拶（番外編32）
+sn_neighbor() {
+    narrate "向かいの人が、白い息を吐きながら、手を挙げた。"
+    narrate "おはようございます、の声が、雪に、やわらかく吸われた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15271,6 +15278,7 @@ scene_32() {
     sn_door
     sn_stairs
     sn_shovel
+    sn_neighbor
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

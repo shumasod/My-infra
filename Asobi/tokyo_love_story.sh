@@ -13614,6 +13614,13 @@ mv_nail() {
     pause 0.5
 }
 
+# 外したカーテン（番外編33）
+mv_curtain() {
+    narrate "カーテンを外すと、窓が、急に、裸になる。"
+    narrate "部屋の外の光が、遠慮なく、床まで、届いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15637,6 +15644,7 @@ scene_33() {
     mv_cup
     mv_wall
     mv_nail
+    mv_curtain
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

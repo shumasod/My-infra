@@ -13263,6 +13263,13 @@ sn_scarf() {
     pause 0.5
 }
 
+# 片方の手袋（番外編32）
+sn_glove() {
+    narrate "手袋は、片方しか、見つからなかった。"
+    narrate "空いたほうの手は、ポケットの中で、小さな拳に、なっている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15239,6 +15246,7 @@ scene_32() {
     sn_bike
     sn_vending
     sn_scarf
+    sn_glove
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

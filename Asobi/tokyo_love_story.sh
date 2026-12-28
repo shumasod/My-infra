@@ -13200,6 +13200,13 @@ sn_floor() {
     pause 0.5
 }
 
+# やかん（番外編32）
+sn_kettle() {
+    narrate "やかんを火にかけると、底が、ことことと鳴りはじめる。"
+    narrate "待つ時間さえ、今朝は、ゆっくり流れていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15167,6 +15174,7 @@ scene_32() {
     sn_alarm
     sn_blanket
     sn_floor
+    sn_kettle
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

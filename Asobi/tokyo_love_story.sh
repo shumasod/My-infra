@@ -13727,6 +13727,13 @@ mv_diary() {
     pause 0.5
 }
 
+# カセットテープ（番外編33）
+mv_tape_cassette() {
+    narrate "ラベルの滲んだ、カセットテープが、一本、出てきた。"
+    narrate "再生する機械は、もう、箱の底に、しまってしまった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -15763,6 +15770,7 @@ scene_33() {
     mv_shelf
     mv_bookmark
     mv_diary
+    mv_tape_cassette
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

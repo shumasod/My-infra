@@ -14246,6 +14246,13 @@ cr_case_gone() {
     pause 0.5
 }
 
+# 夏の熱（番外編34）
+cr_summer_heat() {
+    narrate "七月の午後は、教室の空気ごと、あたためている。"
+    narrate "机の天板が、ほんのり、日向の温度をしていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16350,6 +16357,7 @@ scene_34() {
     cr_vase
     cr_lost_found
     cr_case_gone
+    cr_summer_heat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

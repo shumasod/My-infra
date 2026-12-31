@@ -14621,6 +14621,13 @@ lb_note() {
     pause 0.5
 }
 
+# メモの文字（番外編35）
+lb_note_text() {
+    narrate "短い鉛筆の字で、続きは、また来週、とだけ、書かれている。"
+    narrate "読まれるつもりのなかった言葉が、そこに、静かにあった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16769,6 +16776,7 @@ scene_35() {
     lb_drops
     lb_returned_book
     lb_note
+    lb_note_text
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

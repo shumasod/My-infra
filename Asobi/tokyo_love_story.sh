@@ -14564,6 +14564,13 @@ lb_ladder_step() {
     pause 0.5
 }
 
+# 天窓（番外編35）
+lb_skylight() {
+    narrate "吹き抜けの天窓の向こうは、真っ暗な、夜の空だ。"
+    narrate "星は、見えない。ただ、雲の厚みだけが、ぼんやり、わかる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16707,6 +16714,7 @@ scene_35() {
     lb_spines
     lb_ladder_rail
     lb_ladder_step
+    lb_skylight
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

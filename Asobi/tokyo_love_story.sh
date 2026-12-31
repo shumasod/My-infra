@@ -14464,6 +14464,13 @@ lb_lamp() {
     pause 0.5
 }
 
+# 引かれたままの椅子（番外編35）
+lb_chair_pulled() {
+    narrate "椅子は、立ち上がった形のまま、少し、後ろへ引かれている。"
+    narrate "ついさっきまで、誰かがいた、温度が、座面に残っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16599,6 +16606,7 @@ scene_35() {
     lb_carpet
     lb_hush
     lb_lamp
+    lb_chair_pulled
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

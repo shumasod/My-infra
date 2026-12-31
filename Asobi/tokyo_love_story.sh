@@ -14147,6 +14147,35 @@ cr_petal() {
     pause 0.5
 }
 
+# 黒板の上の時計（番外編34）
+art_wall_clock() {
+    art_enabled || return 0
+    local lines=(
+        ".----------------."
+        "|   _.-12-._     |"
+        "|  (    |    )   |"
+        "| 9(    +--   )3 |"
+        "|  (         )   |"
+        "|   '-._6_.-'    |"
+        "'----------------'"
+        "  ~ 壁の時計 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SHADOW}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 壁の時計（番外編34）
+cr_clock() {
+    art_wall_clock
+    narrate "黒板の上の時計が、四時を、少し過ぎている。"
+    narrate "針の音だけが、教室の、いちばん確かな音だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16240,6 +16269,7 @@ scene_34() {
     cr_curtain
     cr_playground
     cr_petal
+    cr_clock
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

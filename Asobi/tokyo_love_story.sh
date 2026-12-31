@@ -14310,6 +14310,13 @@ cr_countdown() {
     pause 0.5
 }
 
+# 大掃除（番外編34）
+cr_big_clean() {
+    narrate "終業式の前日、机が、すべて、後ろに寄せられた。"
+    narrate "空いた床に、窓の形の光が、大きく、広がった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16420,6 +16427,7 @@ scene_34() {
     cr_caretaker_keys
     cr_caretaker_nod
     cr_countdown
+    cr_big_clean
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

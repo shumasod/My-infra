@@ -14071,6 +14071,33 @@ cr_case_inside() {
     pause 0.5
 }
 
+# 当番表の板（番外編34）
+art_duty_board() {
+    art_enabled || return 0
+    local lines=(
+        ".------------------------."
+        "| | 日直 | 黒板 |  窓  | |"
+        "| | [A]  | [B]  | [C]  | |"
+        "| | [D]  | [E]  | [F]  | |"
+        "'------------------------'"
+        "  ~ 当番表 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 当番表（番外編34）
+cr_roster() {
+    art_duty_board
+    narrate "後ろの壁に、当番表の板が、掛かっている。"
+    narrate "名前の札が、日直、黒板、窓、と、順に並んでいる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16156,6 +16183,7 @@ scene_34() {
     cr_desk_rows
     cr_pencil_case
     cr_case_inside
+    cr_roster
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

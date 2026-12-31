@@ -14029,6 +14029,13 @@ cr_board_remains() {
     pause 0.5
 }
 
+# 黒板消し（番外編34）
+cr_eraser() {
+    narrate "黒板消しが、溝の上に、斜めに、置かれている。"
+    narrate "粉をたっぷり含んだ布は、触れると、柔らかく、沈んだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16108,6 +16115,7 @@ scene_34() {
     cr_slant
     cr_chalk_dust
     cr_board_remains
+    cr_eraser
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

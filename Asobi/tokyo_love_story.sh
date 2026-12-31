@@ -14740,6 +14740,13 @@ lb_shelf_gap() {
     pause 0.5
 }
 
+# 照明のスイッチ（番外編35）
+lb_switch_panel() {
+    narrate "壁の照明のスイッチが、ずらりと、並んでいる。"
+    narrate "それぞれに貼られた小さな札が、区画の名前を、教えていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16905,6 +16912,7 @@ scene_35() {
     lb_bookmark_cord
     lb_reshelving
     lb_shelf_gap
+    lb_switch_panel
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

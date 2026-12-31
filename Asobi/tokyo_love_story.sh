@@ -14022,6 +14022,13 @@ cr_chalk_dust() {
     pause 0.5
 }
 
+# 黒板の消し残し（番外編34）
+cr_board_remains() {
+    narrate "黒板には、消し残した式の端が、薄く、残っている。"
+    narrate "誰かの字の癖だけが、白い跡になって、読み取れた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16100,6 +16107,7 @@ scene_34() {
     cr_footsteps
     cr_slant
     cr_chalk_dust
+    cr_board_remains
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

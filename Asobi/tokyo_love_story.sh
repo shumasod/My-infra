@@ -14571,6 +14571,35 @@ lb_skylight() {
     pause 0.5
 }
 
+# 雨の天窓（番外編35）
+art_skylight_rain() {
+    art_enabled || return 0
+    local lines=(
+        ".---------------------."
+        "| +-----------------+ |"
+        "| |  '   .   '    . | |"
+        "| | .   '    .   '  | |"
+        "| |  .    '   .    '| |"
+        "| +-----------------+ |"
+        "'---------------------'"
+        "  ~ 天窓の雨 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_TEAR}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 天窓の雨（番外編35）
+lb_rain() {
+    art_skylight_rain
+    narrate "天窓に、雨が、ぱらぱらと、当たりはじめた。"
+    narrate "屋根の上の音は、館内の静けさを、かえって、深くした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16715,6 +16744,7 @@ scene_35() {
     lb_ladder_rail
     lb_ladder_step
     lb_skylight
+    lb_rain
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

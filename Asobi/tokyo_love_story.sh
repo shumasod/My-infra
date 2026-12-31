@@ -14373,6 +14373,13 @@ cr_term_end() {
     pause 0.5
 }
 
+# 降りてくる粉（番外編34）
+cr_dust_settle() {
+    narrate "斜めの光の中の粉は、さっきより、ずっと、ゆっくり、降りている。"
+    narrate "一日の終わりの重さが、そこにも、あった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16492,6 +16499,7 @@ scene_34() {
     cr_roster_round
     cr_early_dusk
     cr_term_end
+    cr_dust_settle
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

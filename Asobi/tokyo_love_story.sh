@@ -14057,6 +14057,13 @@ cr_desk_rows() {
     pause 0.5
 }
 
+# 忘れ物の筆箱（番外編34）
+cr_pencil_case() {
+    narrate "窓際の机の中に、筆箱が、ひとつ、残っている。"
+    narrate "ファスナーが、半分ほど、開いたままだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16140,6 +16147,7 @@ scene_34() {
     cr_chalk_stub
     cr_chairs
     cr_desk_rows
+    cr_pencil_case
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -14133,6 +14133,13 @@ cr_curtain() {
     pause 0.5
 }
 
+# 校庭の声（番外編34）
+cr_playground() {
+    narrate "校庭から、部活の掛け声が、遠く、重なって聞こえる。"
+    narrate "教室の静けさが、かえって、くっきりした。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16224,6 +16231,7 @@ scene_34() {
     cr_band_scale
     cr_window_ajar
     cr_curtain
+    cr_playground
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

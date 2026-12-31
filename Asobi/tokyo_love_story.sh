@@ -14782,6 +14782,13 @@ lb_borrow() {
     pause 0.5
 }
 
+# 出ていく背中（番外編35）
+lb_door_out() {
+    narrate "自動ドアが、開き、雨の音が、いっとき、流れこんだ。"
+    narrate "閉まると、また、館内は、静けさに、満たされた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16953,6 +16960,7 @@ scene_35() {
     lb_last_patron
     lb_nod
     lb_borrow
+    lb_door_out
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

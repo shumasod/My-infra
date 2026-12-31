@@ -14105,6 +14105,13 @@ cr_roster_flip() {
     pause 0.5
 }
 
+# 遠くの吹奏楽（番外編34）
+cr_band_far() {
+    narrate "校舎のどこかから、金管の音が、薄く、流れてくる。"
+    narrate "どの楽器かも分からないまま、耳が、そちらへ向いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16192,6 +16199,7 @@ scene_34() {
     cr_case_inside
     cr_roster
     cr_roster_flip
+    cr_band_far
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

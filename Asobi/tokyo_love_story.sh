@@ -14380,6 +14380,13 @@ cr_dust_settle() {
     pause 0.5
 }
 
+# 最後の和音（番外編34）
+cr_band_end() {
+    narrate "遠くの金管が、最後の和音を、長く、伸ばして、やんだ。"
+    narrate "音が消えたあとに、教室の静けさが、そっと、戻ってくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16500,6 +16507,7 @@ scene_34() {
     cr_early_dusk
     cr_term_end
     cr_dust_settle
+    cr_band_end
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

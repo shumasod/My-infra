@@ -14119,6 +14119,13 @@ cr_band_scale() {
     pause 0.5
 }
 
+# 少し開いた窓（番外編34）
+cr_window_ajar() {
+    narrate "窓がひとつ、指の幅ほど、開いたままになっている。"
+    narrate "そこから、外の匂いが、細く、入りこんでいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16208,6 +16215,7 @@ scene_34() {
     cr_roster_flip
     cr_band_far
     cr_band_scale
+    cr_window_ajar
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -14649,6 +14649,13 @@ lb_page_turn() {
     pause 0.5
 }
 
+# 閉館十五分前（番外編35）
+lb_closing_clock() {
+    narrate "壁の時計は、閉館の十五分前を、指している。"
+    narrate "針の影が、白い壁に、うっすら、重なっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16801,6 +16808,7 @@ scene_35() {
     lb_note_back
     lb_patron
     lb_page_turn
+    lb_closing_clock
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

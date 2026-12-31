@@ -14719,6 +14719,13 @@ lb_wet_coat() {
     pause 0.5
 }
 
+# 栞の紐（番外編35）
+lb_bookmark_cord() {
+    narrate "分厚い本の栞紐が、頁のあいだから、長く、垂れている。"
+    narrate "どこまで読んだかを、紐だけが、覚えていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16881,6 +16888,7 @@ scene_35() {
     lb_card_drawer
     lb_heater
     lb_wet_coat
+    lb_bookmark_cord
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

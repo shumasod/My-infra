@@ -14698,6 +14698,13 @@ lb_dictionary() {
     pause 0.5
 }
 
+# 目録の引き出し（番外編35）
+lb_card_drawer() {
+    narrate "古い目録の引き出しが、ひとつだけ、少し、開いている。"
+    narrate "指で押し戻すと、木の滑る音が、奥まで、続いていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16857,6 +16864,7 @@ scene_35() {
     lb_globe
     lb_paper_rack
     lb_dictionary
+    lb_card_drawer
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

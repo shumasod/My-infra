@@ -14796,6 +14796,13 @@ lb_lamp_off() {
     pause 0.5
 }
 
+# 灯りのあと（番外編35）
+lb_after_lamp() {
+    narrate "灯りが消えたあとも、机の上には、丸いぬくもりの跡が、ある気がした。"
+    narrate "目が、闇に、少しずつ、慣れていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16969,6 +16976,7 @@ scene_35() {
     lb_borrow
     lb_door_out
     lb_lamp_off
+    lb_after_lamp
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

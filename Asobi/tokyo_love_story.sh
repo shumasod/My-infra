@@ -14218,6 +14218,13 @@ cr_desk_star() {
     pause 0.5
 }
 
+# 掲示板（番外編34）
+cr_bulletin() {
+    narrate "掲示板に、行事の予定が、色画用紙で、貼られている。"
+    narrate "角の画鋲が、ひとつ、取れかけていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16318,6 +16325,7 @@ scene_34() {
     cr_wet_chalk
     cr_seat_change
     cr_desk_star
+    cr_bulletin
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

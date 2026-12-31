@@ -14726,6 +14726,13 @@ lb_bookmark_cord() {
     pause 0.5
 }
 
+# 棚へ戻す（番外編35）
+lb_reshelving() {
+    narrate "返された本を、元の棚に、ひとつずつ、戻していく。"
+    narrate "背と背のあいだに、指の入る隙間が、ちょうど、空いていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16889,6 +16896,7 @@ scene_35() {
     lb_heater
     lb_wet_coat
     lb_bookmark_cord
+    lb_reshelving
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

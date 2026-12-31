@@ -14190,6 +14190,13 @@ cr_rain() {
     pause 0.5
 }
 
+# 傘立て（番外編34）
+cr_umbrella_stand() {
+    narrate "入口の傘立てに、色とりどりの傘が、押しこまれている。"
+    narrate "どれが誰のものか、持ち主だけが、知っている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16286,6 +16293,7 @@ scene_34() {
     cr_clock
     cr_second_hand
     cr_rain
+    cr_umbrella_stand
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -14656,6 +14656,13 @@ lb_closing_clock() {
     pause 0.5
 }
 
+# 閉館の放送（番外編35）
+lb_announce() {
+    narrate "放送が、閉館の時刻を、低い声で、静かに、告げる。"
+    narrate "いつも同じ調子の言葉なのに、夜は、少し、やさしく聞こえた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16809,6 +16816,7 @@ scene_35() {
     lb_patron
     lb_page_turn
     lb_closing_clock
+    lb_announce
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

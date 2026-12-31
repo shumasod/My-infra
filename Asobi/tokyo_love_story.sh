@@ -14824,6 +14824,13 @@ lb_rain_soft() {
     pause 0.5
 }
 
+# 最後の見回り（番外編35）
+lb_flashlight() {
+    narrate "懐中電灯の丸い光が、書架の間を、ゆっくり、なぞっていく。"
+    narrate "光の通ったあとに、本の影が、ひとつずつ、立ち上がった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -17001,6 +17008,7 @@ scene_35() {
     lb_shelves_off
     lb_dark_ladder
     lb_rain_soft
+    lb_flashlight
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

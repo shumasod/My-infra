@@ -14239,6 +14239,13 @@ cr_lost_found() {
     pause 0.5
 }
 
+# 筆箱のゆくえ（番外編34）
+cr_case_gone() {
+    narrate "翌朝、窓際の机を見ると、あの筆箱は、もう、なかった。"
+    narrate "ちゃんと、持ち主の手に、戻ったらしい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16342,6 +16349,7 @@ scene_34() {
     cr_bulletin
     cr_vase
     cr_lost_found
+    cr_case_gone
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

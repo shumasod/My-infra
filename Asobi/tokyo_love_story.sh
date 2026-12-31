@@ -14775,6 +14775,13 @@ lb_nod() {
     pause 0.5
 }
 
+# 借りていく本（番外編35）
+lb_borrow() {
+    narrate "その人の腕には、本が、二冊、抱えられている。"
+    narrate "貸出の判が、押される音が、夜の館内に、ことり、と、響いた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16945,6 +16952,7 @@ scene_35() {
     lb_second_off
     lb_last_patron
     lb_nod
+    lb_borrow
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

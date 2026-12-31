@@ -14521,6 +14521,13 @@ lb_date_stamp() {
     pause 0.5
 }
 
+# 背表紙の列（番外編35）
+lb_spines() {
+    narrate "書架の間に入ると、背表紙の色が、静かに、両側から、迫ってくる。"
+    narrate "どの本も、自分の場所を、知っているような顔をしていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16661,6 +16668,7 @@ scene_35() {
     lb_return_cart
     lb_stamp_pad
     lb_date_stamp
+    lb_spines
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

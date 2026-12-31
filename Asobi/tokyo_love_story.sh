@@ -14614,6 +14614,13 @@ lb_returned_book() {
     pause 0.5
 }
 
+# 挟まれたメモ（番外編35）
+lb_note() {
+    narrate "ある一冊の、中ほどから、小さなメモが、すべり落ちた。"
+    narrate "二つに折られた、淡い方眼紙だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16761,6 +16768,7 @@ scene_35() {
     lb_rain
     lb_drops
     lb_returned_book
+    lb_note
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

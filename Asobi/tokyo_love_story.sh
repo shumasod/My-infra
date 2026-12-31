@@ -14705,6 +14705,13 @@ lb_card_drawer() {
     pause 0.5
 }
 
+# 暖房の音（番外編35）
+lb_heater() {
+    narrate "足もとの暖房が、ことり、と、小さく、鳴った。"
+    narrate "古い建物の、鼓動のような、音だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16865,6 +16872,7 @@ scene_35() {
     lb_paper_rack
     lb_dictionary
     lb_card_drawer
+    lb_heater
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

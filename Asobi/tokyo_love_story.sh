@@ -14677,6 +14677,13 @@ lb_step_stool() {
     pause 0.5
 }
 
+# 地球儀（番外編35）
+lb_globe() {
+    narrate "閲覧室の隅の地球儀に、天窓の薄明かりが、かすかに、映っている。"
+    narrate "青い海の上を、雨の影が、ゆっくり、横切った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16833,6 +16840,7 @@ scene_35() {
     lb_announce
     lb_counter
     lb_step_stool
+    lb_globe
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

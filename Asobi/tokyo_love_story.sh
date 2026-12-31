@@ -14663,6 +14663,13 @@ lb_announce() {
     pause 0.5
 }
 
+# カウンターの内側（番外編35）
+lb_counter() {
+    narrate "カウンターの内側で、貸出の記録が、きちんと、閉じられていく。"
+    narrate "鉛筆の先が、帳面の上で、小さく、音を立てた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16817,6 +16824,7 @@ scene_35() {
     lb_page_turn
     lb_closing_clock
     lb_announce
+    lb_counter
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

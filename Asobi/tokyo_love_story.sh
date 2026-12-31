@@ -14810,6 +14810,13 @@ lb_shelves_off() {
     pause 0.5
 }
 
+# 闇の梯子（番外編35）
+lb_dark_ladder() {
+    narrate "闇の中で、梯子のレールだけが、天窓の光を、細く、返している。"
+    narrate "さっきまで休んでいた梯子は、そのまま、眠りについた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16985,6 +16992,7 @@ scene_35() {
     lb_lamp_off
     lb_after_lamp
     lb_shelves_off
+    lb_dark_ladder
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -14435,6 +14435,35 @@ lb_hush() {
     pause 0.5
 }
 
+# 閲覧机の灯り（番外編35）
+art_reading_lamp() {
+    art_enabled || return 0
+    local lines=(
+        ".---------------."
+        "|   .-------.   |"
+        "|  (_________)  |"
+        "|      | |      |"
+        "|   ___|_|___   |"
+        "|  [_________]  |"
+        "'---------------'"
+        "  ~ 机の灯り ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 机に残った灯り（番外編35）
+lb_lamp() {
+    art_reading_lamp
+    narrate "閲覧机の上に、緑の笠の灯りが、ひとつ、つけたままになっている。"
+    narrate "座っていた人の姿は、もう、見えない。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16569,6 +16598,7 @@ scene_35() {
     lb_entrance
     lb_carpet
     lb_hush
+    lb_lamp
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -14317,6 +14317,13 @@ cr_big_clean() {
     pause 0.5
 }
 
+# ロッカーの戸（番外編34）
+cr_lockers() {
+    narrate "ロッカーの戸が、並んで、半開きになっている。"
+    narrate "持ち帰った荷物の分だけ、教室が、軽くなった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16428,6 +16435,7 @@ scene_34() {
     cr_caretaker_nod
     cr_countdown
     cr_big_clean
+    cr_lockers
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

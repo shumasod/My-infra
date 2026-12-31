@@ -14197,6 +14197,13 @@ cr_umbrella_stand() {
     pause 0.5
 }
 
+# 湿ったチョーク（番外編34）
+cr_wet_chalk() {
+    narrate "湿気で、チョークが、いつもより、重く、書き味が鈍い。"
+    narrate "黒板の文字が、少し、太って見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16294,6 +16301,7 @@ scene_34() {
     cr_second_hand
     cr_rain
     cr_umbrella_stand
+    cr_wet_chalk
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

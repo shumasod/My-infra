@@ -14754,6 +14754,13 @@ lb_first_off() {
     pause 0.5
 }
 
+# 二つ目の消灯（番外編35）
+lb_second_off() {
+    narrate "雑誌の棚の灯りも、続けて、落ちる。"
+    narrate "残った明かりが、いっそう、あたたかく、見えた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16921,6 +16928,7 @@ scene_35() {
     lb_shelf_gap
     lb_switch_panel
     lb_first_off
+    lb_second_off
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

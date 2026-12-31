@@ -14635,6 +14635,13 @@ lb_note_back() {
     pause 0.5
 }
 
+# 奥の席の人（番外編35）
+lb_patron() {
+    narrate "奥の席に、ひとり、まだ、本を読んでいる人がいる。"
+    narrate "背中を丸めて、頁の中へ、すっかり、沈んでいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16785,6 +16792,7 @@ scene_35() {
     lb_note
     lb_note_text
     lb_note_back
+    lb_patron
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

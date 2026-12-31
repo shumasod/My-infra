@@ -14684,6 +14684,13 @@ lb_globe() {
     pause 0.5
 }
 
+# 新聞架（番外編35）
+lb_paper_rack() {
+    narrate "新聞架の木の棒に、今日の朝刊が、きれいに、折りたたまれて掛かっている。"
+    narrate "どの頁も、一日ぶんの、世の中を、静かに、抱えていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16841,6 +16848,7 @@ scene_35() {
     lb_counter
     lb_step_stool
     lb_globe
+    lb_paper_rack
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

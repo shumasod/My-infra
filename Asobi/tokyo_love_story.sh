@@ -13945,6 +13945,13 @@ mv_first_box() {
     pause 0.5
 }
 
+# 新しい台所のやかん（番外編33）
+mv_kettle_new() {
+    narrate "新しい台所で、やかんに、水を入れて、火にかける。"
+    narrate "湯の沸く音は、どこへ行っても、同じ声で、話しかけてくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16009,6 +16016,7 @@ scene_33() {
     mv_new_town
     mv_new_door
     mv_first_box
+    mv_kettle_new
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

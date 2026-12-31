@@ -14428,6 +14428,13 @@ lb_carpet() {
     pause 0.5
 }
 
+# 静けさの音（番外編35）
+lb_hush() {
+    narrate "静けさにも、音がある。空調の低い唸りと、遠くの、紙の擦れる音。"
+    narrate "耳が慣れるまで、少し、時間がかかった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16561,6 +16568,7 @@ scene_35() {
     lb_cover
     lb_entrance
     lb_carpet
+    lb_hush
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -14267,6 +14267,35 @@ cr_cicada() {
     pause 0.5
 }
 
+# 鍵の束（番外編34）
+art_key_ring() {
+    art_enabled || return 0
+    local lines=(
+        ".---------------------."
+        "|   .--.              |"
+        "|  ( () )-----.       |"
+        "|   '--'  o==-+-+     |"
+        "|         o==-+-+     |"
+        "|         o==-+       |"
+        "'---------------------'"
+        "  ~ 用務員さんの鍵 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 用務員さんの鍵（番外編34）
+cr_caretaker_keys() {
+    art_key_ring
+    narrate "廊下のほうから、じゃらり、と、鍵の束の音が、近づいてくる。"
+    narrate "用務員さんの、決まった時刻の、見回りだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16374,6 +16403,7 @@ scene_34() {
     cr_summer_heat
     cr_fan
     cr_cicada
+    cr_caretaker_keys
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

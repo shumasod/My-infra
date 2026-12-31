@@ -14064,6 +14064,13 @@ cr_pencil_case() {
     pause 0.5
 }
 
+# 筆箱の中身（番外編34）
+cr_case_inside() {
+    narrate "のぞくと、短くなった鉛筆と、角の丸い消しゴムが入っている。"
+    narrate "持ち主の、几帳面な削り方が、見て取れた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16148,6 +16155,7 @@ scene_34() {
     cr_chairs
     cr_desk_rows
     cr_pencil_case
+    cr_case_inside
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

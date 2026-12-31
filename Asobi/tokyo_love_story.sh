@@ -14211,6 +14211,13 @@ cr_seat_change() {
     pause 0.5
 }
 
+# 天板の星（番外編34）
+cr_desk_star() {
+    narrate "天板に、鉛筆で、小さな星が、ひとつ、描かれている。"
+    narrate "消そうとして、消しきれなかった、薄い線だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16310,6 +16317,7 @@ scene_34() {
     cr_umbrella_stand
     cr_wet_chalk
     cr_seat_change
+    cr_desk_star
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

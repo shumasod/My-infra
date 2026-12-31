@@ -14803,6 +14803,13 @@ lb_after_lamp() {
     pause 0.5
 }
 
+# 書架の消灯（番外編35）
+lb_shelves_off() {
+    narrate "奥の書架の灯りが、一列ずつ、順番に、消えていく。"
+    narrate "背表紙の色が、ひとつずつ、夜に、溶けていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16977,6 +16984,7 @@ scene_35() {
     lb_door_out
     lb_lamp_off
     lb_after_lamp
+    lb_shelves_off
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

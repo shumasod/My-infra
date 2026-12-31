@@ -14204,6 +14204,13 @@ cr_wet_chalk() {
     pause 0.5
 }
 
+# 席替えのあと（番外編34）
+cr_seat_change() {
+    narrate "席替えのたびに、机の隅の、小さな貼り紙は、貼り替えられる。"
+    narrate "剥がし残した、糊の四角だけが、前の席の名残だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16302,6 +16309,7 @@ scene_34() {
     cr_rain
     cr_umbrella_stand
     cr_wet_chalk
+    cr_seat_change
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

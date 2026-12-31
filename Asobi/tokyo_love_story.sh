@@ -14260,6 +14260,13 @@ cr_fan() {
     pause 0.5
 }
 
+# 蝉の声（番外編34）
+cr_cicada() {
+    narrate "窓の外の木で、蝉が、一斉に、鳴きはじめた。"
+    narrate "吹奏楽の音が、その向こうで、細く、重なっている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16366,6 +16373,7 @@ scene_34() {
     cr_case_gone
     cr_summer_heat
     cr_fan
+    cr_cicada
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

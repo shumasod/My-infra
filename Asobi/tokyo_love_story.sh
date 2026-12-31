@@ -14176,6 +14176,13 @@ cr_clock() {
     pause 0.5
 }
 
+# 秒針（番外編34）
+cr_second_hand() {
+    narrate "秒針は、一周するたびに、わずかに、ためらうように見える。"
+    narrate "見つめているうちに、数える気が、なくなっていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16270,6 +16277,7 @@ scene_34() {
     cr_playground
     cr_petal
     cr_clock
+    cr_second_hand
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

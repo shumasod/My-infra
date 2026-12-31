@@ -14600,6 +14600,13 @@ lb_rain() {
     pause 0.5
 }
 
+# 伝う雫（番外編35）
+lb_drops() {
+    narrate "ガラスを伝う雫が、天窓の枠で、いくつも、合流していく。"
+    narrate "街灯の光を、細い線に、引き伸ばしながら。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16745,6 +16752,7 @@ scene_35() {
     lb_ladder_step
     lb_skylight
     lb_rain
+    lb_drops
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

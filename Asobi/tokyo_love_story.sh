@@ -14126,6 +14126,13 @@ cr_window_ajar() {
     pause 0.5
 }
 
+# カーテンのふくらみ（番外編34）
+cr_curtain() {
+    narrate "風が通ると、カーテンが、ふくらんで、また、しぼむ。"
+    narrate "息をしているみたいだ、と、思った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16216,6 +16223,7 @@ scene_34() {
     cr_band_far
     cr_band_scale
     cr_window_ajar
+    cr_curtain
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

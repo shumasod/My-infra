@@ -14628,6 +14628,13 @@ lb_note_text() {
     pause 0.5
 }
 
+# メモを戻す（番外編35）
+lb_note_back() {
+    narrate "メモは、元の頁に、そっと、挟み直された。"
+    narrate "次にその本を開く人が、同じ場所で、立ち止まるように。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16777,6 +16784,7 @@ scene_35() {
     lb_returned_book
     lb_note
     lb_note_text
+    lb_note_back
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

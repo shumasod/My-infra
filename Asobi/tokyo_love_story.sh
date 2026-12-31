@@ -14352,6 +14352,13 @@ cr_cold_frame() {
     pause 0.5
 }
 
+# 当番表のひと巡り（番外編34）
+cr_roster_round() {
+    narrate "当番表の札は、学期のあいだに、ぐるりと、ひと巡りした。"
+    narrate "最初の札が、また、先頭に、戻ってきている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16468,6 +16475,7 @@ scene_34() {
     cr_band_piece
     cr_leaves
     cr_cold_frame
+    cr_roster_round
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

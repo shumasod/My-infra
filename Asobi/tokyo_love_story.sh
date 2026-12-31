@@ -14050,6 +14050,13 @@ cr_chairs() {
     pause 0.5
 }
 
+# ずれた机の列（番外編34）
+cr_desk_rows() {
+    narrate "机の列は、少しずつ、前後に、ずれている。"
+    narrate "整えきれなかった、ひと日の名残だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16132,6 +16139,7 @@ scene_34() {
     cr_eraser
     cr_chalk_stub
     cr_chairs
+    cr_desk_rows
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

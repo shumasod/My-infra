@@ -14478,6 +14478,13 @@ lb_return_chute() {
     pause 0.5
 }
 
+# 返却の台車（番外編35）
+lb_return_cart() {
+    narrate "台車の上に、返された本が、背を揃えて、積まれていく。"
+    narrate "高さの違う背表紙が、小さな街の屋根のように、並んでいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16615,6 +16622,7 @@ scene_35() {
     lb_lamp
     lb_chair_pulled
     lb_return_chute
+    lb_return_cart
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

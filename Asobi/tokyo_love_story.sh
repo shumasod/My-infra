@@ -14557,6 +14557,13 @@ lb_ladder_rail() {
     pause 0.5
 }
 
+# すり減った段（番外編35）
+lb_ladder_step() {
+    narrate "梯子の段は、何人もの足で、中央だけ、すり減って、光っている。"
+    narrate "その光り方が、この場所の、長い年月を、物語っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16699,6 +16706,7 @@ scene_35() {
     lb_date_stamp
     lb_spines
     lb_ladder_rail
+    lb_ladder_step
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

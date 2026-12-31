@@ -14528,6 +14528,35 @@ lb_spines() {
     pause 0.5
 }
 
+# 書架の梯子とレール（番外編35）
+art_ladder_rail() {
+    art_enabled || return 0
+    local lines=(
+        ".------------------------."
+        "|  ==========o========== |"
+        "|       ||------||       |"
+        "|       ||------||       |"
+        "|       ||------||       |"
+        "|  ==========o========== |"
+        "'------------------------'"
+        "  ~ 梯子のレール ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SKY}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 梯子のレール（番外編35）
+lb_ladder_rail() {
+    art_ladder_rail
+    narrate "高い書架に沿って、梯子の金属のレールが、横に、伸びている。"
+    narrate "梯子は、いちばん端に、寄せられて、休んでいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16669,6 +16698,7 @@ scene_35() {
     lb_stamp_pad
     lb_date_stamp
     lb_spines
+    lb_ladder_rail
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

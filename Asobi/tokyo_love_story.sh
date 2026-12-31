@@ -14485,6 +14485,35 @@ lb_return_cart() {
     pause 0.5
 }
 
+# カウンターのスタンプ台（番外編35）
+art_stamp_pad() {
+    art_enabled || return 0
+    local lines=(
+        ".--------------."
+        "|    .---.     |"
+        "|    | o |     |"
+        "|   _|___|_    |"
+        "|  [#######]   |"
+        "|  [_______]   |"
+        "'--------------'"
+        "  ~ スタンプ台 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_SUNSET}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# スタンプ台（番外編35）
+lb_stamp_pad() {
+    art_stamp_pad
+    narrate "貸出カウンターに、スタンプ台が、蓋を開けたまま、置いてある。"
+    narrate "朱色が、少し、乾きかけていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16623,6 +16652,7 @@ scene_35() {
     lb_chair_pulled
     lb_return_chute
     lb_return_cart
+    lb_stamp_pad
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

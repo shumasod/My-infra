@@ -14098,6 +14098,13 @@ cr_roster() {
     pause 0.5
 }
 
+# 札のずれ（番外編34）
+cr_roster_flip() {
+    narrate "札は、一週間ごとに、ひとつずつ、ずらされていく。"
+    narrate "今週は、窓の欄に、新しい札が、かかっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16184,6 +16191,7 @@ scene_34() {
     cr_pencil_case
     cr_case_inside
     cr_roster
+    cr_roster_flip
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

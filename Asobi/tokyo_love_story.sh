@@ -14733,6 +14733,13 @@ lb_reshelving() {
     pause 0.5
 }
 
+# 棚の隙間（番外編35）
+lb_shelf_gap() {
+    narrate "借りられていった本のぶんだけ、棚に、細い隙間が、できている。"
+    narrate "その隙間は、いつか戻る本の、居場所だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16897,6 +16904,7 @@ scene_35() {
     lb_wet_coat
     lb_bookmark_cord
     lb_reshelving
+    lb_shelf_gap
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -5,7 +5,7 @@ shopt -s extglob
 #
 # 東京ラブストーリー - カンチ！カンチ！カンチ！
 # 作成日: 2026-03-23
-# バージョン: 3.6
+# バージョン: 3.7
 #
 # 赤名リカが永尾完治（カンチ）を呼び続けるドラマ風シェルスクリプト
 # v2.0: 新カラー・演出ヘルパー関数を追加、描写を全面強化
@@ -25,6 +25,7 @@ shopt -s extglob
 # v3.4: 番外編28「夜行バスの窓」・番外編29「縁側の夏」を追加
 # v3.5: 番外編30「港の朝市」・番外編31「灯台守の手紙」を追加
 # v3.6: --menu を番号入力に対応、番外編32「雪の朝」・番外編33「引っ越しの日」を追加
+# v3.7: 番外編34「放課後の教室」・番外編35「夜の図書館」を追加
 #
 
 # 共通ライブラリの読み込み
@@ -32,7 +33,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/../lib/common.sh"
 
 # ===== 設定（定数） =====
 readonly PROG_NAME=$(basename "$0")
-readonly VERSION="3.6"
+readonly VERSION="3.7"
 
 # 高速モード（--fast）: 待機時間を省略する
 declare g_fast=false
@@ -13964,6 +13965,14 @@ mv_last() {
     pause 1.0
 }
 
+# 放課後のはじまり（番外編34）
+cr_cover() {
+    narrate "終業のチャイムが、校舎のすみずみに、ゆっくりと、ほどけていく。"
+    narrate "さっきまでのざわめきが、廊下の向こうへ、遠ざかっていった。"
+    narrate "これは、ある学期の、放課後の教室の、話。"
+    pause 0.6
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -14607,7 +14616,7 @@ play_random_beat() {
     local fn
     local -a beats=()
     while IFS= read -r fn; do
-        if [[ "$fn" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b|e|x|z|sn|mv)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
+        if [[ "$fn" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b|e|x|z|sn|mv|cr)_[a-z0-9_]+$ && "$fn" != "beat_divider" ]]; then
             beats+=("$fn")
         fi
     done < <(compgen -A function)
@@ -16032,6 +16041,14 @@ scene_33() {
     mv_last
 }
 
+# ===== 番外編34: 放課後の教室 =====
+
+scene_34() {
+    chapter_title "【番外編】 放課後の教室 — 斜めの光と白墨の粉のなかで、ひと学期が過ぎていく"
+
+    cr_cover
+}
+
 # ===== ボーナスモード: カンチ連呼 =====
 
 kanchi_loop() {
@@ -16196,7 +16213,7 @@ declare g_step=false
 # 場面（beat_* / m_* / s_*）の直前で、キー入力を待つ。q で終了。常に 0 を返す
 step_hook() {
     local key=""
-    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b|e|x|z|sn|mv)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
+    if [[ "$BASH_COMMAND" =~ ^(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b|e|x|z|sn|mv|cr)_[a-z0-9_]+$ && "$BASH_COMMAND" != "beat_divider" ]]; then
         printf '\033[2m  ── 何かキーで次の場面へ（q で終了） ──\033[0m\n' >&2
         if ! read -rsn1 key </dev/tty; then
             key="q"
@@ -16459,6 +16476,7 @@ show_usage() {
   $PROG_NAME --scene 31         # 番外編「灯台守の手紙」だけ再生
   $PROG_NAME --scene 32         # 番外編「雪の朝」だけ再生
   $PROG_NAME --scene 33         # 番外編「引っ越しの日」だけ再生
+  $PROG_NAME --scene 34         # 番外編「放課後の教室」だけ再生
   $PROG_NAME --check              # 全シーンの自己診断
   $PROG_NAME --cast               # 登場人物の紹介
   $PROG_NAME --credits            # エンドクレジットだけを再生
@@ -16592,7 +16610,7 @@ count_scene_beats() {
     local fn="$1" line count=0
     while IFS= read -r line; do
         # declare -f の出力では、各行が「    関数名;」の形になる（関数の最後の行だけ「;」がつかない）
-        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b|e|x|z|sn|mv)_[a-z0-9_]+\;?$ && "$line" != *beat_divider* ]]; then
+        if [[ "$line" =~ ^[[:space:]]+(beat|m|s|r|d|c|g|h|i|j|k|l|n|o|p|q|t|u|v|w|y|f|b|e|x|z|sn|mv|cr)_[a-z0-9_]+\;?$ && "$line" != *beat_divider* ]]; then
             count=$((count + 1))
         fi
     done < <(declare -f "$fn")
@@ -16703,7 +16721,7 @@ declare -i g_repeat=1
 declare g_opt_source="コマンドライン"
 
 # シーン一覧（順番どおりに再生される）
-declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9 scene_10 scene_11 scene_12 scene_13 scene_14 scene_15 scene_16 scene_17 scene_18 scene_19 scene_20 scene_21 scene_22 scene_23 scene_24 scene_25 scene_26 scene_27 scene_28 scene_29 scene_30 scene_31 scene_32 scene_33)
+declare -a SCENES=(scene_1 scene_2 scene_3 scene_4 scene_5 epilogue scene_7 scene_8 scene_9 scene_10 scene_11 scene_12 scene_13 scene_14 scene_15 scene_16 scene_17 scene_18 scene_19 scene_20 scene_21 scene_22 scene_23 scene_24 scene_25 scene_26 scene_27 scene_28 scene_29 scene_30 scene_31 scene_32 scene_33 scene_34)
 # 通常の再生に含めるシーン数（これより後ろは --extras のときだけ再生する番外編）
 declare -ri CORE_SCENE_COUNT=6
 declare g_extras=false
@@ -16741,6 +16759,7 @@ declare -a SCENE_TITLES=(
     "番外編 灯台守の手紙 — 宛名のない便せんに、ひと巡りの季節を書きとめる"
     "番外編 雪の朝 — 音が消えた街に、湯気と足跡だけが残るころ"
     "番外編 引っ越しの日 — からっぽの部屋に、六つのものを連れていく"
+    "番外編 放課後の教室 — 斜めの光と白墨の粉のなかで、ひと学期が過ぎていく"
 )
 
 # --from / --to の値が 1〜シーン数の整数か確認する
@@ -16787,6 +16806,7 @@ declare -a SCENE_SYNOPSES=(
     "海辺の小さな灯台で、灯台守が一年のあいだに綴る手紙。レンズの磨き、補給船、嵐の夜の灯り、霧笛の返事、子どもの置いていった紙の舟、冬の小包、そして棚のものたちを書き写す最後の頁まで。"
     "雪が積もった朝のひと日。曇った窓、やかんの湯気、最初の足跡、雪かき、遅れる電車、パン屋の匂い、つらら、しずくの音、解けはじめる白まで。"
     "引っ越しの日のひと日。段ボールの山、壁の跡、トラックの到着、古い手帳と鍵、がらんどうの響き、戸が閉まる音、新しい町、新しい部屋に並べる六つのものまで。"
+    "ひと学期のあいだの放課後の教室。斜めに差す光と白墨の粉、逆さの椅子、忘れ物の筆箱、当番表、遠い吹奏楽、少し開いた窓、壁の時計、用務員さんの鍵、戸が閉まるまで。"
 )
 
 synopsis_scenes() {

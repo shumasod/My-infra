@@ -14387,6 +14387,13 @@ cr_band_end() {
     pause 0.5
 }
 
+# 近づく鍵の音（番外編34）
+cr_keys_near() {
+    narrate "じゃらり、と、鍵の束が、廊下で、鳴った。"
+    narrate "戸口の影が、ゆっくり、教室の中へ、伸びてくる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16508,6 +16515,7 @@ scene_34() {
     cr_term_end
     cr_dust_settle
     cr_band_end
+    cr_keys_near
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -14232,6 +14232,13 @@ cr_vase() {
     pause 0.5
 }
 
+# 落とし物の箱（番外編34）
+cr_lost_found() {
+    narrate "教卓の脇の箱に、片方だけの靴下や、ハンカチが、入っている。"
+    narrate "持ち主を待つものたちは、みんな、静かだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16334,6 +16341,7 @@ scene_34() {
     cr_desk_star
     cr_bulletin
     cr_vase
+    cr_lost_found
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

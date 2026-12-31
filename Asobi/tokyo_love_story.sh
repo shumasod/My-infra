@@ -14036,6 +14036,13 @@ cr_eraser() {
     pause 0.5
 }
 
+# 短いチョーク（番外編34）
+cr_chalk_stub() {
+    narrate "粉受けに、親指ほどの、短いチョークが、転がっている。"
+    narrate "使い切る一歩手前の、まぶしい白さだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16116,6 +16123,7 @@ scene_34() {
     cr_chalk_dust
     cr_board_remains
     cr_eraser
+    cr_chalk_stub
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

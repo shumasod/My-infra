@@ -14712,6 +14712,13 @@ lb_heater() {
     pause 0.5
 }
 
+# 濡れた外套（番外編35）
+lb_wet_coat() {
+    narrate "椅子の背に、濡れたコートが、掛けられている。"
+    narrate "肩のあたりから、雨の匂いが、かすかに、立ちのぼっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16873,6 +16880,7 @@ scene_35() {
     lb_dictionary
     lb_card_drawer
     lb_heater
+    lb_wet_coat
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

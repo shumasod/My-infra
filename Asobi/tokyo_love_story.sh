@@ -13987,6 +13987,13 @@ cr_footsteps() {
     pause 0.5
 }
 
+# 斜めの光（番外編34）
+cr_slant() {
+    narrate "午後の光が、窓から、斜めに、床へ届いている。"
+    narrate "机の脚の影が、長い縞になって、並んでいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16063,6 +16070,7 @@ scene_34() {
     cr_cover
     cr_bell
     cr_footsteps
+    cr_slant
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -14642,6 +14642,13 @@ lb_patron() {
     pause 0.5
 }
 
+# 頁をめくる音（番外編35）
+lb_page_turn() {
+    narrate "頁をめくる音が、一定の間をおいて、聞こえてくる。"
+    narrate "その間隔が、時計の代わりに、なっていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16793,6 +16800,7 @@ scene_35() {
     lb_note_text
     lb_note_back
     lb_patron
+    lb_page_turn
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

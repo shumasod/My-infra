@@ -14471,6 +14471,13 @@ lb_chair_pulled() {
     pause 0.5
 }
 
+# 返却口（番外編35）
+lb_return_chute() {
+    narrate "壁の返却口が、かたん、と、小さく、鳴った。"
+    narrate "誰かが、本を、一冊、返していったらしい。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16607,6 +16614,7 @@ scene_35() {
     lb_hush
     lb_lamp
     lb_chair_pulled
+    lb_return_chute
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

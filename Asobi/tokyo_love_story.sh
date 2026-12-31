@@ -14514,6 +14514,13 @@ lb_stamp_pad() {
     pause 0.5
 }
 
+# 日付の判（番外編35）
+lb_date_stamp() {
+    narrate "判を押すと、返却期限の日付が、紙に、にじむように、並ぶ。"
+    narrate "押す手の重みで、文字の濃さが、毎回、少しずつ、違った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16653,6 +16660,7 @@ scene_35() {
     lb_return_chute
     lb_return_cart
     lb_stamp_pad
+    lb_date_stamp
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

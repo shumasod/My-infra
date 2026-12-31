@@ -14607,6 +14607,13 @@ lb_drops() {
     pause 0.5
 }
 
+# 返された本（番外編35）
+lb_returned_book() {
+    narrate "台車の本を、一冊ずつ、確かめていく。"
+    narrate "表紙を開くたびに、紙の匂いが、ふわり、と、立った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16753,6 +16760,7 @@ scene_35() {
     lb_skylight
     lb_rain
     lb_drops
+    lb_returned_book
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

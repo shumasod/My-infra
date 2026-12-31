@@ -14421,6 +14421,13 @@ lb_entrance() {
     pause 0.5
 }
 
+# 絨毯の静けさ（番外編35）
+lb_carpet() {
+    narrate "厚い絨毯が、足音を、すっかり、吸いこんでいる。"
+    narrate "歩いても、自分の影だけが、ついてくるようだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16553,6 +16560,7 @@ scene_35() {
 
     lb_cover
     lb_entrance
+    lb_carpet
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

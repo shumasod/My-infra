@@ -14789,6 +14789,13 @@ lb_door_out() {
     pause 0.5
 }
 
+# 机の灯りを消す（番外編35）
+lb_lamp_off() {
+    narrate "閲覧机の、緑の笠の灯りに、手が、伸びる。"
+    narrate "かちり、と、小さく、スイッチが、鳴った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16961,6 +16968,7 @@ scene_35() {
     lb_nod
     lb_borrow
     lb_door_out
+    lb_lamp_off
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

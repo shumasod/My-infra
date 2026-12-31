@@ -14296,6 +14296,13 @@ cr_caretaker_keys() {
     pause 0.5
 }
 
+# 見回り（番外編34）
+cr_caretaker_nod() {
+    narrate "用務員さんは、戸口で、ひと目だけ、教室を見渡す。"
+    narrate "異常なし、とでも言うように、軽く、うなずいて、去っていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16404,6 +16411,7 @@ scene_34() {
     cr_fan
     cr_cicada
     cr_caretaker_keys
+    cr_caretaker_nod
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

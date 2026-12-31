@@ -14345,6 +14345,13 @@ cr_leaves() {
     pause 0.5
 }
 
+# 冷たい窓枠（番外編34）
+cr_cold_frame() {
+    narrate "窓を閉めようとすると、枠が、ひんやりと、指に冷たい。"
+    narrate "あの、少し開いていた窓も、ようやく、閉じる季節になった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16460,6 +16467,7 @@ scene_34() {
     cr_autumn_light
     cr_band_piece
     cr_leaves
+    cr_cold_frame
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

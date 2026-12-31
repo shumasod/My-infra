@@ -14043,6 +14043,13 @@ cr_chalk_stub() {
     pause 0.5
 }
 
+# 机の上の椅子（番外編34）
+cr_chairs() {
+    narrate "掃除のために、椅子が、机の上に、逆さに載せられている。"
+    narrate "四本の脚が、小さな林のように、並んでいた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16124,6 +16131,7 @@ scene_34() {
     cr_board_remains
     cr_eraser
     cr_chalk_stub
+    cr_chairs
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

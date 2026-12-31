@@ -14324,6 +14324,13 @@ cr_lockers() {
     pause 0.5
 }
 
+# 秋の光（番外編34）
+cr_autumn_light() {
+    narrate "九月の光は、夏より、ずっと低く、深く、差しこんでくる。"
+    narrate "床に伸びる机の影が、ひと回り、長くなった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16436,6 +16443,7 @@ scene_34() {
     cr_countdown
     cr_big_clean
     cr_lockers
+    cr_autumn_light
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

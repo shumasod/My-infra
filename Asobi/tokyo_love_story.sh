@@ -14359,6 +14359,13 @@ cr_roster_round() {
     pause 0.5
 }
 
+# 早くなる夕暮れ（番外編34）
+cr_early_dusk() {
+    narrate "時計は、同じ四時を指していても、窓は、もう、夕方の色をしている。"
+    narrate "季節が、針より先に、動いていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16476,6 +16483,7 @@ scene_34() {
     cr_leaves
     cr_cold_frame
     cr_roster_round
+    cr_early_dusk
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

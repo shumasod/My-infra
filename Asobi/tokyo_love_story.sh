@@ -14331,6 +14331,13 @@ cr_autumn_light() {
     pause 0.5
 }
 
+# 曲になる音（番外編34）
+cr_band_piece() {
+    narrate "遠くの吹奏楽が、音階から、ひとつの曲に、変わっている。"
+    narrate "つまずいていた場所を、今日は、そっと、越えていった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16444,6 +16451,7 @@ scene_34() {
     cr_big_clean
     cr_lockers
     cr_autumn_light
+    cr_band_piece
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

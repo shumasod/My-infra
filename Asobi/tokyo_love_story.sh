@@ -14225,6 +14225,13 @@ cr_bulletin() {
     pause 0.5
 }
 
+# 窓辺の花瓶（番外編34）
+cr_vase() {
+    narrate "窓辺の小さな花瓶に、紫陽花が、一輪、挿してある。"
+    narrate "水が、先週より、少し、減っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16326,6 +16333,7 @@ scene_34() {
     cr_seat_change
     cr_desk_star
     cr_bulletin
+    cr_vase
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

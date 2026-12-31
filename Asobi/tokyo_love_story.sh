@@ -14112,6 +14112,13 @@ cr_band_far() {
     pause 0.5
 }
 
+# 音階の練習（番外編34）
+cr_band_scale() {
+    narrate "同じ音階が、何度も、上って、下りていく。"
+    narrate "つまずく場所は、毎回、同じところだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16200,6 +16207,7 @@ scene_34() {
     cr_roster
     cr_roster_flip
     cr_band_far
+    cr_band_scale
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

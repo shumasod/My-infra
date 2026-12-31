@@ -14366,6 +14366,13 @@ cr_early_dusk() {
     pause 0.5
 }
 
+# 学期の終わりの一行（番外編34）
+cr_term_end() {
+    narrate "終業式の日、黒板の隅に、先生の、短い一行が、書かれていた。"
+    narrate "それは、消されずに、そのまま、残されている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16484,6 +16491,7 @@ scene_34() {
     cr_cold_frame
     cr_roster_round
     cr_early_dusk
+    cr_term_end
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -14817,6 +14817,13 @@ lb_dark_ladder() {
     pause 0.5
 }
 
+# 弱まる雨（番外編35）
+lb_rain_soft() {
+    narrate "天窓の雨が、いつのまにか、細く、静かになっていた。"
+    narrate "最後の雫が、ガラスの端で、ためらい、そして、落ちた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16993,6 +17000,7 @@ scene_35() {
     lb_after_lamp
     lb_shelves_off
     lb_dark_ladder
+    lb_rain_soft
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

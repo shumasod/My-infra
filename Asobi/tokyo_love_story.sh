@@ -14183,6 +14183,13 @@ cr_second_hand() {
     pause 0.5
 }
 
+# 雨の窓（番外編34）
+cr_rain() {
+    narrate "梅雨に入って、窓ガラスに、細かい雨粒が、つきはじめた。"
+    narrate "教室の光は、薄い灰色に、変わっている。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16278,6 +16285,7 @@ scene_34() {
     cr_petal
     cr_clock
     cr_second_hand
+    cr_rain
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

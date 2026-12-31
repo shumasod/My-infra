@@ -14747,6 +14747,13 @@ lb_switch_panel() {
     pause 0.5
 }
 
+# 最初の消灯（番外編35）
+lb_first_off() {
+    narrate "最初に、児童書の区画の灯りが、ぱちり、と、消えた。"
+    narrate "闇の縁が、絨毯の上を、すこしだけ、広がった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16913,6 +16920,7 @@ scene_35() {
     lb_reshelving
     lb_shelf_gap
     lb_switch_panel
+    lb_first_off
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

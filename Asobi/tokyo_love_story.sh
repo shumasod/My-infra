@@ -14303,6 +14303,13 @@ cr_caretaker_nod() {
     pause 0.5
 }
 
+# 夏休みまでの日数（番外編34）
+cr_countdown() {
+    narrate "黒板の隅に、夏休みまでの日数が、小さく、書かれている。"
+    narrate "数字は、日ごとに、ひとつずつ、削られていく。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16412,6 +16419,7 @@ scene_34() {
     cr_cicada
     cr_caretaker_keys
     cr_caretaker_nod
+    cr_countdown
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

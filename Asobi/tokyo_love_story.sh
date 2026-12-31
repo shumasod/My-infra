@@ -14691,6 +14691,13 @@ lb_paper_rack() {
     pause 0.5
 }
 
+# 大きな辞典（番外編35）
+lb_dictionary() {
+    narrate "台の上の、厚い辞典は、開かれたまま、重しの下に、置かれている。"
+    narrate "ある一語の頁で、紙が、わずかに、波打っていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16849,6 +16856,7 @@ scene_35() {
     lb_step_stool
     lb_globe
     lb_paper_rack
+    lb_dictionary
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

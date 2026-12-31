@@ -14768,6 +14768,13 @@ lb_last_patron() {
     pause 0.5
 }
 
+# 小さな会釈（番外編35）
+lb_nod() {
+    narrate "その人は、帰り際に、カウンターへ、小さく、頭を下げた。"
+    narrate "返された会釈は、言葉より、ずっと、短くて、確かだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16937,6 +16944,7 @@ scene_35() {
     lb_first_off
     lb_second_off
     lb_last_patron
+    lb_nod
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

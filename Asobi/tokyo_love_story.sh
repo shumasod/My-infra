@@ -14761,6 +14761,13 @@ lb_second_off() {
     pause 0.5
 }
 
+# 最後の利用者（番外編35）
+lb_last_patron() {
+    narrate "奥の席の人が、ようやく、本を閉じた。"
+    narrate "表紙を、一度、撫でてから、静かに、立ち上がる。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16929,6 +16936,7 @@ scene_35() {
     lb_switch_panel
     lb_first_off
     lb_second_off
+    lb_last_patron
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

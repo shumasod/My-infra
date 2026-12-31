@@ -14338,6 +14338,13 @@ cr_band_piece() {
     pause 0.5
 }
 
+# 窓の外の葉（番外編34）
+cr_leaves() {
+    narrate "窓の外の木の葉が、端のほうから、色を変えはじめている。"
+    narrate "風が吹くたび、赤と緑が、入れ替わるように、揺れた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16452,6 +16459,7 @@ scene_34() {
     cr_lockers
     cr_autumn_light
     cr_band_piece
+    cr_leaves
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -13938,6 +13938,13 @@ mv_new_door() {
     pause 0.5
 }
 
+# 最初に開ける箱（番外編33）
+mv_first_box() {
+    narrate "最初に開ける箱は、いつも、同じと、決めている。"
+    narrate "ほんの、小さな箱で、中身は、あの、六つのものだけだ。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16001,6 +16008,7 @@ scene_33() {
     mv_train
     mv_new_town
     mv_new_door
+    mv_first_box
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

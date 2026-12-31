@@ -13994,6 +13994,34 @@ cr_slant() {
     pause 0.5
 }
 
+# 放課後の斜めの光（番外編34）
+art_afterschool_light() {
+    art_enabled || return 0
+    local lines=(
+        ".----------------."
+        "|   /  /  /  /   |"
+        "|  /  /  /  /    |"
+        "| /  /  /  /  .  |"
+        "| _._._._._._._. |"
+        "'----------------'"
+        "  ~ 斜めの光 ~"
+    )
+    echo ""
+    for line in "${lines[@]}"; do
+        echo -e "  ${C_GOLD}${line}${C_RESET}"
+        sleep 0.05
+    done
+    echo ""
+}
+
+# 舞う白墨の粉（番外編34）
+cr_chalk_dust() {
+    art_afterschool_light
+    narrate "光の筋の中を、白墨の粉が、ゆっくりと、漂っている。"
+    narrate "息をひそめると、粉の動きまで、見えるようだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16071,6 +16099,7 @@ scene_34() {
     cr_bell
     cr_footsteps
     cr_slant
+    cr_chalk_dust
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

@@ -14831,6 +14831,13 @@ lb_flashlight() {
     pause 0.5
 }
 
+# 非常口の灯り（番外編35）
+lb_exit_sign() {
+    narrate "最後に残るのは、非常口の、小さな、緑の灯りだけだ。"
+    narrate "それは、夜の図書館の、小さな見張り番のようだった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -17009,6 +17016,7 @@ scene_35() {
     lb_dark_ladder
     lb_rain_soft
     lb_flashlight
+    lb_exit_sign
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

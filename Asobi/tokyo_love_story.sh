@@ -14140,6 +14140,13 @@ cr_playground() {
     pause 0.5
 }
 
+# 窓の外の花びら（番外編34）
+cr_petal() {
+    narrate "窓の外で、散り残った桜の花びらが、一枚、小さく、渦を巻いた。"
+    narrate "春の学期の、いちばん最初の放課後だった。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16232,6 +16239,7 @@ scene_34() {
     cr_window_ajar
     cr_curtain
     cr_playground
+    cr_petal
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

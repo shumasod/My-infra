@@ -14253,6 +14253,13 @@ cr_summer_heat() {
     pause 0.5
 }
 
+# 扇風機（番外編34）
+cr_fan() {
+    narrate "後ろの扇風機が、首を振りながら、貼り紙を、はためかせる。"
+    narrate "紙の角が、そのたびに、ぱたぱたと、鳴った。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16358,6 +16365,7 @@ scene_34() {
     cr_lost_found
     cr_case_gone
     cr_summer_heat
+    cr_fan
 }
 
 # ===== ボーナスモード: カンチ連呼 =====

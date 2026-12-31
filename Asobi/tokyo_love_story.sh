@@ -14670,6 +14670,13 @@ lb_counter() {
     pause 0.5
 }
 
+# 児童書の踏み台（番外編35）
+lb_step_stool() {
+    narrate "児童書の棚の前に、小さな踏み台が、ぽつんと、置かれている。"
+    narrate "低い棚の、いちばん下の本だけが、少し、斜めに、傾いていた。"
+    pause 0.5
+}
+
 # ===== タイトル画面 =====
 
 show_title() {
@@ -16825,6 +16832,7 @@ scene_35() {
     lb_closing_clock
     lb_announce
     lb_counter
+    lb_step_stool
 }
 
 # ===== ボーナスモード: カンチ連呼 =====
